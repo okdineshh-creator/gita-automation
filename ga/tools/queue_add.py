@@ -11,6 +11,9 @@ eid, slot = sys.argv[1], sys.argv[2]; checked = "--checked" in sys.argv
 ep = ROOT / "episodes" / eid; mp4 = ep / "out" / f"{eid}_post.mp4"; meta = json.loads((ep / "meta.json").read_text(encoding="utf-8"))
 assert mp4.exists() and mp4.stat().st_size < 95e6, ("post file missing or too big", mp4)
 # media branch (append-only)
+if not (TX / ".git").exists():
+    TX.mkdir(parents=True, exist_ok=True); subprocess.run(["git", "init", "-q", "-b", "media", str(TX)], check=True)
+    git(TX, "remote", "add", "origin", "https://github.com/okdineshh-creator/gita-automation")
 git(TX, "fetch", "--depth", "1", "origin", "media"); git(TX, "reset", "--hard", "origin/media")
 (TX / "posts").mkdir(exist_ok=True); shutil.copy2(mp4, TX / "posts" / mp4.name)
 for junk in TX.glob("test_*"): junk.unlink()
