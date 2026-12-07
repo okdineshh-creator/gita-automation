@@ -25,5 +25,7 @@ q = json.loads((REPO / "queue/queue.json").read_text()); q = [x for x in q if x[
 q.append({"id": eid, "slot_ist": slot, "media_path": f"posts/{mp4.name}", "yt_title": meta["yt_title"], "yt_description": meta["yt_description"],
           "yt_tags": meta["yt_tags"], "ig_caption": meta["ig_caption"], "approved": checked, "checked": checked})
 q.sort(key=lambda x: x["slot_ist"]); (REPO / "queue/queue.json").write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n")
-git(REPO, "add", "queue/queue.json"); git(REPO, "commit", "-qm", f"queue {eid} @ {slot}" + (" (checked)" if checked else " (held)")); git(REPO, "-c", "push.negotiate=true", "push", "origin", "HEAD:main")
+git(REPO, "add", "queue/queue.json")
+if not git(REPO, "status", "--porcelain", "queue/queue.json").strip(): print("queued", eid, slot, "(unchanged)"); sys.exit(0)
+git(REPO, "commit", "-qm", f"queue {eid} @ {slot}" + (" (checked)" if checked else " (held)")); git(REPO, "-c", "push.negotiate=true", "push", "origin", "HEAD:main")
 print("queued", eid, slot, "checked" if checked else "HELD (not postable yet)")
