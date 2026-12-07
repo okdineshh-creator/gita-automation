@@ -19,7 +19,7 @@ git(TX, "fetch", "--depth", "1", "origin", "media"); git(TX, "reset", "--hard", 
 for junk in TX.glob("test_*"): junk.unlink()
 git(TX, "add", "-A"); git(TX, "commit", "-qm", f"media {eid}"); git(TX, "push", "origin", "HEAD:media")
 # queue on main
-git(REPO, "pull", "-q", "--rebase", "origin", "main")
+git(REPO, "pull", "-q", "--rebase", "--autostash", "origin", "main")
 q = json.loads((REPO / "queue/queue.json").read_text()); q = [x for x in q if x["id"] != eid]
 q.append({"id": eid, "slot_ist": slot, "media_path": f"posts/{mp4.name}", "yt_title": meta["yt_title"], "yt_description": meta["yt_description"],
           "yt_tags": meta["yt_tags"], "ig_caption": meta["ig_caption"], "approved": checked, "checked": checked})
