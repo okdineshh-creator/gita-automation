@@ -17,7 +17,8 @@ if not (TX / ".git").exists():
 git(TX, "fetch", "--depth", "1", "origin", "media"); git(TX, "reset", "--hard", "origin/media")
 (TX / "posts").mkdir(exist_ok=True); shutil.copy2(mp4, TX / "posts" / mp4.name)
 for junk in TX.glob("test_*"): junk.unlink()
-git(TX, "add", "-A"); git(TX, "commit", "-qm", f"media {eid}"); git(TX, "push", "origin", "HEAD:media")
+git(TX, "add", "-A")
+if git(TX, "status", "--porcelain").strip(): git(TX, "commit", "-qm", f"media {eid}"); git(TX, "push", "origin", "HEAD:media")
 # queue on main
 git(REPO, "pull", "-q", "--rebase", "--autostash", "origin", "main")
 q = json.loads((REPO / "queue/queue.json").read_text()); q = [x for x in q if x["id"] != eid]
