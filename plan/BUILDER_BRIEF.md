@@ -54,3 +54,9 @@ Read first (once): plan/SERIES_PLAN.md row for your id (at /home/claude/gita/pla
   (the main chat's tools/card_fix.py moves it if needed, but plan for it).
 - Seated close-ups come out head-and-chest: for a true face close-up use a standing figure.
 - Don't reuse an opening set used by the Short just before yours (posting order = id order).
+
+## Fable notes (7 Dec night)
+Looked at the s002 and s003 contact sheets (14 frames each). Verdict: s003 matches s002 on look, acting, caption style and shot-size variety, but is weaker in three places. Every next Short applies these:
+1. **Idea-object must read in frame 1.** s002 opens on a medium shot with a big bright flame in the hand; s003 opens on a wide where the gold shine is a few pixels. Open on a medium or closer, with the idea-object at least about 1/12 of the frame width and brighter than anything else in the shot. In any wide, enlarge the object or add a halo so it is still the first thing the eye lands on.
+2. **One staging at most twice (opening + loop).** s003 shows the same doorway two-shot (same set, same sizes, same sides) in 4 of 12 sampled frames. The middle of the Short must not return to the opening staging: change side, size or set.
+3. **Verse card and captions.** Keep the card text on the plain dark card for its whole >= 7.5 s; never fade the next scene in under it (s003's last frame has the verse lying over the moon and domes, hard to read). Cut to the loop shot only after the text is gone. No one-word filler caption chunks ("So,"): 2-5 words per chunk, and a chunk never ends on a bare connective.

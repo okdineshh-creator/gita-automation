@@ -1,0 +1,2148 @@
+{
+ "shots": [
+  {
+   "name": "slump",
+   "at": 0,
+   "set": "gold_army",
+   "camera": [
+    [
+     420,
+     1245.2,
+     2.7
+    ],
+    [
+     420,
+     1260.0,
+     2.9
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 520,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.12,
+       0.45,
+       {
+        "brow": -1.0,
+        "smile": -0.8,
+        "nod": 17,
+        "lean": 6,
+        "arm_near": [
+         12,
+         16
+        ],
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 300,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.75,
+       0.45,
+       {
+        "brow": -1.0,
+        "smile": -0.8,
+        "nod": 17,
+        "lean": 6,
+        "arm_near": [
+         12,
+         16
+        ],
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "on time",
+   "at": {
+    "line": "l01",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     488,
+     1227.9,
+     5.4
+    ],
+    [
+     486,
+     1225.3,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 480,
+     "pose": "stand",
+     "adjust": {
+      "brow": 3.0,
+      "eye": 1.0,
+      "nod": 10,
+      "lean": 4
+     },
+     "actions": [
+      [
+       "pose",
+       0.05,
+       0.45,
+       {
+        "arm_near": [
+         62,
+         112
+        ],
+        "hn": 1,
+        "brow": 2.6
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.6,
+       0.4,
+       {
+        "nod": 4
+       }
+      ],
+      [
+       "pose",
+       0.8,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.9600000000000001,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "walks late",
+   "at": {
+    "line": "l01",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     420,
+     1139.3,
+     1.45
+    ],
+    [
+     560,
+     1139.3,
+     1.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 600,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     }
+    },
+    {
+     "character": "drona",
+     "scale": 2.0,
+     "speech": false,
+     "x": 740,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "pose",
+       0.9,
+       0.5,
+       {
+        "brow": 2.0,
+        "nod": 4
+       }
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 880,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     }
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 180,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0,
+      "eye": 0.6
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.7,
+       {
+        "from": 180,
+        "to": 440
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     9,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "krishna said",
+   "at": {
+    "line": "l01",
+    "word": 13,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     560,
+     1288.9,
+     1.9
+    ],
+    [
+     575,
+     1286.2,
+     3.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 560,
+     "pose": "stand",
+     "speech": false,
+     "actions": [
+      [
+       "right_hand",
+       0.15,
+       0.6,
+       {},
+       "big"
+      ],
+      [
+       "pose",
+       0.8,
+       0.4,
+       {
+        "nod": 4,
+        "smile": 0.6
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "feet follow",
+   "at": {
+    "line": "l01",
+    "word": 17,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     380,
+     1440.0,
+     4.2
+    ],
+    [
+     470,
+     1440.0,
+     4.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 360,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.3,
+       {
+        "from": 360,
+        "to": 540
+       }
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 180,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.45,
+       1.3,
+       {
+        "from": 180,
+        "to": 360
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "insert"
+  },
+  {
+   "name": "rest copy",
+   "at": {
+    "line": "l01",
+    "word": 21,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     420,
+     1150.0,
+     1.5
+    ],
+    [
+     500,
+     1132.5,
+     1.42
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 440,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.5,
+       {
+        "from": 440,
+        "to": 640
+       }
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 280,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.2,
+       1.5,
+       {
+        "from": 280,
+        "to": 470
+       }
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 140,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.4,
+       1.5,
+       {
+        "from": 140,
+        "to": 320
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     9,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "listens",
+   "at": {
+    "line": "l02",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     560,
+     1218.6,
+     1.85
+    ],
+    [
+     560,
+     1223.2,
+     2.05
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 380,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 2
+     },
+     "actions": [
+      [
+       "open_palms",
+       0.2,
+       0.7,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.4,
+       0.5,
+       {
+        "arm_near": [
+         86,
+         4
+        ],
+        "hn": 1
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       2.2,
+       0.5,
+       {
+        "brow": -1.0,
+        "smile": -0.8,
+        "nod": 17,
+        "lean": 6,
+        "arm_near": [
+         12,
+         16
+        ],
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 620,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.6,
+       0.5,
+       {
+        "nod": 6
+       }
+      ],
+      [
+       "pose",
+       1.5,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.66,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 780,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       1.0,
+       0.5,
+       {
+        "nod": 6
+       }
+      ],
+      [
+       "pose",
+       2.1,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       2.2600000000000002,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "chamber_fg",
+     -60
+    ]
+   ]
+  },
+  {
+   "name": "no team",
+   "at": {
+    "line": "l02",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     566,
+     1237.9,
+     5.4
+    ],
+    [
+     564,
+     1235.0,
+     6.1
+    ]
+   ],
+   "cast": [
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": 10
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.5,
+       {
+        "nod": 16,
+        "brow": 0.8
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.9,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.06,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "watching",
+   "at": {
+    "line": "l02",
+    "word": 10,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     560,
+     1306.2,
+     2.9
+    ],
+    [
+     540,
+     1302.5,
+     3.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 360,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.6,
+       {
+        "brow": -1.0,
+        "smile": -0.8,
+        "nod": 17,
+        "lean": 6,
+        "arm_near": [
+         12,
+         16
+        ],
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.8,
+       0.6,
+       {
+        "brow": -1.0,
+        "smile": -0.8,
+        "nod": 17,
+        "lean": 6,
+        "arm_near": [
+         12,
+         16
+        ],
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 700,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       1.4,
+       0.6,
+       {
+        "brow": -1.0,
+        "smile": -0.8,
+        "nod": 17,
+        "lean": 6,
+        "arm_near": [
+         12,
+         16
+        ],
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "ten late",
+   "at": {
+    "line": "l03",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     330,
+     1204.3,
+     1.75
+    ],
+    [
+     470,
+     1218.6,
+     1.85
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 260,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0,
+      "eye": 0.5
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.8,
+       {
+        "from": 260,
+        "to": 500
+       }
+      ],
+      [
+       "pose",
+       1.85,
+       0.3,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       2.05,
+       0.3,
+       {
+        "eye": 0.6
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "twenty late",
+   "at": {
+    "line": "l03",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     360,
+     1132.5,
+     1.42
+    ],
+    [
+     520,
+     1132.5,
+     1.42
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 800,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "pose",
+       1.0,
+       0.6,
+       {
+        "brow": 2.4,
+        "nod": 4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.7,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.8599999999999999,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 120,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.1,
+       2.0,
+       {
+        "from": 120,
+        "to": 420
+       }
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 20,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -0.8,
+      "nod": 17,
+      "lean": 6,
+      "arm_near": [
+       12,
+       16
+      ],
+      "hn": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.6,
+       1.8,
+       {
+        "from": 20,
+        "to": 260
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     9,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "front",
+   "at": {
+    "line": "l04",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     540,
+     1225.2,
+     2.3
+    ],
+    [
+     540,
+     1230.0,
+     2.7
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 380,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     }
+    },
+    {
+     "character": "drona",
+     "scale": 2.0,
+     "speech": false,
+     "x": 700,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     }
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 540,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": 0,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.8,
+       {
+        "nod": -5,
+        "smile": 0.4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.8,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.96,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "full"
+  },
+  {
+   "name": "eyes",
+   "at": {
+    "line": "l04",
+    "word": 9,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     506,
+     1227.0,
+     5.6
+    ],
+    [
+     505,
+     1224.2,
+     6.3
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 500,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": 4
+     },
+     "actions": [
+      [
+       "pose",
+       0.6,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.76,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ],
+      [
+       "pose",
+       1.1,
+       0.5,
+       {
+        "nod": 8,
+        "brow": 0.6
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.9,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       2.06,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "told him",
+   "at": {
+    "line": "l04",
+    "word": 14,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     520,
+     1303.3,
+     2.4
+    ],
+    [
+     530,
+     1295.2,
+     2.7
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 420,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "pose",
+       0.5,
+       0.5,
+       {
+        "nod": 4,
+        "brow": 1.4
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 640,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "actions": [
+      [
+       "right_hand",
+       0.2,
+       0.6,
+       {},
+       "big"
+      ],
+      [
+       "pose",
+       0.9,
+       0.4,
+       {
+        "smile": 0.8
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "great one",
+   "at": {
+    "line": "l05",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     470,
+     1239.5,
+     2.2
+    ],
+    [
+     480,
+     1242.0,
+     2.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "actions": [
+      [
+       "open_palms",
+       0.15,
+       0.8,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.1,
+       0.5,
+       {
+        "nod": -4,
+        "smile": 0.6
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.0,
+     1.8,
+     540,
+     1100,
+     520,
+     0.18
+    ]
+   ]
+  },
+  {
+   "name": "others do",
+   "at": {
+    "line": "l05",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     520,
+     1173.0,
+     1.62
+    ],
+    [
+     540,
+     1189.7,
+     1.72
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 300,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "namaste",
+       0.05,
+       0.5,
+       {},
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 470,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "namaste",
+       0.45,
+       0.5,
+       {},
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "drona",
+     "scale": 2.0,
+     "speech": false,
+     "x": 620,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "namaste",
+       0.8,
+       0.5,
+       {},
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 770,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "namaste",
+       1.15,
+       0.5,
+       {},
+       "soft"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "standard",
+   "at": {
+    "line": "l06",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     550,
+     1277.4,
+     2.7
+    ],
+    [
+     552,
+     1266.5,
+     3.1
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "actions": [
+      [
+       "right_hand",
+       0.1,
+       0.6,
+       {},
+       "big"
+      ],
+      [
+       "pose",
+       0.8,
+       0.5,
+       {
+        "smile": 0.9,
+        "nod": 3
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.6,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.76,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium",
+   "after": [
+    [
+     "bloom",
+     0.5,
+     1.4,
+     560,
+     1000,
+     420,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "world walks",
+   "at": {
+    "line": "l06",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     400,
+     1139.3,
+     1.45
+    ],
+    [
+     560,
+     1139.3,
+     1.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 380,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.8,
+       {
+        "from": 380,
+        "to": 700
+       }
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 200,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.3,
+       1.8,
+       {
+        "from": 200,
+        "to": 500
+       }
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 50,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.6,
+       1.8,
+       {
+        "from": 50,
+        "to": 330
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     9,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "rules",
+   "at": {
+    "line": "l07",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     540,
+     1300.0,
+     2.8
+    ],
+    [
+     545,
+     1295.0,
+     3.05
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 460,
+     "pose": "stand",
+     "adjust": {
+      "brow": 3.0,
+      "eye": 0.0,
+      "nod": 10,
+      "lean": 4
+     },
+     "actions": [
+      [
+       "right_hand",
+       0.0,
+       0.4,
+       {},
+       "big"
+      ],
+      [
+       "pose",
+       0.55,
+       0.4,
+       {
+        "brow": 0.0,
+        "eye": 1.0,
+        "nod": 6,
+        "smile": -0.3
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 660,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 10
+     }
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "by doing",
+   "at": {
+    "line": "l07",
+    "word": 2,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     420,
+     1450.0,
+     4.2
+    ],
+    [
+     440,
+     1303.3,
+     2.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 380,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.1,
+       1.3,
+       {
+        "from": 380,
+        "to": 560
+       }
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 200,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.8,
+       1.3,
+       {
+        "from": 200,
+        "to": 380
+       }
+      ],
+      [
+       "pose",
+       2.2,
+       0.5,
+       {
+        "smile": 1.0,
+        "nod": -4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "insert"
+  },
+  {
+   "name": "first in",
+   "at": {
+    "line": "l07",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     350,
+     1243.9,
+     2.3
+    ],
+    [
+     470,
+     1262.0,
+     2.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 260,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.4,
+       {
+        "from": 260,
+        "to": 500
+       }
+      ],
+      [
+       "pose",
+       1.5,
+       0.5,
+       {
+        "smile": 0.8,
+        "nod": -2
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "full",
+   "after": [
+    [
+     "chamber_fg",
+     -60
+    ]
+   ]
+  },
+  {
+   "name": "say nothing",
+   "at": {
+    "line": "l07",
+    "word": 13,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     488,
+     1237.0,
+     5.6
+    ],
+    [
+     486,
+     1234.2,
+     6.3
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 480,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": 0
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "smile": 1.0,
+        "nod": 4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.2,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.3599999999999999,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "then watch",
+   "at": {
+    "line": "l08",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     400,
+     1132.5,
+     1.42
+    ],
+    [
+     560,
+     1132.5,
+     1.42
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 780,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "pose",
+       1.4,
+       0.6,
+       {
+        "smile": 1.0,
+        "nod": -4
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 300,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.6,
+       {
+        "from": 300,
+        "to": 600
+       }
+      ]
+     ]
+    },
+    {
+     "character": "sanjaya",
+     "scale": 2.0,
+     "speech": false,
+     "x": 160,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.3,
+       1.6,
+       {
+        "from": 160,
+        "to": 450
+       }
+      ]
+     ]
+    },
+    {
+     "character": "drona",
+     "scale": 2.0,
+     "speech": false,
+     "x": 20,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.6,
+       1.6,
+       {
+        "from": 20,
+        "to": 300
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     9,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "card a",
+   "at": {
+    "line": "l08",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1036.7,
+     1.5
+    ],
+    [
+     540,
+     1068.0,
+     1.62
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "actions": [
+      [
+       "namaste",
+       0.4,
+       1.0,
+       {},
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l09",
+   "after": [
+    [
+     "bloom",
+     0.0,
+     3.2,
+     540,
+     1100,
+     520,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "card b",
+   "at": {
+    "line": "l09",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     380,
+     1006.4,
+     1.4
+    ],
+    [
+     500,
+     1022.1,
+     1.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 300,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       2.6,
+       {
+        "from": 300,
+        "to": 620
+       }
+      ]
+     ]
+    },
+    {
+     "character": "dhrishtadyumna",
+     "scale": 2.0,
+     "speech": false,
+     "x": 120,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7,
+      "nod": -3,
+      "lean": 0
+     },
+     "actions": [
+      [
+       "walk",
+       0.5,
+       2.6,
+       {
+        "from": 120,
+        "to": 420
+       }
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l09"
+  },
+  {
+   "name": "loop",
+   "at": 55.3,
+   "loop": true
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "s018",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "title": "You helped everyone. Nobody showed up for you?",
+ "caption_keywords": [
+  "everyone",
+  "nobody",
+  "count",
+  "tally",
+  "alms",
+  "worthy",
+  "return",
+  "pure",
+  "passion",
+  "loan",
+  "counting"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "सबके काम आए, और जब तुम्हें ज़रूरत पड़ी, कोई नहीं आया? कृष्ण ने देने के दो ढंग बताए हैं। सिर्फ़ एक हिसाब रखता है।",
+   "en": "You showed up for everyone, and when you needed someone, nobody came? Krishna described two ways of giving. Only one of them keeps count.",
+   "source": "modern illustration, not a Mahabharata event (the viewer helping everyone; the people he gave to are unnamed); promise drawn from Gita 17.20-17.21",
+   "cap": [
+    [
+     "You showed up for everyone,",
+     0
+    ],
+    [
+     "and when you needed someone,",
+     3
+    ],
+    [
+     "nobody came?",
+     8
+    ],
+    [
+     "Krishna described",
+     11
+    ],
+    [
+     "two ways of giving.",
+     13
+    ],
+    [
+     "Only one of them",
+     19
+    ],
+    [
+     "keeps count.",
+     21
+    ]
+   ],
+   "tts": "[curious] सबके काम आए, और जब तुम्हें ज़रूरत पड़ी, कोई नहीं आया? कृष्ण ने देने के दो ढंग बताए हैं। सिर्फ़ एक हिसाब रखता है।",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "हर मदद पर, मन में एक गिनती जुड़ती गई।",
+   "en": "With every favour, one more tally was added in your mind.",
+   "source": "modern illustration, not a Mahabharata event (the viewer helping everyone; the people he gave to are unnamed)",
+   "cap": [
+    [
+     "With every favour,",
+     0
+    ],
+    [
+     "in your mind",
+     3
+    ],
+    [
+     "one more tally added.",
+     5
+    ]
+   ],
+   "tts": "[sighs] हर मदद पर, मन में एक गिनती जुड़ती गई।",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "गीता यहाँ दान की बात करती है… पर मदद और वक़्त भी दान हैं।",
+   "en": "The Gita speaks here of alms… but help and time are gifts too.",
+   "source": "narrator's honesty line: 17.20-17.21 are about alms (dana); favours and time are the narrator's widening",
+   "cap": [
+    [
+     "The Gita speaks here",
+     0
+    ],
+    [
+     "of alms, of charity…",
+     2
+    ],
+    [
+     "but help and time",
+     7
+    ],
+    [
+     "are gifts too.",
+     11
+    ]
+   ],
+   "tts": "[calm] गीता यहाँ दान की बात करती है… पर मदद और वक़्त भी दान हैं।",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "जो दान 'देना ही चाहिए' मानकर, सही जगह, सही समय, सही इंसान को दिया जाए…",
+   "en": "A gift given because it ought to be given, in the right place, at the right time, to a worthy person…",
+   "source": "Gita 17.20a (paraphrase)",
+   "cap": [
+    [
+     "A gift given",
+     0
+    ],
+    [
+     "because it ought to be given,",
+     2
+    ],
+    [
+     "in the right place,",
+     6
+    ],
+    [
+     "at the right time,",
+     8
+    ],
+    [
+     "to a worthy person…",
+     10
+    ]
+   ],
+   "tts": "[warmly] जो दान 'देना ही चाहिए' मानकर, सही जगह, सही समय, सही इंसान को दिया जाए…",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "उसे, जो बदले में कुछ नहीं करता… वो दान सात्त्विक है।",
+   "en": "to one who does nothing in return… that gift is pure.",
+   "source": "Gita 17.20b (paraphrase)",
+   "cap": [
+    [
+     "to one who does",
+     0
+    ],
+    [
+     "nothing in return…",
+     4
+    ],
+    [
+     "that gift is pure.",
+     7
+    ]
+   ],
+   "tts": "[calm] उसे, जो बदले में कुछ नहीं करता… वो दान सात्त्विक है।",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "और जो बदले की उम्मीद से, फल पर नज़र रखकर, या मन मारकर दिया जाए… वो राजसी है।",
+   "en": "And a gift given hoping for a return, eyeing the fruit, or grudgingly… that one is of passion.",
+   "source": "Gita 17.21 (paraphrase)",
+   "cap": [
+    [
+     "And a gift given",
+     0
+    ],
+    [
+     "hoping for a return,",
+     2
+    ],
+    [
+     "eyeing the fruit,",
+     6
+    ],
+    [
+     "or grudgingly…",
+     10
+    ],
+    [
+     "that one is of passion.",
+     15
+    ]
+   ],
+   "tts": "[calm] और जो बदले की उम्मीद से, फल पर नज़र रखकर, या मन मारकर दिया जाए… वो राजसी है।",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "हिसाब वाला दान, हर मदद को उधार बना देता है।",
+   "en": "Giving that keeps count turns every favour into a loan.",
+   "source": "narrator's plain reading of 17.21 ('with a view to receiving in return'); modern illustration, not a Mahabharata event (the viewer helping everyone; the people he gave to are unnamed)",
+   "cap": [
+    [
+     "Giving that keeps count",
+     0
+    ],
+    [
+     "turns every favour",
+     3
+    ],
+    [
+     "into a loan.",
+     6
+    ]
+   ],
+   "tts": "[softly] हिसाब वाला दान, हर मदद को उधार बना देता है।",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "देना मत छोड़ो। बस, गिनती छोड़ दो।",
+   "en": "Don't stop giving. Just stop counting.",
+   "source": "narrator, from 17.20 (giving because it ought to be given); modern illustration, not a Mahabharata event (the viewer helping everyone; the people he gave to are unnamed)",
+   "cap": [
+    [
+     "Don't stop giving.",
+     0
+    ],
+    [
+     "Just stop counting.",
+     3
+    ]
+   ],
+   "tts": "[warmly] देना मत छोड़ो। बस, गिनती छोड़ दो।",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "गीता, अध्याय सत्रह, श्लोक बीस। सबके काम आओ… बस हिसाब मत रखो।",
+   "en": "Gita, chapter seventeen, verse twenty. Show up for everyone… just don't keep count.",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Show up for everyone…",
+     5
+    ],
+    [
+     "just don't keep count.",
+     8
+    ]
+   ],
+   "tts": "[calm] गीता, अध्याय सत्रह, श्लोक बीस। सबके काम आओ… बस हिसाब मत रखो।",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 17.20",
+    "sa": "दातव्यमिति यद्दानं दीयतेऽनुपकारिणे ।\nदेशे काले च पात्रे च तद्दानं सात्त्विकं स्मृतम् ॥",
+    "en": "That alms given to one who does nothing in return, believing that a gift ought to be made in a fit place and time to a worthy person, that alms is accounted pure."
+   }
+  }
+ ],
+ "sound": {
+  "cues": []
+ }
+}

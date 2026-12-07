@@ -1636,11 +1636,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l08",
-    "word": 0,
-    "lead": 0.06
-   },
+   "at": 49.733333333333334,
    "set": "cosmic",
    "camera": [
     [

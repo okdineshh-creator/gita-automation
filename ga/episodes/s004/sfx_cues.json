@@ -607,7 +607,7 @@
   "t": 48.663,
   "sound": "amb_battlefield",
   "gain": 0.26,
-  "dur": 2.683,
+  "dur": 1.55,
   "fade": 0.25
  },
  {
@@ -629,26 +629,26 @@
   "pan": 0.0
  },
  {
-  "t": 51.047,
+  "t": 49.913,
   "sound": "amb_cosmic",
   "gain": 0.42,
-  "dur": 3.883,
+  "dur": 5.017,
   "fade": 0.25
  },
  {
-  "t": 51.167,
+  "t": 50.033,
   "sound": "boom_sub",
   "gain": 0.32,
   "pan": 0.0
  },
  {
-  "t": 51.267,
+  "t": 50.133,
   "sound": "bloom_pad",
   "gain": 0.45,
   "pan": 0.0
  },
  {
-  "t": 51.667,
+  "t": 50.533,
   "sound": "bell_soft",
   "gain": 0.38,
   "pan": 0.0

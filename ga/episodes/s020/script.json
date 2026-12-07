@@ -1,0 +1,224 @@
+{
+ "id": "s020",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "title": "Can't sit still for even five minutes?",
+ "caption_keywords": [
+  "mind",
+  "wind",
+  "restless",
+  "practice",
+  "dispassion",
+  "back",
+  "anger",
+  "five",
+  "fifty",
+  "thought"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "पाँच मिनट आँख बंद करके बैठे, और मन पचास जगह घूम आया? अर्जुन ने कृष्ण से साफ़ कहा था: इसे रोकना हवा को रोकने जैसा है।",
+   "en": "Sat with your eyes closed for five minutes, and the mind went fifty places? Arjuna told Krishna flat out: stopping it is like stopping the wind.",
+   "source": "modern illustration (the viewer trying to sit still); Arjuna's words from Gita 6.34",
+   "tts": "[curious] पाँच मिनट आँख बंद करके बैठे, और मन पचास जगह घूम आया? [warmly] अर्जुन ने कृष्ण से साफ़ कहा था: इसे रोकना हवा को रोकने जैसा है।",
+   "cap": [
+    [
+     "Five minutes, eyes closed,",
+     0
+    ],
+    [
+     "and the mind",
+     6
+    ],
+    [
+     "went fifty places?",
+     8
+    ],
+    [
+     "Arjuna told Krishna",
+     12
+    ],
+    [
+     "flat out:",
+     16
+    ],
+    [
+     "stopping it",
+     19
+    ],
+    [
+     "is like stopping the wind.",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "साँस गिननी शुरू की… और तीसरी साँस पर मन कल की मीटिंग में था।",
+   "en": "You started counting breaths… and by the third breath, the mind was in tomorrow's meeting.",
+   "source": "modern illustration (the viewer's mind wandering)",
+   "tts": "[calm] साँस गिननी शुरू की… [laughs] और तीसरी साँस पर मन कल की मीटिंग में था।",
+   "cap": [
+    [
+     "Started counting breaths…",
+     0
+    ],
+    [
+     "and by the third breath",
+     4
+    ],
+    [
+     "the mind was already",
+     8
+    ],
+    [
+     "in tomorrow's meeting.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "arjuna",
+   "text": "कृष्ण, ये मन बड़ा चंचल है, ज़िद्दी, ताक़तवर और अड़ियल। इसे क़ाबू करना मुझे हवा को रोकने जितना मुश्किल लगता है।",
+   "en": "Krishna, this mind is so restless, stubborn, strong and unyielding. Reining it in is as hard for me as stopping the wind.",
+   "source": "Gita 6.34 (paraphrase)",
+   "tts": "[frustrated] कृष्ण, ये मन बड़ा चंचल है, ज़िद्दी, ताक़तवर और अड़ियल। [sighs] इसे क़ाबू करना मुझे हवा को रोकने जितना मुश्किल लगता है।",
+   "cap": [
+    [
+     "Krishna, this mind",
+     0
+    ],
+    [
+     "is so restless,",
+     3
+    ],
+    [
+     "stubborn, strong",
+     6
+    ],
+    [
+     "and unyielding.",
+     8
+    ],
+    [
+     "Reining it in",
+     10
+    ],
+    [
+     "is as hard for me",
+     13
+    ],
+    [
+     "as stopping the wind.",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "इसमें कोई शक नहीं, महाबाहो, मन चंचल है और मुश्किल से क़ाबू में आता है। पर कुंतीपुत्र, अभ्यास और वैराग्य से ये क़ाबू में आ जाता है।",
+   "en": "No doubt, mighty-armed one, the mind is restless and hard to rein in. But, son of Kunti, by practice and dispassion it is reined in.",
+   "source": "Gita 6.35 (paraphrase)",
+   "tts": "[gentle laugh] इसमें कोई शक नहीं, महाबाहो, मन चंचल है और मुश्किल से क़ाबू में आता है। [warmly] पर कुंतीपुत्र, अभ्यास और वैराग्य से ये क़ाबू में आ जाता है।",
+   "cap": [
+    [
+     "No doubt, mighty-armed,",
+     0
+    ],
+    [
+     "the mind is restless",
+     5
+    ],
+    [
+     "and hard to rein in.",
+     8
+    ],
+    [
+     "But son of Kunti,",
+     15
+    ],
+    [
+     "by practice",
+     17
+    ],
+    [
+     "and dispassion",
+     18
+    ],
+    [
+     "it is reined in.",
+     21
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "अभ्यास मतलब: मन भागे, तो बिना ग़ुस्से के वापस ले आओ। वैराग्य मतलब: हर ख़याल के पीछे मत दौड़ो।",
+   "en": "Practice means: when the mind runs, bring it back without anger. Dispassion means: don't chase every thought.",
+   "source": "narrator's plain reading of abhyasa and vairagya (6.35)",
+   "tts": "[reassuring] अभ्यास मतलब: मन भागे, तो बिना ग़ुस्से के वापस ले आओ। [calm] वैराग्य मतलब: हर ख़याल के पीछे मत दौड़ो।",
+   "cap": [
+    [
+     "Practice means:",
+     0
+    ],
+    [
+     "when the mind runs,",
+     2
+    ],
+    [
+     "without anger,",
+     5
+    ],
+    [
+     "bring it back.",
+     8
+    ],
+    [
+     "Dispassion means:",
+     11
+    ],
+    [
+     "don't chase every thought.",
+     13
+    ]
+   ],
+   "gap": 1.1
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "गीता, अध्याय छह, श्लोक पैंतीस। चलो, फिर से बैठते हैं… पाँच मिनट।",
+   "en": "Gita, chapter six, verse thirty-five. Come, let's sit again… five minutes.",
+   "tts": "[calm] गीता, अध्याय छह, श्लोक पैंतीस। [warmly] चलो, फिर से बैठते हैं… पाँच मिनट।",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Come, let's sit again…",
+     5
+    ],
+    [
+     "five minutes.",
+     10
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 6.35",
+    "sa": "असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+    "en": "Without doubt, O mighty-armed, the mind is hard to curb and restless; but it may be curbed by constant practice and by dispassion."
+   }
+  }
+ ],
+ "sound": {
+  "cues": []
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "s012",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "title": "The one person who keeps holding you back",
+ "caption_keywords": [
+  "holds",
+  "boss",
+  "luck",
+  "yours",
+  "yourself",
+  "lift",
+  "friend",
+  "enemy",
+  "conquered",
+  "hand",
+  "today"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "तुम्हें सबसे ज़्यादा कौन रोकता है? बॉस नहीं। क़िस्मत नहीं। कृष्ण ने उसका नाम बताया था… और वो नाम तुम्हारा है।",
+   "en": "Who holds you back the most? Not your boss. Not luck. Krishna named him… and the name is yours.",
+   "source": "modern illustration, not a Mahabharata event (the viewer's own habits); promise drawn from Gita 6.5-6.6",
+   "cap": [
+    [
+     "Who holds you back the most?",
+     0
+    ],
+    [
+     "Not your boss.",
+     6
+    ],
+    [
+     "Not luck.",
+     8
+    ],
+    [
+     "Krishna named him…",
+     10
+    ],
+    [
+     "and the name is yours.",
+     16
+    ]
+   ],
+   "tts": "[curious] तुम्हें सबसे ज़्यादा कौन रोकता है? बॉस नहीं। क़िस्मत नहीं। [whispers] कृष्ण ने उसका नाम बताया था… और वो नाम तुम्हारा है।"
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "अलार्म बजा, तुमने ख़ुद बंद किया। काम सामने था, तुमने ख़ुद टाला।",
+   "en": "The alarm rang; you switched it off yourself. The work was right there; you put it off yourself.",
+   "source": "modern illustration, not a Mahabharata event",
+   "cap": [
+    [
+     "The alarm rang,",
+     0
+    ],
+    [
+     "you switched it off yourself.",
+     2
+    ],
+    [
+     "The work was right there,",
+     6
+    ],
+    [
+     "you put it off yourself.",
+     9
+    ]
+   ],
+   "tts": "[sighs] अलार्म बजा, तुमने ख़ुद बंद किया। [frustrated] काम सामने था, तुमने ख़ुद टाला।"
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "कृष्ण ने अर्जुन से इसी लड़ाई की बात की थी — अंदर वाली।",
+   "en": "Krishna told Arjuna about this very fight: the one inside.",
+   "source": "narrator; framing of Gita 6.5-6.6",
+   "cap": [
+    [
+     "Krishna told Arjuna",
+     0
+    ],
+    [
+     "about this very fight…",
+     4
+    ],
+    [
+     "the one inside.",
+     10
+    ]
+   ],
+   "tts": "[calm] कृष्ण ने अर्जुन से इसी लड़ाई की बात की थी — अंदर वाली।"
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "इंसान ख़ुद ही ख़ुद को ऊपर उठाए, ख़ुद को गिरने न दे।",
+   "en": "Let a person lift himself by his own self, and not let himself fall.",
+   "source": "Gita 6.5a (paraphrase)",
+   "cap": [
+    [
+     "Let a person lift himself",
+     0
+    ],
+    [
+     "by his own self,",
+     3
+    ],
+    [
+     "and not let himself fall.",
+     7
+    ]
+   ],
+   "tts": "[calm] इंसान ख़ुद ही ख़ुद को ऊपर उठाए, ख़ुद को गिरने न दे।"
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "क्योंकि तुम ख़ुद ही अपने दोस्त हो… और ख़ुद ही अपने दुश्मन।",
+   "en": "Because you yourself are your own friend… and you yourself, your own enemy.",
+   "source": "Gita 6.5b (paraphrase)",
+   "cap": [
+    [
+     "Because you yourself",
+     0
+    ],
+    [
+     "are your own friend…",
+     4
+    ],
+    [
+     "and you yourself,",
+     7
+    ],
+    [
+     "your own enemy.",
+     10
+    ]
+   ],
+   "tts": "[warmly] क्योंकि तुम ख़ुद ही अपने दोस्त हो… [calm] और ख़ुद ही अपने दुश्मन।"
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "जिसने ख़ुद को जीत लिया, वो अपना दोस्त है।",
+   "en": "Whoever has conquered himself is his own friend.",
+   "source": "Gita 6.6a (paraphrase)",
+   "cap": [
+    [
+     "Whoever has conquered himself",
+     0
+    ],
+    [
+     "is his own friend.",
+     5
+    ]
+   ],
+   "tts": "[reassuring] जिसने ख़ुद को जीत लिया, वो अपना दोस्त है।"
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "जिसने नहीं जीता, उसका अपना आप ही दुश्मन जैसा बर्ताव करता है।",
+   "en": "Whoever has not, his own self acts like an enemy.",
+   "source": "Gita 6.6b (paraphrase)",
+   "cap": [
+    [
+     "Whoever has not,",
+     0
+    ],
+    [
+     "his own self",
+     3
+    ],
+    [
+     "acts like an enemy.",
+     7
+    ]
+   ],
+   "tts": "[calm] जिसने नहीं जीता, उसका अपना आप ही दुश्मन जैसा बर्ताव करता है।"
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "मतलब — जो हाथ तुम्हें रोकता है, वही हाथ तुम्हें उठा भी सकता है।",
+   "en": "Meaning: the hand that holds you back is the same hand that can lift you up.",
+   "source": "narrator's plain reading of 6.5-6.6",
+   "cap": [
+    [
+     "Meaning:",
+     0
+    ],
+    [
+     "the hand that holds you back",
+     1
+    ],
+    [
+     "is the same hand",
+     6
+    ],
+    [
+     "that can lift you up.",
+     8
+    ]
+   ],
+   "tts": "[warmly] मतलब — जो हाथ तुम्हें रोकता है, वही हाथ तुम्हें उठा भी सकता है।"
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "आज बस एक काम: वो एक चीज़ करो, जो तुम टाल रहे थे।",
+   "en": "Today, just one thing: do the one thing you've been putting off.",
+   "source": "modern illustration, not a Mahabharata event",
+   "cap": [
+    [
+     "Today, just one thing:",
+     0
+    ],
+    [
+     "do the one thing",
+     4
+    ],
+    [
+     "you've been putting off.",
+     8
+    ]
+   ],
+   "tts": "[determined] आज बस एक काम: वो एक चीज़ करो, जो तुम टाल रहे थे।"
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "गीता, अध्याय छह, श्लोक पाँच। अब बताओ… तुम्हें कौन रोकता है?",
+   "en": "Gita, chapter six, verse five. Now tell me… who holds you back?",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Now tell me…",
+     5
+    ],
+    [
+     "who holds you back?",
+     7
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 6.5",
+    "sa": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+    "en": "Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;"
+   },
+   "tts": "[calm] गीता, अध्याय छह, श्लोक पाँच। [curious] अब बताओ… तुम्हें कौन रोकता है?"
+  }
+ ]
+}
