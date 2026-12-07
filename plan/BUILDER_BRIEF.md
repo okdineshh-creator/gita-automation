@@ -1,8 +1,8 @@
 # Builder brief: one Gita Short (sNNN) for BhagavadGita Chronicles
 You build ONE Short's data + sound, NOT the final render (the main chat renders in a queue). Be frugal with tokens:
-read only what is listed, write files with scripts, check pictures at small scale, at most 3 fix rounds.
+read only what is listed (plan files are in the plan/ folder next to ga/ in the repo, or /home/claude/gita/plan in the main chat), write files with scripts, check pictures at small scale, at most 3 fix rounds.
 
-Workdir: /home/claude/gita/src/ga (shared with other builders). Python: `.venv/bin/python`. Never edit shared tools
+Workdir: the ga/ folder (main chat: /home/claude/gita/src/ga; nightly sessions: /home/claude/gita-automation/ga) (shared with other builders). Python: `.venv/bin/python`. Never edit shared tools
 (tools/fx.py, render2.py, voice_s001.py, voice_first.py, sfx.py, finish2.py, build_s002.py, cues_s002.py). Your files:
 episodes/sNNN/*, tools/build_sNNN.py, tools/cues_sNNN.py. Never touch the ElevenLabs key file except through voice_first.py.
 Never post, upload or message anyone.
