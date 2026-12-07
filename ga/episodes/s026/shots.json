@@ -1,0 +1,1438 @@
+{
+ "shots": [
+  {
+   "name": "trudge",
+   "at": 0,
+   "set": "forest_clearing",
+   "camera": [
+    [
+     470,
+     1260.0,
+     2.6
+    ],
+    [
+     500,
+     1255.0,
+     2.85
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 470,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.5,
+      "nod": 14,
+      "lean": 6
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.6,
+       {
+        "from": 420,
+        "to": 500
+       }
+      ],
+      [
+       "pose",
+       0.9,
+       0.4,
+       {
+        "nod": 16,
+        "brow": 2.0
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "rent",
+   "at": {
+    "line": "l01",
+    "word": 1,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     420,
+     925.0,
+     1.0
+    ],
+    [
+     540,
+     963.9,
+     1.08
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 520,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.5,
+      "nod": 14,
+      "lean": 6
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.4,
+       {
+        "from": 360,
+        "to": 560
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "medicines",
+   "at": {
+    "line": "l01",
+    "word": 2,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     440,
+     1215.0,
+     4.2
+    ],
+    [
+     440,
+     1215.0,
+     4.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.5,
+      "nod": 14,
+      "lean": 6
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.5,
+       {
+        "nod": 18,
+        "lean": 7
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "eyes open",
+   "at": {
+    "line": "l01",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     420,
+     1354.0,
+     2.5
+    ],
+    [
+     425,
+     1357.1,
+     2.8
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 470,
+     "pose": "lie",
+     "speech": false,
+     "adjust": {
+      "eye": 0.0,
+      "brow": 1.5
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.2,
+       {
+        "eye": 1.0
+       }
+      ],
+      [
+       "pose",
+       0.8,
+       0.5,
+       {
+        "brow": 2.5
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "chest",
+   "at": {
+    "line": "l01",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     506,
+     1237.0,
+     5.6
+    ],
+    [
+     504,
+     1234.6,
+     6.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 500,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 2.5,
+      "nod": 8,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.5,
+       {
+        "nod": 10
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.0,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.16,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "krishna took",
+   "at": {
+    "line": "l01",
+    "word": 11,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     640,
+     1316.7,
+     2.3
+    ],
+    [
+     650,
+     1305.8,
+     2.55
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 660,
+     "support": "chariot",
+     "face": -1,
+     "pose": "listen",
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "smile": 0.8,
+        "nod": -3
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "full security",
+   "at": {
+    "line": "l01",
+    "word": 16,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     560,
+     933.0,
+     1.0
+    ],
+    [
+     540,
+     989.2,
+     1.12
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "arm_near": [
+       60,
+       40
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "open_palms",
+       0.1,
+       0.7,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       0.8,
+       0.4,
+       {
+        "smile": 0.8
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.2,
+     2.0,
+     540,
+     1120,
+     480,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "which people",
+   "at": {
+    "line": "l01",
+    "word": 23,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     566,
+     1226.9,
+     5.2
+    ],
+    [
+     566,
+     1223.7,
+     5.9
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 560,
+     "pose": "stand",
+     "face": -1,
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.6,
+       {
+        "smile": 1.0,
+        "nod": 4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.9,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.06,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "fifth",
+   "at": {
+    "line": "l02",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     640,
+     1129.3,
+     1.45
+    ],
+    [
+     540,
+     1150.0,
+     1.55
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.5,
+      "nod": 14,
+      "lean": 6
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.8,
+       {
+        "from": 680,
+        "to": 500
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "first",
+   "at": {
+    "line": "l02",
+    "word": 4,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     540,
+     1215.0,
+     4.0
+    ],
+    [
+     540,
+     1215.0,
+     4.8
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 500,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.5,
+      "nod": 14,
+      "lean": 6
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.4,
+       {
+        "nod": 18,
+        "lean": 8
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "shoulders",
+   "at": {
+    "line": "l02",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     520,
+     1293.0,
+     2.3
+    ],
+    [
+     510,
+     1292.0,
+     2.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.5,
+      "nod": 14,
+      "lean": 6,
+      "arm_near": [
+       40,
+       60
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "open_palms",
+       0.4,
+       0.7,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.3,
+       0.5,
+       {
+        "nod": 16
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "yours",
+   "at": {
+    "line": "l02",
+    "word": 13,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     476,
+     1217.9,
+     5.4
+    ],
+    [
+     475,
+     1215.3,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 470,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.5,
+       0.4,
+       {
+        "eye": 0.3
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "never said",
+   "at": {
+    "line": "l03",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     520,
+     1125.6,
+     1.35
+    ],
+    [
+     500,
+     1149.3,
+     1.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "namaste",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "eye": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "emi paid",
+   "at": {
+    "line": "l03",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     430,
+     1270.0,
+     2.8
+    ],
+    [
+     440,
+     1265.0,
+     3.1
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "namaste",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "eye": 0.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.6,
+       0.3,
+       {
+        "eye": 1.0,
+        "brow": 2.0
+       }
+      ],
+      [
+       "pose",
+       1.2,
+       0.5,
+       {
+        "nod": 12
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "promise",
+   "at": {
+    "line": "l03",
+    "word": 11,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1150.0,
+     1.5
+    ],
+    [
+     540,
+     1178.2,
+     1.65
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "open_palms",
+       0.2,
+       0.6,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       0.8,
+       0.4,
+       {
+        "smile": 0.9
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.6,
+     1.4,
+     560,
+     1080,
+     420,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "condition",
+   "at": {
+    "line": "l03",
+    "word": 13,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     610,
+     1300.0,
+     2.5
+    ],
+    [
+     600,
+     1293.9,
+     2.75
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 600,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.5,
+       {
+        "arm_near": [
+         110,
+         40
+        ],
+        "hn": 4,
+        "nod": 4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "those who",
+   "at": {
+    "line": "l04",
+    "word": 0,
+    "lead": 0.9
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     652,
+     1182.0,
+     5.0
+    ],
+    [
+     650,
+     1177.6,
+     5.8
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 660,
+     "support": "chariot",
+     "face": -1,
+     "pose": "listen",
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.8,
+       {
+        "smile": 0.8,
+        "nod": -3
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.4,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.5599999999999998,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "me alone",
+   "at": {
+    "line": "l04",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     470,
+     1294.0,
+     2.5
+    ],
+    [
+     475,
+     1288.6,
+     2.75
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "namaste",
+     "speech": false,
+     "adjust": {
+      "eye": 0.0,
+      "smile": 0.4,
+      "nod": 4
+     }
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "ever joined",
+   "at": {
+    "line": "l04",
+    "word": 14,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     460,
+     1113.6,
+     1.35
+    ],
+    [
+     580,
+     1137.3,
+     1.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 420,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "nod": 4
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.6,
+       {
+        "lean": 0,
+        "nod": 0,
+        "smile": 0.6
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 660,
+     "support": "chariot",
+     "face": -1,
+     "pose": "listen",
+     "actions": [
+      [
+       "pose",
+       0.6,
+       0.6,
+       {
+        "nod": 6,
+        "smile": 0.8
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ],
+   "after": [
+    [
+     "dust",
+     1.0,
+     6,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "lifts off",
+   "at": {
+    "line": "l04",
+    "word": 20,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     520,
+     925.0,
+     1.0
+    ],
+    [
+     520,
+     972.7,
+     1.1
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.9,
+       {
+        "lean": -2,
+        "nod": -4,
+        "smile": 0.6
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.8,
+     1.4,
+     600,
+     1000,
+     520,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "i carry",
+   "at": {
+    "line": "l04",
+    "word": 25,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     560,
+     1303.0,
+     2.3
+    ],
+    [
+     570,
+     1296.8,
+     2.55
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 520,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "right_hand",
+       0.1,
+       0.6,
+       {},
+       "big"
+      ],
+      [
+       "pose",
+       0.8,
+       0.5,
+       {
+        "smile": 1.0
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium",
+   "after": [
+    [
+     "bloom",
+     0.0,
+     2.0,
+     680,
+     1080,
+     420,
+     0.18
+    ]
+   ]
+  },
+  {
+   "name": "instalments",
+   "at": {
+    "line": "l05",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     560,
+     1278.3,
+     2.4
+    ],
+    [
+     470,
+     1272.7,
+     2.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 500,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "lean": -1
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.6,
+       {
+        "from": 620,
+        "to": 460
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "the work",
+   "at": {
+    "line": "l05",
+    "word": 4,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     420,
+     1112.3,
+     1.3
+    ],
+    [
+     470,
+     1133.0,
+     1.38
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.5,
+       {
+        "arm_near": [
+         110,
+         40
+        ],
+        "hn": 3
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.9,
+       0.5,
+       {
+        "arm_near": [
+         62,
+         112
+        ],
+        "hn": 1,
+        "nod": 4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.6,
+       0.5,
+       {
+        "arm_near": [
+         96,
+         30
+        ],
+        "hn": 3
+       },
+       "soft"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "mind rests",
+   "at": {
+    "line": "l05",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "dwaraka",
+   "camera": [
+    [
+     486,
+     1237.9,
+     5.4
+    ],
+    [
+     485,
+     1235.0,
+     6.1
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.5,
+       0.6,
+       {
+        "eye": 0.0,
+        "smile": 0.9,
+        "nod": 4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "he carries",
+   "at": {
+    "line": "l05",
+    "word": 15,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     560,
+     933.0,
+     1.0
+    ],
+    [
+     540,
+     971.9,
+     1.08
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 400,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3
+     }
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 660,
+     "support": "chariot",
+     "face": -1,
+     "pose": "listen",
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       0.5,
+       0.6,
+       {
+        "smile": 1.0,
+        "nod": 4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ],
+   "after": [
+    [
+     "bloom",
+     0.0,
+     2.2,
+     740,
+     1000,
+     460,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "card",
+   "at": 49.61666666666667,
+   "set": "forest_clearing",
+   "camera": [
+    [
+     500,
+     1092.3,
+     1.3
+    ],
+    [
+     540,
+     1117.9,
+     1.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 500,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.8
+     },
+     "actions": [
+      [
+       "walk",
+       0.2,
+       3.0,
+       {
+        "from": 440,
+        "to": 580
+       }
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l07"
+  },
+  {
+   "name": "loop",
+   "at": 58.266666666666666,
+   "loop": true
+  }
+ ]
+}

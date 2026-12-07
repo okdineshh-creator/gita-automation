@@ -1,0 +1,2362 @@
+{
+ "shots": [
+  {
+   "name": "hands shake",
+   "at": 0,
+   "set": "bedchamber",
+   "camera": [
+    [
+     712,
+     1276.9,
+     3.05
+    ],
+    [
+     712,
+     1277.5,
+     3.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "nod": 12,
+      "lean": 5,
+      "brow": 0.6
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.9,
+       {
+        "nod": 6,
+        "lean": 2
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.3,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.43,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.56,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.69,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.82,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.95,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.08,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.21,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.34,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.47,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.6,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.73,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.86,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.99,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.12,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.25,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.38,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.51,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.64,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.77,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       2.9,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ]
+     ]
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 590,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.5,
+       0.9,
+       {
+        "arm_near": [
+         38,
+         66
+        ],
+        "hn": 1,
+        "brow": 1.6
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       2.0,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       2.16,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "papa hands",
+   "at": {
+    "line": "l01",
+    "word": 4,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     790,
+     1322.0,
+     5.0
+    ],
+    [
+     790,
+     1322.7,
+     5.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "nod": 14,
+      "lean": 5
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.13,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.26,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.39,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.52,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.65,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.78,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.91,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.04,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.17,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.3,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.43,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.56,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.69,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.82,
+       0.11,
+       {
+        "arm_near": [
+         40,
+         76
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.95,
+       0.11,
+       {
+        "arm_near": [
+         52,
+         64
+        ],
+        "hn": 2
+       }
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "son face",
+   "at": {
+    "line": "l01",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     598,
+     1237.0,
+     5.6
+    ],
+    [
+     598,
+     1234.6,
+     6.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 590,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "nod": 16,
+        "brow": 1.4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.6,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.76,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "krishna said",
+   "at": {
+    "line": "l01",
+    "word": 10,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1275.0,
+     2.4
+    ],
+    [
+     540,
+     1256.8,
+     2.75
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.6,
+       {
+        "smile": 0.8,
+        "nod": 4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.0,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.16,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium",
+   "after": [
+    [
+     "bloom",
+     0.3,
+     1.0,
+     540,
+     1000,
+     460,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "childhood",
+   "at": {
+    "line": "l01",
+    "word": 12,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     520,
+     1336.2,
+     2.6
+    ],
+    [
+     520,
+     1340.0,
+     2.8
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 1.25,
+     "speech": false,
+     "x": 520,
+     "pose": "stand",
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.5,
+       {
+        "nod": -6
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "youth",
+   "at": {
+    "line": "l01",
+    "word": 13,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     470,
+     1169.4,
+     1.6
+    ],
+    [
+     520,
+     1169.4,
+     1.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.0,
+       {
+        "from": 440,
+        "to": 540
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "old age",
+   "at": {
+    "line": "l01",
+    "word": 15,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     830,
+     1259.0,
+     4.2
+    ],
+    [
+     830,
+     1257.4,
+     4.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "nod": 10,
+      "lean": 4
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.6,
+       {
+        "nod": 14
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.5,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.66,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "one journey",
+   "at": {
+    "line": "l01",
+    "word": 17,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     540,
+     941.0,
+     1.05
+    ],
+    [
+     580,
+     915.0,
+     1.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 1.25,
+     "speech": false,
+     "x": 260,
+     "pose": "stand",
+     "actions": [
+      [
+       "walk",
+       0.0,
+       2.0,
+       {
+        "from": 260,
+        "to": 340
+       }
+      ]
+     ]
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 520,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       2.0,
+       {
+        "from": 520,
+        "to": 600
+       }
+      ]
+     ]
+    },
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 780,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       2.0,
+       {
+        "from": 780,
+        "to": 840
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "shoulders",
+   "at": {
+    "line": "l02",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     520,
+     1113.3,
+     1.5
+    ],
+    [
+     525,
+     1143.9,
+     1.65
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 600,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "open_palms",
+       0.3,
+       0.8,
+       {},
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "arjuna",
+     "scale": 1.25,
+     "speech": false,
+     "x": 430,
+     "pose": "stand",
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.6,
+       {
+        "nod": -8
+       },
+       "soft"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "needs support",
+   "at": {
+    "line": "l02",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     780,
+     1193.7,
+     1.9
+    ],
+    [
+     760,
+     1170.0,
+     1.75
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "nod": 16,
+      "lean": 6,
+      "brow": 0.8
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.9,
+       {
+        "lean": 8,
+        "nod": 18
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.6,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.73,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.86,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.99,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.12,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.25,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.38,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.51,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ]
+  },
+  {
+   "name": "steps in",
+   "at": {
+    "line": "l02",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     620,
+     1242.6,
+     2.3
+    ],
+    [
+     690,
+     1244.0,
+     2.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "nod": 12,
+      "lean": 4
+     }
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.2,
+       {
+        "from": 440,
+        "to": 660
+       }
+      ],
+      [
+       "pose",
+       1.2,
+       0.6,
+       {
+        "arm_near": [
+         38,
+         66
+        ],
+        "hn": 1
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "told arjuna",
+   "at": {
+    "line": "l03",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     520,
+     1000.9,
+     1.1
+    ],
+    [
+     510,
+     1039.2,
+     1.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 380,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 8,
+      "lean": 3
+     }
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 640,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "smile": 0.8,
+        "nod": 4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "just as",
+   "at": {
+    "line": "l04",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     570,
+     1277.7,
+     2.6
+    ],
+    [
+     575,
+     1266.8,
+     2.95
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "actions": [
+      [
+       "open_palms",
+       0.2,
+       0.8,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.2,
+       0.5,
+       {
+        "smile": 0.7,
+        "nod": -3
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "dweller",
+   "at": {
+    "line": "l04",
+    "word": 3,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     480,
+     1272.0,
+     5.0
+    ],
+    [
+     480,
+     1272.9,
+     5.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 480,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "nod": 4,
+        "brow": 0.4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "child",
+   "at": {
+    "line": "l04",
+    "word": 9,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     560,
+     1328.0,
+     4.2
+    ],
+    [
+     560,
+     1328.4,
+     4.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 1.25,
+     "speech": false,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.4,
+       {
+        "nod": -6
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "young",
+   "at": {
+    "line": "l04",
+    "word": 10,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     470,
+     1054.0,
+     1.25
+    ],
+    [
+     490,
+     1054.0,
+     1.25
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 420,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.0,
+       {
+        "from": 420,
+        "to": 520
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "old",
+   "at": {
+    "line": "l04",
+    "word": 12,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     700,
+     1200.6,
+     1.8
+    ],
+    [
+     700,
+     1221.3,
+     1.95
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 700,
+     "pose": "stand",
+     "adjust": {
+      "nod": 18,
+      "lean": 10,
+      "brow": 0.8
+     },
+     "actions": [
+      [
+       "pose",
+       0.1,
+       1.0,
+       {
+        "lean": 12,
+        "nod": 20
+       },
+       "soft"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "another body",
+   "at": {
+    "line": "l04",
+    "word": 15,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     941.3,
+     1.15
+    ],
+    [
+     540,
+     1016.7,
+     1.35
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.8,
+       {
+        "nod": -6,
+        "smile": 0.5
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.0,
+     1.4,
+     540,
+     1100,
+     520,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "steady",
+   "at": {
+    "line": "l05",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     546,
+     1227.9,
+     5.4
+    ],
+    [
+     546,
+     1225.3,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.5,
+       {
+        "smile": 0.8,
+        "nod": -3
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.9,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.06,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "not shaken",
+   "at": {
+    "line": "l05",
+    "word": 3,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     740,
+     1204.2,
+     1.9
+    ],
+    [
+     740,
+     1223.7,
+     2.05
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "smile": 0.7,
+      "nod": 8
+     }
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 650,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.6,
+       {
+        "nod": 4,
+        "smile": 0.6
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ]
+  },
+  {
+   "name": "sad ok",
+   "at": {
+    "line": "l06",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     506,
+     1217.0,
+     5.6
+    ],
+    [
+     506,
+     1214.2,
+     6.3
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 500,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.6,
+       0.8,
+       {
+        "nod": 10,
+        "brow": -0.6
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.6,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.76,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "he says",
+   "at": {
+    "line": "l06",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "seaside_army",
+   "camera": [
+    [
+     520,
+     1270.0,
+     2.0
+    ],
+    [
+     520,
+     1263.6,
+     2.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 380,
+     "pose": "stand",
+     "speech": false,
+     "actions": [
+      [
+       "open_palms",
+       0.1,
+       0.8,
+       {},
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 640,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.6,
+       {
+        "nod": -4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "same inside",
+   "at": {
+    "line": "l06",
+    "word": 11,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     545,
+     1243.3,
+     1.5
+    ],
+    [
+     545,
+     1248.4,
+     1.85
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 1.25,
+     "speech": false,
+     "x": 330,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     }
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     }
+    },
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 760,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "name": "hands again",
+   "at": {
+    "line": "l07",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     735,
+     1300.4,
+     2.7
+    ],
+    [
+     740,
+     1302.9,
+     2.95
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 820,
+     "support": "stool",
+     "pose": "sit",
+     "face": -1,
+     "adjust": {
+      "nod": 16,
+      "lean": 5
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.13,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.26,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.39,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.52,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.65,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.78,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       0.91,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.04,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.17,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.3,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.43,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.56,
+       0.11,
+       {
+        "arm_near": [
+         41,
+         75
+        ],
+        "hn": 2
+       }
+      ],
+      [
+       "pose",
+       1.69,
+       0.11,
+       {
+        "arm_near": [
+         51,
+         65
+        ],
+        "hn": 2
+       }
+      ]
+     ]
+    },
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 640,
+     "pose": "kneel",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "nod": -6
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.9,
+       {
+        "arm_near": [
+         38,
+         66
+        ],
+        "hn": 1,
+        "smile": 0.6
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "before": [
+    [
+     "stool",
+     820,
+     1412,
+     74
+    ]
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "taught walk",
+   "at": {
+    "line": "l07",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "forest_ashram",
+   "camera": [
+    [
+     470,
+     1089.3,
+     1.4
+    ],
+    [
+     620,
+     1089.3,
+     1.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "speech": false,
+     "x": 400,
+     "pose": "stand",
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       2.2,
+       {
+        "from": 400,
+        "to": 560
+       }
+      ]
+     ]
+    },
+    {
+     "character": "arjuna",
+     "scale": 1.25,
+     "speech": false,
+     "x": 520,
+     "pose": "stand",
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       2.2,
+       {
+        "from": 520,
+        "to": 680
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "call tonight",
+   "at": {
+    "line": "l07",
+    "word": 10,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     598,
+     1255.4,
+     4.6
+    ],
+    [
+     598,
+     1253.7,
+     5.1
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 590,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "eye": 1.0
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "nod": -4,
+        "smile": 0.6,
+        "brow": 0.3
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.2,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.3599999999999999,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "card",
+   "at": {
+    "line": "l08",
+    "word": 0,
+    "lead": 0.86
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1026.7,
+     1.5
+    ],
+    [
+     540,
+     1058.0,
+     1.62
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "namaste",
+       0.6,
+       1.0,
+       {},
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l08",
+   "after": [
+    [
+     "bloom",
+     0.0,
+     3.2,
+     540,
+     1100,
+     520,
+     0.14
+    ]
+   ]
+  },
+  {
+   "name": "loop",
+   "at": 49.56666666666667,
+   "loop": true
+  }
+ ]
+}

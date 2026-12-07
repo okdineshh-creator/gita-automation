@@ -1,0 +1,208 @@
+{
+ "id": "s026",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "title": "Woke up with the EMI sitting on your chest?",
+ "caption_keywords": [
+  "EMI",
+  "rent",
+  "weight",
+  "security",
+  "promise",
+  "condition",
+  "Myself",
+  "carries",
+  "shoulders",
+  "first"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "EMI, किराया, घरवालों की दवाइयाँ… आँख खुलते ही सीने पर बोझ? कृष्ण ने कुछ लोगों की पूरी हिफ़ाज़त का ज़िम्मा ख़ुद लिया है। किन लोगों की, सुनो।",
+   "en": "EMI, rent, your parents' medicines… a weight on your chest the moment you wake? Krishna took the full security of some people on himself. Hear which people.",
+   "source": "modern illustration (the viewer's money worry); Krishna's promise from Gita 9.22",
+   "tts": "[worried] EMI, किराया, घरवालों की दवाइयाँ… आँख खुलते ही सीने पर बोझ? [warmly] कृष्ण ने कुछ लोगों की पूरी हिफ़ाज़त का ज़िम्मा ख़ुद लिया है। किन लोगों की, सुनो।",
+   "cap": [
+    [
+     "EMI, rent,",
+     0
+    ],
+    [
+     "your parents' medicines…",
+     2
+    ],
+    [
+     "the moment you wake,",
+     5
+    ],
+    [
+     "a weight on your chest?",
+     8
+    ],
+    [
+     "Krishna took on Himself",
+     11
+    ],
+    [
+     "the full security of some people.",
+     13
+    ],
+    [
+     "Which people? Listen.",
+     23
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "पाँच तारीख़ को EMI, एक तारीख़ को किराया… और ये सब उठाने वाले कंधे सिर्फ़ तुम्हारे।",
+   "en": "EMI on the fifth, rent on the first… and the only shoulders carrying all of it are yours.",
+   "source": "modern illustration (the viewer carrying the family's bills)",
+   "tts": "[sighs] पाँच तारीख़ को EMI, एक तारीख़ को किराया… और ये सब उठाने वाले कंधे सिर्फ़ तुम्हारे।",
+   "cap": [
+    [
+     "EMI on the fifth,",
+     0
+    ],
+    [
+     "rent on the first…",
+     4
+    ],
+    [
+     "and the only shoulders",
+     8
+    ],
+    [
+     "carrying it all are yours.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "कृष्ण ने ये नहीं कहा कि पूजा करो, EMI भर जाएगी। उन्होंने एक शर्त के साथ एक वादा किया।",
+   "en": "Krishna never said: pray, and the EMI gets paid. He made one promise, with one condition.",
+   "source": "narrator's honesty line (9.22 is conditional; prayer does not pay bills)",
+   "tts": "[calm] कृष्ण ने ये नहीं कहा कि पूजा करो, EMI भर जाएगी। [reassuring] उन्होंने एक शर्त के साथ एक वादा किया।",
+   "cap": [
+    [
+     "Krishna never said",
+     0
+    ],
+    [
+     "\"Pray, and the EMI",
+     6
+    ],
+    [
+     "will get paid.\"",
+     9
+    ],
+    [
+     "He made a promise",
+     11
+    ],
+    [
+     "with one condition.",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "जो लोग किसी और का नहीं, सिर्फ़ मेरा चिंतन करते हुए मुझे भजते हैं, जो हमेशा मुझसे जुड़े रहते हैं… उनका योगक्षेम, उनकी पूरी हिफ़ाज़त, मैं ख़ुद उठाता हूँ।",
+   "en": "Those who, thinking of no other, think only of Me and worship Me, who are ever joined to Me… their welfare, their full security, I carry Myself.",
+   "source": "Gita 9.22 (paraphrase)",
+   "tts": "[calm] जो लोग किसी और का नहीं, सिर्फ़ मेरा चिंतन करते हुए मुझे भजते हैं, जो हमेशा मुझसे जुड़े रहते हैं… [warmly] उनका योगक्षेम, उनकी पूरी हिफ़ाज़त, मैं ख़ुद उठाता हूँ।",
+   "cap": [
+    [
+     "Those who think of no other,",
+     0
+    ],
+    [
+     "who worship Me alone,",
+     6
+    ],
+    [
+     "ever joined to Me…",
+     14
+    ],
+    [
+     "their welfare,",
+     20
+    ],
+    [
+     "their full security,",
+     22
+    ],
+    [
+     "I carry Myself.",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "किश्तें तुम ही भरोगे, काम तुम ही करोगे। पर जिसका मन उस पर टिका है, उसकी हिफ़ाज़त का बोझ वो ख़ुद उठाता है।",
+   "en": "You will still pay the instalments, you will still do the work. But whoever's mind rests on Him, the weight of that one's security He carries Himself.",
+   "source": "narrator's plain reading of 9.22 (honest: no promise that prayer pays the bills)",
+   "tts": "[reassuring] किश्तें तुम ही भरोगे, काम तुम ही करोगे। [warmly] पर जिसका मन उस पर टिका है, उसकी हिफ़ाज़त का बोझ वो ख़ुद उठाता है।",
+   "cap": [
+    [
+     "You'll still pay the instalments,",
+     0
+    ],
+    [
+     "you'll still do the work.",
+     4
+    ],
+    [
+     "But whoever rests their mind on Him,",
+     8
+    ],
+    [
+     "the weight of their security",
+     15
+    ],
+    [
+     "He carries Himself.",
+     19
+    ]
+   ],
+   "gap": 1.1
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "गीता, अध्याय नौ, श्लोक बाईस। कल सुबह आँख खुले… तो पहला ख़याल उसका हो।",
+   "en": "Gita, chapter nine, verse twenty-two. Tomorrow, when your eyes open… let the first thought be His.",
+   "tts": "[calm] गीता, अध्याय नौ, श्लोक बाईस। [warmly] कल सुबह आँख खुले… तो पहला ख़याल उसका हो।",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Tomorrow, when you wake…",
+     5
+    ],
+    [
+     "let the first thought be His.",
+     9
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 9.22",
+    "sa": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥",
+    "en": "To those men who worship Me alone, thinking of no other, to those ever harmonious, I bring full security."
+   }
+  }
+ ],
+ "sound": {
+  "cues": []
+ }
+}

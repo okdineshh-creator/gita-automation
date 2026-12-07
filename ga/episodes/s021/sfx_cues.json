@@ -1,0 +1,543 @@
+[
+ {
+  "t": 0.0,
+  "sound": "bed",
+  "gain": 0.3,
+  "dur": 50.133,
+  "fade_in": 0.4,
+  "fade_out": 0.5
+ },
+ {
+  "t": 0,
+  "sound": "amb_palace",
+  "gain": 0.4,
+  "dur": 4.45,
+  "fade": 0.25
+ },
+ {
+  "t": 0.0,
+  "sound": "breath_sigh",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 0.1,
+  "sound": "shimmer",
+  "gain": 0.4,
+  "pan": 0.0
+ },
+ {
+  "t": 0.3,
+  "sound": "cloth_rustle",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 1.2,
+  "sound": "heartbeat",
+  "gain": 0.34,
+  "pan": 0.0
+ },
+ {
+  "t": 2.617,
+  "sound": "swish_soft",
+  "gain": 0.3,
+  "pan": 0.0,
+  "pan_from": -0.4,
+  "pan_to": 0.4
+ },
+ {
+  "t": 2.917,
+  "sound": "hand_clench",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 3.617,
+  "sound": "breath_sigh",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 4.03,
+  "sound": "amb_battlefield",
+  "gain": 0.3,
+  "dur": 2.633,
+  "fade": 0.25
+ },
+ {
+  "t": 4.25,
+  "sound": "bell_soft",
+  "gain": 0.26,
+  "pan": 0.0
+ },
+ {
+  "t": 4.65,
+  "sound": "shimmer",
+  "gain": 0.3,
+  "pan": -0.3
+ },
+ {
+  "t": 5.35,
+  "sound": "cloth_rustle",
+  "gain": 0.28,
+  "pan": 0.3
+ },
+ {
+  "t": 6.363,
+  "sound": "amb_night",
+  "gain": 0.4,
+  "dur": 3.383,
+  "fade": 0.25
+ },
+ {
+  "t": 6.483,
+  "sound": "swish_long",
+  "gain": 0.28,
+  "pan": 0.0,
+  "pan_from": 0.4,
+  "pan_to": -0.4
+ },
+ {
+  "t": 6.883,
+  "sound": "glint",
+  "gain": 0.32,
+  "pan": 0.2
+ },
+ {
+  "t": 9.447,
+  "sound": "amb_palace",
+  "gain": 0.4,
+  "dur": 1.35,
+  "fade": 0.25
+ },
+ {
+  "t": 9.567,
+  "sound": "tick",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 9.867,
+  "sound": "breath_sigh",
+  "gain": 0.34,
+  "pan": 0.0
+ },
+ {
+  "t": 10.167,
+  "sound": "tick",
+  "gain": 0.26,
+  "pan": 0.0
+ },
+ {
+  "t": 10.497,
+  "sound": "amb_night",
+  "gain": 0.4,
+  "dur": 2.1,
+  "fade": 0.25
+ },
+ {
+  "t": 10.767,
+  "sound": "tick",
+  "gain": 0.22,
+  "pan": 0.0
+ },
+ {
+  "t": 10.817,
+  "sound": "sit_thump",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 11.117,
+  "sound": "breath_sigh",
+  "gain": 0.32,
+  "pan": 0.0
+ },
+ {
+  "t": 12.297,
+  "sound": "amb_palace",
+  "gain": 0.38,
+  "dur": 2.567,
+  "fade": 0.25
+ },
+ {
+  "t": 12.467,
+  "sound": "drum_low",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 12.717,
+  "sound": "hand_clench",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 14.563,
+  "sound": "amb_cosmic",
+  "gain": 0.42,
+  "dur": 2.75,
+  "fade": 0.25
+ },
+ {
+  "t": 14.683,
+  "sound": "boom_sub",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 14.883,
+  "sound": "shimmer",
+  "gain": 0.4,
+  "pan": 0.0
+ },
+ {
+  "t": 15.283,
+  "sound": "bloom_pad",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 17.013,
+  "sound": "amb_battlefield",
+  "gain": 0.3,
+  "dur": 1.367,
+  "fade": 0.25
+ },
+ {
+  "t": 17.133,
+  "sound": "swish_long",
+  "gain": 0.3,
+  "pan": 0.0,
+  "pan_from": -0.5,
+  "pan_to": 0.5
+ },
+ {
+  "t": 17.333,
+  "sound": "footstep_dirt",
+  "gain": 0.26,
+  "pan": -0.3,
+  "seed": 3
+ },
+ {
+  "t": 17.433,
+  "sound": "chime_cloud",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 17.733,
+  "sound": "footstep_dirt",
+  "gain": 0.26,
+  "pan": -0.19999999999999998,
+  "seed": 4
+ },
+ {
+  "t": 18.08,
+  "sound": "amb_night",
+  "gain": 0.4,
+  "dur": 2.433,
+  "fade": 0.25
+ },
+ {
+  "t": 18.133,
+  "sound": "footstep_dirt",
+  "gain": 0.26,
+  "pan": -0.09999999999999998,
+  "seed": 5
+ },
+ {
+  "t": 18.4,
+  "sound": "cloth_rustle",
+  "gain": 0.28,
+  "pan": 0.0
+ },
+ {
+  "t": 18.533,
+  "sound": "footstep_dirt",
+  "gain": 0.26,
+  "pan": 5.551115123125783e-17,
+  "seed": 6
+ },
+ {
+  "t": 18.6,
+  "sound": "glint",
+  "gain": 0.3,
+  "pan": -0.2
+ },
+ {
+  "t": 20.213,
+  "sound": "amb_palace",
+  "gain": 0.4,
+  "dur": 2.05,
+  "fade": 0.25
+ },
+ {
+  "t": 20.333,
+  "sound": "riser",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 20.533,
+  "sound": "heartbeat",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 20.733,
+  "sound": "cloth_rustle",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 21.963,
+  "sound": "amb_battlefield",
+  "gain": 0.28,
+  "dur": 1.617,
+  "fade": 0.25
+ },
+ {
+  "t": 22.283,
+  "sound": "bell_soft",
+  "gain": 0.28,
+  "pan": 0.0
+ },
+ {
+  "t": 22.583,
+  "sound": "glint",
+  "gain": 0.32,
+  "pan": 0.2
+ },
+ {
+  "t": 23.28,
+  "sound": "amb_night",
+  "gain": 0.4,
+  "dur": 3.767,
+  "fade": 0.25
+ },
+ {
+  "t": 23.5,
+  "sound": "whoosh_deep",
+  "gain": 0.34,
+  "pan": 0.0
+ },
+ {
+  "t": 23.8,
+  "sound": "hand_clench",
+  "gain": 0.38,
+  "pan": 0.0
+ },
+ {
+  "t": 25.183,
+  "sound": "swish_soft",
+  "gain": 0.3,
+  "pan": 0.0,
+  "pan_from": 0.0,
+  "pan_to": -0.5
+ },
+ {
+  "t": 25.783,
+  "sound": "breath_sigh",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 26.747,
+  "sound": "amb_palace",
+  "gain": 0.4,
+  "dur": 2.217,
+  "fade": 0.25
+ },
+ {
+  "t": 26.867,
+  "sound": "shimmer",
+  "gain": 0.42,
+  "pan": 0.0
+ },
+ {
+  "t": 27.167,
+  "sound": "cloth_rustle",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 28.663,
+  "sound": "amb_battlefield",
+  "gain": 0.3,
+  "dur": 6.45,
+  "fade": 0.25
+ },
+ {
+  "t": 28.983,
+  "sound": "cloth_rustle",
+  "gain": 0.3,
+  "pan": 0.3
+ },
+ {
+  "t": 29.283,
+  "sound": "bell_soft",
+  "gain": 0.26,
+  "pan": 0.0
+ },
+ {
+  "t": 31.267,
+  "sound": "drum_low",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 31.867,
+  "sound": "breath_sigh",
+  "gain": 0.34,
+  "pan": 0.0
+ },
+ {
+  "t": 32.35,
+  "sound": "footstep_dirt",
+  "gain": 0.32,
+  "pan": -0.3,
+  "seed": 7
+ },
+ {
+  "t": 32.75,
+  "sound": "footstep_dirt",
+  "gain": 0.32,
+  "pan": -0.18,
+  "seed": 8
+ },
+ {
+  "t": 33.15,
+  "sound": "footstep_dirt",
+  "gain": 0.32,
+  "pan": -0.06,
+  "seed": 9
+ },
+ {
+  "t": 33.55,
+  "sound": "footstep_dirt",
+  "gain": 0.32,
+  "pan": 0.06,
+  "seed": 10
+ },
+ {
+  "t": 33.95,
+  "sound": "footstep_dirt",
+  "gain": 0.32,
+  "pan": 0.18,
+  "seed": 11
+ },
+ {
+  "t": 34.813,
+  "sound": "amb_night",
+  "gain": 0.4,
+  "dur": 2.25,
+  "fade": 0.25
+ },
+ {
+  "t": 35.133,
+  "sound": "cloth_rustle",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 35.433,
+  "sound": "chime_cloud",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 36.763,
+  "sound": "amb_palace",
+  "gain": 0.42,
+  "dur": 3.833,
+  "fade": 0.25
+ },
+ {
+  "t": 37.233,
+  "sound": "cloth_rustle",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 37.483,
+  "sound": "breath_sigh",
+  "gain": 0.36,
+  "pan": 0.0
+ },
+ {
+  "t": 37.783,
+  "sound": "shimmer",
+  "gain": 0.4,
+  "pan": 0.0
+ },
+ {
+  "t": 38.4,
+  "sound": "bloom_pad",
+  "gain": 0.4,
+  "pan": 0.0
+ },
+ {
+  "t": 38.8,
+  "sound": "glint",
+  "gain": 0.32,
+  "pan": 0.3
+ },
+ {
+  "t": 39.2,
+  "sound": "bell_soft",
+  "gain": 0.28,
+  "pan": 0.0
+ },
+ {
+  "t": 40.297,
+  "sound": "amb_cosmic",
+  "gain": 0.42,
+  "dur": 8.617,
+  "fade": 0.25
+ },
+ {
+  "t": 40.417,
+  "sound": "boom_sub",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
+  "t": 40.517,
+  "sound": "bloom_pad",
+  "gain": 0.42,
+  "pan": 0.0
+ },
+ {
+  "t": 40.917,
+  "sound": "bell_soft",
+  "gain": 0.34,
+  "pan": 0.0
+ },
+ {
+  "t": 44.917,
+  "sound": "chime_cloud",
+  "gain": 0.26,
+  "pan": 0.0
+ },
+ {
+  "t": 48.613,
+  "sound": "amb_palace",
+  "gain": 0.4,
+  "dur": 1.7,
+  "fade": 0.25
+ },
+ {
+  "t": 48.733,
+  "sound": "swish_soft",
+  "gain": 0.26,
+  "pan": 0.0
+ },
+ {
+  "t": 49.033,
+  "sound": "breath_sigh",
+  "gain": 0.3,
+  "pan": 0.0
+ }
+]
