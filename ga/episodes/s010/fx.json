@@ -1,0 +1,4057 @@
+{
+ "swear": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.0
+    ],
+    [
+     1.3,
+     1.3
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 1.2,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 1.14,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 1.08,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 1.02,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.96,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.8999999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.84,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.7799999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.72,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.66,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.6,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "at": [
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    500,
+    1320,
+    2.6,
+    1050,
+    "lin"
+   ],
+   [
+    1,
+    505,
+    1320,
+    2.9,
+    1050,
+    "inout"
+   ]
+  ]
+ },
+ "pulled again": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.0
+    ],
+    [
+     0.3,
+     1.6
+    ],
+    [
+     1.0,
+     1.2
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 1.1199999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 1.0639999999999998,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 1.008,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 0.9519999999999998,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.8959999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.8399999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.7839999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.7279999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.6719999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.616,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.5599999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "at": [
+     0.25,
+     1.0
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    515,
+    1300,
+    3.8,
+    960,
+    "lin"
+   ],
+   [
+    1,
+    525,
+    1305,
+    4.2,
+    960,
+    "inout"
+   ]
+  ]
+ },
+ "asked krishna": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.8
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "krishna",
+    "joint": "crown",
+    "size": 120,
+    "base": 0.16,
+    "peak": 0.85,
+    "period": 2.6,
+    "color": [
+     0.8,
+     0.93,
+     1.0
+    ],
+    "at": [
+     0.8
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    600,
+    1470,
+    1.35,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    540,
+    1470,
+    1.45,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "krishna face": {
+  "glints": [
+   {
+    "who": "krishna",
+    "joint": "crown",
+    "size": 110,
+    "base": 0.2,
+    "peak": 0.85,
+    "period": 2.6,
+    "color": [
+     0.8,
+     0.93,
+     1.0
+    ],
+    "at": [
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    692,
+    1212,
+    5.4,
+    820,
+    "lin"
+   ],
+   [
+    1,
+    690,
+    1212,
+    6.1,
+    820,
+    "inout"
+   ]
+  ]
+ },
+ "eleven": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.6
+    ],
+    [
+     1.5,
+     1.1
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 0.7200000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 0.684,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 0.6480000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 0.6120000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.5760000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.54,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.504,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.46799999999999997,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.43200000000000005,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.3960000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.36000000000000004,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "at": [
+     0.4,
+     1.4
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    520,
+    1470,
+    1.3,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    540,
+    1470,
+    1.5,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "five minutes": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.0
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "shape": "phone",
+    "world": null,
+    "size": 56,
+    "base": 0.8,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 14,
+    "dy": -16,
+    "on": [
+     0.7,
+     9
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    470,
+    1228,
+    3.6,
+    900,
+    "lin"
+   ],
+   [
+    1,
+    470,
+    1228,
+    4.0,
+    900,
+    "inout"
+   ]
+  ]
+ },
+ "morning regret": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.5
+    ],
+    [
+     2.0,
+     0.35
+    ]
+   ]
+  },
+  "cam": [
+   [
+    0,
+    470,
+    1460,
+    1.7,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    475,
+    1430,
+    2.1,
+    1365,
+    "inout"
+   ]
+  ]
+ },
+ "battlefield": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.7
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "krishna",
+    "joint": "crown",
+    "size": 100,
+    "base": 0.16,
+    "peak": 0.85,
+    "period": 2.6,
+    "color": [
+     0.8,
+     0.93,
+     1.0
+    ],
+    "phase": 0.3
+   }
+  ],
+  "cam": [
+   [
+    0,
+    640,
+    1458,
+    1.3,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    500,
+    1458,
+    1.2,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "walks to him": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.8
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 0.5599999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 0.5319999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 0.504,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 0.4759999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.44799999999999995,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.41999999999999993,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    330,
+    1458,
+    1.75,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    440,
+    1458,
+    1.85,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "arjuna asks": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.9
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 22,
+    "dy": -9,
+    "size": 34,
+    "base": 0.6400000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 38,
+    "dy": -12,
+    "size": 32,
+    "base": 0.6080000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 54,
+    "dy": -15,
+    "size": 30,
+    "base": 0.5760000000000002,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 70,
+    "dy": -18,
+    "size": 28,
+    "base": 0.544,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": -21,
+    "size": 26,
+    "base": 0.5120000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 102,
+    "dy": -24,
+    "size": 24,
+    "base": 0.4800000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    470,
+    1258,
+    3.0,
+    900,
+    "lin"
+   ],
+   [
+    1,
+    465,
+    1243,
+    3.4,
+    900,
+    "inout"
+   ]
+  ]
+ },
+ "wrong anyway": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.0
+    ],
+    [
+     1.1,
+     1.6
+    ],
+    [
+     2.0,
+     1.3
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 1.1199999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 1.0639999999999998,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 1.008,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 0.9519999999999998,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.8959999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.8399999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.7839999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.7279999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.6719999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.616,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.5599999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "at": [
+     1.1
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    480,
+    1320,
+    2.4,
+    1000,
+    "lin"
+   ],
+   [
+    1,
+    510,
+    1320,
+    2.6,
+    1000,
+    "whip_in"
+   ]
+  ]
+ },
+ "as if forced": {
+  "glints": [
+   {
+    "world": [
+     300,
+     1100
+    ],
+    "size": 200,
+    "base": 0.06,
+    "peak": 0.3,
+    "period": 3.1,
+    "color": [
+     1.0,
+     0.88,
+     0.55
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "crown",
+    "size": 60,
+    "base": 0.1,
+    "peak": 0.3,
+    "period": 2.6,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "dy": 150,
+    "dx": 60
+   }
+  ],
+  "cam": [
+   [
+    0,
+    438,
+    1200,
+    5.6,
+    820,
+    "lin"
+   ],
+   [
+    1,
+    436,
+    1200,
+    6.3,
+    820,
+    "inout"
+   ]
+  ]
+ },
+ "it is desire": {
+  "spark": {
+   "size": 16,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "krishna",
+      "joint": "hand",
+      "dx": 30,
+      "dy": -44
+     }
+    ],
+    [
+     3,
+     {
+      "who": "krishna",
+      "joint": "hand",
+      "dx": 30,
+      "dy": -44
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.4
+    ],
+    [
+     0.7,
+     1.3
+    ]
+   ]
+  },
+  "cam": [
+   [
+    0,
+    560,
+    1240,
+    3.8,
+    900,
+    "lin"
+   ],
+   [
+    1,
+    560,
+    1235,
+    4.3,
+    900,
+    "inout"
+   ]
+  ]
+ },
+ "anger": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.3,
+     1.8
+    ],
+    [
+     1.3,
+     1.4
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 20,
+    "dy": 4,
+    "size": 34,
+    "base": 0.8,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 34,
+    "dy": 14,
+    "size": 32,
+    "base": 0.76,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 48,
+    "dy": 24,
+    "size": 30,
+    "base": 0.7200000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 62,
+    "dy": 34,
+    "size": 28,
+    "base": 0.68,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 44,
+    "size": 26,
+    "base": 0.6400000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 90,
+    "dy": 54,
+    "size": 24,
+    "base": 0.6000000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 104,
+    "dy": 64,
+    "size": 22,
+    "base": 0.5599999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    480,
+    1460,
+    1.8,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    480,
+    1440,
+    2.0,
+    1385,
+    "whip_in"
+   ]
+  ]
+ },
+ "rajas": {
+  "glints": [
+   {
+    "who": "krishna",
+    "joint": "crown",
+    "size": 110,
+    "base": 0.2,
+    "peak": 0.85,
+    "period": 2.6,
+    "color": [
+     0.8,
+     0.93,
+     1.0
+    ],
+    "at": [
+     0.4
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    568,
+    1212,
+    5.2,
+    820,
+    "lin"
+   ],
+   [
+    1,
+    570,
+    1212,
+    5.9,
+    820,
+    "inout"
+   ]
+  ]
+ },
+ "never full": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.2
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 0.96,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 0.9119999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 0.864,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 0.816,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.768,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.72,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.6719999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.6239999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.576,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.528,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.48,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "at": [
+     0.5,
+     1.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     780,
+     1290
+    ],
+    "size": 50,
+    "base": 0.4,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "on": [
+     0.6,
+     9
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     300,
+     1230
+    ],
+    "size": 46,
+    "base": 0.35,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "on": [
+     1.1,
+     9
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    560,
+    1470,
+    1.25,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    540,
+    1470,
+    1.4,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "great sinner": {
+  "spark": {
+   "size": 16,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "krishna",
+      "joint": "hand",
+      "dx": 30,
+      "dy": -44
+     }
+    ],
+    [
+     3,
+     {
+      "who": "krishna",
+      "joint": "hand",
+      "dx": 30,
+      "dy": -46
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.6
+    ],
+    [
+     0.6,
+     1.4
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "krishna",
+    "joint": "crown",
+    "size": 120,
+    "base": 0.16,
+    "peak": 0.85,
+    "period": 2.6,
+    "color": [
+     0.8,
+     0.93,
+     1.0
+    ],
+    "at": [
+     0.7
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    575,
+    1270,
+    3.4,
+    900,
+    "lin"
+   ],
+   [
+    1,
+    580,
+    1255,
+    3.8,
+    900,
+    "inout"
+   ]
+  ]
+ },
+ "know the enemy": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.7,
+     1.4
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 20,
+    "dy": 0,
+    "size": 34,
+    "base": 0.8,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 34,
+    "dy": 6,
+    "size": 32,
+    "base": 0.76,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 48,
+    "dy": 12,
+    "size": 30,
+    "base": 0.7200000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 62,
+    "dy": 18,
+    "size": 28,
+    "base": 0.68,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 24,
+    "size": 26,
+    "base": 0.6400000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 90,
+    "dy": 30,
+    "size": 24,
+    "base": 0.6000000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "krishna",
+    "joint": "crown",
+    "size": 120,
+    "base": 0.16,
+    "peak": 0.85,
+    "period": 2.6,
+    "color": [
+     0.8,
+     0.93,
+     1.0
+    ],
+    "at": [
+     0.5
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    520,
+    1460,
+    1.55,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    530,
+    1460,
+    1.7,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "that pull": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.2
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 21,
+    "dy": -14,
+    "size": 34,
+    "base": 0.96,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": -22,
+    "size": 32,
+    "base": 0.9119999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 51,
+    "dy": -30,
+    "size": 30,
+    "base": 0.864,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": -38,
+    "size": 28,
+    "base": 0.816,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 81,
+    "dy": -46,
+    "size": 26,
+    "base": 0.768,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": -54,
+    "size": 24,
+    "base": 0.72,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 111,
+    "dy": -62,
+    "size": 22,
+    "base": 0.6719999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 126,
+    "dy": -70,
+    "size": 20,
+    "base": 0.6239999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 141,
+    "dy": -78,
+    "size": 18,
+    "base": 0.576,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 156,
+    "dy": -86,
+    "size": 16,
+    "base": 0.528,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 171,
+    "dy": -94,
+    "size": 14,
+    "base": 0.48,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    500,
+    1290,
+    3.4,
+    940,
+    "lin"
+   ],
+   [
+    1,
+    505,
+    1285,
+    3.8,
+    940,
+    "inout"
+   ]
+  ]
+ },
+ "not you": {
+  "glints": [
+   {
+    "world": [
+     700,
+     1080
+    ],
+    "size": 180,
+    "base": 0.08,
+    "peak": 0.3,
+    "period": 2.7,
+    "color": [
+     1.0,
+     0.88,
+     0.55
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    468,
+    1212,
+    5.6,
+    820,
+    "lin"
+   ],
+   [
+    1,
+    466,
+    1212,
+    6.2,
+    820,
+    "inout"
+   ]
+  ]
+ },
+ "desire pulls": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.0
+    ],
+    [
+     1.8,
+     1.4
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": -8,
+    "size": 34,
+    "base": 0.8800000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": -10,
+    "size": 32,
+    "base": 0.8360000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": -12,
+    "size": 30,
+    "base": 0.7920000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": -14,
+    "size": 28,
+    "base": 0.7480000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": -16,
+    "size": 26,
+    "base": 0.7040000000000002,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 126,
+    "dy": -18,
+    "size": 24,
+    "base": 0.6600000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 146,
+    "dy": -20,
+    "size": 22,
+    "base": 0.616,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 166,
+    "dy": -22,
+    "size": 20,
+    "base": 0.572,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 186,
+    "dy": -24,
+    "size": 18,
+    "base": 0.528,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 206,
+    "dy": -26,
+    "size": 16,
+    "base": 0.4840000000000001,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 226,
+    "dy": -28,
+    "size": 14,
+    "base": 0.44000000000000006,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 246,
+    "dy": -30,
+    "size": 12,
+    "base": 0.396,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.21,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    480,
+    1460,
+    1.2,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    520,
+    1460,
+    1.35,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "next time": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.8
+    ],
+    [
+     0.4,
+     1.4
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 1.2,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 1.14,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 1.08,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 1.02,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.96,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.8999999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.84,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.7799999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.72,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.66,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.6,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ],
+    "at": [
+     0.3
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    500,
+    1320,
+    2.6,
+    1050,
+    "lin"
+   ],
+   [
+    1,
+    500,
+    1320,
+    2.8,
+    1050,
+    "inout"
+   ]
+  ]
+ },
+ "holds it": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.4
+    ],
+    [
+     0.8,
+     1.8
+    ],
+    [
+     1.6,
+     0.7
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 0.96,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 0.9119999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 0.864,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 0.816,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.768,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.72,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.6719999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.6239999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.576,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.528,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.48,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ],
+    "gain": 1.0
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.3,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    530,
+    1300,
+    4.0,
+    960,
+    "lin"
+   ],
+   [
+    1,
+    520,
+    1295,
+    4.4,
+    960,
+    "inout"
+   ]
+  ]
+ },
+ "this is desire": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.6
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 50,
+    "base": 0.2,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    436,
+    1212,
+    5.4,
+    820,
+    "lin"
+   ],
+   [
+    1,
+    434,
+    1212,
+    6.0,
+    820,
+    "inout"
+   ]
+  ]
+ },
+ "card a": {
+  "spark": {
+   "size": 18,
+   "flutter": 3,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     540,
+     1180
+    ],
+    [
+     4,
+     540,
+     1180
+    ]
+   ]
+  },
+  "cam": [
+   [
+    0,
+    540,
+    1390,
+    2.3,
+    1300,
+    "lin"
+   ],
+   [
+    1,
+    540,
+    1390,
+    2.45,
+    1300,
+    "inout"
+   ]
+  ]
+ },
+ "card b": {
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     0.7
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.35,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ]
+   }
+  ],
+  "cam": [
+   [
+    0,
+    560,
+    1470,
+    1.3,
+    1425,
+    "lin"
+   ],
+   [
+    1,
+    540,
+    1470,
+    1.4,
+    1425,
+    "inout"
+   ]
+  ]
+ },
+ "loop": {
+  "cam": [
+   [
+    0,
+    505,
+    1320,
+    2.75,
+    1050,
+    "lin"
+   ],
+   [
+    0.9,
+    500,
+    1320,
+    2.6,
+    1050,
+    "inout"
+   ],
+   [
+    1,
+    500,
+    1320,
+    2.6,
+    1050,
+    "lin"
+   ]
+  ],
+  "spark": {
+   "size": 13,
+   "flutter": 0.6,
+   "trail": 0.12,
+   "color": [
+    1.0,
+    0.5,
+    0.3
+   ],
+   "path": [
+    [
+     0,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ],
+    [
+     9,
+     {
+      "who": "arjuna",
+      "joint": "hand",
+      "dx": 4,
+      "dy": -6
+     }
+    ]
+   ],
+   "gkeys": [
+    [
+     0,
+     1.0
+    ]
+   ]
+  },
+  "glints": [
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 16,
+    "dy": 5,
+    "size": 34,
+    "base": 1.2,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.0,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 26,
+    "dy": 16,
+    "size": 32,
+    "base": 1.14,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.11,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 36,
+    "dy": 27,
+    "size": 30,
+    "base": 1.08,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.22,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 46,
+    "dy": 38,
+    "size": 28,
+    "base": 1.02,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.33,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 56,
+    "dy": 49,
+    "size": 26,
+    "base": 0.96,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.44,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 66,
+    "dy": 60,
+    "size": 24,
+    "base": 0.8999999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.55,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 76,
+    "dy": 71,
+    "size": 22,
+    "base": 0.84,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.66,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 86,
+    "dy": 82,
+    "size": 20,
+    "base": 0.7799999999999999,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.77,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 96,
+    "dy": 93,
+    "size": 18,
+    "base": 0.72,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.88,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 106,
+    "dy": 104,
+    "size": 16,
+    "base": 0.66,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 0.99,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "who": "arjuna",
+    "joint": "hand",
+    "dx": 116,
+    "dy": 115,
+    "size": 14,
+    "base": 0.6,
+    "peak": 0.45,
+    "period": 1.3,
+    "phase": 1.1,
+    "color": [
+     1.0,
+     0.5,
+     0.3
+    ]
+   },
+   {
+    "shape": "phone",
+    "world": [
+     640,
+     1404
+    ],
+    "size": 60,
+    "base": 0.7,
+    "peak": 0.6,
+    "period": 99,
+    "flash": 0.45,
+    "color": [
+     0.5,
+     0.72,
+     1.0
+    ]
+   }
+  ]
+ }
+}

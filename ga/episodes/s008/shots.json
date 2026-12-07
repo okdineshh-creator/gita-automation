@@ -1,0 +1,3497 @@
+{
+ "shots": [
+  {
+   "name": "hand shakes",
+   "at": 0,
+   "set": "battlefield",
+   "camera": [
+    [
+     515,
+     1303.0,
+     6.4
+    ],
+    [
+     513,
+     1303.0,
+     7.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.08,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.16,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.24,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.32,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.4,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.48,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.64,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.72,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.8,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.88,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.96,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.04,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.12,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.2,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.28,
+       0.08,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.36,
+       0.08,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "nervous face",
+   "at": {
+    "line": "l01",
+    "word": 3,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     452,
+     1235.7,
+     5.6
+    ],
+    [
+     450,
+     1232.3,
+     6.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 2.0,
+      "nod": 8,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.08,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.16,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.24,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.32,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.4,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.48,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.64,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.72,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.8,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.88,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.96,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.04,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.12,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.2,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.28,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.36,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.44,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.52,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.6,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.68,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.9,
+       0.12,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.04,
+       0.14,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "great archer",
+   "at": {
+    "line": "l01",
+    "word": 7,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     350,
+     1235.2,
+     2.3
+    ],
+    [
+     470,
+     1218.8,
+     2.15
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 380,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2,
+      "nod": -3
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.6,
+       {
+        "from": 300,
+        "to": 440
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     11,
+     40
+    ],
+    [
+     "grass",
+     1.5,
+     3,
+     1545,
+     -300,
+     1400,
+     9,
+     2.0
+    ]
+   ]
+  },
+  {
+   "name": "bow slips",
+   "at": {
+    "line": "l01",
+    "word": 14,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     470,
+     1268.8,
+     2.4
+    ],
+    [
+     475,
+     1287.6,
+     2.7
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "bow_slip",
+       0.15,
+       0.6,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       0.8,
+       0.5,
+       {
+        "brow": 2.5,
+        "nod": 6
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "own family",
+   "at": {
+    "line": "l02",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     470,
+     1097.6,
+     1.45
+    ],
+    [
+     430,
+     1121.6,
+     1.55
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 300,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       20,
+       20
+      ],
+      "hn": 1
+     }
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     7,
+     30
+    ],
+    [
+     "grass",
+     1.5,
+     3,
+     1545,
+     -300,
+     1400,
+     7,
+     2.0
+    ]
+   ]
+  },
+  {
+   "name": "elders",
+   "at": {
+    "line": "l02",
+    "word": 3,
+    "lead": 0.06
+   },
+   "set": "split",
+   "camera": [
+    [
+     520,
+     1271.1,
+     2.2
+    ],
+    [
+     600,
+     1271.1,
+     2.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "bhishma",
+     "scale": 2.0,
+     "x": 470,
+     "pose": "stand",
+     "face": -1,
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.8,
+       {
+        "nod": 6
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "drona",
+     "scale": 2.0,
+     "x": 650,
+     "pose": "stand",
+     "face": -1,
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       0.7,
+       0.8,
+       {
+        "nod": 4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "to krishna",
+   "at": {
+    "line": "l02",
+    "word": 7,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     640,
+     1137.3,
+     1.45
+    ],
+    [
+     560,
+     1100.3,
+     1.3
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 420,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "arm_near": [
+         62,
+         112
+        ],
+        "hn": 1,
+        "brow": 2.0
+       },
+       "soft"
+      ]
+     ]
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 690,
+     "support": "chariot",
+     "pose": "reins",
+     "face": -1,
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       0.8,
+       0.6,
+       {
+        "nod": 6
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ]
+  },
+  {
+   "name": "arjuna speaks",
+   "at": {
+    "line": "l03",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "split",
+   "camera": [
+    [
+     452,
+     1234.0,
+     6.0
+    ],
+    [
+     452,
+     1237.3,
+     5.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "adjust": {
+      "brow": 3.0,
+      "eye": 1.0,
+      "nod": 10,
+      "lean": 4,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.08,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.16,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.24,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.32,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.4,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.48,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.64,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.72,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.8,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.88,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.96,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.04,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.6,
+       0.12,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.74,
+       0.14,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "limbs",
+   "at": {
+    "line": "l03",
+    "word": 1,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     470,
+     1280.0,
+     2.5
+    ],
+    [
+     470,
+     1276.0,
+     2.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       1.2,
+       {
+        "arm_near": [
+         12,
+         8
+        ],
+        "hn": 1,
+        "lean": 6,
+        "nod": 12
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "dry mouth",
+   "at": {
+    "line": "l03",
+    "word": 7,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     474,
+     1227.6,
+     6.4
+    ],
+    [
+     474,
+     1227.2,
+     6.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "adjust": {
+      "brow": 3.0,
+      "eye": 1.0,
+      "nod": 10,
+      "lean": 4,
+      "arm_near": [
+       12,
+       8
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.3,
+       {
+        "nod": 16
+       }
+      ],
+      [
+       "pose",
+       0.55,
+       0.3,
+       {
+        "nod": 10
+       }
+      ],
+      [
+       "pose",
+       1.0,
+       0.12,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.1400000000000001,
+       0.14,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "trembling",
+   "at": {
+    "line": "l03",
+    "word": 11,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     505,
+     1303.0,
+     4.0
+    ],
+    [
+     512,
+     1303.0,
+     6.9
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.07,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.14,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.21,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.28,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.35,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.42,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.49,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.63,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.7,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.77,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.84,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.91,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.98,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.05,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.12,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.19,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.26,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.33,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.4,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.47,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.54,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.61,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.68,
+       0.07,
+       {
+        "arm_near": [
+         66,
+         24
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.75,
+       0.07,
+       {
+        "arm_near": [
+         54,
+         36
+        ],
+        "hn": 2
+       },
+       "quick"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "gandiva",
+   "at": {
+    "line": "l04",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     440,
+     1262.5,
+     2.2
+    ],
+    [
+     440,
+     1257.2,
+     2.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 430,
+     "pose": "stand",
+     "adjust": {
+      "brow": 3.0,
+      "eye": 1.0,
+      "nod": 10,
+      "lean": 4,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.08,
+       {
+        "arm_near": [
+         65,
+         25
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.08,
+       0.08,
+       {
+        "arm_near": [
+         55,
+         35
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.16,
+       0.08,
+       {
+        "arm_near": [
+         65,
+         25
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.24,
+       0.08,
+       {
+        "arm_near": [
+         55,
+         35
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.32,
+       0.08,
+       {
+        "arm_near": [
+         65,
+         25
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.4,
+       0.08,
+       {
+        "arm_near": [
+         55,
+         35
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.48,
+       0.08,
+       {
+        "arm_near": [
+         65,
+         25
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.08,
+       {
+        "arm_near": [
+         55,
+         35
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "bow_slip",
+       0.7,
+       0.5,
+       {},
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "fallen bow",
+   "at": {
+    "line": "l04",
+    "word": 3,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     495,
+     1398.6,
+     7.2
+    ],
+    [
+     500,
+     1396.8,
+     6.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 430,
+     "pose": "bow_slip",
+     "speech": false,
+     "adjust": {
+      "lean": 4
+     }
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "cannot stand",
+   "at": {
+    "line": "l04",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     490,
+     1243.9,
+     2.3
+    ],
+    [
+     480,
+     1262.0,
+     2.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "arm_near": [
+       12,
+       8
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "kneel",
+       0.15,
+       0.9,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.1,
+       0.4,
+       {
+        "nod": 14
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "grass",
+     1.5,
+     3,
+     1545,
+     -300,
+     1400,
+     9,
+     2.0
+    ]
+   ]
+  },
+  {
+   "name": "mind spins",
+   "at": {
+    "line": "l04",
+    "word": 13,
+    "lead": 0.06
+   },
+   "set": "split",
+   "camera": [
+    [
+     452,
+     1230.9,
+     5.2
+    ],
+    [
+     452,
+     1220.7,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "adjust": {
+      "brow": 3.0,
+      "eye": 1.0,
+      "nod": 10,
+      "lean": 4
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "eye": 0.0,
+        "nod": 14
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "shaking hands",
+   "at": {
+    "line": "l05",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "split",
+   "camera": [
+    [
+     520,
+     1307.0,
+     7.0
+    ],
+    [
+     505,
+     1302.0,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.09,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.18,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.27,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.36,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.45,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.54,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.63,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.72,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.81,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.9,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.99,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.08,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.17,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.26,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.35,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.44,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.53,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.62,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.71,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.8,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.89,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       1.98,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.07,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.16,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.25,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.34,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.43,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.52,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.61,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.7,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.79,
+       0.09,
+       {
+        "arm_near": [
+         56,
+         34
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.88,
+       0.09,
+       {
+        "arm_near": [
+         64,
+         26
+        ],
+        "hn": 2
+       },
+       "quick"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "greatest archer",
+   "at": {
+    "line": "l05",
+    "word": 4,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     630,
+     1198.0,
+     2.0
+    ],
+    [
+     650,
+     1221.6,
+     2.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 600,
+     "support": "chariot",
+     "pose": "sit",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3
+     }
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 720,
+     "support": "chariot",
+     "pose": "reins",
+     "face": -1,
+     "speech": false,
+     "actions": [
+      [
+       "pose",
+       1.4,
+       0.8,
+       {
+        "nod": 8
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     7,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "partha",
+   "at": {
+    "line": "l06",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     682,
+     1182.0,
+     5.0
+    ],
+    [
+     680,
+     1177.6,
+     5.8
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 690,
+     "support": "chariot",
+     "face": -1,
+     "pose": "listen",
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.8,
+       {
+        "smile": 0.8,
+        "nod": 4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.1,
+       0.12,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.2400000000000002,
+       0.14,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "chariot": [
+    660,
+    1.0
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "do not yield",
+   "at": {
+    "line": "l06",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "split",
+   "camera": [
+    [
+     610,
+     1294.6,
+     2.3
+    ],
+    [
+     600,
+     1277.2,
+     2.7
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 600,
+     "face": -1,
+     "pose": "stand",
+     "actions": [
+      [
+       "right_hand",
+       0.1,
+       0.6,
+       {},
+       "big"
+      ],
+      [
+       "pose",
+       0.9,
+       0.5,
+       {
+        "smile": 0.6,
+        "nod": 4
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "not you",
+   "at": {
+    "line": "l06",
+    "word": 7,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     480,
+     1333.3,
+     3.0
+    ],
+    [
+     490,
+     1337.6,
+     3.3
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "kneel",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "arm_near": [
+       12,
+       8
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.9,
+       {
+        "nod": 2,
+        "brow": 1.0,
+        "smile": 0.0
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.5,
+       0.12,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.6400000000000001,
+       0.14,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "shake off",
+   "at": {
+    "line": "l07",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     941.3,
+     1.15
+    ],
+    [
+     540,
+     1016.7,
+     1.35
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "actions": [
+      [
+       "open_palms",
+       0.15,
+       0.8,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.2,
+       0.6,
+       {
+        "smile": 0.8,
+        "nod": -3
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.2,
+     1.6,
+     540,
+     1000,
+     520,
+     0.18
+    ]
+   ]
+  },
+  {
+   "name": "stand up",
+   "at": {
+    "line": "l07",
+    "word": 7,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     470,
+     1206.8,
+     1.9
+    ],
+    [
+     470,
+     1187.6,
+     1.7
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 18,
+      "lean": 10,
+      "arm_near": [
+       12,
+       8
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.1,
+       0.7,
+       {
+        "lean": 0,
+        "nod": -4,
+        "brow": 0.3,
+        "smile": 0.6
+       },
+       "big"
+      ],
+      [
+       "pose",
+       0.45,
+       0.5,
+       {
+        "arm_near": [
+         60,
+         30
+        ],
+        "hn": 2
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "bloom",
+     0.8,
+     0.8,
+     500,
+     1300,
+     380,
+     0.22
+    ],
+    [
+     "grass",
+     1.5,
+     3,
+     1545,
+     -300,
+     1400,
+     9,
+     2.0
+    ]
+   ]
+  },
+  {
+   "name": "parantapa",
+   "at": {
+    "line": "l07",
+    "word": 11,
+    "lead": 0.06
+   },
+   "set": "battlefield",
+   "camera": [
+    [
+     450,
+     1239.2,
+     3.2
+    ],
+    [
+     450,
+     1234.0,
+     2.5
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 1.0,
+      "nod": -5,
+      "brow": 0.3,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.2,
+       0.6,
+       {
+        "arm_near": [
+         96,
+         40
+        ],
+        "hn": 2
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium",
+   "after": [
+    [
+     "bloom",
+     0.2,
+     0.9,
+     450,
+     1250,
+     320,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "breathe",
+   "at": {
+    "line": "l08",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "split",
+   "camera": [
+    [
+     456,
+     1243.6,
+     4.4
+    ],
+    [
+     456,
+     1242.0,
+     5.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.08,
+       {
+        "arm_near": [
+         62,
+         28
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.08,
+       0.08,
+       {
+        "arm_near": [
+         58,
+         32
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.16,
+       0.08,
+       {
+        "arm_near": [
+         62,
+         28
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.24,
+       0.08,
+       {
+        "arm_near": [
+         58,
+         32
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.32,
+       0.08,
+       {
+        "arm_near": [
+         62,
+         28
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.4,
+       0.08,
+       {
+        "arm_near": [
+         58,
+         32
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.48,
+       0.08,
+       {
+        "arm_near": [
+         62,
+         28
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.08,
+       {
+        "arm_near": [
+         58,
+         32
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.64,
+       0.08,
+       {
+        "arm_near": [
+         62,
+         28
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.72,
+       0.08,
+       {
+        "arm_near": [
+         58,
+         32
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.8,
+       0.08,
+       {
+        "arm_near": [
+         62,
+         28
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.88,
+       0.08,
+       {
+        "arm_near": [
+         58,
+         32
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.9,
+       0.5,
+       {
+        "eye": 0.0,
+        "nod": -4,
+        "smile": 0.4
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       4.1,
+       0.4,
+       {
+        "eye": 1.0,
+        "smile": 0.9
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "walk in",
+   "at": {
+    "line": "l08",
+    "word": 8,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     390,
+     1233.6,
+     2.2
+    ],
+    [
+     540,
+     1210.0,
+     2.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 360,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "walk",
+       0.3,
+       1.9,
+       {
+        "from": 360,
+        "to": 560
+       }
+      ]
+     ]
+    }
+   ],
+   "after": [
+    [
+     "dust",
+     1.3,
+     11,
+     40
+    ],
+    [
+     "grass",
+     1.5,
+     3,
+     1545,
+     -300,
+     1400,
+     9,
+     2.0
+    ]
+   ]
+  },
+  {
+   "name": "card a",
+   "at": {
+    "line": "l09",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1026.7,
+     1.5
+    ],
+    [
+     540,
+     1058.0,
+     1.62
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "actions": [
+      [
+       "namaste",
+       0.4,
+       1.0,
+       {},
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l09",
+   "after": [
+    [
+     "bloom",
+     0.0,
+     3.0,
+     540,
+     1100,
+     520,
+     0.2
+    ]
+   ]
+  },
+  {
+   "name": "card b",
+   "at": {
+    "line": "l09",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "gold_army",
+   "camera": [
+    [
+     490,
+     1266.2,
+     2.6
+    ],
+    [
+     480,
+     1271.7,
+     2.9
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       60,
+       30
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.0,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.08,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.16,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.24,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.32,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.4,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.48,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.56,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.64,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.72,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.8,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.88,
+       0.08,
+       {
+        "arm_near": [
+         57,
+         33
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       0.96,
+       0.08,
+       {
+        "arm_near": [
+         63,
+         27
+        ],
+        "hn": 2
+       },
+       "quick"
+      ],
+      [
+       "pose",
+       2.6,
+       0.7,
+       {
+        "smile": 1.0,
+        "nod": -3
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l09",
+   "size": "medium"
+  },
+  {
+   "name": "loop",
+   "at": 56.166666666666664,
+   "loop": true
+  }
+ ]
+}

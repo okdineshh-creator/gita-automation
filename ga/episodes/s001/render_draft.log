@@ -1,0 +1,30 @@
+render 1659 frames using 2 workers (28 segments pending)
+seg 60-120 0.177s/frame
+seg 0-60 0.186s/frame
+seg 120-180 0.150s/frame
+seg 180-240 0.146s/frame
+seg 240-300 0.152s/frame
+seg 300-360 0.152s/frame
+seg 360-420 0.154s/frame
+seg 420-480 0.150s/frame
+seg 480-540 0.148s/frame
+seg 540-600 0.149s/frame
+seg 660-720 0.147s/frame
+seg 600-660 0.151s/frame
+seg 780-840 0.151s/frame
+seg 720-780 0.154s/frame
+seg 840-900 0.209s/frame
+seg 900-960 0.209s/frame
+seg 1020-1080 0.255s/frame
+seg 960-1020 0.257s/frame
+seg 1140-1200 0.188s/frame
+seg 1080-1140 0.232s/frame
+seg 1200-1260 0.184s/frame
+seg 1260-1320 0.158s/frame
+seg 1320-1380 0.154s/frame
+seg 1380-1440 0.179s/frame
+seg 1440-1500 0.197s/frame
+seg 1500-1560 0.182s/frame
+seg 1620-1659 0.208s/frame
+seg 1560-1620 0.200s/frame
+picture3.mp4 done: 1659 frames in 150.44s (0.0907s/frame)
