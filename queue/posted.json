@@ -41,9 +41,10 @@
     "slot_ist": "2026-12-08T13:00",
     "status": "partial",
     "youtube": {
-      "video_id": null,
+      "video_id": "manual-by-dinesh",
       "url": null,
-      "at": null
+      "at": null,
+      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
     },
     "instagram": {
       "media_id": "18150096874574507",
@@ -51,7 +52,65 @@
       "at": "2026-12-08T07:36:53Z"
     },
     "notes": [
-      "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on all 3 attempts (45s apart); no video created. Instagram posted."
+      "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on all 3 attempts (45s apart); no video created. Instagram posted.",
+      "YouTube handed to Dinesh for manual upload (13:20 IST)"
+    ]
+  },
+  {
+    "id": "s005",
+    "slot_ist": "2026-12-08T17:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "manual-by-dinesh",
+      "url": null,
+      "at": null,
+      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+    },
+    "instagram": {
+      "media_id": null,
+      "permalink": null,
+      "at": null
+    },
+    "notes": [
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only"
+    ]
+  },
+  {
+    "id": "s006",
+    "slot_ist": "2026-12-08T20:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "manual-by-dinesh",
+      "url": null,
+      "at": null,
+      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+    },
+    "instagram": {
+      "media_id": null,
+      "permalink": null,
+      "at": null
+    },
+    "notes": [
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only"
+    ]
+  },
+  {
+    "id": "s007",
+    "slot_ist": "2026-12-08T22:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "manual-by-dinesh",
+      "url": null,
+      "at": null,
+      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+    },
+    "instagram": {
+      "media_id": null,
+      "permalink": null,
+      "at": null
+    },
+    "notes": [
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only"
     ]
   }
 ]
