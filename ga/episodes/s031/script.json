@@ -1,0 +1,245 @@
+{
+ "id": "s031",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "title": "500 contacts. No one to call tonight?",
+ "caption_keywords": [
+  "contacts",
+  "night",
+  "seeing",
+  "sight",
+  "lights",
+  "empty",
+  "everywhere",
+  "never",
+  "people",
+  "light",
+  "friend",
+  "still on"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "फ़ोन में पाँच सौ कॉन्टैक्ट, और रात को बात करने वाला एक भी नहीं? कृष्ण ने कहा था: एक नज़र ऐसी है जिससे देखो, तो मैं कभी ओझल नहीं होता।",
+   "en": "Five hundred contacts in your phone, and not one to talk to at night? Krishna said: there is a way of seeing in which I am never out of sight.",
+   "source": "modern illustration, not a Mahabharata event (the viewer's lonely night); promise drawn from Gita 6.30",
+   "cap": [
+    [
+     "Five hundred contacts",
+     0
+    ],
+    [
+     "in your phone,",
+     4
+    ],
+    [
+     "and at night,",
+     5
+    ],
+    [
+     "not one to talk to?",
+     8
+    ],
+    [
+     "Krishna said:",
+     14
+    ],
+    [
+     "there is a way of seeing",
+     18
+    ],
+    [
+     "in which I am",
+     22
+    ],
+    [
+     "never out of sight.",
+     26
+    ]
+   ],
+   "tts": "[sighs] फ़ोन में पाँच सौ कॉन्टैक्ट, और रात को बात करने वाला एक भी नहीं? [warmly] कृष्ण ने कहा था: एक नज़र ऐसी है जिससे देखो, तो मैं कभी ओझल नहीं होता।"
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "बत्तियाँ एक-एक करके बुझती हैं, और बगल की जगह ख़ाली लगती है।",
+   "en": "The lights go out one by one, and the place beside you feels empty.",
+   "source": "modern illustration, not a Mahabharata event (the viewer's lonely night)",
+   "cap": [
+    [
+     "The lights go out",
+     0
+    ],
+    [
+     "one by one,",
+     1
+    ],
+    [
+     "and the place beside you",
+     5
+    ],
+    [
+     "feels empty.",
+     9
+    ]
+   ],
+   "tts": "[softly] बत्तियाँ एक-एक करके बुझती हैं, और बगल की जगह ख़ाली लगती है।"
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "कृष्ण ने अर्जुन से कहा था…",
+   "en": "Krishna told Arjuna…",
+   "source": "narrator link to Gita 6.30",
+   "cap": [
+    [
+     "Krishna told Arjuna…",
+     0
+    ]
+   ],
+   "tts": "[calm] कृष्ण ने अर्जुन से कहा था…"
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "जो मुझे हर जगह देखता है, और सब कुछ मुझमें देखता है…",
+   "en": "One who sees Me everywhere, and sees everything in Me…",
+   "source": "Gita 6.30 (paraphrase)",
+   "cap": [
+    [
+     "One who sees Me everywhere,",
+     0
+    ],
+    [
+     "and sees everything",
+     6
+    ],
+    [
+     "in Me…",
+     9
+    ]
+   ],
+   "tts": "[calm] जो मुझे हर जगह देखता है, और सब कुछ मुझमें देखता है…"
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "उसके लिए मैं कभी ओझल नहीं होता, और वो मेरे लिए कभी ओझल नहीं होता।",
+   "en": "for him I am never out of sight, and he is never out of My sight.",
+   "source": "Gita 6.30 (paraphrase)",
+   "cap": [
+    [
+     "for him I am",
+     0
+    ],
+    [
+     "never out of sight,",
+     3
+    ],
+    [
+     "and he is never",
+     7
+    ],
+    [
+     "out of My sight.",
+     9
+    ]
+   ],
+   "tts": "[warmly] उसके लिए मैं कभी ओझल नहीं होता, और वो मेरे लिए कभी ओझल नहीं होता।"
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "इसका मतलब ये नहीं कि तुम्हें लोगों की ज़रूरत नहीं। वादा उसके लिए है, जो उसे हर जगह देखना सीखता है।",
+   "en": "This does not mean you don't need people. The promise is for the one who learns to see him everywhere.",
+   "source": "narrator's honest reading of 6.30: the promise is to the one who sees Krishna everywhere; it never says the viewer does not need people",
+   "cap": [
+    [
+     "This does not mean",
+     0
+    ],
+    [
+     "you don't need people.",
+     5
+    ],
+    [
+     "The promise is",
+     10
+    ],
+    [
+     "for the one",
+     11
+    ],
+    [
+     "who learns to see him everywhere.",
+     14
+    ]
+   ],
+   "tts": "[reassuring] इसका मतलब ये नहीं कि तुम्हें लोगों की ज़रूरत नहीं। वादा उसके लिए है, जो उसे हर जगह देखना सीखता है।"
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "आज रात उसे इस एक जलती रोशनी में ढूँढो। और कल, किसी एक दोस्त को फ़ोन कर लेना।",
+   "en": "Tonight, look for him in this one light still burning. And tomorrow, call one friend.",
+   "source": "modern illustration, not a Mahabharata event (the viewer's lonely night)",
+   "cap": [
+    [
+     "Tonight, look for him",
+     0
+    ],
+    [
+     "in this one light",
+     3
+    ],
+    [
+     "still burning.",
+     5
+    ],
+    [
+     "And tomorrow,",
+     9
+    ],
+    [
+     "call one friend.",
+     11
+    ]
+   ],
+   "tts": "[calm] आज रात उसे इस एक जलती रोशनी में ढूँढो। [warmly] और कल, किसी एक दोस्त को फ़ोन कर लेना।"
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "गीता, अध्याय छह, श्लोक तीस। पाँच सौ नाम हैं… पर एक रोशनी अब भी जल रही है।",
+   "en": "Gita, chapter six, verse thirty. Five hundred names… but one light is still on.",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Five hundred names…",
+     5
+    ],
+    [
+     "but one light",
+     9
+    ],
+    [
+     "is still on.",
+     12
+    ]
+   ],
+   "tts": "[calm] गीता, अध्याय छह, श्लोक तीस। [softly] पाँच सौ नाम हैं… पर एक रोशनी अब भी जल रही है।",
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 6.30",
+    "sa": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति ।\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥",
+    "en": "He who seeth Me everywhere, and seeth everything in Me, of him will I never lose hold, and he shall never lose hold of Me."
+   }
+  }
+ ],
+ "sound": {
+  "cues": []
+ }
+}
