@@ -11,3 +11,8 @@
 - 2026-12-08 worker3: s025 2026-12-11T22:00 queued (all checks pass)
 - 2026-12-08 worker3: s028 2026-12-12T13:00 queued (all checks pass; loop_diff 13.05 noted)
 - 2026-12-08 worker3: s031 2026-12-12T22:00 queued (all checks pass)
+- 2026-12-08T20:23:17Z worker2: s018 slot 2026-12-10T20:00 queued (checked: frames ok, no pops, <95MB, ~-15 LUFS, sheet ok)
+- 2026-12-08T20:23:17Z worker2: s021 slot 2026-12-11T10:30 queued (checked: frames ok, no pops, <95MB, ~-15 LUFS, sheet ok)
+- 2026-12-08T20:23:17Z worker2: s024 slot 2026-12-11T20:00 queued (checked: frames ok, no pops, <95MB, ~-15 LUFS, sheet ok)
+- 2026-12-08T20:23:17Z worker2: s027 slot 2026-12-12T10:30 queued (checked: frames ok, no pops, <95MB, ~-15 LUFS, sheet ok)
+- 2026-12-08T20:23:17Z worker2: s030 slot 2026-12-12T20:00 queued (checked: frames ok, no pops, <95MB, ~-15 LUFS, sheet ok)
