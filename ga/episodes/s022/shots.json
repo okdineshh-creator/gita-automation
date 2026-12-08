@@ -1718,11 +1718,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l08",
-    "word": 0,
-    "lead": 0.75
-   },
+   "at": 50.3,
    "set": "cosmic",
    "camera": [
     [

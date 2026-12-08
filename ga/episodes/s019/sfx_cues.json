@@ -3,7 +3,7 @@
   "t": 0.0,
   "sound": "bed",
   "gain": 0.32,
-  "dur": 57.9,
+  "dur": 58.2,
   "fade_in": 0.4,
   "fade_out": 0.5
  },
@@ -521,7 +521,7 @@
   "t": 48.08,
   "sound": "amb_forest",
   "gain": 0.46,
-  "dur": 1.05,
+  "dur": 1.3,
   "fade": 0.25
  },
  {
@@ -537,51 +537,51 @@
   "pan": 0.0
  },
  {
-  "t": 48.83,
+  "t": 49.08,
   "sound": "amb_cosmic",
   "gain": 0.42,
-  "dur": 7.85,
+  "dur": 7.9,
   "fade": 0.25
  },
  {
-  "t": 48.95,
+  "t": 49.2,
   "sound": "boom_sub",
   "gain": 0.3,
   "pan": 0.0
  },
  {
-  "t": 49.05,
+  "t": 49.3,
   "sound": "bloom_pad",
   "gain": 0.42,
   "pan": 0.0
  },
  {
-  "t": 49.55,
+  "t": 49.8,
   "sound": "bell_soft",
   "gain": 0.36,
   "pan": 0.0
  },
  {
-  "t": 50.95,
+  "t": 51.2,
   "sound": "shimmer",
   "gain": 0.26,
   "pan": 0.2
  },
  {
-  "t": 56.38,
+  "t": 56.68,
   "sound": "amb_night",
   "gain": 0.42,
   "dur": 1.7,
   "fade": 0.25
  },
  {
-  "t": 56.5,
+  "t": 56.8,
   "sound": "swish_soft",
   "gain": 0.28,
   "pan": 0.0
  },
  {
-  "t": 56.6,
+  "t": 56.9,
   "sound": "heartbeat",
   "gain": 0.4,
   "pan": 0.0

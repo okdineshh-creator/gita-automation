@@ -1440,11 +1440,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l09",
-    "word": 0,
-    "lead": 0.86
-   },
+   "at": 49.2,
    "set": "cosmic",
    "camera": [
     [
@@ -1494,7 +1490,7 @@
   },
   {
    "name": "loop",
-   "at": 56.5,
+   "at": 56.8,
    "loop": true
   }
  ]
