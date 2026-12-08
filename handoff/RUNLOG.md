@@ -3,6 +3,6 @@
 - 2026-12-08 producer: built s021-s026 (slots Fri 11 Dec 10:30-22:00 + Sat 12 Dec 07:30); verse cards verified (s026 English comma fixed); sources + voice.wav pushed, not rendered.
   Weak spots to watch in render: s024 green drops wash toward yellow on gold sets; s026 red bundle faint in wide shots; s023 spark round not jagged; s025 trembling hand unconfirmed.
   Engine limits hit: no both-arms-raised (s021), no sit-down move (s025), additive light only (s024).
-- 2026-12-08 producer (20:13 IST run): Fable appended s027-s038 to SERIES_PLAN; built s027-s032 (slots Sat 12 Dec 10:30 -> Sun 13 Dec 10:30); verse cards verified (s027 English "Reason" capitalised); sources + voice.wav pushed, not rendered.
+- 2026-12-08 producer (20:13 IST run): Fable appended s027-s038 to SERIES_PLAN; built s027-s032 (slots Sat 12 Dec 10:30 -> Sun 13 Dec 07:30); verse cards verified (s027 English "Reason" capitalised); sources + voice.wav pushed, not rendered.
   Weak spots to watch in render: s027 vine faint in close-ups; s028 gusts only visible low over dark army band; s029 dog's star small/fixed coords; s030 needle swing is stepped, not smooth; s032 is 59.2 s (over 58 target) and band smaller than set sun.
   Engine limits hit: no mid-shot turn (s028), no glint rotation (s030); s032 blanket band worked; s037 pulse-rings still unproven.
