@@ -67,12 +67,13 @@
       "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
     },
     "instagram": {
-      "media_id": null,
-      "permalink": null,
-      "at": null
+      "media_id": "18084395756755901",
+      "permalink": "https://www.instagram.com/reel/Dgr9ZpghjCs/",
+      "at": "2026-12-08T12:03:54Z"
     },
     "notes": [
-      "YouTube done manually by Dinesh today; scheduled run posts Instagram only"
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
+      "Instagram posted by scheduled run 17:34 IST; YouTube left to Dinesh's manual upload (not confirmed here)"
     ]
   },
   {
