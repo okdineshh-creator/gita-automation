@@ -2,7 +2,11 @@
   {
     "id": "s002",
     "slot_ist": "2026-12-08T07:30",
-    "status": "in_progress",
-    "claimed_at": "2026-12-08T02:02:30Z"
+    "status": "failed",
+    "youtube": null,
+    "instagram": null,
+    "notes": [
+      "Channel check failed: YouTube API 403 quotaExceeded on channels.list and playlistItems at 2026-12-08T02:02Z; nothing uploaded to YouTube or Instagram"
+    ]
   }
 ]
