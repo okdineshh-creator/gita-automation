@@ -105,12 +105,13 @@
       "note": "Composio YouTube uploads end up hidden; files sent to Dinesh to upload by hand. Automation must not upload these."
     },
     "instagram": {
-      "media_id": null,
-      "permalink": null,
-      "at": null
+      "media_id": "17911895922334606",
+      "permalink": "https://www.instagram.com/reel/DgscSoQzOUr/",
+      "at": "2026-12-08T16:33:48Z"
     },
     "notes": [
-      "YouTube done manually by Dinesh today; scheduled run posts Instagram only"
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
+      "Instagram posted by scheduled run 22:03 IST; YouTube left to Dinesh's manual upload (not confirmed here)"
     ]
   }
 ]
