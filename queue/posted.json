@@ -35,5 +35,11 @@
       "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' (not retried; daily limit). Instagram posted.",
       "YouTube uploaded manually by main chat 12:45 IST after 429 burst limit cleared on retry"
     ]
+  },
+  {
+    "id": "s004",
+    "slot_ist": "2026-12-08T13:00",
+    "status": "in_progress",
+    "claimed_at": "2026-12-08T07:31:55Z"
   }
 ]
