@@ -2,11 +2,19 @@
   {
     "id": "s002",
     "slot_ist": "2026-12-08T07:30",
-    "status": "failed",
-    "youtube": null,
-    "instagram": null,
+    "status": "posted",
+    "youtube": {
+      "video_id": "Kq8OG0ZpSjc",
+      "url": "https://youtu.be/Kq8OG0ZpSjc",
+      "at": "2026-12-08T02:09:40Z"
+    },
+    "instagram": {
+      "media_id": "18034402232689920",
+      "permalink": "https://www.instagram.com/reel/Dgq5f2CxwVl/",
+      "at": "2026-12-08T02:10:31Z"
+    },
     "notes": [
-      "Channel check failed: YouTube API 403 quotaExceeded on channels.list and playlistItems at 2026-12-08T02:02Z; nothing uploaded to YouTube or Instagram"
+      "posted manually by main chat at 07:39 IST after the 07:31 run stopped on a quotaExceeded channel check; kids flag not set (proxy quota)"
     ]
   }
 ]
