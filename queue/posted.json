@@ -6,7 +6,8 @@
     "youtube": {
       "video_id": "Kq8OG0ZpSjc",
       "url": "https://youtu.be/Kq8OG0ZpSjc",
-      "at": "2026-12-08T02:09:40Z"
+      "at": "2026-12-08T02:09:40Z",
+      "note": "API upload exists but YouTube hides it (videos.list returns nothing); not visible on the channel. s002 real upload = A5tn3SqRfGU by Dinesh."
     },
     "instagram": {
       "media_id": "18034402232689920",
@@ -24,7 +25,8 @@
     "youtube": {
       "video_id": "7ivylRBhkXA",
       "url": "https://youtu.be/7ivylRBhkXA",
-      "at": "2026-12-08T07:10:09Z"
+      "at": "2026-12-08T07:10:09Z",
+      "note": "API upload exists but YouTube hides it (videos.list returns nothing); not visible on the channel. s002 real upload = A5tn3SqRfGU by Dinesh."
     },
     "instagram": {
       "media_id": "18132337825640023",
@@ -41,10 +43,9 @@
     "slot_ist": "2026-12-08T13:00",
     "status": "partial",
     "youtube": {
-      "video_id": "manual-by-dinesh",
+      "video_id": "MANUAL_BY_DINESH",
       "url": null,
-      "at": null,
-      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+      "note": "Composio YouTube uploads end up hidden; files sent to Dinesh to upload by hand. Automation must not upload these."
     },
     "instagram": {
       "media_id": "18150096874574507",
@@ -61,10 +62,9 @@
     "slot_ist": "2026-12-08T17:30",
     "status": "partial",
     "youtube": {
-      "video_id": "manual-by-dinesh",
+      "video_id": "MANUAL_BY_DINESH",
       "url": null,
-      "at": null,
-      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+      "note": "Composio YouTube uploads end up hidden; files sent to Dinesh to upload by hand. Automation must not upload these."
     },
     "instagram": {
       "media_id": "18084395756755901",
@@ -81,10 +81,9 @@
     "slot_ist": "2026-12-08T20:00",
     "status": "partial",
     "youtube": {
-      "video_id": "manual-by-dinesh",
+      "video_id": "MANUAL_BY_DINESH",
       "url": null,
-      "at": null,
-      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+      "note": "Composio YouTube uploads end up hidden; files sent to Dinesh to upload by hand. Automation must not upload these."
     },
     "instagram": {
       "media_id": null,
@@ -100,10 +99,9 @@
     "slot_ist": "2026-12-08T22:00",
     "status": "partial",
     "youtube": {
-      "video_id": "manual-by-dinesh",
+      "video_id": "MANUAL_BY_DINESH",
       "url": null,
-      "at": null,
-      "note": "Dinesh uploads this to YouTube by hand today; scheduled runs must not upload it"
+      "note": "Composio YouTube uploads end up hidden; files sent to Dinesh to upload by hand. Automation must not upload these."
     },
     "instagram": {
       "media_id": null,
