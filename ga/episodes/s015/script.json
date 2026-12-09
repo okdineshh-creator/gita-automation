@@ -20,211 +20,247 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "टीम को रोज़ कहते हो 'टाइम पर आओ', और ख़ुद लेट पहुँचते हो? कृष्ण ने कहा था: बड़ा जो करता है, बाक़ी वही करते हैं।",
-   "en": "You tell the team 'be on time' every day, and walk in late yourself? Krishna said: what the leader does, the rest do.",
+   "text": "Demanding team punctuality, but you're still ten minutes late? Krishna said: what the leader does, the rest do.",
+   "en": "Demanding team punctuality, but you're still ten minutes late? Krishna said: what the leader does, the rest do.",
    "source": "modern illustration (the viewer's office), payoff drawn from Gita 3.21",
    "cap": [
     [
-     "Every day you tell the team",
+     "Demanding team punctuality,",
      0
     ],
     [
-     "'be on time'…",
-     5
+     "but you're still ten",
+     3
     ],
     [
-     "and walk in late yourself?",
-     8
+     "minutes late?",
+     7
     ],
     [
      "Krishna said:",
-     13
+     9
     ],
     [
      "what the leader does,",
-     17
+     11
     ],
     [
-     "the rest do too.",
-     21
+     "the rest do.",
+     15
     ]
    ],
-   "tts": "[curious] टीम को रोज़ कहते हो 'टाइम पर आओ', और ख़ुद लेट पहुँचते हो? [warmly] कृष्ण ने कहा था: बड़ा जो करता है, बाक़ी वही करते हैं।"
+   "tts": "[curious] Demanding team punctuality, but you're still ten minutes late? [calm] Krishna said: what the leader does, the rest do.",
+   "hi": "टीम को रोज़ कहते हो 'टाइम पर आओ', और ख़ुद लेट पहुँचते हो? कृष्ण ने कहा था: बड़ा जो करता है, बाक़ी वही करते हैं।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "तुम्हें लगता है टीम तुम्हारी बात सुनती है। नहीं… टीम तुम्हें देखती है।",
-   "en": "You think the team listens to what you say. No… the team watches you.",
+   "text": "You think your team listens to your words. No… it's you they watch.",
+   "en": "You think your team listens to your words. No… it's you they watch.",
    "source": "narrator",
    "cap": [
     [
-     "You think the team",
+     "You think your team",
      0
     ],
     [
-     "listens to what you say.",
+     "listens to your words.",
      4
     ],
     [
-     "No… the team",
+     "No…",
      8
     ],
     [
-     "is watching you.",
-     10
+     "it's you they watch.",
+     9
     ]
    ],
-   "tts": "[playful] तुम्हें लगता है टीम तुम्हारी बात सुनती है। [whispers] नहीं… टीम तुम्हें देखती है।"
+   "tts": "[calm] You think your team listens to your words. [determined] No… it's you they watch.",
+   "hi": "तुम्हें लगता है टीम तुम्हारी बात सुनती है। नहीं… टीम तुम्हें देखती है।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "आज तुम दस मिनट लेट आए, तो कल वो बीस मिनट लेट आएँगे।",
-   "en": "Today you came ten minutes late; tomorrow they will come twenty minutes late.",
+   "text": "Today you're ten minutes late. So tomorrow, they'll be twenty minutes late.",
+   "en": "Today you're ten minutes late. So tomorrow, they'll be twenty minutes late.",
    "source": "narrator",
    "cap": [
     [
-     "Ten minutes late today,",
+     "Today you're ten minutes",
      0
     ],
     [
-     "and tomorrow they come",
-     6
+     "late.",
+     4
     ],
     [
-     "twenty minutes late.",
-     9
+     "So tomorrow,",
+     5
+    ],
+    [
+     "they'll be twenty minutes late.",
+     7
     ]
    ],
-   "tts": "[sighs] आज तुम दस मिनट लेट आए, तो कल वो बीस मिनट लेट आएँगे।"
+   "tts": "[worried] Today you're ten minutes late. So tomorrow, they'll be twenty minutes late.",
+   "hi": "आज तुम दस मिनट लेट आए, तो कल वो बीस मिनट लेट आएँगे।"
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "अर्जुन भी सेना में सबसे आगे खड़ा था, और हज़ारों आँखें उसी पर थीं। कृष्ण ने उससे कहा:",
-   "en": "Arjuna too stood at the very front of the army, with thousands of eyes on him. Krishna told him:",
+   "text": "Arjuna, too, stood at the army's very front. Thousands of eyes were on him. Krishna told him:",
+   "en": "Arjuna, too, stood at the army's very front. Thousands of eyes were on him. Krishna told him:",
    "source": "narrator (setting of Gita ch. 3)",
    "cap": [
     [
-     "Arjuna stood at the front",
+     "Arjuna,",
      0
     ],
     [
-     "of the whole army,",
+     "too,",
+     1
+    ],
+    [
+     "stood at the army's",
      2
     ],
     [
-     "thousands of eyes on him.",
-     9
+     "very front.",
+     6
+    ],
+    [
+     "Thousands of eyes were",
+     8
+    ],
+    [
+     "on him.",
+     12
     ],
     [
      "Krishna told him:",
      14
     ]
    ],
-   "tts": "[calm] अर्जुन भी सेना में सबसे आगे खड़ा था, और हज़ारों आँखें उसी पर थीं। कृष्ण ने उससे कहा:"
+   "tts": "[calm] Arjuna, too, stood at the army's very front. Thousands of eyes were on him. Krishna told him:",
+   "hi": "अर्जुन भी सेना में सबसे आगे खड़ा था, और हज़ारों आँखें उसी पर थीं। कृष्ण ने उससे कहा:"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "श्रेष्ठ इंसान जो-जो करता है, बाक़ी लोग भी वही करते हैं।",
-   "en": "Whatever the great one does, the other people do the same.",
+   "text": "Whatever the great one does, other people do the same.",
+   "en": "Whatever the great one does, other people do the same.",
    "source": "Gita 3.21a (paraphrase)",
    "cap": [
     [
-     "Whatever the great one does,",
+     "Whatever the great one",
      0
     ],
     [
-     "the others do",
-     5
+     "does,",
+     4
     ],
     [
-     "the very same.",
-     8
+     "other people do the same.",
+     5
     ]
    ],
-   "tts": "[warmly] श्रेष्ठ इंसान जो-जो करता है, बाक़ी लोग भी वही करते हैं।"
+   "tts": "[calm] Whatever the great one does, other people do the same.",
+   "hi": "श्रेष्ठ इंसान जो-जो करता है, बाक़ी लोग भी वही करते हैं।"
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "वो जो पैमाना खड़ा करता है, दुनिया उसी के पीछे चलती है।",
-   "en": "The standard he sets up, the world walks behind it.",
+   "text": "The standard he sets… the world follows it.",
+   "en": "The standard he sets… the world follows it.",
    "source": "Gita 3.21b (paraphrase)",
    "cap": [
     [
-     "The standard he sets,",
+     "The standard he sets…",
      0
     ],
     [
-     "the world",
-     6
-    ],
-    [
-     "walks right behind it.",
-     7
+     "the world follows it.",
+     4
     ]
    ],
-   "tts": "[calm] वो जो पैमाना खड़ा करता है, दुनिया उसी के पीछे चलती है।"
+   "tts": "[determined] The standard he sets… the world follows it.",
+   "hi": "वो जो पैमाना खड़ा करता है, दुनिया उसी के पीछे चलती है।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "मतलब, नियम बोलकर नहीं, करके सिखाए जाते हैं। कल टीम से पहले पहुँचो… और कुछ मत कहो।",
-   "en": "Meaning: rules are taught by doing, not by saying. Tomorrow, get there before the team… and say nothing.",
+   "text": "So, rules aren't taught by talking. Only by doing. Tomorrow, get there before your team… and say nothing.",
+   "en": "So, rules aren't taught by talking. Only by doing. Tomorrow, get there before your team… and say nothing.",
    "source": "narrator's plain reading of 3.21",
    "cap": [
     [
-     "Rules are not taught",
+     "So,",
      0
     ],
     [
-     "by saying, but by doing.",
-     2
+     "rules aren't taught",
+     1
     ],
     [
-     "Tomorrow, get there",
-     8
+     "by talking.",
+     4
     ],
     [
-     "before the team…",
-     11
+     "Only by doing.",
+     6
+    ],
+    [
+     "Tomorrow,",
+     9
+    ],
+    [
+     "get there before",
+     10
+    ],
+    [
+     "your team…",
+     13
     ],
     [
      "and say nothing.",
-     13
+     15
     ]
    ],
-   "tts": "[determined] मतलब, नियम बोलकर नहीं, करके सिखाए जाते हैं। [playful] कल टीम से पहले पहुँचो… और कुछ मत कहो।"
+   "tts": "[reassuring] So, rules aren't taught by talking. Only by doing. [determined] Tomorrow, get there before your team… and say nothing.",
+   "hi": "मतलब, नियम बोलकर नहीं, करके सिखाए जाते हैं। कल टीम से पहले पहुँचो… और कुछ मत कहो।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "फिर देखना, एक हफ़्ते में कौन-कौन टाइम पर आता है।",
-   "en": "Then watch who starts showing up on time within a week.",
+   "text": "Then watch. In one week, see who shows up on time.",
+   "en": "Then watch. In one week, see who shows up on time.",
    "source": "narrator",
    "cap": [
     [
-     "Then watch",
+     "Then watch.",
      0
     ],
     [
-     "who shows up on time",
+     "In one week,",
+     2
+    ],
+    [
+     "see who shows up",
      5
     ],
     [
-     "within a week.",
-     8
+     "on time.",
+     9
     ]
    ],
-   "tts": "[gentle laugh] फिर देखना, एक हफ़्ते में कौन-कौन टाइम पर आता है।"
+   "tts": "[playful] Then watch. In one week, see who shows up on time.",
+   "hi": "फिर देखना, एक हफ़्ते में कौन-कौन टाइम पर आता है।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक इक्कीस। अब बताओ… तुम्हारी टीम आज क्या देख रही है?",
+   "text": "Gita, chapter three, verse twenty-one. Now tell me… what is your team watching today?",
    "en": "Gita, chapter three, verse twenty-one. Now tell me… what is your team watching today?",
    "cap": [
     [
@@ -237,19 +273,26 @@
     ],
     [
      "what is your team",
-     7
+     8
     ],
     [
      "watching today?",
-     9
+     12
     ]
    ],
-   "tts": "[calm] गीता, अध्याय तीन, श्लोक इक्कीस। [curious] अब बताओ… तुम्हारी टीम आज क्या देख रही है?",
+   "tts": "[calm] Gita, chapter three, verse twenty-one. [warmly] Now tell me… what is your team watching today?",
    "verse_card": {
     "ref_en": "Bhagavad Gita 3.21",
     "sa": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।\nस यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥",
     "en": "Whatsoever a great man doeth, that other men also do; the standard he setteth up, by that the people go."
-   }
+   },
+   "hi": "गीता, अध्याय तीन, श्लोक इक्कीस। अब बताओ… तुम्हारी टीम आज क्या देख रही है?"
   }
- ]
+ ],
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ }
 }

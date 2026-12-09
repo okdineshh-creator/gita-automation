@@ -83,7 +83,7 @@
    "name": "on time",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 2,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -160,7 +160,7 @@
    "name": "walks late",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 3,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -268,7 +268,7 @@
    "name": "krishna said",
    "at": {
     "line": "l01",
-    "word": 13,
+    "word": 9,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -317,7 +317,7 @@
    "name": "feet follow",
    "at": {
     "line": "l01",
-    "word": 17,
+    "word": 13,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -399,7 +399,7 @@
    "name": "rest copy",
    "at": {
     "line": "l01",
-    "word": 21,
+    "word": 16,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -917,7 +917,7 @@
    "name": "twenty late",
    "at": {
     "line": "l03",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1131,7 +1131,7 @@
    "name": "eyes",
    "at": {
     "line": "l04",
-    "word": 9,
+    "word": 8,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1521,7 +1521,7 @@
    "name": "world walks",
    "at": {
     "line": "l06",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1691,7 +1691,7 @@
    "name": "by doing",
    "at": {
     "line": "l07",
-    "word": 2,
+    "word": 5,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1771,7 +1771,7 @@
    "name": "first in",
    "at": {
     "line": "l07",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1834,7 +1834,7 @@
    "name": "say nothing",
    "at": {
     "line": "l07",
-    "word": 13,
+    "word": 15,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -2022,7 +2022,7 @@
    "name": "card a",
    "at": {
     "line": "l08",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -2141,7 +2141,7 @@
   },
   {
    "name": "loop",
-   "at": 55.3,
+   "at": 50.5,
    "loop": true
   }
  ]

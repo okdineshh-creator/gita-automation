@@ -1,74 +1,90 @@
 {
  "l01": [
   [
-   "Every day you tell the team",
+   "Demanding team punctuality,",
    0
   ],
   [
-   "'be on time'…",
-   5
+   "but you're still ten",
+   3
   ],
   [
-   "and walk in late yourself?",
-   8
+   "minutes late?",
+   7
   ],
   [
    "Krishna said:",
-   13
+   9
   ],
   [
    "what the leader does,",
-   17
+   11
   ],
   [
-   "the rest do too.",
-   21
+   "the rest do.",
+   15
   ]
  ],
  "l02": [
   [
-   "You think the team",
+   "You think your team",
    0
   ],
   [
-   "listens to what you say.",
+   "listens to your words.",
    4
   ],
   [
-   "No… the team",
+   "No…",
    8
   ],
   [
-   "is watching you.",
-   10
+   "it's you they watch.",
+   9
   ]
  ],
  "l03": [
   [
-   "Ten minutes late today,",
+   "Today you're ten minutes",
    0
   ],
   [
-   "and tomorrow they come",
-   6
+   "late.",
+   4
   ],
   [
-   "twenty minutes late.",
-   9
+   "So tomorrow,",
+   5
+  ],
+  [
+   "they'll be twenty minutes late.",
+   7
   ]
  ],
  "l04": [
   [
-   "Arjuna stood at the front",
+   "Arjuna,",
    0
   ],
   [
-   "of the whole army,",
+   "too,",
+   1
+  ],
+  [
+   "stood at the army's",
    2
   ],
   [
-   "thousands of eyes on him.",
-   9
+   "very front.",
+   6
+  ],
+  [
+   "Thousands of eyes were",
+   8
+  ],
+  [
+   "on him.",
+   12
   ],
   [
    "Krishna told him:",
@@ -77,66 +93,78 @@
  ],
  "l05": [
   [
-   "Whatever the great one does,",
+   "Whatever the great one",
    0
   ],
   [
-   "the others do",
-   5
+   "does,",
+   4
   ],
   [
-   "the very same.",
-   8
+   "other people do the same.",
+   5
   ]
  ],
  "l06": [
   [
-   "The standard he sets,",
+   "The standard he sets…",
    0
   ],
   [
-   "the world",
-   6
-  ],
-  [
-   "walks right behind it.",
-   7
+   "the world follows it.",
+   4
   ]
  ],
  "l07": [
   [
-   "Rules are not taught",
+   "So,",
    0
   ],
   [
-   "by saying, but by doing.",
-   2
+   "rules aren't taught",
+   1
   ],
   [
-   "Tomorrow, get there",
-   8
+   "by talking.",
+   4
   ],
   [
-   "before the team…",
-   11
+   "Only by doing.",
+   6
+  ],
+  [
+   "Tomorrow,",
+   9
+  ],
+  [
+   "get there before",
+   10
+  ],
+  [
+   "your team…",
+   13
   ],
   [
    "and say nothing.",
-   13
+   15
   ]
  ],
  "l08": [
   [
-   "Then watch",
+   "Then watch.",
    0
   ],
   [
-   "who shows up on time",
+   "In one week,",
+   2
+  ],
+  [
+   "see who shows up",
    5
   ],
   [
-   "within a week.",
-   8
+   "on time.",
+   9
   ]
  ],
  "l09": [
@@ -150,11 +178,11 @@
   ],
   [
    "what is your team",
-   7
+   8
   ],
   [
    "watching today?",
-   9
+   12
   ]
  ]
 }
