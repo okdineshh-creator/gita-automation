@@ -151,7 +151,19 @@
   {
     "id": "s010",
     "slot_ist": "2026-12-09T13:00",
-    "status": "in_progress",
-    "claimed_at": "2026-12-09T07:32:30Z"
+    "status": "partial",
+    "youtube": {
+      "video_id": null,
+      "url": null,
+      "at": null
+    },
+    "instagram": {
+      "media_id": "17908201725672386",
+      "permalink": "https://www.instagram.com/reel/DguDs3aoJh0/",
+      "at": "2026-12-09T07:37:35Z"
+    },
+    "notes": [
+      "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on 3 attempts; no video created. Instagram posted."
+    ]
   }
 ]
