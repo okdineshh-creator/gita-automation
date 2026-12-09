@@ -77,7 +77,7 @@
    "name": "hey you",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -161,7 +161,7 @@
    "name": "krishna said",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 9,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -247,7 +247,7 @@
    "name": "how they look",
    "at": {
     "line": "l01",
-    "word": 16,
+    "word": 17,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -385,7 +385,7 @@
    "name": "head bows",
    "at": {
     "line": "l02",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -435,7 +435,7 @@
    "name": "brings water",
    "at": {
     "line": "l02",
-    "word": 9,
+    "word": 7,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -497,7 +497,7 @@
    "name": "opens door",
    "at": {
     "line": "l02",
-    "word": 14,
+    "word": 13,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -713,7 +713,7 @@
    "name": "palm star",
    "at": {
     "line": "l03",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -763,7 +763,7 @@
    "name": "only told",
    "at": {
     "line": "l03",
-    "word": 9,
+    "word": 6,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -828,7 +828,7 @@
    "name": "how the wise see",
    "at": {
     "line": "l03",
-    "word": 14,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -946,7 +946,7 @@
    "name": "brahmana",
    "at": {
     "line": "l04",
-    "word": 2,
+    "word": 4,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1006,7 +1006,7 @@
    "name": "cow elephant",
    "at": {
     "line": "l04",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1057,7 +1057,7 @@
    "name": "a dog",
    "at": {
     "line": "l04",
-    "word": 12,
+    "word": 13,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1273,7 +1273,7 @@
    "name": "king brow",
    "at": {
     "line": "l05",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1392,7 +1392,7 @@
    "name": "all three",
    "at": {
     "line": "l05",
-    "word": 18,
+    "word": 20,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1542,7 +1542,7 @@
   },
   {
    "name": "loop",
-   "at": 54.06666666666667,
+   "at": 49.333333333333336,
    "loop": true
   }
  ]

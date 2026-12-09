@@ -1,697 +1,652 @@
 {
- "duration": 55.46666666666667,
+ "duration": 50.733333333333334,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "बॉस के सामने 'जी सर', और वेटर से 'ओए, इधर सुन'? कृष्ण ने ज्ञानी की पहचान उसकी नज़र से बताई थी।",
+   "text": "'Sir' to your boss, but only 'Hey!' to waiters? Krishna said you can spot the wise by their eyes.",
    "start": 0.08,
-   "end": 8.59,
+   "end": 7.561,
    "words": [
     {
-     "text": "बॉस",
-     "start": 0.206,
-     "end": 0.386
+     "text": "Sir",
+     "start": 0.233,
+     "end": 0.633
     },
     {
-     "text": "के",
-     "start": 0.426,
-     "end": 0.506
+     "text": "to",
+     "start": 0.713,
+     "end": 0.793
     },
     {
-     "text": "सामने",
-     "start": 0.546,
-     "end": 1.026
+     "text": "your",
+     "start": 0.873,
+     "end": 1.033
     },
     {
-     "text": "जी",
-     "start": 1.426,
-     "end": 1.586
+     "text": "boss",
+     "start": 1.113,
+     "end": 1.673
     },
     {
-     "text": "सर",
-     "start": 1.666,
-     "end": 2.306
+     "text": "but",
+     "start": 1.753,
+     "end": 1.913
     },
     {
-     "text": "और",
-     "start": 2.386,
-     "end": 2.506
+     "text": "only",
+     "start": 2.153,
+     "end": 2.393
     },
     {
-     "text": "वेटर",
-     "start": 2.546,
-     "end": 2.826
+     "text": "Hey",
+     "start": 2.633,
+     "end": 3.113
     },
     {
-     "text": "से",
-     "start": 2.866,
-     "end": 3.026
+     "text": "to",
+     "start": 3.153,
+     "end": 3.193
     },
     {
-     "text": "ओए",
-     "start": 3.426,
-     "end": 3.906
+     "text": "waiters",
+     "start": 3.273,
+     "end": 3.953
     },
     {
-     "text": "इधर",
-     "start": 3.946,
-     "end": 4.106
+     "text": "Krishna",
+     "start": 4.233,
+     "end": 4.553
     },
     {
-     "text": "सुन",
-     "start": 4.146,
-     "end": 4.466
+     "text": "said",
+     "start": 4.633,
+     "end": 4.873
     },
     {
-     "text": "कृष्ण",
-     "start": 5.013,
-     "end": 5.346
+     "text": "you",
+     "start": 5.113,
+     "end": 5.193
     },
     {
-     "text": "ने",
-     "start": 5.386,
-     "end": 5.586
+     "text": "can",
+     "start": 5.313,
+     "end": 5.433
     },
     {
-     "text": "ज्ञानी",
-     "start": 5.826,
-     "end": 6.146
+     "text": "spot",
+     "start": 5.593,
+     "end": 5.753
     },
     {
-     "text": "की",
-     "start": 6.226,
-     "end": 6.306
+     "text": "the",
+     "start": 5.833,
+     "end": 5.913
     },
     {
-     "text": "पहचान",
-     "start": 6.386,
-     "end": 6.946
+     "text": "wise",
+     "start": 5.993,
+     "end": 6.473
     },
     {
-     "text": "उसकी",
-     "start": 7.026,
-     "end": 7.346
+     "text": "by",
+     "start": 6.553,
+     "end": 6.633
     },
     {
-     "text": "नज़र",
-     "start": 7.426,
-     "end": 7.666
+     "text": "their",
+     "start": 6.713,
+     "end": 6.873
     },
     {
-     "text": "से",
-     "start": 7.746,
-     "end": 7.826
-    },
-    {
-     "text": "बताई",
-     "start": 7.906,
-     "end": 8.146
-    },
-    {
-     "text": "थी",
-     "start": 8.226,
-     "end": 8.59
+     "text": "eyes",
+     "start": 6.953,
+     "end": 7.561
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बड़े पद वाले के आगे सिर झुक जाता है… और जो पानी लाता है, दरवाज़ा खोलता है, उसकी तरफ़ नज़र तक नहीं जाती।",
-   "start": 8.83,
-   "end": 18.305,
+   "text": "Before a big title, the head bows. But the one who brings water? Who opens the door? Not even a glance.",
+   "start": 7.801,
+   "end": 16.425,
    "words": [
     {
-     "text": "बड़े",
-     "start": 9.845,
-     "end": 10.085
+     "text": "Before",
+     "start": 8.838,
+     "end": 9.158
     },
     {
-     "text": "पद",
-     "start": 10.165,
-     "end": 10.325
+     "text": "a",
+     "start": 9.198,
+     "end": 9.238
     },
     {
-     "text": "वाले",
-     "start": 10.405,
-     "end": 10.645
+     "text": "big",
+     "start": 9.398,
+     "end": 9.558
     },
     {
-     "text": "के",
-     "start": 10.685,
-     "end": 10.805
+     "text": "title",
+     "start": 9.638,
+     "end": 10.438
     },
     {
-     "text": "आगे",
-     "start": 10.885,
-     "end": 11.205
+     "text": "the",
+     "start": 10.478,
+     "end": 10.518
     },
     {
-     "text": "सिर",
-     "start": 11.525,
-     "end": 11.685
+     "text": "head",
+     "start": 10.598,
+     "end": 10.838
     },
     {
-     "text": "झुक",
-     "start": 11.765,
-     "end": 11.925
+     "text": "bows",
+     "start": 10.918,
+     "end": 11.678
     },
     {
-     "text": "जाता",
-     "start": 12.005,
-     "end": 12.325
+     "text": "But",
+     "start": 11.958,
+     "end": 12.038
     },
     {
-     "text": "है",
-     "start": 12.365,
-     "end": 13.125
+     "text": "the",
+     "start": 12.118,
+     "end": 12.158
     },
     {
-     "text": "और",
-     "start": 13.165,
-     "end": 13.245
+     "text": "one",
+     "start": 12.198,
+     "end": 12.358
     },
     {
-     "text": "जो",
-     "start": 13.285,
-     "end": 13.445
+     "text": "who",
+     "start": 12.438,
+     "end": 12.518
     },
     {
-     "text": "पानी",
-     "start": 13.525,
-     "end": 13.805
+     "text": "brings",
+     "start": 12.558,
+     "end": 12.758
     },
     {
-     "text": "लाता",
-     "start": 13.845,
-     "end": 14.165
+     "text": "water",
+     "start": 12.838,
+     "end": 13.478
     },
     {
-     "text": "है",
-     "start": 14.245,
-     "end": 14.725
+     "text": "Who",
+     "start": 13.718,
+     "end": 13.798
     },
     {
-     "text": "दरवाज़ा",
-     "start": 14.765,
-     "end": 15.205
+     "text": "opens",
+     "start": 13.878,
+     "end": 14.118
     },
     {
-     "text": "खोलता",
-     "start": 15.285,
-     "end": 15.685
+     "text": "the",
+     "start": 14.198,
+     "end": 14.278
     },
     {
-     "text": "है",
-     "start": 15.765,
-     "end": 16.325
+     "text": "door",
+     "start": 14.438,
+     "end": 14.678
     },
     {
-     "text": "उसकी",
-     "start": 16.365,
-     "end": 16.645
+     "text": "Not",
+     "start": 15.158,
+     "end": 15.318
     },
     {
-     "text": "तरफ़",
-     "start": 16.685,
-     "end": 17.072
+     "text": "even",
+     "start": 15.398,
+     "end": 15.558
     },
     {
-     "text": "नज़र",
-     "start": 17.125,
-     "end": 17.365
+     "text": "a",
+     "start": 15.638,
+     "end": 15.678
     },
     {
-     "text": "तक",
-     "start": 17.445,
-     "end": 17.605
-    },
-    {
-     "text": "नहीं",
-     "start": 17.645,
-     "end": 17.805
-    },
-    {
-     "text": "जाती",
-     "start": 17.845,
-     "end": 18.305
+     "text": "glance",
+     "start": 15.718,
+     "end": 16.425
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने बॉस या वेटर का नाम नहीं लिया। उन्होंने बस ये बताया कि ज्ञानी देखते कैसे हैं।",
-   "start": 18.545,
-   "end": 25.418,
+   "text": "Krishna never mentioned bosses or waiters. He only said how the wise see.",
+   "start": 16.665,
+   "end": 21.961,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 18.553,
-     "end": 18.873
+     "text": "Krishna",
+     "start": 16.665,
+     "end": 17.042
     },
     {
-     "text": "ने",
-     "start": 18.913,
-     "end": 19.113
+     "text": "never",
+     "start": 17.202,
+     "end": 17.442
     },
     {
-     "text": "बॉस",
-     "start": 19.353,
-     "end": 19.833
+     "text": "mentioned",
+     "start": 17.522,
+     "end": 17.922
     },
     {
-     "text": "या",
-     "start": 19.913,
-     "end": 20.073
+     "text": "bosses",
+     "start": 18.002,
+     "end": 18.562
     },
     {
-     "text": "वेटर",
-     "start": 20.233,
-     "end": 20.553
+     "text": "or",
+     "start": 18.642,
+     "end": 18.802
     },
     {
-     "text": "का",
-     "start": 20.593,
-     "end": 20.713
+     "text": "waiters",
+     "start": 18.962,
+     "end": 19.682
     },
     {
-     "text": "नाम",
-     "start": 20.753,
-     "end": 20.873
+     "text": "He",
+     "start": 19.922,
+     "end": 20.082
     },
     {
-     "text": "नहीं",
-     "start": 20.953,
-     "end": 21.113
+     "text": "only",
+     "start": 20.242,
+     "end": 20.402
     },
     {
-     "text": "लिया",
-     "start": 21.153,
-     "end": 21.993
+     "text": "said",
+     "start": 20.522,
+     "end": 20.642
     },
     {
-     "text": "उन्होंने",
-     "start": 22.033,
-     "end": 22.353
+     "text": "how",
+     "start": 20.722,
+     "end": 20.882
     },
     {
-     "text": "बस",
-     "start": 22.393,
-     "end": 22.633
+     "text": "the",
+     "start": 20.962,
+     "end": 21.042
     },
     {
-     "text": "ये",
-     "start": 22.673,
-     "end": 22.793
+     "text": "wise",
+     "start": 21.122,
+     "end": 21.522
     },
     {
-     "text": "बताया",
-     "start": 22.873,
-     "end": 23.273
-    },
-    {
-     "text": "कि",
-     "start": 23.593,
-     "end": 23.753
-    },
-    {
-     "text": "ज्ञानी",
-     "start": 23.833,
-     "end": 24.153
-    },
-    {
-     "text": "देखते",
-     "start": 24.313,
-     "end": 24.713
-    },
-    {
-     "text": "कैसे",
-     "start": 24.753,
-     "end": 25.073
-    },
-    {
-     "text": "हैं",
-     "start": 25.113,
-     "end": 25.418
+     "text": "see",
+     "start": 21.682,
+     "end": 21.961
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "ज्ञानी लोग विद्या और विनय वाले ब्राह्मण को, गाय को, हाथी को, कुत्ते को… और सबसे नीचे माने गए इंसान को भी, एक ही नज़र से देखते हैं।",
-   "start": 25.738,
-   "end": 36.473,
+   "text": "The wise see a learned and humble Brahmin, a cow, an elephant, a dog… and even the one counted lowest of all, with the same eyes.",
+   "start": 22.281,
+   "end": 32.23,
    "words": [
     {
-     "text": "ज्ञानी",
-     "start": 25.861,
-     "end": 26.101
+     "text": "The",
+     "start": 22.313,
+     "end": 22.393
     },
     {
-     "text": "लोग",
-     "start": 26.181,
-     "end": 26.501
+     "text": "wise",
+     "start": 22.473,
+     "end": 22.873
     },
     {
-     "text": "विद्या",
-     "start": 26.741,
-     "end": 27.221
+     "text": "see",
+     "start": 22.953,
+     "end": 23.113
     },
     {
-     "text": "और",
-     "start": 27.301,
-     "end": 27.461
+     "text": "a",
+     "start": 23.153,
+     "end": 23.193
     },
     {
-     "text": "विनय",
-     "start": 27.541,
-     "end": 27.781
+     "text": "learned",
+     "start": 23.273,
+     "end": 23.673
     },
     {
-     "text": "वाले",
-     "start": 27.821,
-     "end": 28.021
+     "text": "and",
+     "start": 23.753,
+     "end": 23.913
     },
     {
-     "text": "ब्राह्मण",
-     "start": 28.101,
-     "end": 28.501
+     "text": "humble",
+     "start": 23.993,
+     "end": 24.313
     },
     {
-     "text": "को",
-     "start": 28.581,
-     "end": 29.141
+     "text": "Brahmin",
+     "start": 24.393,
+     "end": 25.073
     },
     {
-     "text": "गाय",
-     "start": 29.181,
-     "end": 29.461
+     "text": "a",
+     "start": 25.273,
+     "end": 25.433
     },
     {
-     "text": "को",
-     "start": 29.541,
-     "end": 30.021
+     "text": "cow",
+     "start": 25.633,
+     "end": 26.153
     },
     {
-     "text": "हाथी",
-     "start": 30.061,
-     "end": 30.421
+     "text": "an",
+     "start": 26.233,
+     "end": 26.313
     },
     {
-     "text": "को",
-     "start": 30.501,
-     "end": 30.981
+     "text": "elephant",
+     "start": 26.393,
+     "end": 27.193
     },
     {
-     "text": "कुत्ते",
-     "start": 31.021,
-     "end": 31.381
+     "text": "a",
+     "start": 27.233,
+     "end": 27.273
     },
     {
-     "text": "को",
-     "start": 31.461,
-     "end": 32.101
+     "text": "dog",
+     "start": 27.353,
+     "end": 28.153
     },
     {
-     "text": "और",
-     "start": 32.181,
-     "end": 32.341
+     "text": "and",
+     "start": 28.359,
+     "end": 28.393
     },
     {
-     "text": "सबसे",
-     "start": 32.421,
-     "end": 32.821
+     "text": "even",
+     "start": 28.473,
+     "end": 28.713
     },
     {
-     "text": "नीचे",
-     "start": 32.901,
-     "end": 33.181
+     "text": "the",
+     "start": 28.793,
+     "end": 28.873
     },
     {
-     "text": "माने",
-     "start": 33.221,
-     "end": 33.461
+     "text": "one",
+     "start": 28.953,
+     "end": 29.033
     },
     {
-     "text": "गए",
-     "start": 33.541,
-     "end": 33.701
+     "text": "counted",
+     "start": 29.113,
+     "end": 29.513
     },
     {
-     "text": "इंसान",
-     "start": 33.741,
-     "end": 34.181
+     "text": "lowest",
+     "start": 29.673,
+     "end": 30.073
     },
     {
-     "text": "को",
-     "start": 34.261,
-     "end": 34.341
+     "text": "of",
+     "start": 30.153,
+     "end": 30.233
     },
     {
-     "text": "भी",
-     "start": 34.421,
-     "end": 34.981
+     "text": "all",
+     "start": 30.353,
+     "end": 30.873
     },
     {
-     "text": "एक",
-     "start": 35.061,
-     "end": 35.221
+     "text": "with",
+     "start": 30.953,
+     "end": 31.033
     },
     {
-     "text": "ही",
-     "start": 35.261,
-     "end": 35.341
+     "text": "the",
+     "start": 31.153,
+     "end": 31.273
     },
     {
-     "text": "नज़र",
-     "start": 35.381,
-     "end": 35.621
+     "text": "same",
+     "start": 31.433,
+     "end": 31.593
     },
     {
-     "text": "से",
-     "start": 35.661,
-     "end": 35.781
-    },
-    {
-     "text": "देखते",
-     "start": 35.821,
-     "end": 36.128
-    },
-    {
-     "text": "हैं",
-     "start": 36.154,
-     "end": 36.473
+     "text": "eyes",
+     "start": 31.673,
+     "end": 32.23
     }
    ]
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "पद कुर्सी का होता है, इंसान का नहीं। जो रोशनी राजा के माथे पर है, वही वेटर के, वही इस कुत्ते के माथे पर भी।",
-   "start": 36.793,
-   "end": 45.827,
+   "text": "A title belongs to the chair, not the person. The light on a king's forehead… is on the waiters' too… and on this dog's.",
+   "start": 32.55,
+   "end": 41.03,
    "words": [
     {
-     "text": "पद",
-     "start": 36.793,
-     "end": 37.084
+     "text": "A",
+     "start": 32.55,
+     "end": 32.597
     },
     {
-     "text": "कुर्सी",
-     "start": 37.164,
-     "end": 37.484
+     "text": "title",
+     "start": 32.677,
+     "end": 33.077
     },
     {
-     "text": "का",
-     "start": 37.564,
-     "end": 37.684
+     "text": "belongs",
+     "start": 33.157,
+     "end": 33.557
     },
     {
-     "text": "होता",
-     "start": 37.724,
-     "end": 38.004
+     "text": "to",
+     "start": 33.637,
+     "end": 33.677
     },
     {
-     "text": "है",
-     "start": 38.044,
-     "end": 38.524
+     "text": "the",
+     "start": 33.717,
+     "end": 33.797
     },
     {
-     "text": "इंसान",
-     "start": 38.604,
-     "end": 39.004
+     "text": "chair",
+     "start": 33.957,
+     "end": 34.517
     },
     {
-     "text": "का",
-     "start": 39.084,
-     "end": 39.204
+     "text": "not",
+     "start": 34.757,
+     "end": 34.917
     },
     {
-     "text": "नहीं",
-     "start": 39.244,
-     "end": 39.564
+     "text": "the",
+     "start": 34.957,
+     "end": 34.997
     },
     {
-     "text": "जो",
-     "start": 40.177,
-     "end": 40.244
+     "text": "person",
+     "start": 35.077,
+     "end": 35.797
     },
     {
-     "text": "रोशनी",
-     "start": 40.284,
-     "end": 40.764
+     "text": "The",
+     "start": 36.17,
+     "end": 36.197
     },
     {
-     "text": "राजा",
-     "start": 40.844,
-     "end": 41.164
+     "text": "light",
+     "start": 36.277,
+     "end": 36.517
     },
     {
-     "text": "के",
-     "start": 41.244,
-     "end": 41.324
+     "text": "on",
+     "start": 36.557,
+     "end": 36.597
     },
     {
-     "text": "माथे",
-     "start": 41.404,
-     "end": 41.644
+     "text": "a",
+     "start": 36.677,
+     "end": 36.757
     },
     {
-     "text": "पर",
-     "start": 41.724,
-     "end": 41.844
+     "text": "kings",
+     "start": 36.877,
+     "end": 37.077
     },
     {
-     "text": "है",
-     "start": 41.884,
-     "end": 42.444
+     "text": "forehead",
+     "start": 37.157,
+     "end": 37.837
     },
     {
-     "text": "वही",
-     "start": 42.524,
-     "end": 42.764
+     "text": "is",
+     "start": 38.037,
+     "end": 38.197
     },
     {
-     "text": "वेटर",
-     "start": 42.844,
-     "end": 43.204
+     "text": "on",
+     "start": 38.237,
+     "end": 38.277
     },
     {
-     "text": "के",
-     "start": 43.244,
-     "end": 43.884
+     "text": "the",
+     "start": 38.357,
+     "end": 38.437
     },
     {
-     "text": "वही",
-     "start": 43.964,
-     "end": 44.164
+     "text": "waiters",
+     "start": 38.437,
+     "end": 38.837
     },
     {
-     "text": "इस",
-     "start": 44.204,
-     "end": 44.444
+     "text": "too",
+     "start": 38.997,
+     "end": 39.477
     },
     {
-     "text": "कुत्ते",
-     "start": 44.524,
-     "end": 44.844
+     "text": "and",
+     "start": 39.717,
+     "end": 40.037
     },
     {
-     "text": "के",
-     "start": 44.924,
-     "end": 45.004
+     "text": "on",
+     "start": 40.117,
+     "end": 40.197
     },
     {
-     "text": "माथे",
-     "start": 45.044,
-     "end": 45.284
+     "text": "this",
+     "start": 40.277,
+     "end": 40.357
     },
     {
-     "text": "पर",
-     "start": 45.324,
-     "end": 45.484
-    },
-    {
-     "text": "भी",
-     "start": 45.564,
-     "end": 45.827
+     "text": "dogs",
+     "start": 40.437,
+     "end": 41.03
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "गीता, अध्याय पाँच, श्लोक अठारह। अब सोचो… तुम्हारा सिर किसके आगे झुकता है?",
-   "start": 46.927,
-   "end": 53.911,
+   "text": "Gita, chapter five, verse eighteen. Now think… who gets your 'Sir', and who gets your 'Hey'?",
+   "start": 42.13,
+   "end": 49.168,
    "words": [
     {
-     "text": "गीता",
-     "start": 47.042,
-     "end": 47.842
+     "text": "Gita",
+     "start": 42.185,
+     "end": 42.785
     },
     {
-     "text": "अध्याय",
-     "start": 47.922,
-     "end": 48.322
+     "text": "chapter",
+     "start": 42.985,
+     "end": 43.305
     },
     {
-     "text": "पाँच",
-     "start": 48.482,
-     "end": 49.122
+     "text": "five",
+     "start": 43.385,
+     "end": 43.945
     },
     {
-     "text": "श्लोक",
-     "start": 49.202,
-     "end": 49.522
+     "text": "verse",
+     "start": 44.105,
+     "end": 44.345
     },
     {
-     "text": "अठारह",
-     "start": 49.602,
-     "end": 50.162
+     "text": "eighteen",
+     "start": 44.425,
+     "end": 45.105
     },
     {
-     "text": "अब",
-     "start": 50.626,
-     "end": 50.722
+     "text": "Now",
+     "start": 45.577,
+     "end": 45.625
     },
     {
-     "text": "सोचो",
-     "start": 50.802,
-     "end": 51.682
+     "text": "think",
+     "start": 45.825,
+     "end": 46.425
     },
     {
-     "text": "तुम्हारा",
-     "start": 51.709,
-     "end": 52.162
+     "text": "who",
+     "start": 46.505,
+     "end": 46.665
     },
     {
-     "text": "सिर",
-     "start": 52.202,
-     "end": 52.482
+     "text": "gets",
+     "start": 46.785,
+     "end": 46.905
     },
     {
-     "text": "किसके",
-     "start": 52.722,
-     "end": 53.042
+     "text": "your",
+     "start": 47.025,
+     "end": 47.145
     },
     {
-     "text": "आगे",
-     "start": 53.122,
-     "end": 53.282
+     "text": "Sir",
+     "start": 47.185,
+     "end": 47.785
     },
     {
-     "text": "झुकता",
-     "start": 53.362,
-     "end": 53.682
+     "text": "and",
+     "start": 47.945,
+     "end": 48.105
     },
     {
-     "text": "है",
-     "start": 53.722,
-     "end": 53.911
+     "text": "who",
+     "start": 48.185,
+     "end": 48.265
+    },
+    {
+     "text": "gets",
+     "start": 48.345,
+     "end": 48.505
+    },
+    {
+     "text": "your",
+     "start": 48.585,
+     "end": 48.665
+    },
+    {
+     "text": "Hey",
+     "start": 48.772,
+     "end": 49.168
     }
    ]
   }

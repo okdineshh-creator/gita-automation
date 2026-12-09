@@ -57,17 +57,17 @@ OPEN_CAM = [[0,635,PAL-250,2.5,1020,"lin"],[1,635,PAL-250,2.75,1020,"inout"]]
 OPEN_CAST = lambda: [KING(), A(x=AX, pose="stand", speech=False, adjust=dict(BOW, eye=1.0), actions=[["namaste",0.0,0.9,{},"soft"],["pose",0.2,0.8,{"nod":28,"lean":11},"soft"]])]
 shot("yes sir", 0, "palace_night", OPEN_CAST(), cam=OPEN_CAM, size="medium",
      fx={"glints":star(world=KHEAD, size=70, halo=1.8)}, before=[ST(KX, PAL)])
-shot("hey you", at("l01",5), "palace_night",
+shot("hey you", at("l01",4), "palace_night",
      [A(x=600, face=-1, pose="stand", speech=False, adjust=dict(TENSE, eye=1.0), actions=[["pose",0.2,0.4,SNAP,"quick"]]),
       AT(x=330, pose="stand", adjust=dict(SAD, **LAMP), actions=[["pose",0.5,0.6,{"nod":18},"soft"]])],
      cam=[[0,470,PAL,1.45,FEET,"lin"],[1,490,PAL,1.55,FEET,"inout"]],
      fx={"spark":lamp("sanjaya", size=40)})
-shot("krishna said", at("l01",11), "dwaraka",
+shot("krishna said", at("l01",9), "dwaraka",
      [K(x=600, face=-1, pose="stand", actions=[["pose",0.2,0.6,{"smile":0.9,"nod":4},"soft"],["open_palms",0.6,0.7,{},"soft"]]),
       A(x=360, pose="stand", speech=False, adjust=WORRY, actions=BLINK(1.0))],
      cam=[[0,480,DW,1.3,FEET,"lin"],[1,500,DW,1.38,FEET,"inout"]],
      fx={"glints":[crown("krishna", at=[0.3])]}, after=[["dust",0.3,7,30]])
-shot("how they look", at("l01",16), "forest_ashram",
+shot("how they look", at("l01",17), "forest_ashram",
      [K(x=540, pose="stand", speech=False, adjust=dict(CALM, eye=1.0), actions=[["pose",0.2,0.6,{"smile":1.0,"nod":-3},"soft"]] + BLINK(0.7))],
      cam=[[0,546,FA-HEAD+4,5.4,1050,"lin"],[1,546,FA-HEAD+4,6.0,1050,"inout"]], size="medium",
      fx={"glints":[crown("krishna", size=70, base=0.4)]})
@@ -76,15 +76,15 @@ shot("big title", at("l02",0), "palace_night",
      [KING(), A(x=430, pose="stand", speech=False, adjust=BOW, actions=[["namaste",0.1,0.8,{},"soft"],["pose",0.4,0.9,{"nod":30,"lean":12},"soft"]])],
      cam=[[0,600,PAL,1.18,FEET,"lin"],[1,620,PAL,1.26,FEET,"inout"]],
      fx={"glints":star(world=KHEAD, size=80, halo=2.4)}, before=[ST(KX, PAL)])
-shot("head bows", at("l02",5), "palace_night",
+shot("head bows", at("l02",4), "palace_night",
      [A(x=AX, pose="stand", speech=False, adjust=dict(BOW, eye=0.4), actions=[["pose",0.1,0.7,{"nod":30,"lean":12,"eye":0.0},"soft"]])],
      cam=[[0,AX+10,PAL-HEAD+20,4.6,1000,"lin"],[1,AX+12,PAL-HEAD+20,5.2,1000,"inout"]], size="medium",
      fx={"glints":star(world=(AX+90, PAL-HEAD-70), size=40, halo=1.6)})
-shot("brings water", at("l02",9), "palace_night",
+shot("brings water", at("l02",7), "palace_night",
      [AT(x=250, pose="stand", adjust=dict(SAD, **LAMP), actions=[["walk",0.0,1.4,{"from":250,"to":430}],["pose",1.2,0.5,{"nod":16},"soft"]])],
      cam=[[0,360,PAL-330,2.4,1060,"lin"],[1,410,PAL-330,2.6,1060,"inout"]], size="medium",
      fx={"spark":lamp("sanjaya", size=44)})
-shot("opens door", at("l02",14), "palace_night",
+shot("opens door", at("l02",13), "palace_night",
      [AT(x=640, face=-1, pose="stand", adjust=dict(SAD, **LAMP), actions=[["pose",0.2,0.6,{"nod":20,"lean":4},"soft"]]),
       A(x=260, pose="stand", speech=False, adjust={"nod":-8,"smile":0.2,"brow":0.6}, actions=[["walk",0.0,1.6,{"from":260,"to":820}]])],
      cam=[[0,520,PAL,1.4,FEET,"lin"],[1,580,PAL,1.4,FEET,"inout"]],
@@ -100,15 +100,15 @@ shot("never named", at("l03",0), "dwaraka",
       A(x=700, face=-1, pose="stand", speech=False, adjust=WORRY, actions=[["pose",0.6,0.5,{"nod":10},"soft"]] + BLINK(1.6))],
      cam=[[0,560,DW-260,2.0,1040,"lin"],[1,560,DW-265,1.85,1040,"out"]], size="medium",
      fx={"glints":[crown("krishna")]})
-shot("palm star", at("l03",2), "dwaraka",
+shot("palm star", at("l03",3), "dwaraka",
      [K(x=480, pose="stand", speech=False, adjust=dict(CALM, arm_near=[62,100], hn=1), actions=[["pose",0.4,0.6,{"smile":0.9},"soft"]])],
      cam=[[0,560,DW-200,4.0,980,"lin"],[1,560,DW-205,4.4,980,"inout"]], size="medium",
      fx={"spark":{"size":44,"flutter":0.8,"trail":0.1,"color":WHITE,"path":[[0,{"who":"krishna","joint":"hand","dx":6,"dy":-34}],[30,{"who":"krishna","joint":"hand","dx":6,"dy":-34}]]}})
-shot("only told", at("l03",9), "dwaraka",
+shot("only told", at("l03",6), "dwaraka",
      [A(x=560, face=-1, pose="stand", speech=False, adjust=dict(WORRY, eye=1.0), actions=[["pose",0.3,0.5,{"brow":0.4,"nod":2},"soft"]] + BLINK(1.2))],
      cam=[[0,552,DW-HEAD+4,5.6,1050,"lin"],[1,552,DW-HEAD+4,6.2,1050,"inout"]], size="medium",
      fx={"spark":{"size":36,"flutter":1.0,"trail":0.5,"color":WHITE,"path":[[0,640,DW-HEAD-90],[1.2,598,DW-HEAD-60,{"ease":"inout","arc":14}],[3,594,DW-HEAD-60]]}})
-shot("how the wise see", at("l03",14), "forest_ashram",
+shot("how the wise see", at("l03",12), "forest_ashram",
      [K(x=640, face=-1, pose="stand", actions=[["right_hand",0.2,0.6,{},"soft"],["pose",0.8,0.5,{"smile":0.9,"nod":5},"soft"]] + BLINK(1.3))],
      cam=[[0,600,FA-330,2.5,1080,"lin"],[0.3,600,FA-330,2.9,1080,"whip_in"],[1,600,FA-335,3.0,1080,"inout"]], size="medium",
      fx={"glints":[crown("krishna", size=90)]})
@@ -117,15 +117,15 @@ shot("the wise", at("l04",0,0.3), "cosmic",
      [K(x=540, pose="stand", adjust=CALM, actions=[["open_palms",0.3,0.8,{},"soft"]])],
      cam=[[0,540,COS,1.2,FEET+120,"lin"],[1,540,COS,1.35,FEET+120,"inout"]],
      fx={"glints":[crown("krishna", size=140)]}, after=[["bloom",0.0,1.6,540,860,480,0.16]])
-shot("brahmana", at("l04",2), "cosmic",
+shot("brahmana", at("l04",4), "cosmic",
      [BR(x=520, pose="stand", adjust=dict(CALM, eye=1.0), actions=[["namaste",0.2,0.8,{},"soft"]] + BLINK(1.0))],
      cam=[[0,520,COS-330,2.6,1060,"lin"],[1,522,COS-335,2.9,1060,"inout"]], size="medium",
      fx={"glints":star("drona", size=34, on=0.2, flash=0.2)})
-shot("cow elephant", at("l04",8), "forest_ashram",
+shot("cow elephant", at("l04",9), "forest_ashram",
      [K(x=380, pose="stand", speech=False, adjust=CALM, actions=[["open_palms",0.1,0.6,{},"soft"],["pose",0.8,0.5,{"nod":6},"soft"]])],
      cam=[[0,520,FA,1.25,FEET,"lin"],[1,560,FA,1.32,FEET,"inout"]],
      fx={"glints":star(world=(650, FA-650), size=60, on=0.15, flash=0.15, halo=2.2) + star(world=(430, FA-780), size=60, on=0.9, flash=0.9, halo=2.2)})
-shot("a dog", at("l04",12), "palace_night",
+shot("a dog", at("l04",13), "palace_night",
      [DOG(x=DX, adjust={"nod":-4})],
      cam=[[0,DX+40,PAL-80,4.2,1000,"lin"],[1,DX+40,PAL-80,4.6,1000,"inout"]], size="medium",
      fx={"glints":star(world=DHEAD, size=32, on=0.3, flash=0.3)})
@@ -142,7 +142,7 @@ shot("the chair", at("l05",0), "palace_night",
      [KG(x=600, face=-1, pose="stand", adjust={"smile":0.3}, actions=[["pose",0.4,0.6,{"nod":6},"soft"]])],
      cam=[[0,720,PAL-200,2.2,1100,"lin"],[1,710,PAL-205,2.4,1100,"inout"]], size="medium",
      fx={"glints":star("dhritarashtra", face=-1, size=40, halo=1.3)}, before=[ST(KX, PAL)])
-shot("king brow", at("l05",8), "palace_night",
+shot("king brow", at("l05",9), "palace_night",
      [KG(x=600, face=-1, pose="stand", adjust=dict(CALM, eye=1.0), actions=BLINK(0.8))],
      cam=[[0,594,PAL-HEAD+4,5.6,1050,"lin"],[1,594,PAL-HEAD+4,6.2,1050,"inout"]], size="medium",
      fx={"glints":star("dhritarashtra", face=-1, size=34)})
@@ -150,7 +150,7 @@ shot("waiter brow", at("l05",15), "palace_night",
      [AT(x=480, pose="stand", adjust=dict(HAPPY, eye=1.0), actions=[["pose",0.2,0.6,{"nod":-4,"smile":0.9},"soft"]] + BLINK(0.6))],
      cam=[[0,486,PAL-HEAD+4,6.4,1050,"lin"],[1,486,PAL-HEAD+4,5.5,1050,"out"]], size="medium",
      fx={"glints":star("sanjaya", size=34)})
-shot("all three", at("l05",18), "palace_night",
+shot("all three", at("l05",20), "palace_night",
      [KING(), AT(x=470, pose="stand", adjust=dict(HAPPY, **LAMP)), DOG(x=DX),
       A(x=340, pose="stand", speech=False, adjust=HAPPY, actions=[["kneel",0.1,0.8,{},"soft"],["pose",0.9,0.5,{"smile":1.0,"nod":6},"soft"]])],
      cam=[[0,480,PAL,1.55,1500,"lin"],[1,480,PAL,1.65,1500,"inout"]],

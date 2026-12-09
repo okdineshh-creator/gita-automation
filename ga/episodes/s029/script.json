@@ -15,119 +15,131 @@
   "bow",
   "glance"
  ],
- "sound": {
-  "cues": []
- },
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "बॉस के सामने 'जी सर', और वेटर से 'ओए, इधर सुन'? कृष्ण ने ज्ञानी की पहचान उसकी नज़र से बताई थी।",
-   "en": "'Yes sir' to the boss, and 'hey, you, over here' to the waiter? Krishna said you can tell the wise by how they look at others.",
+   "text": "'Sir' to your boss, but only 'Hey!' to waiters? Krishna said you can spot the wise by their eyes.",
+   "en": "'Sir' to your boss, but only 'Hey!' to waiters? Krishna said you can spot the wise by their eyes.",
    "source": "modern illustration (the viewer's office and restaurant); Krishna's teaching from Gita 5.18",
-   "tts": "[curious] बॉस के सामने 'जी सर', और वेटर से 'ओए, इधर सुन'? [calm] कृष्ण ने ज्ञानी की पहचान उसकी नज़र से बताई थी।",
+   "tts": "[curious] 'Sir' to your boss, but only 'Hey!' to waiters? [calm] Krishna said you can spot the wise by their eyes.",
    "cap": [
     [
-     "'Yes sir' to the boss,",
+     "'Sir' to your boss,",
      0
     ],
     [
-     "and to the waiter,",
-     5
+     "but only 'Hey!'",
+     4
     ],
     [
-     "'Hey, you, over here'?",
-     8
+     "to waiters?",
+     7
     ],
     [
-     "Krishna said the wise",
-     11
+     "Krishna said you can",
+     9
     ],
     [
-     "are known by",
-     15
+     "spot the wise",
+     13
     ],
     [
-     "how they look at others.",
+     "by their eyes.",
      16
     ]
-   ]
+   ],
+   "hi": "बॉस के सामने 'जी सर', और वेटर से 'ओए, इधर सुन'? कृष्ण ने ज्ञानी की पहचान उसकी नज़र से बताई थी।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बड़े पद वाले के आगे सिर झुक जाता है… और जो पानी लाता है, दरवाज़ा खोलता है, उसकी तरफ़ नज़र तक नहीं जाती।",
-   "en": "The head bows before a big title… and the one who brings the water, who opens the door, doesn't even get a glance.",
+   "text": "Before a big title, the head bows. But the one who brings water? Who opens the door? Not even a glance.",
+   "en": "Before a big title, the head bows. But the one who brings water? Who opens the door? Not even a glance.",
    "source": "modern illustration (unnamed king, attendant and dog: not a Mahabharata event)",
-   "tts": "[sighs] बड़े पद वाले के आगे सिर झुक जाता है… और जो पानी लाता है, दरवाज़ा खोलता है, उसकी तरफ़ नज़र तक नहीं जाती।",
+   "tts": "[sighs] Before a big title, the head bows. But the one who brings water? Who opens the door? Not even a glance.",
    "cap": [
     [
-     "Before a big title",
+     "Before a big title,",
      0
     ],
     [
-     "the head bows…",
-     5
+     "the head bows.",
+     4
     ],
     [
-     "but the one who brings water,",
-     9
+     "But the one",
+     7
     ],
     [
-     "who opens the door,",
-     14
+     "who brings water?",
+     10
     ],
     [
-     "doesn't even get a glance.",
+     "Who opens the door?",
+     13
+    ],
+    [
+     "Not even a glance.",
      17
     ]
-   ]
+   ],
+   "hi": "बड़े पद वाले के आगे सिर झुक जाता है… और जो पानी लाता है, दरवाज़ा खोलता है, उसकी तरफ़ नज़र तक नहीं जाती।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने बॉस या वेटर का नाम नहीं लिया। उन्होंने बस ये बताया कि ज्ञानी देखते कैसे हैं।",
-   "en": "Krishna never mentioned bosses or waiters. He only told us how the wise see.",
+   "text": "Krishna never mentioned bosses or waiters. He only said how the wise see.",
+   "en": "Krishna never mentioned bosses or waiters. He only said how the wise see.",
    "source": "narrator's honesty line (5.18 describes how the wise see; no bosses or waiters in the verse)",
-   "tts": "[calm] कृष्ण ने बॉस या वेटर का नाम नहीं लिया। उन्होंने बस ये बताया कि ज्ञानी देखते कैसे हैं।",
+   "tts": "[calm] Krishna never mentioned bosses or waiters. He only said how the wise see.",
    "cap": [
     [
-     "Krishna never named",
+     "Krishna never mentioned bosses",
      0
     ],
     [
-     "bosses or waiters.",
-     2
+     "or waiters.",
+     4
     ],
     [
-     "He only told us",
-     9
+     "He only said how",
+     6
     ],
     [
-     "how the wise see.",
-     14
+     "the wise see.",
+     10
     ]
-   ]
+   ],
+   "hi": "कृष्ण ने बॉस या वेटर का नाम नहीं लिया। उन्होंने बस ये बताया कि ज्ञानी देखते कैसे हैं।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "ज्ञानी लोग विद्या और विनय वाले ब्राह्मण को, गाय को, हाथी को, कुत्ते को… और सबसे नीचे माने गए इंसान को भी, एक ही नज़र से देखते हैं।",
-   "en": "The wise look on a Brahmana of learning and humility, a cow, an elephant, a dog… and even the one counted lowest of all, with the same eyes.",
+   "text": "The wise see a learned and humble Brahmin, a cow, an elephant, a dog… and even the one counted lowest of all, with the same eyes.",
+   "en": "The wise see a learned and humble Brahmin, a cow, an elephant, a dog… and even the one counted lowest of all, with the same eyes.",
    "source": "Gita 5.18 (paraphrase; 'outcaste' softened to 'the one counted lowest')",
-   "tts": "[calm] ज्ञानी लोग विद्या और विनय वाले ब्राह्मण को, गाय को, हाथी को, कुत्ते को… [warmly] और सबसे नीचे माने गए इंसान को भी, एक ही नज़र से देखते हैं।",
+   "tts": "[calm] The wise see a learned and humble Brahmin, a cow, an elephant, a dog… [warmly] and even the one counted lowest of all, with the same eyes.",
    "cap": [
     [
-     "The wise look on",
+     "The wise see",
      0
     ],
     [
-     "a learned, humble Brahmana,",
-     2
+     "a learned and humble",
+     3
     ],
     [
-     "a cow, an elephant,",
+     "Brahmin,",
+     7
+    ],
+    [
+     "a cow,",
      8
+    ],
+    [
+     "an elephant,",
+     10
     ],
     [
      "a dog…",
@@ -139,51 +151,65 @@
     ],
     [
      "counted lowest of all,",
-     15
+     18
     ],
     [
      "with the same eyes.",
      22
     ]
-   ]
+   ],
+   "hi": "ज्ञानी लोग विद्या और विनय वाले ब्राह्मण को, गाय को, हाथी को, कुत्ते को… और सबसे नीचे माने गए इंसान को भी, एक ही नज़र से देखते हैं।"
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "पद कुर्सी का होता है, इंसान का नहीं। जो रोशनी राजा के माथे पर है, वही वेटर के, वही इस कुत्ते के माथे पर भी।",
-   "en": "A title belongs to the chair, not the person. The light on the king's brow is the same on the waiter's, the same on this dog's.",
+   "text": "A title belongs to the chair, not the person. The light on a king's forehead… is on the waiters' too… and on this dog's.",
+   "en": "A title belongs to the chair, not the person. The light on a king's forehead… is on the waiters' too… and on this dog's.",
    "source": "narrator's plain reading of 5.18 (equal vision of the same Self in all)",
-   "tts": "[reassuring] पद कुर्सी का होता है, इंसान का नहीं। [warmly] जो रोशनी राजा के माथे पर है, वही वेटर के, वही इस कुत्ते के माथे पर भी।",
+   "tts": "[calm] A title belongs to the chair, not the person. [warmly] The light on a king's forehead… is on the waiters' too… and on this dog's.",
    "cap": [
     [
-     "A title belongs to the chair,",
+     "A title belongs",
      0
     ],
     [
-     "not to the person.",
-     5
+     "to the chair,",
+     3
     ],
     [
-     "The light on the king's brow",
-     8
+     "not the person.",
+     6
     ],
     [
-     "is the same on the waiter's,",
+     "The light",
+     9
+    ],
+    [
+     "on a king's forehead…",
+     11
+    ],
+    [
+     "is on the waiters'",
      15
     ],
     [
-     "the same on this dog's.",
-     18
+     "too…",
+     19
+    ],
+    [
+     "and on this dog's.",
+     20
     ]
    ],
-   "gap": 1.1
+   "gap": 1.1,
+   "hi": "पद कुर्सी का होता है, इंसान का नहीं। जो रोशनी राजा के माथे पर है, वही वेटर के, वही इस कुत्ते के माथे पर भी।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "गीता, अध्याय पाँच, श्लोक अठारह। अब सोचो… तुम्हारा सिर किसके आगे झुकता है?",
-   "en": "Gita, chapter five, verse eighteen. Now think… who does your head bow to?",
-   "tts": "[calm] गीता, अध्याय पाँच, श्लोक अठारह। [curious] अब सोचो… तुम्हारा सिर किसके आगे झुकता है?",
+   "text": "Gita, chapter five, verse eighteen. Now think… who gets your 'Sir', and who gets your 'Hey'?",
+   "en": "Gita, chapter five, verse eighteen. Now think… who gets your 'Sir', and who gets your 'Hey'?",
+   "tts": "[calm] Gita, chapter five, verse eighteen. [curious] Now think… who gets your 'Sir', and who gets your 'Hey'?",
    "cap": [
     [
      "​",
@@ -194,15 +220,26 @@
      5
     ],
     [
-     "who does your head bow to?",
+     "who gets your 'Sir',",
      7
+    ],
+    [
+     "and who gets your 'Hey'?",
+     11
     ]
    ],
    "verse_card": {
     "ref_en": "Bhagavad Gita 5.18",
     "sa": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि ।\nशुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥",
     "en": "Sages look equally on a Brahmana adorned with learning and humility, a cow, an elephant, and even a dog and an outcaste."
-   }
+   },
+   "hi": "गीता, अध्याय पाँच, श्लोक अठारह। अब सोचो… तुम्हारा सिर किसके आगे झुकता है?"
   }
- ]
+ ],
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ }
 }

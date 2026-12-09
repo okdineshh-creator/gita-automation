@@ -1,82 +1,94 @@
 {
  "l01": [
   [
-   "'Yes sir' to the boss,",
+   "'Sir' to your boss,",
    0
   ],
   [
-   "and to the waiter,",
-   5
+   "but only 'Hey!'",
+   4
   ],
   [
-   "'Hey, you, over here'?",
-   8
+   "to waiters?",
+   7
   ],
   [
-   "Krishna said the wise",
-   11
+   "Krishna said you can",
+   9
   ],
   [
-   "are known by",
-   15
+   "spot the wise",
+   13
   ],
   [
-   "how they look at others.",
+   "by their eyes.",
    16
   ]
  ],
  "l02": [
   [
-   "Before a big title",
+   "Before a big title,",
    0
   ],
   [
-   "the head bows…",
-   5
+   "the head bows.",
+   4
   ],
   [
-   "but the one who brings water,",
-   9
+   "But the one",
+   7
   ],
   [
-   "who opens the door,",
-   14
+   "who brings water?",
+   10
   ],
   [
-   "doesn't even get a glance.",
+   "Who opens the door?",
+   13
+  ],
+  [
+   "Not even a glance.",
    17
   ]
  ],
  "l03": [
   [
-   "Krishna never named",
+   "Krishna never mentioned bosses",
    0
   ],
   [
-   "bosses or waiters.",
-   2
+   "or waiters.",
+   4
   ],
   [
-   "He only told us",
-   9
+   "He only said how",
+   6
   ],
   [
-   "how the wise see.",
-   14
+   "the wise see.",
+   10
   ]
  ],
  "l04": [
   [
-   "The wise look on",
+   "The wise see",
    0
   ],
   [
-   "a learned, humble Brahmana,",
-   2
+   "a learned and humble",
+   3
   ],
   [
-   "a cow, an elephant,",
+   "Brahmin,",
+   7
+  ],
+  [
+   "a cow,",
    8
+  ],
+  [
+   "an elephant,",
+   10
   ],
   [
    "a dog…",
@@ -88,7 +100,7 @@
   ],
   [
    "counted lowest of all,",
-   15
+   18
   ],
   [
    "with the same eyes.",
@@ -97,24 +109,36 @@
  ],
  "l05": [
   [
-   "A title belongs to the chair,",
+   "A title belongs",
    0
   ],
   [
-   "not to the person.",
-   5
+   "to the chair,",
+   3
   ],
   [
-   "The light on the king's brow",
-   8
+   "not the person.",
+   6
   ],
   [
-   "is the same on the waiter's,",
+   "The light",
+   9
+  ],
+  [
+   "on a king's forehead…",
+   11
+  ],
+  [
+   "is on the waiters'",
    15
   ],
   [
-   "the same on this dog's.",
-   18
+   "too…",
+   19
+  ],
+  [
+   "and on this dog's.",
+   20
   ]
  ],
  "l06": [
@@ -127,8 +151,12 @@
    5
   ],
   [
-   "who does your head bow to?",
+   "who gets your 'Sir',",
    7
+  ],
+  [
+   "and who gets your 'Hey'?",
+   11
   ]
  ]
 }
