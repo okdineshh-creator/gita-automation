@@ -1,714 +1,659 @@
 {
- "duration": 56.3,
+ "duration": 54.9,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "क़सम खाई थी: आज नहीं। फिर भी वही कर बैठे? ठीक यही सवाल अर्जुन ने कृष्ण से पूछा था।",
+   "text": "Swore \"not today\", but at eleven you still caved? Arjuna once asked Krishna this exact question.",
    "start": 0.08,
-   "end": 6.99,
+   "end": 7.852,
    "words": [
     {
-     "text": "क़सम",
-     "start": 0.08,
-     "end": 0.473
+     "text": "Swore",
+     "start": 0.236,
+     "end": 0.636
     },
     {
-     "text": "खाई",
-     "start": 0.553,
-     "end": 0.793
+     "text": "not",
+     "start": 1.036,
+     "end": 1.276
     },
     {
-     "text": "थी",
-     "start": 0.873,
-     "end": 1.353
+     "text": "today",
+     "start": 1.356,
+     "end": 2.236
     },
     {
-     "text": "आज",
-     "start": 1.433,
-     "end": 1.593
+     "text": "but",
+     "start": 2.316,
+     "end": 2.396
     },
     {
-     "text": "नहीं",
-     "start": 1.673,
-     "end": 2.313
+     "text": "at",
+     "start": 2.476,
+     "end": 2.556
     },
     {
-     "text": "फिर",
-     "start": 2.353,
-     "end": 2.473
+     "text": "eleven",
+     "start": 2.636,
+     "end": 3.116
     },
     {
-     "text": "भी",
-     "start": 2.513,
-     "end": 2.633
+     "text": "you",
+     "start": 3.236,
+     "end": 3.356
     },
     {
-     "text": "वही",
-     "start": 2.673,
-     "end": 2.793
+     "text": "still",
+     "start": 3.516,
+     "end": 3.676
     },
     {
-     "text": "कर",
-     "start": 2.833,
-     "end": 2.953
+     "text": "caved",
+     "start": 3.716,
+     "end": 4.356
     },
     {
-     "text": "बैठे",
-     "start": 2.993,
-     "end": 3.353
+     "text": "Arjuna",
+     "start": 4.769,
+     "end": 5.116
     },
     {
-     "text": "ठीक",
-     "start": 3.961,
-     "end": 4.233
+     "text": "once",
+     "start": 5.196,
+     "end": 5.436
     },
     {
-     "text": "यही",
-     "start": 4.393,
-     "end": 4.633
+     "text": "asked",
+     "start": 5.516,
+     "end": 5.756
     },
     {
-     "text": "सवाल",
-     "start": 4.713,
-     "end": 5.113
+     "text": "Krishna",
+     "start": 5.836,
+     "end": 6.236
     },
     {
-     "text": "अर्जुन",
-     "start": 5.273,
-     "end": 5.553
+     "text": "this",
+     "start": 6.316,
+     "end": 6.556
     },
     {
-     "text": "ने",
-     "start": 5.593,
-     "end": 5.753
+     "text": "exact",
+     "start": 6.836,
+     "end": 7.116
     },
     {
-     "text": "कृष्ण",
-     "start": 5.833,
-     "end": 6.073
-    },
-    {
-     "text": "से",
-     "start": 6.153,
-     "end": 6.313
-    },
-    {
-     "text": "पूछा",
-     "start": 6.353,
-     "end": 6.593
-    },
-    {
-     "text": "था",
-     "start": 6.633,
-     "end": 6.99
+     "text": "question",
+     "start": 7.196,
+     "end": 7.852
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "रात के ग्यारह बजे… बस पाँच मिनट। और सुबह फिर वही पछतावा।",
-   "start": 7.23,
-   "end": 13.844,
+   "text": "Eleven at night… just five minutes. And in the morning, the same regret.",
+   "start": 8.092,
+   "end": 14.858,
    "words": [
     {
-     "text": "रात",
-     "start": 7.25,
-     "end": 7.57
+     "text": "Eleven",
+     "start": 8.977,
+     "end": 9.297
     },
     {
-     "text": "के",
-     "start": 7.65,
-     "end": 7.81
+     "text": "at",
+     "start": 9.377,
+     "end": 9.537
     },
     {
-     "text": "ग्यारह",
-     "start": 7.89,
-     "end": 8.21
+     "text": "night",
+     "start": 9.617,
+     "end": 10.577
     },
     {
-     "text": "बजे",
-     "start": 8.29,
-     "end": 8.97
+     "text": "just",
+     "start": 10.697,
+     "end": 10.817
     },
     {
-     "text": "बस",
-     "start": 9.25,
-     "end": 9.49
+     "text": "five",
+     "start": 10.977,
+     "end": 11.217
     },
     {
-     "text": "पाँच",
-     "start": 9.53,
-     "end": 9.73
+     "text": "minutes",
+     "start": 11.297,
+     "end": 12.017
     },
     {
-     "text": "मिनट",
-     "start": 9.81,
-     "end": 10.41
+     "text": "And",
+     "start": 12.337,
+     "end": 12.497
     },
     {
-     "text": "और",
-     "start": 11.73,
-     "end": 11.85
+     "text": "in",
+     "start": 12.537,
+     "end": 12.577
     },
     {
-     "text": "सुबह",
-     "start": 11.89,
-     "end": 12.29
+     "text": "the",
+     "start": 12.657,
+     "end": 12.697
     },
     {
-     "text": "फिर",
-     "start": 12.61,
-     "end": 12.77
+     "text": "morning",
+     "start": 12.737,
+     "end": 13.337
     },
     {
-     "text": "वही",
-     "start": 12.85,
-     "end": 13.05
+     "text": "the",
+     "start": 13.537,
+     "end": 13.617
     },
     {
-     "text": "पछतावा",
-     "start": 13.09,
-     "end": 13.844
+     "text": "same",
+     "start": 13.857,
+     "end": 14.097
+    },
+    {
+     "text": "regret",
+     "start": 14.177,
+     "end": 14.858
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "युद्ध के मैदान में अर्जुन ने भी यही पूछा।",
-   "start": 14.084,
-   "end": 17.344,
+   "text": "On the battlefield, Arjuna asked the same thing.",
+   "start": 15.098,
+   "end": 18.455,
    "words": [
     {
-     "text": "युद्ध",
-     "start": 14.126,
-     "end": 14.366
+     "text": "On",
+     "start": 15.098,
+     "end": 15.218
     },
     {
-     "text": "के",
-     "start": 14.446,
-     "end": 14.566
+     "text": "the",
+     "start": 15.258,
+     "end": 15.298
     },
     {
-     "text": "मैदान",
-     "start": 14.606,
-     "end": 15.086
+     "text": "battlefield",
+     "start": 15.378,
+     "end": 16.578
     },
     {
-     "text": "में",
-     "start": 15.166,
-     "end": 15.326
+     "text": "Arjuna",
+     "start": 16.658,
+     "end": 17.138
     },
     {
-     "text": "अर्जुन",
-     "start": 15.726,
-     "end": 16.086
+     "text": "asked",
+     "start": 17.218,
+     "end": 17.458
     },
     {
-     "text": "ने",
-     "start": 16.126,
-     "end": 16.246
+     "text": "the",
+     "start": 17.538,
+     "end": 17.698
     },
     {
-     "text": "भी",
-     "start": 16.286,
-     "end": 16.446
+     "text": "same",
+     "start": 17.858,
+     "end": 18.018
     },
     {
-     "text": "यही",
-     "start": 16.526,
-     "end": 16.686
-    },
-    {
-     "text": "पूछा",
-     "start": 16.766,
-     "end": 17.344
+     "text": "thing",
+     "start": 18.098,
+     "end": 18.455
     }
    ]
   },
   {
    "id": "l04",
    "who": "arjuna",
-   "text": "कृष्ण, इंसान न चाहते हुए भी ग़लत काम क्यों कर बैठता है… जैसे कोई ज़बरदस्ती उससे करवा रहा हो?",
-   "start": 17.664,
-   "end": 25.558,
+   "text": "Krishna, why does a person do wrong, even when he doesn't want to… as if something forces him?",
+   "start": 18.775,
+   "end": 25.663,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 17.664,
-     "end": 18.359
+     "text": "Krishna",
+     "start": 18.775,
+     "end": 19.555
     },
     {
-     "text": "इंसान",
-     "start": 18.599,
-     "end": 19.159
+     "text": "why",
+     "start": 19.835,
+     "end": 19.995
     },
     {
-     "text": "न",
-     "start": 19.279,
-     "end": 19.399
+     "text": "does",
+     "start": 20.075,
+     "end": 20.235
     },
     {
-     "text": "चाहते",
-     "start": 19.479,
-     "end": 19.839
+     "text": "a",
+     "start": 20.315,
+     "end": 20.395
     },
     {
-     "text": "हुए",
-     "start": 19.879,
-     "end": 20.119
+     "text": "person",
+     "start": 20.555,
+     "end": 20.715
     },
     {
-     "text": "भी",
-     "start": 20.159,
-     "end": 20.679
+     "text": "do",
+     "start": 20.795,
+     "end": 20.955
     },
     {
-     "text": "ग़लत",
-     "start": 20.839,
-     "end": 21.119
+     "text": "wrong",
+     "start": 21.035,
+     "end": 21.595
     },
     {
-     "text": "काम",
-     "start": 21.159,
-     "end": 21.479
+     "text": "even",
+     "start": 21.755,
+     "end": 21.915
     },
     {
-     "text": "क्यों",
-     "start": 21.506,
-     "end": 21.719
+     "text": "when",
+     "start": 21.995,
+     "end": 22.075
     },
     {
-     "text": "कर",
-     "start": 21.799,
-     "end": 21.879
+     "text": "he",
+     "start": 22.155,
+     "end": 22.235
     },
     {
-     "text": "बैठता",
-     "start": 21.959,
-     "end": 22.319
+     "text": "doesnt",
+     "start": 22.315,
+     "end": 22.635
     },
     {
-     "text": "है",
-     "start": 22.359,
-     "end": 22.999
+     "text": "want",
+     "start": 22.715,
+     "end": 22.955
     },
     {
-     "text": "जैसे",
-     "start": 23.159,
-     "end": 23.439
+     "text": "to",
+     "start": 23.075,
+     "end": 23.515
     },
     {
-     "text": "कोई",
-     "start": 23.479,
-     "end": 23.719
+     "text": "as",
+     "start": 23.835,
+     "end": 23.915
     },
     {
-     "text": "ज़बरदस्ती",
-     "start": 23.759,
-     "end": 24.359
+     "text": "if",
+     "start": 23.995,
+     "end": 24.235
     },
     {
-     "text": "उससे",
-     "start": 24.399,
-     "end": 24.679
+     "text": "something",
+     "start": 24.475,
+     "end": 24.715
     },
     {
-     "text": "करवा",
-     "start": 24.719,
-     "end": 24.919
+     "text": "forces",
+     "start": 24.795,
+     "end": 25.195
     },
     {
-     "text": "रहा",
-     "start": 24.999,
-     "end": 25.239
-    },
-    {
-     "text": "हो",
-     "start": 25.279,
-     "end": 25.558
+     "text": "him",
+     "start": 25.275,
+     "end": 25.663
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "ये कामना है, ये क्रोध है, जो रजोगुण से पैदा होता है।",
-   "start": 25.878,
-   "end": 30.462,
+   "text": "It is desire, it is anger, born of restlessness.",
+   "start": 25.983,
+   "end": 30.36,
    "words": [
     {
-     "text": "ये",
-     "start": 26.002,
-     "end": 26.082
+     "text": "It",
+     "start": 25.983,
+     "end": 26.069
     },
     {
-     "text": "कामना",
-     "start": 26.162,
-     "end": 26.562
+     "text": "is",
+     "start": 26.149,
+     "end": 26.229
     },
     {
-     "text": "है",
-     "start": 26.642,
-     "end": 27.282
+     "text": "desire",
+     "start": 26.309,
+     "end": 27.349
     },
     {
-     "text": "ये",
-     "start": 27.442,
-     "end": 27.522
+     "text": "it",
+     "start": 27.429,
+     "end": 27.509
     },
     {
-     "text": "क्रोध",
-     "start": 27.682,
-     "end": 28.002
+     "text": "is",
+     "start": 27.629,
+     "end": 27.749
     },
     {
-     "text": "है",
-     "start": 28.082,
-     "end": 28.722
+     "text": "anger",
+     "start": 27.989,
+     "end": 28.709
     },
     {
-     "text": "जो",
-     "start": 28.802,
-     "end": 28.922
+     "text": "born",
+     "start": 28.789,
+     "end": 29.029
     },
     {
-     "text": "रजोगुण",
-     "start": 28.962,
-     "end": 29.362
+     "text": "of",
+     "start": 29.109,
+     "end": 29.269
     },
     {
-     "text": "से",
-     "start": 29.442,
-     "end": 29.522
-    },
-    {
-     "text": "पैदा",
-     "start": 29.602,
-     "end": 29.842
-    },
-    {
-     "text": "होता",
-     "start": 29.895,
-     "end": 30.122
-    },
-    {
-     "text": "है",
-     "start": 30.162,
-     "end": 30.462
+     "text": "restlessness",
+     "start": 29.349,
+     "end": 30.36
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "इसका पेट कभी नहीं भरता, ये बड़ा पापी है। इसी को यहाँ अपना दुश्मन जानो।",
-   "start": 30.702,
-   "end": 36.515,
+   "text": "It is never full, it is the great sinner. Know this as your enemy here.",
+   "start": 30.6,
+   "end": 35.844,
    "words": [
     {
-     "text": "इसका",
-     "start": 30.73,
-     "end": 30.97
+     "text": "It",
+     "start": 30.6,
+     "end": 30.655
     },
     {
-     "text": "पेट",
-     "start": 31.13,
-     "end": 31.37
+     "text": "is",
+     "start": 30.735,
+     "end": 30.815
     },
     {
-     "text": "कभी",
-     "start": 31.45,
-     "end": 31.69
+     "text": "never",
+     "start": 30.975,
+     "end": 31.215
     },
     {
-     "text": "नहीं",
-     "start": 31.77,
-     "end": 31.93
+     "text": "full",
+     "start": 31.375,
+     "end": 32.095
     },
     {
-     "text": "भरता",
-     "start": 31.97,
-     "end": 32.57
+     "text": "it",
+     "start": 32.175,
+     "end": 32.255
     },
     {
-     "text": "ये",
-     "start": 32.73,
-     "end": 32.97
+     "text": "is",
+     "start": 32.335,
+     "end": 32.415
     },
     {
-     "text": "बड़ा",
-     "start": 33.01,
-     "end": 33.29
+     "text": "the",
+     "start": 32.455,
+     "end": 32.495
     },
     {
-     "text": "पापी",
-     "start": 33.33,
-     "end": 33.61
+     "text": "great",
+     "start": 32.655,
+     "end": 32.975
     },
     {
-     "text": "है",
-     "start": 33.65,
-     "end": 34.33
+     "text": "sinner",
+     "start": 33.135,
+     "end": 33.695
     },
     {
-     "text": "इसी",
-     "start": 34.41,
-     "end": 34.57
+     "text": "Know",
+     "start": 34.015,
+     "end": 34.255
     },
     {
-     "text": "को",
-     "start": 34.73,
-     "end": 34.81
+     "text": "this",
+     "start": 34.375,
+     "end": 34.495
     },
     {
-     "text": "यहाँ",
-     "start": 34.89,
-     "end": 35.21
+     "text": "as",
+     "start": 34.575,
+     "end": 34.655
     },
     {
-     "text": "अपना",
-     "start": 35.29,
-     "end": 35.61
+     "text": "your",
+     "start": 34.735,
+     "end": 34.975
     },
     {
-     "text": "दुश्मन",
-     "start": 35.69,
-     "end": 36.01
+     "text": "enemy",
+     "start": 35.055,
+     "end": 35.375
     },
     {
-     "text": "जानो",
-     "start": 36.09,
-     "end": 36.515
+     "text": "here",
+     "start": 35.455,
+     "end": 35.844
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "मतलब — वो खिंचाव तुम नहीं हो। वो एक चाहत है, जो तुम्हें खींचती है।",
-   "start": 36.835,
-   "end": 42.52,
+   "text": "That pull is not you. It's a desire, pulling you.",
+   "start": 36.164,
+   "end": 40.114,
    "words": [
     {
-     "text": "मतलब",
-     "start": 36.866,
-     "end": 37.266
+     "text": "That",
+     "start": 36.247,
+     "end": 36.407
     },
     {
-     "text": "वो",
-     "start": 37.639,
-     "end": 37.746
+     "text": "pull",
+     "start": 36.487,
+     "end": 36.727
     },
     {
-     "text": "खिंचाव",
-     "start": 37.826,
-     "end": 38.386
+     "text": "is",
+     "start": 36.807,
+     "end": 36.967
     },
     {
-     "text": "तुम",
-     "start": 38.546,
-     "end": 38.706
+     "text": "not",
+     "start": 37.047,
+     "end": 37.287
     },
     {
-     "text": "नहीं",
-     "start": 38.786,
-     "end": 39.026
+     "text": "you",
+     "start": 37.367,
+     "end": 37.927
     },
     {
-     "text": "हो",
-     "start": 39.066,
-     "end": 39.666
+     "text": "Its",
+     "start": 38.167,
+     "end": 38.327
     },
     {
-     "text": "वो",
-     "start": 39.706,
-     "end": 39.826
+     "text": "a",
+     "start": 38.367,
+     "end": 38.407
     },
     {
-     "text": "एक",
-     "start": 39.866,
-     "end": 40.066
+     "text": "desire",
+     "start": 38.567,
+     "end": 39.247
     },
     {
-     "text": "चाहत",
-     "start": 40.146,
-     "end": 40.546
+     "text": "pulling",
+     "start": 39.447,
+     "end": 39.767
     },
     {
-     "text": "है",
-     "start": 40.626,
-     "end": 41.106
-    },
-    {
-     "text": "जो",
-     "start": 41.146,
-     "end": 41.266
-    },
-    {
-     "text": "तुम्हें",
-     "start": 41.346,
-     "end": 41.666
-    },
-    {
-     "text": "खींचती",
-     "start": 41.706,
-     "end": 42.146
-    },
-    {
-     "text": "है",
-     "start": 42.226,
-     "end": 42.52
+     "text": "you",
+     "start": 39.847,
+     "end": 40.114
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "अगली बार जब हाथ खिंचे, रुककर कहो: ये मैं नहीं, ये कामना है।",
-   "start": 42.76,
-   "end": 47.735,
+   "text": "Next time your hand is pulled, stop. Say: this isn't me. This is desire.",
+   "start": 40.354,
+   "end": 46.19,
    "words": [
     {
-     "text": "अगली",
-     "start": 42.76,
-     "end": 43.049
+     "text": "Next",
+     "start": 40.462,
+     "end": 40.622
     },
     {
-     "text": "बार",
-     "start": 43.129,
-     "end": 43.289
+     "text": "time",
+     "start": 40.702,
+     "end": 40.862
     },
     {
-     "text": "जब",
-     "start": 43.369,
-     "end": 43.529
+     "text": "your",
+     "start": 40.942,
+     "end": 41.022
     },
     {
-     "text": "हाथ",
-     "start": 43.569,
-     "end": 43.849
+     "text": "hand",
+     "start": 41.102,
+     "end": 41.262
     },
     {
-     "text": "खिंचे",
-     "start": 43.889,
-     "end": 44.489
+     "text": "is",
+     "start": 41.382,
+     "end": 41.502
     },
     {
-     "text": "रुककर",
-     "start": 44.569,
-     "end": 44.889
+     "text": "pulled",
+     "start": 41.582,
+     "end": 41.942
     },
     {
-     "text": "कहो",
-     "start": 44.969,
-     "end": 45.609
+     "text": "stop",
+     "start": 42.142,
+     "end": 42.782
     },
     {
-     "text": "ये",
-     "start": 45.649,
-     "end": 45.769
+     "text": "Say",
+     "start": 43.022,
+     "end": 43.422
     },
     {
-     "text": "मैं",
-     "start": 45.929,
-     "end": 46.089
+     "text": "this",
+     "start": 43.662,
+     "end": 43.902
     },
     {
-     "text": "नहीं",
-     "start": 46.169,
-     "end": 46.729
+     "text": "isnt",
+     "start": 43.982,
+     "end": 44.302
     },
     {
-     "text": "ये",
-     "start": 46.769,
-     "end": 46.889
+     "text": "me",
+     "start": 44.582,
+     "end": 44.902
     },
     {
-     "text": "कामना",
-     "start": 46.969,
-     "end": 47.369
+     "text": "This",
+     "start": 44.942,
+     "end": 45.262
     },
     {
-     "text": "है",
-     "start": 47.449,
-     "end": 47.735
+     "text": "is",
+     "start": 45.342,
+     "end": 45.422
+    },
+    {
+     "text": "desire",
+     "start": 45.502,
+     "end": 46.19
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक सैंतीस। तो आज रात, फिर से कहो: आज नहीं।",
-   "start": 47.975,
-   "end": 54.75,
+   "text": "Gita, chapter three, verse thirty-seven. So tonight, say it again: not today.",
+   "start": 46.43,
+   "end": 52.934,
    "words": [
     {
-     "text": "गीता",
-     "start": 48.097,
-     "end": 48.817
+     "text": "Gita",
+     "start": 46.483,
+     "end": 47.083
     },
     {
-     "text": "अध्याय",
-     "start": 48.897,
-     "end": 49.297
+     "text": "chapter",
+     "start": 47.283,
+     "end": 47.603
     },
     {
-     "text": "तीन",
-     "start": 49.457,
-     "end": 50.097
+     "text": "three",
+     "start": 47.683,
+     "end": 48.203
     },
     {
-     "text": "श्लोक",
-     "start": 50.137,
-     "end": 50.497
+     "text": "verse",
+     "start": 48.403,
+     "end": 48.643
     },
     {
-     "text": "सैंतीस",
-     "start": 50.577,
-     "end": 51.337
+     "text": "thirtyseven",
+     "start": 48.723,
+     "end": 49.563
     },
     {
-     "text": "तो",
-     "start": 51.604,
-     "end": 51.697
+     "text": "So",
+     "start": 49.843,
+     "end": 49.923
     },
     {
-     "text": "आज",
-     "start": 51.857,
-     "end": 52.017
+     "text": "tonight",
+     "start": 50.003,
+     "end": 50.683
     },
     {
-     "text": "रात",
-     "start": 52.097,
-     "end": 52.737
+     "text": "say",
+     "start": 50.883,
+     "end": 51.043
     },
     {
-     "text": "फिर",
-     "start": 52.817,
-     "end": 52.937
+     "text": "it",
+     "start": 51.083,
+     "end": 51.123
     },
     {
-     "text": "से",
-     "start": 52.977,
-     "end": 53.137
+     "text": "again",
+     "start": 51.203,
+     "end": 51.803
     },
     {
-     "text": "कहो",
-     "start": 53.177,
-     "end": 53.937
+     "text": "not",
+     "start": 52.083,
+     "end": 52.323
     },
     {
-     "text": "आज",
-     "start": 54.017,
-     "end": 54.217
-    },
-    {
-     "text": "नहीं",
-     "start": 54.257,
-     "end": 54.75
+     "text": "today",
+     "start": 52.403,
+     "end": 52.934
     }
    ]
   }

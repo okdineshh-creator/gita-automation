@@ -75,7 +75,7 @@
    "name": "pulled again",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -149,7 +149,7 @@
    "name": "asked krishna",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 9,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -219,7 +219,7 @@
    "name": "krishna face",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 12,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -345,7 +345,7 @@
    "name": "five minutes",
    "at": {
     "line": "l02",
-    "word": 4,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -419,7 +419,7 @@
    "name": "morning regret",
    "at": {
     "line": "l02",
-    "word": 7,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -565,7 +565,7 @@
    "name": "walks to him",
    "at": {
     "line": "l03",
-    "word": 4,
+    "word": 3,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -800,7 +800,7 @@
    "name": "as if forced",
    "at": {
     "line": "l04",
-    "word": 12,
+    "word": 13,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1103,7 +1103,7 @@
    "name": "great sinner",
    "at": {
     "line": "l06",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1368,7 +1368,7 @@
    "name": "desire pulls",
    "at": {
     "line": "l07",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1508,7 +1508,7 @@
    "name": "holds it",
    "at": {
     "line": "l08",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1589,7 +1589,7 @@
    "name": "this is desire",
    "at": {
     "line": "l08",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1662,11 +1662,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l09",
-    "word": 0,
-    "lead": 0.2
-   },
+   "at": 45.88333333333333,
    "set": "cosmic",
    "camera": [
     [
@@ -1772,7 +1768,7 @@
   },
   {
    "name": "loop",
-   "at": 54.9,
+   "at": 53.5,
    "loop": true
   }
  ]

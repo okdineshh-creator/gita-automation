@@ -19,37 +19,38 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "क़सम खाई थी: आज नहीं। फिर भी वही कर बैठे? ठीक यही सवाल अर्जुन ने कृष्ण से पूछा था।",
-   "en": "You swore: not today. And you did it again? Arjuna asked Krishna this exact question.",
+   "text": "Swore \"not today\", but at eleven you still caved? Arjuna once asked Krishna this exact question.",
+   "en": "Swore \"not today\", but at eleven you still caved? Arjuna once asked Krishna this exact question.",
    "source": "modern illustration (the viewer's broken promise), question drawn from Gita 3.36",
    "cap": [
     [
-     "You swore:",
+     "Swore \"not today\",",
      0
     ],
     [
-     "not today.",
+     "but at eleven you",
      3
     ],
     [
-     "And you did it again?",
-     5
+     "still caved?",
+     7
     ],
     [
-     "Arjuna asked Krishna",
-     10
+     "Arjuna once asked Krishna",
+     9
     ],
     [
      "this exact question.",
-     17
+     13
     ]
    ],
-   "tts": "[frustrated] क़सम खाई थी: आज नहीं। फिर भी वही कर बैठे? [curious] ठीक यही सवाल अर्जुन ने कृष्ण से पूछा था।"
+   "tts": "[curious] Swore \"not today\", but at eleven you still caved? [calm] Arjuna once asked Krishna this exact question.",
+   "hi": "क़सम खाई थी: आज नहीं। फिर भी वही कर बैठे? ठीक यही सवाल अर्जुन ने कृष्ण से पूछा था।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "रात के ग्यारह बजे… बस पाँच मिनट। और सुबह फिर वही पछतावा।",
+   "text": "Eleven at night… just five minutes. And in the morning, the same regret.",
    "en": "Eleven at night… just five minutes. And in the morning, the same regret.",
    "source": "modern illustration, not a Mahabharata event",
    "cap": [
@@ -59,23 +60,24 @@
     ],
     [
      "just five minutes.",
-     4
+     3
     ],
     [
-     "And in the morning…",
-     7
+     "And in the morning,",
+     6
     ],
     [
      "the same regret.",
-     9
+     10
     ]
    ],
-   "tts": "[whispers] रात के ग्यारह बजे… बस पाँच मिनट। [sighs] और सुबह फिर वही पछतावा।"
+   "tts": "[sighs] Eleven at night… just five minutes. And in the morning, the same regret.",
+   "hi": "रात के ग्यारह बजे… बस पाँच मिनट। और सुबह फिर वही पछतावा।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "युद्ध के मैदान में अर्जुन ने भी यही पूछा।",
+   "text": "On the battlefield, Arjuna asked the same thing.",
    "en": "On the battlefield, Arjuna asked the same thing.",
    "source": "narrator, setting of Gita 3.36",
    "cap": [
@@ -85,16 +87,17 @@
     ],
     [
      "Arjuna asked the same thing.",
-     4
+     3
     ]
    ],
-   "tts": "[calm] युद्ध के मैदान में अर्जुन ने भी यही पूछा।"
+   "tts": "[calm] On the battlefield, Arjuna asked the same thing.",
+   "hi": "युद्ध के मैदान में अर्जुन ने भी यही पूछा।"
   },
   {
    "id": "l04",
    "who": "arjuna",
-   "text": "कृष्ण, इंसान न चाहते हुए भी ग़लत काम क्यों कर बैठता है… जैसे कोई ज़बरदस्ती उससे करवा रहा हो?",
-   "en": "Krishna, why does a man do wrong even when he doesn't want to… as if something forces him?",
+   "text": "Krishna, why does a person do wrong, even when he doesn't want to… as if something forces him?",
+   "en": "Krishna, why does a person do wrong, even when he doesn't want to… as if something forces him?",
    "source": "Gita 3.36 (paraphrase)",
    "cap": [
     [
@@ -102,29 +105,34 @@
      0
     ],
     [
-     "why does a man do wrong",
+     "why does a person",
      1
     ],
     [
-     "even when he doesn't want to…",
-     2
+     "do wrong,",
+     5
     ],
     [
-     "as if something",
-     12
+     "even when he doesn't",
+     7
     ],
     [
-     "forces him?",
-     14
+     "want to…",
+     11
+    ],
+    [
+     "as if something forces him?",
+     13
     ]
    ],
-   "tts": "[worried] कृष्ण, इंसान न चाहते हुए भी ग़लत काम क्यों कर बैठता है… [anxious] जैसे कोई ज़बरदस्ती उससे करवा रहा हो?"
+   "tts": "[worried] Krishna, why does a person do wrong, even when he doesn't want to… as if something forces him?",
+   "hi": "कृष्ण, इंसान न चाहते हुए भी ग़लत काम क्यों कर बैठता है… जैसे कोई ज़बरदस्ती उससे करवा रहा हो?"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "ये कामना है, ये क्रोध है, जो रजोगुण से पैदा होता है।",
-   "en": "It is desire, it is anger, born of restlessness (rajas).",
+   "text": "It is desire, it is anger, born of restlessness.",
+   "en": "It is desire, it is anger, born of restlessness.",
    "source": "Gita 3.37a (paraphrase)",
    "cap": [
     [
@@ -136,20 +144,17 @@
      3
     ],
     [
-     "born of rajas,",
+     "born of restlessness.",
      6
-    ],
-    [
-     "restless passion.",
-     9
     ]
    ],
-   "tts": "[calm] ये कामना है, ये क्रोध है, जो रजोगुण से पैदा होता है।"
+   "tts": "[calm] It is desire, it is anger, born of restlessness.",
+   "hi": "ये कामना है, ये क्रोध है, जो रजोगुण से पैदा होता है।"
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "इसका पेट कभी नहीं भरता, ये बड़ा पापी है। इसी को यहाँ अपना दुश्मन जानो।",
+   "text": "It is never full, it is the great sinner. Know this as your enemy here.",
    "en": "It is never full, it is the great sinner. Know this as your enemy here.",
    "source": "Gita 3.37b (paraphrase)",
    "cap": [
@@ -158,84 +163,91 @@
      0
     ],
     [
-     "it is the great sinner.",
-     5
+     "it is the great",
+     4
     ],
     [
-     "Know this",
+     "sinner.",
+     8
+    ],
+    [
+     "Know",
      9
     ],
     [
-     "as your enemy here.",
-     11
+     "this as your enemy here.",
+     10
     ]
    ],
-   "tts": "[warmly] इसका पेट कभी नहीं भरता, ये बड़ा पापी है। [calm] इसी को यहाँ अपना दुश्मन जानो।"
+   "tts": "[calm] It is never full, it is the great sinner. [determined] Know this as your enemy here.",
+   "hi": "इसका पेट कभी नहीं भरता, ये बड़ा पापी है। इसी को यहाँ अपना दुश्मन जानो।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "मतलब — वो खिंचाव तुम नहीं हो। वो एक चाहत है, जो तुम्हें खींचती है।",
-   "en": "Meaning: that pull is not you. It is a desire, pulling you.",
+   "text": "That pull is not you. It's a desire, pulling you.",
+   "en": "That pull is not you. It's a desire, pulling you.",
    "source": "narrator's plain reading of 3.37 (desire named as a foe, not the self)",
    "cap": [
     [
-     "Meaning:",
+     "That pull is not",
      0
     ],
     [
-     "that pull",
-     1
+     "you.",
+     4
     ],
     [
-     "is not you.",
-     3
+     "It's a desire,",
+     5
     ],
     [
-     "It is a desire",
-     6
-    ],
-    [
-     "that pulls you.",
-     10
+     "pulling you.",
+     8
     ]
    ],
-   "tts": "[reassuring] मतलब — वो खिंचाव तुम नहीं हो। वो एक चाहत है, जो तुम्हें खींचती है।"
+   "tts": "[reassuring] That pull is not you. It's a desire, pulling you.",
+   "hi": "मतलब — वो खिंचाव तुम नहीं हो। वो एक चाहत है, जो तुम्हें खींचती है।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "अगली बार जब हाथ खिंचे, रुककर कहो: ये मैं नहीं, ये कामना है।",
-   "en": "Next time your hand is pulled, stop and say: this isn't me, this is desire.",
+   "text": "Next time your hand is pulled, stop. Say: this isn't me. This is desire.",
+   "en": "Next time your hand is pulled, stop. Say: this isn't me. This is desire.",
    "source": "narrator, practical step from 3.37",
    "cap": [
     [
-     "Next time",
+     "Next time your hand",
      0
     ],
     [
-     "your hand is pulled,",
-     2
+     "is pulled,",
+     4
     ],
     [
-     "stop and say:",
-     5
+     "stop.",
+     6
     ],
     [
-     "this isn't me,",
+     "Say:",
      7
     ],
     [
-     "this is desire.",
-     10
+     "this isn't me.",
+     8
+    ],
+    [
+     "This is desire.",
+     11
     ]
    ],
-   "tts": "[determined] अगली बार जब हाथ खिंचे, रुककर कहो: ये मैं नहीं, ये कामना है।"
+   "tts": "[determined] Next time your hand is pulled, stop. Say: this isn't me. This is desire.",
+   "hi": "अगली बार जब हाथ खिंचे, रुककर कहो: ये मैं नहीं, ये कामना है।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक सैंतीस। तो आज रात, फिर से कहो: आज नहीं।",
+   "text": "Gita, chapter three, verse thirty-seven. So tonight, say it again: not today.",
    "en": "Gita, chapter three, verse thirty-seven. So tonight, say it again: not today.",
    "cap": [
     [
@@ -248,11 +260,11 @@
     ],
     [
      "say it again:",
-     8
+     7
     ],
     [
      "not today.",
-     11
+     10
     ]
    ],
    "verse_card": {
@@ -260,7 +272,14 @@
     "sa": "काम एष क्रोध एष रजोगुणसमुद्भवः ।\nमहाशनो महापाप्मा विद्ध्येनमिह वैरिणम् ॥",
     "en": "It is desire, it is wrath, begotten by the quality of motion; all-consuming, all-polluting, know thou this as our foe here on earth."
    },
-   "tts": "[calm] गीता, अध्याय तीन, श्लोक सैंतीस। [warmly] तो आज रात, फिर से कहो: आज नहीं।"
+   "tts": "[calm] Gita, chapter three, verse thirty-seven. [warmly] So tonight, say it again: not today.",
+   "hi": "गीता, अध्याय तीन, श्लोक सैंतीस। तो आज रात, फिर से कहो: आज नहीं।"
   }
- ]
+ ],
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ }
 }

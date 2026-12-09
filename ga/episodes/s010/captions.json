@@ -1,24 +1,24 @@
 {
  "l01": [
   [
-   "You swore:",
+   "Swore \"not today\",",
    0
   ],
   [
-   "not today.",
+   "but at eleven you",
    3
   ],
   [
-   "And you did it again?",
-   5
+   "still caved?",
+   7
   ],
   [
-   "Arjuna asked Krishna",
-   10
+   "Arjuna once asked Krishna",
+   9
   ],
   [
    "this exact question.",
-   17
+   13
   ]
  ],
  "l02": [
@@ -28,15 +28,15 @@
   ],
   [
    "just five minutes.",
-   4
+   3
   ],
   [
-   "And in the morning…",
-   7
+   "And in the morning,",
+   6
   ],
   [
    "the same regret.",
-   9
+   10
   ]
  ],
  "l03": [
@@ -46,7 +46,7 @@
   ],
   [
    "Arjuna asked the same thing.",
-   4
+   3
   ]
  ],
  "l04": [
@@ -55,20 +55,24 @@
    0
   ],
   [
-   "why does a man do wrong",
+   "why does a person",
    1
   ],
   [
-   "even when he doesn't want to…",
-   2
+   "do wrong,",
+   5
   ],
   [
-   "as if something",
-   12
+   "even when he doesn't",
+   7
   ],
   [
-   "forces him?",
-   14
+   "want to…",
+   11
+  ],
+  [
+   "as if something forces him?",
+   13
   ]
  ],
  "l05": [
@@ -81,12 +85,8 @@
    3
   ],
   [
-   "born of rajas,",
+   "born of restlessness.",
    6
-  ],
-  [
-   "restless passion.",
-   9
   ]
  ],
  "l06": [
@@ -95,60 +95,64 @@
    0
   ],
   [
-   "it is the great sinner.",
-   5
+   "it is the great",
+   4
   ],
   [
-   "Know this",
+   "sinner.",
+   8
+  ],
+  [
+   "Know",
    9
   ],
   [
-   "as your enemy here.",
-   11
+   "this as your enemy here.",
+   10
   ]
  ],
  "l07": [
   [
-   "Meaning:",
+   "That pull is not",
    0
   ],
   [
-   "that pull",
-   1
+   "you.",
+   4
   ],
   [
-   "is not you.",
-   3
+   "It's a desire,",
+   5
   ],
   [
-   "It is a desire",
-   6
-  ],
-  [
-   "that pulls you.",
-   10
+   "pulling you.",
+   8
   ]
  ],
  "l08": [
   [
-   "Next time",
+   "Next time your hand",
    0
   ],
   [
-   "your hand is pulled,",
-   2
+   "is pulled,",
+   4
   ],
   [
-   "stop and say:",
-   5
+   "stop.",
+   6
   ],
   [
-   "this isn't me,",
+   "Say:",
    7
   ],
   [
-   "this is desire.",
-   10
+   "this isn't me.",
+   8
+  ],
+  [
+   "This is desire.",
+   11
   ]
  ],
  "l09": [
@@ -162,11 +166,11 @@
   ],
   [
    "say it again:",
-   8
+   7
   ],
   [
    "not today.",
-   11
+   10
   ]
  ]
 }
