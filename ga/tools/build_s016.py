@@ -61,7 +61,7 @@ shot("dozing", 0, "dwaraka",
      [A(x=AX, support="stool", pose="sit", speech=False, adjust=DROWSY, actions=NODOFF(0.25, 2, 1.15))],
      cam=[[0,465,DW-150,2.8,1040,"lin"],[1,465,DW-150,3.1,1040,"inout"]],
      fx={"glints":[grey(BELLY, size=210, base=1.0)]}, before=[ST], size="medium")
-shot("eyes close", at("l01",3), "dwaraka",
+shot("eyes close", at("l01",2), "dwaraka",
      [A(x=AX, support="stool", pose="sit", speech=False, adjust=dict(DROWSY, eye=0.5), actions=[["pose",0.1,0.9,{"eye":0.0,"nod":16},"soft"],["pose",1.2,0.2,{"eye":0.7,"nod":4}],["pose",1.6,0.8,{"eye":0.1,"nod":18},"soft"]])],
      cam=[[0,452,DW-215,4.6,860,"lin"],[1,452,DW-215,5.1,860,"inout"]],
      fx={"glints":[grey(BELLY, size=150, base=0.9)]}, before=[ST], size="medium")
@@ -69,7 +69,7 @@ shot("three kinds", at("l01",10), "split",
      [K(x=540, pose="stand", speech=False, actions=[["open_palms",0.15,0.8,{},"soft"],["pose",1.0,0.5,{"smile":0.8,"nod":-3}]])],
      cam=[[0,540,SP,1.8,1250,"lin"],[1,540,SP,1.95,1250,"inout"]],
      fx={"glints":[gold((410,SP+70), size=170, on=[0.2,9]), red((540,SP+90), size=150, on=[0.5,9]), grey((670,SP+70), size=190, on=[0.8,9])]})
-shot("your plate", at("l01",17), "dwaraka",
+shot("your plate", at("l01",16), "dwaraka",
      [A(x=AX, support="stool", pose="sit", speech=False, adjust=dict(DROWSY, nod=16, eye=0.0), actions=[["pose",0.4,0.8,{"nod":20,"lean":5},"soft"]])],
      cam=[[0,450,BELLY[1]-10,3.6,960,"lin"],[1,452,BELLY[1]-5,4.2,960,"inout"]],
      fx={"glints":[grey(BELLY, size=170, base=1.0, peak=0.25, at=[0.6], flash=1.2)]}, before=[ST], size="medium")
@@ -88,7 +88,7 @@ shot("never lunch", at("l03",0), "forest_ashram",
      [K(x=560, pose="stand", speech=False, adjust=KP, actions=[["pose",0.2,0.6,{"smile":1.0,"nod":-4},"soft"]] + BL(1.3))],
      cam=[[0,560,FA,1.6,FEET,"lin"],[1,560,FA-30,1.8,FEET,"inout"]],
      fx={"glints":[on_hand(gold, "krishna", size=110), red((380,FA+60), size=100, base=0.5), grey((740,FA+60), size=120)]})
-shot("as nature", at("l03",7), "forest_ashram",
+shot("as nature", at("l03",4), "forest_ashram",
      [K(x=560, pose="stand", speech=False, actions=[["pose",0.2,0.8,{"nod":4,"smile":0.8},"soft"]] + BL(1.6))],
      cam=[[0,568,FA-HEAD+4,5.4,820,"lin"],[1,566,FA-HEAD+4,6.0,820,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, size=110, base=0.2, at=[0.4]), gold((566,FA-165), size=110, base=0.9)]})
@@ -98,7 +98,7 @@ shot("gold food", at("l04",0), "split",
      cam=[[0,575,SP-200,2.4,900,"lin"],[1,580,SP-215,2.85,900,"inout"]], size="medium",
      fx={"spark":flyer([[0,860,1100],[0.7,{"who":"krishna","joint":"hand","dx":6,"dy":-24},{"ease":"out","arc":50,"flutter":2}],[3.0,{"who":"krishna","joint":"hand","dx":6,"dy":-24},{"flutter":1}]], size=34),
          "glints":[on_hand(gold, "krishna", dy=-24, size=130, on=[0.7,9])]}, after=[["bloom",0.7,1.2,580,1050,420,0.2]])
-shot("strength", at("l04",3), "forest_ashram",
+shot("strength", at("l04",4), "forest_ashram",
      [A(x=430, pose="stand", speech=False, adjust=dict(WORRY, nod=10, lean=3), actions=[["pose",0.5,1.0,{"nod":-4,"lean":-1,"smile":0.8,"brow":0.0},"soft"]] + BL(1.8))],
      cam=[[0,450,FA,1.6,FEET,"lin"],[1,440,FA,1.75,FEET,"inout"]],
      fx={"spark":flyer([[0,820,1020],[0.9,{"who":"arjuna","joint":"heart"},{"ease":"inout","arc":40,"flutter":3}],[3.0,{"who":"arjuna","joint":"heart"},{"flutter":1}]], size=34),
@@ -120,12 +120,12 @@ shot("too hot", at("l05",3), "dwaraka",
      [A(x=480, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.1,0.4,{"arm_near":[70,40],"hn":1},"soft"],["pose",0.8,0.25,dict(TENSE, eye=1.0, arm_near=[20,20], lean=-4)],["pose",1.6,0.6,{"brow":2.0,"lean":0},"soft"]])],
      cam=[[0,520,DW-190,2.7,920,"lin"],[1,515,DW-195,3.1,920,"inout"]], size="medium",
      fx={"glints":[red((560,DW-230), size=150, at=[0.75,1.4,2.1], flash=0.35)]}, after=[["embers",0.7,2.0,16,600,DW-230]])
-shot("restless", at("l05",10), "dwaraka",
+shot("restless", at("l05",11), "dwaraka",
      [A(x=360, pose="stand", speech=False, adjust=dict(TENSE, eye=1.0), actions=[["walk",0.0,0.8,{"from":360,"to":560}],["walk",0.9,0.8,{"from":560,"to":420}],["pose",0.2,0.6,{"brow":3.0},"soft"]])],
      cam=[[0,500,DW,1.35,FEET,"lin"],[1,470,DW,1.45,FEET,"inout"]],
      fx={"spark":flyer([[0,{"who":"arjuna","joint":"crown","dx":40,"dy":-30}],[1.7,{"who":"arjuna","joint":"crown","dx":40,"dy":-30}]], color=RED, flutter=14, trail=0.3, size=34, pulse=0.6),
          "glints":[red(None, who="arjuna", joint="crown", dx=40, dy=-30, size=170)]})
-shot("pain disease", at("l05",14), "split",
+shot("pain disease", at("l05",12), "split",
      [A(x=460, pose="stand", speech=False, adjust=dict(SAD, brow=2.0), actions=[["pose",0.3,0.6,{"nod":14,"lean":4},"soft"]] + BL(1.1))],
      cam=[[0,468,SP-HEAD+4,5.4,820,"lin"],[1,468,SP-HEAD+4,6.0,820,"inout"]], size="medium",
      fx={"glints":[red(None, who="arjuna", joint="heart", dy=-6, size=140, base=0.6)]})
@@ -158,7 +158,7 @@ shot("see yourself", at("l07",9), "dwaraka",
      cam=[[0,560,DW-230,4.0,880,"lin"],[1,560,DW-235,4.4,880,"inout"]], size="medium",
      fx={"glints":[on_hand(gold, "arjuna", size=140, base=1.0), crown("arjuna", color=GOLD, size=90, base=0.1, peak=0.3)]})
 # ============ verse card + loop ============
-shot("card a", at("l07",14,0.1), "cosmic",
+shot("card a", at("l07",10,0.1), "cosmic",
      [K(x=540, pose="stand", speech=False, actions=[["namaste",0.4,1.0,{},"soft"]])],
      cam=[[0,540,CO,1.5,FEET+170,"lin"],[1,540,CO,1.62,FEET+170,"inout"]], verse_card="l08",
      fx={"glints":[gold((540,CO-470), size=160, base=0.9)]}, after=[["bloom",0.0,3.2,540,1100,520,0.2]])

@@ -1,85 +1,89 @@
 {
  "l01": [
   [
-   "After lunch, your eyes",
+   "After lunch,",
    0
   ],
   [
-   "close on their own?",
-   4
+   "you still can't stay",
+   2
   ],
   [
-   "The Gita has",
-   10
+   "awake at two?",
+   6
   ],
   [
-   "three kinds of food…",
-   12
+   "The Gita lists three",
+   9
+  ],
+  [
+   "kinds of food…",
+   13
   ],
   [
    "and your plate",
-   17
+   16
   ],
   [
    "is one of them.",
-   20
+   19
   ]
  ],
  "l02": [
   [
-   "The 2 o'clock meeting,",
+   "The two o'clock meeting,",
    0
   ],
   [
-   "and your head",
+   "and your head keeps dropping.",
    4
-  ],
-  [
-   "keeps dropping.",
-   6
   ]
  ],
  "l03": [
   [
-   "Krishna never",
+   "Krishna never mentioned lunch.",
    0
   ],
   [
-   "named lunch.",
-   2
-  ],
-  [
    "He said:",
-   7
+   4
   ],
   [
-   "as your nature,",
+   "your nature decides",
+   6
+  ],
+  [
+   "the food you love.",
    9
-  ],
-  [
-   "so the food you love.",
-   11
   ]
  ],
  "l04": [
   [
-   "Food that adds life,",
+   "Food that increases life,",
    0
   ],
   [
-   "strength, health and joy,",
-   3
+   "strength,",
+   4
   ],
   [
-   "juicy, lasting,",
+   "health and joy…",
+   5
+  ],
+  [
+   "juicy,",
    8
+  ],
+  [
+   "lasting,",
+   9
   ],
   [
    "pleasing to the heart…",
    10
   ],
   [
-   "is dear to the pure.",
+   "is dear to the sattvic.",
    14
   ]
  ],
@@ -93,60 +97,64 @@
    3
   ],
   [
-   "burning food",
+   "dry, burning food",
    6
   ],
   [
-   "pleases the restless…",
-   10
+   "pleases the rajasic.",
+   9
   ],
   [
-   "it brings pain",
-   14
+   "It brings pain,",
+   12
   ],
   [
-   "and disease.",
-   16
+   "grief and disease.",
+   15
   ]
  ],
  "l06": [
   [
-   "And stale, tasteless,",
+   "And stale,",
    0
   ],
   [
-   "rotten, left-over food",
+   "tasteless,",
+   2
+  ],
+  [
+   "rotten,",
    3
   ],
   [
-   "is dear to the dull.",
-   7
+   "left over…",
+   4
+  ],
+  [
+   "the tamasic love such food.",
+   6
   ]
  ],
  "l07": [
   [
-   "Which one was",
+   "Which one was today's",
    0
   ],
   [
-   "today's plate?",
-   2
+   "plate?",
+   4
   ],
   [
-   "Tomorrow, just eat",
+   "Tomorrow,",
    5
   ],
   [
-   "fresh and simple…",
-   7
+   "eat fresh and simple.",
+   6
   ],
   [
-   "and at two o'clock,",
-   11
-  ],
-  [
-   "see for yourself.",
-   14
+   "See for yourself at two.",
+   10
   ]
  ],
  "l08": [
@@ -155,16 +163,16 @@
    0
   ],
   [
-   "Next time your eyes",
+   "Next time you can't",
    5
   ],
   [
-   "get heavy…",
-   8
+   "stay awake…",
+   9
   ],
   [
    "look at your plate.",
-   10
+   11
   ]
  ]
 }

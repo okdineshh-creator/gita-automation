@@ -90,7 +90,7 @@
    "name": "eyes close",
    "at": {
     "line": "l01",
-    "word": 3,
+    "word": 2,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -215,7 +215,7 @@
    "name": "your plate",
    "at": {
     "line": "l01",
-    "word": 17,
+    "word": 16,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -550,7 +550,7 @@
    "name": "as nature",
    "at": {
     "line": "l03",
-    "word": 7,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -673,7 +673,7 @@
    "name": "strength",
    "at": {
     "line": "l04",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1017,7 +1017,7 @@
    "name": "restless",
    "at": {
     "line": "l05",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1082,7 +1082,7 @@
    "name": "pain disease",
    "at": {
     "line": "l05",
-    "word": 14,
+    "word": 12,
     "lead": 0.06
    },
    "set": "split",
@@ -1519,7 +1519,7 @@
    "name": "card a",
    "at": {
     "line": "l07",
-    "word": 14,
+    "word": 10,
     "lead": 0.1
    },
    "set": "cosmic",
@@ -1640,7 +1640,7 @@
   },
   {
    "name": "loop",
-   "at": 57.766666666666666,
+   "at": 58.833333333333336,
    "loop": true
   }
  ]

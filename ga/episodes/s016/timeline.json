@@ -1,710 +1,690 @@
 {
- "duration": 59.166666666666664,
+ "duration": 60.233333333333334,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "लंच के बाद आँखें अपने आप बंद होने लगती हैं? गीता में खाने की तीन क़िस्में हैं… और तुम्हारी थाली उनमें से एक है।",
+   "text": "After lunch, you still can't stay awake at two? The Gita lists three kinds of food… and your plate is one of them.",
    "start": 0.08,
-   "end": 8.553,
+   "end": 7.871,
    "words": [
     {
-     "text": "लंच",
-     "start": 0.21,
-     "end": 0.45
+     "text": "After",
+     "start": 0.08,
+     "end": 0.38
     },
     {
-     "text": "के",
-     "start": 0.49,
-     "end": 0.61
+     "text": "lunch",
+     "start": 0.46,
+     "end": 1.1
     },
     {
-     "text": "बाद",
-     "start": 0.69,
-     "end": 1.17
+     "text": "you",
+     "start": 1.26,
+     "end": 1.42
     },
     {
-     "text": "आँखें",
-     "start": 1.25,
-     "end": 1.61
+     "text": "still",
+     "start": 1.58,
+     "end": 1.74
     },
     {
-     "text": "अपने",
-     "start": 1.65,
-     "end": 1.97
+     "text": "cant",
+     "start": 1.82,
+     "end": 1.98
     },
     {
-     "text": "आप",
-     "start": 2.05,
-     "end": 2.21
+     "text": "stay",
+     "start": 2.06,
+     "end": 2.14
     },
     {
-     "text": "बंद",
-     "start": 2.25,
-     "end": 2.41
+     "text": "awake",
+     "start": 2.22,
+     "end": 2.46
     },
     {
-     "text": "होने",
-     "start": 2.45,
-     "end": 2.61
+     "text": "at",
+     "start": 2.54,
+     "end": 2.62
     },
     {
-     "text": "लगती",
-     "start": 2.65,
-     "end": 2.93
+     "text": "two",
+     "start": 2.7,
+     "end": 3.18
     },
     {
-     "text": "हैं",
-     "start": 2.97,
-     "end": 3.37
+     "text": "The",
+     "start": 3.553,
+     "end": 3.58
     },
     {
-     "text": "गीता",
-     "start": 3.73,
-     "end": 4.05
+     "text": "Gita",
+     "start": 3.66,
+     "end": 3.98
     },
     {
-     "text": "में",
-     "start": 4.13,
-     "end": 4.37
+     "text": "lists",
+     "start": 4.18,
+     "end": 4.38
     },
     {
-     "text": "खाने",
-     "start": 4.45,
-     "end": 4.77
+     "text": "three",
+     "start": 4.46,
+     "end": 4.7
     },
     {
-     "text": "की",
-     "start": 4.85,
-     "end": 5.09
+     "text": "kinds",
+     "start": 4.78,
+     "end": 5.02
     },
     {
-     "text": "तीन",
-     "start": 5.13,
-     "end": 5.33
+     "text": "of",
+     "start": 5.1,
+     "end": 5.18
     },
     {
-     "text": "क़िस्में",
-     "start": 5.41,
-     "end": 5.73
+     "text": "food",
+     "start": 5.26,
+     "end": 5.9
     },
     {
-     "text": "हैं",
-     "start": 5.77,
-     "end": 6.25
+     "text": "and",
+     "start": 6.02,
+     "end": 6.14
     },
     {
-     "text": "और",
-     "start": 6.29,
-     "end": 6.45
+     "text": "your",
+     "start": 6.22,
+     "end": 6.46
     },
     {
-     "text": "तुम्हारी",
-     "start": 6.53,
-     "end": 6.93
+     "text": "plate",
+     "start": 6.62,
+     "end": 6.78
     },
     {
-     "text": "थाली",
-     "start": 7.01,
-     "end": 7.49
+     "text": "is",
+     "start": 6.86,
+     "end": 7.02
     },
     {
-     "text": "उनमें",
-     "start": 7.53,
-     "end": 7.77
+     "text": "one",
+     "start": 7.18,
+     "end": 7.26
     },
     {
-     "text": "से",
-     "start": 7.81,
-     "end": 7.97
+     "text": "of",
+     "start": 7.34,
+     "end": 7.42
     },
     {
-     "text": "एक",
-     "start": 8.05,
-     "end": 8.25
-    },
-    {
-     "text": "है",
-     "start": 8.29,
-     "end": 8.553
+     "text": "them",
+     "start": 7.5,
+     "end": 7.871
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "दो बजे की मीटिंग, और सिर झुकता जा रहा है।",
-   "start": 8.793,
-   "end": 13.409,
+   "text": "The two o'clock meeting, and your head keeps dropping.",
+   "start": 8.111,
+   "end": 12.621,
    "words": [
     {
-     "text": "दो",
-     "start": 8.793,
-     "end": 9.014
+     "text": "The",
+     "start": 8.902,
+     "end": 9.062
     },
     {
-     "text": "बजे",
-     "start": 9.094,
-     "end": 9.294
+     "text": "two",
+     "start": 9.142,
+     "end": 9.222
     },
     {
-     "text": "की",
-     "start": 9.334,
-     "end": 9.454
+     "text": "oclock",
+     "start": 9.302,
+     "end": 9.702
     },
     {
-     "text": "मीटिंग",
-     "start": 9.494,
-     "end": 10.094
+     "text": "meeting",
+     "start": 9.782,
+     "end": 10.502
     },
     {
-     "text": "और",
-     "start": 11.174,
-     "end": 11.494
+     "text": "and",
+     "start": 10.742,
+     "end": 10.902
     },
     {
-     "text": "सिर",
-     "start": 11.894,
-     "end": 12.054
+     "text": "your",
+     "start": 11.022,
+     "end": 11.142
     },
     {
-     "text": "झुकता",
-     "start": 12.134,
-     "end": 12.534
+     "text": "head",
+     "start": 11.222,
+     "end": 11.462
     },
     {
-     "text": "जा",
-     "start": 12.614,
-     "end": 12.734
+     "text": "keeps",
+     "start": 11.542,
+     "end": 11.862
     },
     {
-     "text": "रहा",
-     "start": 12.774,
-     "end": 13.014
-    },
-    {
-     "text": "है",
-     "start": 13.054,
-     "end": 13.409
+     "text": "dropping",
+     "start": 11.942,
+     "end": 12.621
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने लंच का नाम नहीं लिया। उन्होंने बताया: जैसा स्वभाव, वैसा प्यारा खाना।",
-   "start": 13.649,
-   "end": 19.996,
+   "text": "Krishna never mentioned lunch. He said: your nature decides the food you love.",
+   "start": 12.861,
+   "end": 18.225,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 13.649,
-     "end": 13.946
+     "text": "Krishna",
+     "start": 12.88,
+     "end": 13.28
     },
     {
-     "text": "ने",
-     "start": 14.026,
-     "end": 14.186
+     "text": "never",
+     "start": 13.36,
+     "end": 13.6
     },
     {
-     "text": "लंच",
-     "start": 14.346,
-     "end": 14.586
+     "text": "mentioned",
+     "start": 13.68,
+     "end": 14.08
     },
     {
-     "text": "का",
-     "start": 14.666,
-     "end": 14.746
+     "text": "lunch",
+     "start": 14.16,
+     "end": 14.92
     },
     {
-     "text": "नाम",
-     "start": 14.826,
-     "end": 14.986
+     "text": "He",
+     "start": 15.2,
+     "end": 15.36
     },
     {
-     "text": "नहीं",
-     "start": 15.066,
-     "end": 15.266
+     "text": "said",
+     "start": 15.52,
+     "end": 15.92
     },
     {
-     "text": "लिया",
-     "start": 15.306,
-     "end": 16.106
+     "text": "your",
+     "start": 16.16,
+     "end": 16.32
     },
     {
-     "text": "उन्होंने",
-     "start": 16.146,
-     "end": 16.426
+     "text": "nature",
+     "start": 16.4,
+     "end": 16.8
     },
     {
-     "text": "बताया",
-     "start": 16.466,
-     "end": 16.906
+     "text": "decides",
+     "start": 16.92,
+     "end": 17.28
     },
     {
-     "text": "जैसा",
-     "start": 17.466,
-     "end": 17.786
+     "text": "the",
+     "start": 17.36,
+     "end": 17.44
     },
     {
-     "text": "स्वभाव",
-     "start": 17.866,
-     "end": 18.666
+     "text": "food",
+     "start": 17.56,
+     "end": 17.68
     },
     {
-     "text": "वैसा",
-     "start": 18.746,
-     "end": 19.066
+     "text": "you",
+     "start": 17.76,
+     "end": 17.84
     },
     {
-     "text": "प्यारा",
-     "start": 19.146,
-     "end": 19.426
-    },
-    {
-     "text": "खाना",
-     "start": 19.466,
-     "end": 19.996
+     "text": "love",
+     "start": 18.04,
+     "end": 18.225
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जो खाना उम्र, ताक़त, सेहत और ख़ुशी बढ़ाए, रसीला, टिकाऊ और मन को भाए… वो सात्त्विक को प्यारा है।",
-   "start": 20.316,
-   "end": 29.259,
+   "text": "Food that increases life, strength, health and joy… juicy, lasting, pleasing to the heart… is dear to the sattvic.",
+   "start": 18.545,
+   "end": 28.14,
    "words": [
     {
-     "text": "जो",
-     "start": 20.547,
-     "end": 20.6
+     "text": "Food",
+     "start": 18.62,
+     "end": 18.86
     },
     {
-     "text": "खाना",
-     "start": 20.64,
-     "end": 21.16
+     "text": "that",
+     "start": 18.94,
+     "end": 19.1
     },
     {
-     "text": "उम्र",
-     "start": 21.24,
-     "end": 21.72
+     "text": "increases",
+     "start": 19.26,
+     "end": 19.74
     },
     {
-     "text": "ताक़त",
-     "start": 21.88,
-     "end": 22.56
+     "text": "life",
+     "start": 19.82,
+     "end": 20.46
     },
     {
-     "text": "सेहत",
-     "start": 22.68,
-     "end": 23.16
+     "text": "strength",
+     "start": 20.54,
+     "end": 21.34
     },
     {
-     "text": "और",
-     "start": 23.24,
-     "end": 23.4
+     "text": "health",
+     "start": 21.58,
+     "end": 21.82
     },
     {
-     "text": "ख़ुशी",
-     "start": 23.48,
-     "end": 23.8
+     "text": "and",
+     "start": 21.9,
+     "end": 22.06
     },
     {
-     "text": "बढ़ाए",
-     "start": 23.84,
-     "end": 24.68
+     "text": "joy",
+     "start": 22.14,
+     "end": 23.1
     },
     {
-     "text": "रसीला",
-     "start": 24.76,
-     "end": 25.48
+     "text": "juicy",
+     "start": 23.26,
+     "end": 24.06
     },
     {
-     "text": "टिकाऊ",
-     "start": 25.533,
-     "end": 26.12
+     "text": "lasting",
+     "start": 24.14,
+     "end": 25.02
     },
     {
-     "text": "और",
-     "start": 26.16,
-     "end": 26.36
+     "text": "pleasing",
+     "start": 25.14,
+     "end": 25.5
     },
     {
-     "text": "मन",
-     "start": 26.44,
-     "end": 26.52
+     "text": "to",
+     "start": 25.58,
+     "end": 25.66
     },
     {
-     "text": "को",
-     "start": 26.68,
-     "end": 26.76
+     "text": "the",
+     "start": 25.7,
+     "end": 25.74
     },
     {
-     "text": "भाए",
-     "start": 26.84,
-     "end": 27.64
+     "text": "heart",
+     "start": 25.82,
+     "end": 26.62
     },
     {
-     "text": "वो",
-     "start": 27.72,
-     "end": 27.96
+     "text": "is",
+     "start": 26.74,
+     "end": 26.86
     },
     {
-     "text": "सात्त्विक",
-     "start": 28.0,
-     "end": 28.44
+     "text": "dear",
+     "start": 26.94,
+     "end": 27.18
     },
     {
-     "text": "को",
-     "start": 28.493,
-     "end": 28.6
+     "text": "to",
+     "start": 27.26,
+     "end": 27.34
     },
     {
-     "text": "प्यारा",
-     "start": 28.627,
-     "end": 28.88
+     "text": "the",
+     "start": 27.38,
+     "end": 27.42
     },
     {
-     "text": "है",
-     "start": 28.92,
-     "end": 29.259
+     "text": "sattvic",
+     "start": 27.5,
+     "end": 28.14
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "कड़वा, खट्टा, नमकीन, बहुत गरम, तीखा और जलन वाला खाना राजसी को भाता है… वो दुख और रोग देता है।",
-   "start": 29.499,
-   "end": 38.582,
+   "text": "Bitter, sour, salty, too hot, pungent, dry, burning food pleases the rajasik. It brings pain, grief and disease.",
+   "start": 28.38,
+   "end": 38.808,
    "words": [
     {
-     "text": "कड़वा",
-     "start": 29.499,
-     "end": 30.204
+     "text": "Bitter",
+     "start": 28.568,
+     "end": 29.088
     },
     {
-     "text": "खट्टा",
-     "start": 30.284,
-     "end": 31.084
+     "text": "sour",
+     "start": 29.288,
+     "end": 29.848
     },
     {
-     "text": "नमकीन",
-     "start": 31.124,
-     "end": 32.124
+     "text": "salty",
+     "start": 30.008,
+     "end": 30.688
     },
     {
-     "text": "बहुत",
-     "start": 32.204,
-     "end": 32.524
+     "text": "too",
+     "start": 30.888,
+     "end": 31.128
     },
     {
-     "text": "गरम",
-     "start": 32.564,
-     "end": 33.164
+     "text": "hot",
+     "start": 31.208,
+     "end": 31.728
     },
     {
-     "text": "तीखा",
-     "start": 33.204,
-     "end": 33.644
+     "text": "pungent",
+     "start": 31.928,
+     "end": 32.688
     },
     {
-     "text": "और",
-     "start": 33.724,
-     "end": 33.924
+     "text": "dry",
+     "start": 32.888,
+     "end": 33.568
     },
     {
-     "text": "जलन",
-     "start": 34.044,
-     "end": 34.284
+     "text": "burning",
+     "start": 33.848,
+     "end": 34.248
     },
     {
-     "text": "वाला",
-     "start": 34.364,
-     "end": 34.564
+     "text": "food",
+     "start": 34.328,
+     "end": 34.648
     },
     {
-     "text": "खाना",
-     "start": 34.604,
-     "end": 35.004
+     "text": "pleases",
+     "start": 34.728,
+     "end": 35.128
     },
     {
-     "text": "राजसी",
-     "start": 35.084,
-     "end": 35.484
+     "text": "the",
+     "start": 35.208,
+     "end": 35.288
     },
     {
-     "text": "को",
-     "start": 35.564,
-     "end": 35.644
+     "text": "rajasik",
+     "start": 35.288,
+     "end": 35.848
     },
     {
-     "text": "भाता",
-     "start": 35.684,
-     "end": 35.964
+     "text": "It",
+     "start": 36.248,
+     "end": 36.328
     },
     {
-     "text": "है",
-     "start": 36.004,
-     "end": 36.684
+     "text": "brings",
+     "start": 36.408,
+     "end": 36.648
     },
     {
-     "text": "वो",
-     "start": 36.764,
-     "end": 36.844
+     "text": "pain",
+     "start": 36.728,
+     "end": 37.328
     },
     {
-     "text": "दुख",
-     "start": 37.004,
-     "end": 37.324
+     "text": "grief",
+     "start": 37.368,
+     "end": 37.848
     },
     {
-     "text": "और",
-     "start": 37.404,
-     "end": 37.564
+     "text": "and",
+     "start": 37.928,
+     "end": 38.008
     },
     {
-     "text": "रोग",
-     "start": 37.644,
-     "end": 37.884
-    },
-    {
-     "text": "देता",
-     "start": 37.964,
-     "end": 38.231
-    },
-    {
-     "text": "है",
-     "start": 38.257,
-     "end": 38.582
+     "text": "disease",
+     "start": 38.221,
+     "end": 38.808
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "और बासी, बेस्वाद, सड़ा और जूठा खाना तामसी को प्यारा है।",
-   "start": 38.822,
-   "end": 43.797,
+   "text": "And stale, tasteless, rotten, left over… the tamasic love such food.",
+   "start": 39.048,
+   "end": 45.451,
    "words": [
     {
-     "text": "और",
-     "start": 38.859,
-     "end": 39.019
+     "text": "And",
+     "start": 39.048,
+     "end": 39.192
     },
     {
-     "text": "बासी",
-     "start": 39.059,
-     "end": 39.819
+     "text": "stale",
+     "start": 39.272,
+     "end": 40.072
     },
     {
-     "text": "बेस्वाद",
-     "start": 39.859,
-     "end": 40.779
+     "text": "tasteless",
+     "start": 40.232,
+     "end": 41.192
     },
     {
-     "text": "सड़ा",
-     "start": 40.859,
-     "end": 41.259
+     "text": "rotten",
+     "start": 41.272,
+     "end": 42.072
     },
     {
-     "text": "और",
-     "start": 41.339,
-     "end": 41.499
+     "text": "left",
+     "start": 42.152,
+     "end": 42.472
     },
     {
-     "text": "जूठा",
-     "start": 41.579,
-     "end": 41.979
+     "text": "over",
+     "start": 42.472,
+     "end": 43.352
     },
     {
-     "text": "खाना",
-     "start": 42.059,
-     "end": 42.379
+     "text": "the",
+     "start": 43.432,
+     "end": 43.512
     },
     {
-     "text": "तामसी",
-     "start": 42.619,
-     "end": 42.979
+     "text": "tamasic",
+     "start": 43.592,
+     "end": 44.072
     },
     {
-     "text": "को",
-     "start": 43.019,
-     "end": 43.099
+     "text": "love",
+     "start": 44.232,
+     "end": 44.552
     },
     {
-     "text": "प्यारा",
-     "start": 43.179,
-     "end": 43.419
+     "text": "such",
+     "start": 44.632,
+     "end": 44.872
     },
     {
-     "text": "है",
-     "start": 43.499,
-     "end": 43.797
+     "text": "food",
+     "start": 44.952,
+     "end": 45.451
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "आज की थाली कौन-सी थी? कल बस ताज़ा और सादा खाओ… और दो बजे ख़ुद देखना।",
-   "start": 44.117,
-   "end": 50.291,
+   "text": "Which one was today's plate? Tomorrow, eat fresh and simple. See for yourself at two.",
+   "start": 45.771,
+   "end": 51.984,
    "words": [
     {
-     "text": "आज",
-     "start": 44.117,
-     "end": 44.336
+     "text": "Which",
+     "start": 45.83,
+     "end": 46.07
     },
     {
-     "text": "की",
-     "start": 44.416,
-     "end": 44.576
+     "text": "one",
+     "start": 46.15,
+     "end": 46.23
     },
     {
-     "text": "थाली",
-     "start": 44.736,
-     "end": 45.056
+     "text": "was",
+     "start": 46.31,
+     "end": 46.55
     },
     {
-     "text": "कौनसी",
-     "start": 45.096,
-     "end": 45.416
+     "text": "todays",
+     "start": 46.71,
+     "end": 46.95
     },
     {
-     "text": "थी",
-     "start": 45.456,
-     "end": 45.896
+     "text": "plate",
+     "start": 47.03,
+     "end": 47.59
     },
     {
-     "text": "कल",
-     "start": 46.243,
-     "end": 46.336
+     "text": "Tomorrow",
+     "start": 48.23,
+     "end": 48.51
     },
     {
-     "text": "बस",
-     "start": 46.416,
-     "end": 46.736
+     "text": "eat",
+     "start": 48.71,
+     "end": 48.95
     },
     {
-     "text": "ताज़ा",
-     "start": 46.776,
-     "end": 47.216
+     "text": "fresh",
+     "start": 49.11,
+     "end": 49.43
     },
     {
-     "text": "और",
-     "start": 47.296,
-     "end": 47.456
+     "text": "and",
+     "start": 49.55,
+     "end": 49.67
     },
     {
-     "text": "सादा",
-     "start": 47.536,
-     "end": 47.856
+     "text": "simple",
+     "start": 49.75,
+     "end": 50.35
     },
     {
-     "text": "खाओ",
-     "start": 47.936,
-     "end": 48.576
+     "text": "See",
+     "start": 50.55,
+     "end": 50.71
     },
     {
-     "text": "और",
-     "start": 48.656,
-     "end": 48.816
+     "text": "for",
+     "start": 50.75,
+     "end": 50.79
     },
     {
-     "text": "दो",
-     "start": 48.896,
-     "end": 48.976
+     "text": "yourself",
+     "start": 50.87,
+     "end": 51.27
     },
     {
-     "text": "बजे",
-     "start": 49.056,
-     "end": 49.376
+     "text": "at",
+     "start": 51.35,
+     "end": 51.51
     },
     {
-     "text": "ख़ुद",
-     "start": 49.536,
-     "end": 49.696
-    },
-    {
-     "text": "देखना",
-     "start": 49.776,
-     "end": 50.291
+     "text": "two",
+     "start": 51.59,
+     "end": 51.984
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय सत्रह, श्लोक आठ। अगली बार आँखें भारी हों… तो थाली देखना।",
-   "start": 50.531,
-   "end": 57.606,
+   "text": "Gita, chapter seventeen, verse eight. Next time you can't stay awake… look at your plate.",
+   "start": 52.224,
+   "end": 58.679,
    "words": [
     {
-     "text": "गीता",
-     "start": 50.628,
-     "end": 51.348
+     "text": "Gita",
+     "start": 52.279,
+     "end": 52.879
     },
     {
-     "text": "अध्याय",
-     "start": 51.428,
-     "end": 51.828
+     "text": "chapter",
+     "start": 53.079,
+     "end": 53.399
     },
     {
-     "text": "सत्रह",
-     "start": 51.908,
-     "end": 52.628
+     "text": "seventeen",
+     "start": 53.479,
+     "end": 54.199
     },
     {
-     "text": "श्लोक",
-     "start": 52.708,
-     "end": 53.028
+     "text": "verse",
+     "start": 54.359,
+     "end": 54.599
     },
     {
-     "text": "आठ",
-     "start": 53.268,
-     "end": 53.788
+     "text": "eight",
+     "start": 54.679,
+     "end": 55.279
     },
     {
-     "text": "अगली",
-     "start": 54.068,
-     "end": 54.388
+     "text": "Next",
+     "start": 55.639,
+     "end": 55.879
     },
     {
-     "text": "बार",
-     "start": 54.468,
-     "end": 54.708
+     "text": "time",
+     "start": 55.999,
+     "end": 56.119
     },
     {
-     "text": "आँखें",
-     "start": 54.868,
-     "end": 55.268
+     "text": "you",
+     "start": 56.199,
+     "end": 56.279
     },
     {
-     "text": "भारी",
-     "start": 55.308,
-     "end": 55.668
+     "text": "cant",
+     "start": 56.319,
+     "end": 56.519
     },
     {
-     "text": "हों",
-     "start": 55.748,
-     "end": 56.228
+     "text": "stay",
+     "start": 56.599,
+     "end": 56.679
     },
     {
-     "text": "तो",
-     "start": 56.388,
-     "end": 56.548
+     "text": "awake",
+     "start": 56.759,
+     "end": 57.439
     },
     {
-     "text": "थाली",
-     "start": 56.628,
-     "end": 56.948
+     "text": "look",
+     "start": 57.719,
+     "end": 57.799
     },
     {
-     "text": "देखना",
-     "start": 57.028,
-     "end": 57.606
+     "text": "at",
+     "start": 57.879,
+     "end": 57.959
+    },
+    {
+     "text": "your",
+     "start": 58.039,
+     "end": 58.119
+    },
+    {
+     "text": "plate",
+     "start": 58.319,
+     "end": 58.679
     }
    ]
   }
