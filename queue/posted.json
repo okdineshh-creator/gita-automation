@@ -147,5 +147,11 @@
     "notes": [
       "YT 429 burst on attempts 1-2; succeeded on attempt 3"
     ]
+  },
+  {
+    "id": "s010",
+    "slot_ist": "2026-12-09T13:00",
+    "status": "in_progress",
+    "claimed_at": "2026-12-09T07:32:30Z"
   }
 ]
