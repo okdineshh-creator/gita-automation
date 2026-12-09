@@ -1,581 +1,611 @@
 {
- "duration": 50.86666666666667,
+ "duration": 50.46666666666667,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "पाँच काम शुरू किए, पूरा एक भी नहीं? कृष्ण ने ऐसी बुद्धि का नाम रखा था: बहुत शाखाओं वाली।",
+   "text": "Five things started, but you still haven't finished one? Krishna had a name for that kind of mind: many-branched.",
    "start": 0.08,
-   "end": 7.45,
+   "end": 7.788,
    "words": [
     {
-     "text": "पाँच",
-     "start": 0.08,
-     "end": 0.352
+     "text": "Five",
+     "start": 0.14,
+     "end": 0.38
     },
     {
-     "text": "काम",
-     "start": 0.432,
-     "end": 0.592
+     "text": "things",
+     "start": 0.46,
+     "end": 0.7
     },
     {
-     "text": "शुरू",
-     "start": 0.672,
-     "end": 0.885
+     "text": "started",
+     "start": 0.78,
+     "end": 1.5
     },
     {
-     "text": "किए",
-     "start": 0.912,
-     "end": 1.432
+     "text": "but",
+     "start": 1.66,
+     "end": 1.82
     },
     {
-     "text": "पूरा",
-     "start": 1.632,
-     "end": 1.952
+     "text": "you",
+     "start": 2.06,
+     "end": 2.22
     },
     {
-     "text": "एक",
-     "start": 2.192,
-     "end": 2.272
+     "text": "still",
+     "start": 2.3,
+     "end": 2.54
     },
     {
-     "text": "भी",
-     "start": 2.352,
-     "end": 2.472
+     "text": "havent",
+     "start": 2.62,
+     "end": 2.86
     },
     {
-     "text": "नहीं",
-     "start": 2.512,
-     "end": 2.992
+     "text": "finished",
+     "start": 3.06,
+     "end": 3.26
     },
     {
-     "text": "कृष्ण",
-     "start": 3.299,
-     "end": 3.552
+     "text": "one",
+     "start": 3.34,
+     "end": 3.82
     },
     {
-     "text": "ने",
-     "start": 3.632,
-     "end": 3.952
+     "text": "Krishna",
+     "start": 4.14,
+     "end": 4.54
     },
     {
-     "text": "ऐसी",
-     "start": 4.112,
-     "end": 4.352
+     "text": "had",
+     "start": 4.62,
+     "end": 4.7
     },
     {
-     "text": "बुद्धि",
-     "start": 4.392,
-     "end": 4.592
+     "text": "a",
+     "start": 4.78,
+     "end": 4.86
     },
     {
-     "text": "का",
-     "start": 4.672,
-     "end": 4.832
+     "text": "name",
+     "start": 4.98,
+     "end": 5.1
     },
     {
-     "text": "नाम",
-     "start": 4.872,
-     "end": 5.032
+     "text": "for",
+     "start": 5.18,
+     "end": 5.26
     },
     {
-     "text": "रखा",
-     "start": 5.072,
-     "end": 5.312
+     "text": "that",
+     "start": 5.34,
+     "end": 5.42
     },
     {
-     "text": "था",
-     "start": 5.392,
-     "end": 6.032
+     "text": "kind",
+     "start": 5.5,
+     "end": 5.66
     },
     {
-     "text": "बहुत",
-     "start": 6.112,
-     "end": 6.512
+     "text": "of",
+     "start": 5.74,
+     "end": 5.82
     },
     {
-     "text": "शाखाओं",
-     "start": 6.552,
-     "end": 6.992
+     "text": "mind",
+     "start": 5.9,
+     "end": 6.78
     },
     {
-     "text": "वाली",
-     "start": 7.032,
-     "end": 7.45
+     "text": "manybranched",
+     "start": 6.9,
+     "end": 7.788
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "कोर्स, साइड बिज़नेस, जिम, ब्लॉग, नया आइडिया… सब बीस प्रतिशत पर अटके हैं।",
-   "start": 7.69,
-   "end": 16.323,
+   "text": "A course, a side business, the gym, a blog, a new idea… all stuck a fifth of the way in.",
+   "start": 8.028,
+   "end": 16.689,
    "words": [
     {
-     "text": "कोर्स",
-     "start": 8.498,
-     "end": 9.378
+     "text": "A",
+     "start": 8.9,
+     "end": 8.98
     },
     {
-     "text": "साइड",
-     "start": 9.458,
-     "end": 9.778
+     "text": "course",
+     "start": 9.14,
+     "end": 9.94
     },
     {
-     "text": "बिज़नेस",
-     "start": 9.858,
-     "end": 10.738
+     "text": "a",
+     "start": 9.98,
+     "end": 10.02
     },
     {
-     "text": "जिम",
-     "start": 10.818,
-     "end": 11.698
+     "text": "side",
+     "start": 10.1,
+     "end": 10.42
     },
     {
-     "text": "ब्लॉग",
-     "start": 11.725,
-     "end": 12.738
+     "text": "business",
+     "start": 10.5,
+     "end": 11.3
     },
     {
-     "text": "नया",
-     "start": 12.818,
-     "end": 13.058
+     "text": "the",
+     "start": 11.34,
+     "end": 11.38
     },
     {
-     "text": "आइडिया",
-     "start": 13.138,
-     "end": 14.258
+     "text": "gym",
+     "start": 11.54,
+     "end": 12.26
     },
     {
-     "text": "सब",
-     "start": 14.418,
-     "end": 14.658
+     "text": "a",
+     "start": 12.34,
+     "end": 12.42
     },
     {
-     "text": "बीस",
-     "start": 14.818,
-     "end": 15.058
+     "text": "blog",
+     "start": 12.5,
+     "end": 13.22
     },
     {
-     "text": "प्रतिशत",
-     "start": 15.138,
-     "end": 15.538
+     "text": "a",
+     "start": 13.26,
+     "end": 13.3
     },
     {
-     "text": "पर",
-     "start": 15.578,
-     "end": 15.698
+     "text": "new",
+     "start": 13.38,
+     "end": 13.54
     },
     {
-     "text": "अटके",
-     "start": 15.738,
-     "end": 16.018
+     "text": "idea",
+     "start": 13.62,
+     "end": 14.58
     },
     {
-     "text": "हैं",
-     "start": 16.058,
-     "end": 16.323
+     "text": "all",
+     "start": 14.7,
+     "end": 14.82
+    },
+    {
+     "text": "stuck",
+     "start": 14.9,
+     "end": 15.22
+    },
+    {
+     "text": "a",
+     "start": 15.3,
+     "end": 15.46
+    },
+    {
+     "text": "fifth",
+     "start": 15.54,
+     "end": 15.78
+    },
+    {
+     "text": "of",
+     "start": 15.86,
+     "end": 15.94
+    },
+    {
+     "text": "the",
+     "start": 15.98,
+     "end": 16.02
+    },
+    {
+     "text": "way",
+     "start": 16.14,
+     "end": 16.26
+    },
+    {
+     "text": "in",
+     "start": 16.34,
+     "end": 16.689
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "युद्ध से ठीक पहले, कृष्ण ने अर्जुन को बुद्धि के बारे में ये बताया।",
-   "start": 16.563,
-   "end": 21.555,
+   "text": "Right before the battle, Krishna told Arjuna this about the mind.",
+   "start": 16.929,
+   "end": 21.247,
    "words": [
     {
-     "text": "युद्ध",
-     "start": 16.617,
-     "end": 16.857
+     "text": "Right",
+     "start": 16.962,
+     "end": 17.202
     },
     {
-     "text": "से",
-     "start": 16.937,
-     "end": 17.177
+     "text": "before",
+     "start": 17.362,
+     "end": 17.522
     },
     {
-     "text": "ठीक",
-     "start": 17.257,
-     "end": 17.577
+     "text": "the",
+     "start": 17.562,
+     "end": 17.602
     },
     {
-     "text": "पहले",
-     "start": 17.617,
-     "end": 18.217
+     "text": "battle",
+     "start": 17.682,
+     "end": 18.402
     },
     {
-     "text": "कृष्ण",
-     "start": 18.457,
-     "end": 18.777
+     "text": "Krishna",
+     "start": 18.562,
+     "end": 18.962
     },
     {
-     "text": "ने",
-     "start": 18.857,
-     "end": 19.017
+     "text": "told",
+     "start": 19.002,
+     "end": 19.202
     },
     {
-     "text": "अर्जुन",
-     "start": 19.057,
-     "end": 19.337
+     "text": "Arjuna",
+     "start": 19.282,
+     "end": 19.762
     },
     {
-     "text": "को",
-     "start": 19.417,
-     "end": 19.577
+     "text": "this",
+     "start": 19.842,
+     "end": 20.242
     },
     {
-     "text": "बुद्धि",
-     "start": 19.737,
-     "end": 20.057
+     "text": "about",
+     "start": 20.402,
+     "end": 20.562
     },
     {
-     "text": "के",
-     "start": 20.137,
-     "end": 20.217
+     "text": "the",
+     "start": 20.602,
+     "end": 20.642
     },
     {
-     "text": "बारे",
-     "start": 20.297,
-     "end": 20.497
-    },
-    {
-     "text": "में",
-     "start": 20.537,
-     "end": 20.697
-    },
-    {
-     "text": "ये",
-     "start": 20.857,
-     "end": 20.937
-    },
-    {
-     "text": "बताया",
-     "start": 21.017,
-     "end": 21.555
+     "text": "mind",
+     "start": 20.722,
+     "end": 21.247
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "कुरुनंदन, पक्के इरादे वाली बुद्धि एक ही होती है।",
-   "start": 21.875,
-   "end": 25.729,
+   "text": "Joy of the Kurus, a firmly resolved mind is only one.",
+   "start": 21.567,
+   "end": 25.909,
    "words": [
     {
-     "text": "कुरुनंदन",
-     "start": 21.875,
-     "end": 22.957
+     "text": "Joy",
+     "start": 21.698,
+     "end": 21.938
     },
     {
-     "text": "पक्के",
-     "start": 23.037,
-     "end": 23.397
+     "text": "of",
+     "start": 22.018,
+     "end": 22.098
     },
     {
-     "text": "इरादे",
-     "start": 23.437,
-     "end": 23.757
+     "text": "the",
+     "start": 22.138,
+     "end": 22.178
     },
     {
-     "text": "वाली",
-     "start": 23.837,
-     "end": 23.997
+     "text": "Kurus",
+     "start": 22.258,
+     "end": 22.938
     },
     {
-     "text": "बुद्धि",
-     "start": 24.077,
-     "end": 24.557
+     "text": "a",
+     "start": 23.138,
+     "end": 23.298
     },
     {
-     "text": "एक",
-     "start": 24.717,
-     "end": 24.877
+     "text": "firmly",
+     "start": 23.378,
+     "end": 23.778
     },
     {
-     "text": "ही",
-     "start": 24.917,
-     "end": 25.037
+     "text": "resolved",
+     "start": 24.018,
+     "end": 24.258
     },
     {
-     "text": "होती",
-     "start": 25.09,
-     "end": 25.357
+     "text": "mind",
+     "start": 24.458,
+     "end": 24.658
     },
     {
-     "text": "है",
-     "start": 25.397,
-     "end": 25.729
+     "text": "is",
+     "start": 24.778,
+     "end": 24.898
+    },
+    {
+     "text": "only",
+     "start": 24.978,
+     "end": 25.378
+    },
+    {
+     "text": "one",
+     "start": 25.458,
+     "end": 25.909
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "पर जिनका इरादा पक्का नहीं, उनकी सोच बहुत शाखाओं वाली और अंतहीन होती है।",
-   "start": 25.969,
-   "end": 32.822,
+   "text": "But those whose resolve is not firm, their thoughts are many-branched and endless.",
+   "start": 26.149,
+   "end": 31.618,
    "words": [
     {
-     "text": "पर",
-     "start": 26.904,
-     "end": 27.064
+     "text": "But",
+     "start": 26.178,
+     "end": 26.338
     },
     {
-     "text": "जिनका",
-     "start": 27.144,
-     "end": 27.544
+     "text": "those",
+     "start": 26.538,
+     "end": 26.738
     },
     {
-     "text": "इरादा",
-     "start": 27.584,
-     "end": 27.944
+     "text": "whose",
+     "start": 26.858,
+     "end": 26.978
     },
     {
-     "text": "पक्का",
-     "start": 28.104,
-     "end": 28.424
+     "text": "resolve",
+     "start": 27.218,
+     "end": 27.458
     },
     {
-     "text": "नहीं",
-     "start": 28.464,
-     "end": 29.144
+     "text": "is",
+     "start": 27.578,
+     "end": 27.698
     },
     {
-     "text": "उनकी",
-     "start": 29.224,
-     "end": 29.544
+     "text": "not",
+     "start": 27.818,
+     "end": 27.938
     },
     {
-     "text": "सोच",
-     "start": 29.584,
-     "end": 29.944
+     "text": "firm",
+     "start": 28.018,
+     "end": 28.738
     },
     {
-     "text": "बहुत",
-     "start": 30.024,
-     "end": 30.424
+     "text": "their",
+     "start": 28.818,
+     "end": 28.978
     },
     {
-     "text": "शाखाओं",
-     "start": 30.464,
-     "end": 30.944
+     "text": "thoughts",
+     "start": 29.058,
+     "end": 29.378
     },
     {
-     "text": "वाली",
-     "start": 30.984,
-     "end": 31.384
+     "text": "are",
+     "start": 29.458,
+     "end": 29.618
     },
     {
-     "text": "और",
-     "start": 31.504,
-     "end": 31.651
+     "text": "manybranched",
+     "start": 29.698,
+     "end": 30.578
     },
     {
-     "text": "अंतहीन",
-     "start": 31.677,
-     "end": 32.184
+     "text": "and",
+     "start": 30.698,
+     "end": 30.818
     },
     {
-     "text": "होती",
-     "start": 32.264,
-     "end": 32.544
-    },
-    {
-     "text": "है",
-     "start": 32.584,
-     "end": 32.822
+     "text": "endless",
+     "start": 30.898,
+     "end": 31.618
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "शाखाएँ जितनी ज़्यादा, हर शाखा उतनी पतली। बाक़ी चार फेंको मत, बस रुकने दो। आज एक चुनो… और उसे पूरा करो।",
-   "start": 33.142,
-   "end": 42.348,
+   "text": "The more branches, the thinner each one. The other four? Don't throw them out. Just let them wait. Today, pick one… and finish it.",
+   "start": 31.938,
+   "end": 41.329,
    "words": [
     {
-     "text": "शाखाएँ",
-     "start": 33.217,
-     "end": 33.777
+     "text": "The",
+     "start": 31.969,
+     "end": 32.049
     },
     {
-     "text": "जितनी",
-     "start": 33.857,
-     "end": 34.177
+     "text": "more",
+     "start": 32.169,
+     "end": 32.289
     },
     {
-     "text": "ज़्यादा",
-     "start": 34.257,
-     "end": 34.657
+     "text": "branches",
+     "start": 32.609,
+     "end": 33.129
     },
     {
-     "text": "हर",
-     "start": 34.977,
-     "end": 35.137
+     "text": "the",
+     "start": 33.329,
+     "end": 33.409
     },
     {
-     "text": "शाखा",
-     "start": 35.217,
-     "end": 35.617
+     "text": "thinner",
+     "start": 33.489,
+     "end": 33.809
     },
     {
-     "text": "उतनी",
-     "start": 35.697,
-     "end": 36.017
+     "text": "each",
+     "start": 33.889,
+     "end": 34.049
     },
     {
-     "text": "पतली",
-     "start": 36.097,
-     "end": 36.897
+     "text": "one",
+     "start": 34.129,
+     "end": 34.729
     },
     {
-     "text": "बाक़ी",
-     "start": 36.937,
-     "end": 37.217
+     "text": "The",
+     "start": 35.009,
+     "end": 35.089
     },
     {
-     "text": "चार",
-     "start": 37.297,
-     "end": 37.457
+     "text": "other",
+     "start": 35.169,
+     "end": 35.249
     },
     {
-     "text": "फेंको",
-     "start": 37.617,
-     "end": 37.937
+     "text": "four",
+     "start": 35.329,
+     "end": 35.889
     },
     {
-     "text": "मत",
-     "start": 37.977,
-     "end": 38.497
+     "text": "Dont",
+     "start": 36.129,
+     "end": 36.289
     },
     {
-     "text": "बस",
-     "start": 38.537,
-     "end": 38.657
+     "text": "throw",
+     "start": 36.369,
+     "end": 36.449
     },
     {
-     "text": "रुकने",
-     "start": 38.697,
-     "end": 38.977
+     "text": "them",
+     "start": 36.529,
+     "end": 36.609
     },
     {
-     "text": "दो",
-     "start": 39.017,
-     "end": 39.217
+     "text": "out",
+     "start": 36.689,
+     "end": 37.129
     },
     {
-     "text": "आज",
-     "start": 39.697,
-     "end": 40.017
+     "text": "Just",
+     "start": 37.329,
+     "end": 37.489
     },
     {
-     "text": "एक",
-     "start": 40.097,
-     "end": 40.257
+     "text": "let",
+     "start": 37.569,
+     "end": 37.649
     },
     {
-     "text": "चुनो",
-     "start": 40.337,
-     "end": 41.057
+     "text": "them",
+     "start": 37.729,
+     "end": 37.809
     },
     {
-     "text": "और",
-     "start": 41.137,
-     "end": 41.244
+     "text": "wait",
+     "start": 37.889,
+     "end": 38.409
     },
     {
-     "text": "उसे",
-     "start": 41.27,
-     "end": 41.457
+     "text": "Today",
+     "start": 38.929,
+     "end": 39.209
     },
     {
-     "text": "पूरा",
-     "start": 41.697,
-     "end": 41.937
+     "text": "pick",
+     "start": 39.409,
+     "end": 39.569
     },
     {
-     "text": "करो",
-     "start": 42.017,
-     "end": 42.348
+     "text": "one",
+     "start": 39.729,
+     "end": 40.129
+    },
+    {
+     "text": "and",
+     "start": 40.289,
+     "end": 40.449
+    },
+    {
+     "text": "finish",
+     "start": 40.609,
+     "end": 40.929
+    },
+    {
+     "text": "it",
+     "start": 41.009,
+     "end": 41.329
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक इकतालीस। पाँच शुरू किए हैं? पहले एक पूरा करो।",
-   "start": 42.588,
-   "end": 49.313,
+   "text": "Gita, chapter two, verse forty-one. Five things started? Finish one first.",
+   "start": 41.569,
+   "end": 47.298,
    "words": [
     {
-     "text": "गीता",
-     "start": 42.687,
-     "end": 43.487
+     "text": "Gita",
+     "start": 41.625,
+     "end": 42.225
     },
     {
-     "text": "अध्याय",
-     "start": 43.567,
-     "end": 43.967
+     "text": "chapter",
+     "start": 42.425,
+     "end": 42.745
     },
     {
-     "text": "दो",
-     "start": 44.047,
-     "end": 44.607
+     "text": "two",
+     "start": 42.825,
+     "end": 43.225
     },
     {
-     "text": "श्लोक",
-     "start": 44.687,
-     "end": 45.087
+     "text": "verse",
+     "start": 43.385,
+     "end": 43.625
     },
     {
-     "text": "इकतालीस",
-     "start": 45.167,
-     "end": 46.047
+     "text": "fortyone",
+     "start": 43.705,
+     "end": 44.425
     },
     {
-     "text": "पाँच",
-     "start": 46.274,
-     "end": 46.447
+     "text": "Five",
+     "start": 44.665,
+     "end": 44.825
     },
     {
-     "text": "शुरू",
-     "start": 46.527,
-     "end": 46.74
+     "text": "things",
+     "start": 44.905,
+     "end": 45.145
     },
     {
-     "text": "किए",
-     "start": 46.767,
-     "end": 47.007
+     "text": "started",
+     "start": 45.225,
+     "end": 45.865
     },
     {
-     "text": "हैं",
-     "start": 47.047,
-     "end": 47.647
+     "text": "Finish",
+     "start": 46.025,
+     "end": 46.345
     },
     {
-     "text": "पहले",
-     "start": 47.727,
-     "end": 48.047
+     "text": "one",
+     "start": 46.425,
+     "end": 46.505
     },
     {
-     "text": "एक",
-     "start": 48.207,
-     "end": 48.447
-    },
-    {
-     "text": "पूरा",
-     "start": 48.527,
-     "end": 48.767
-    },
-    {
-     "text": "करो",
-     "start": 48.807,
-     "end": 49.313
+     "text": "first",
+     "start": 46.665,
+     "end": 47.298
     }
    ]
   }

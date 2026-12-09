@@ -80,36 +80,36 @@ shot("five", 0, "dwaraka",
      [A(x=430, pose="stand", speech=False, adjust=dict(WORRY, **REACH), actions=[["pose",0.5,0.4,{"nod":2},"soft"],["pose",1.1,0.4,{"nod":12},"soft"]] + BLINK(0.9))],
      cam=[[0,470,DW-260,2.5,960,"lin"],[1,475,DW-265,2.75,960,"inout"]], size="medium",
      fx={"glints":vine(AH(), sc=0.95, base=1.25, tips_at=[0.1,0.4,0.7,1.0,1.3]) + [halo(470, DW-460, 360)]})
-shot("none finished", at("l01",4), "dwaraka",
+shot("none finished", at("l01",7), "dwaraka",
      [A(x=430, pose="stand", speech=False, adjust=dict(SAD, **REACH))],
      cam=[[0,450,DW-390,3.6,960,"lin"],[1,450,DW-390,3.9,960,"out"]],
      fx={"glints":vine(AH(), sc=0.95, base=1.2, tips_at=[0.1,0.35,0.6,0.85,1.1], dim=0.8)})
-shot("krishna name", at("l01",8), "gold_army",
+shot("krishna name", at("l01",9), "gold_army",
      [K(x=600, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.2,0.6,{"arm_near":[110,40],"hn":4,"smile":0.9},"soft"]])],
      cam=[[0,590,GA-175,2.4,940,"lin"],[1,585,GA-180,2.65,940,"inout"]], size="medium",
      fx={"glints":[crown("krishna", size=120, base=0.22)], "spark":ember([[0,KH(-10,-40)],[2.0,KH(-10,-44)]], size=50, color=VINE, flutter=1, gkeys=[[0,1.4]])})
-shot("that mind", at("l01",10), "gold_army",
+shot("that mind", at("l01",14), "gold_army",
      [K(x=560, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.3,0.6,{"smile":1.0,"nod":4},"soft"]] + BLINK(1.2))],
      cam=[[0,566,GA-HEAD+4,5.2,820,"lin"],[1,566,GA-HEAD+4,5.9,820,"inout"]], size="medium",
      fx={"glints":[crown("krishna", size=110, base=0.25, at=[0.5])], "spark":ember([[0,660,1180],[2.0,662,1170]], size=30, color=VINE, flutter=2)})
-shot("many branched", at("l01",16), "dwaraka",
+shot("many branched", at("l01",18), "dwaraka",
      [A(x=380, pose="stand", speech=False, adjust=dict(WORRY, **REACH), actions=[["pose",0.4,0.6,{"nod":-4,"brow":2.0},"soft"]])],
      cam=[[0,500,DW,1.25,FEET+40,"lin"],[1,520,DW,1.35,FEET+40,"inout"]],
      fx={"glints":vine(AH(), nf=7, sc=2.0, L=80, l2=110, spread=150, grow=(0.0, 260)) + [halo(520, DW-470, 640)]})
 # ============ l02: course, side business, gym, blog, new idea ... all at 20% ============
-shot("course", at("l02",0), "dwaraka",
+shot("course", at("l02",1), "dwaraka",
      [A(x=500, pose="stand", speech=False, adjust=dict(WORRY, eye=1.0), actions=[["pose",0.4,0.5,{"nod":4,"brow":2.0},"soft"]] + BLINK(1.4))],
      cam=[[0,506,DW-HEAD+4,5.6,820,"lin"],[1,504,DW-HEAD+4,6.2,820,"inout"]], size="medium",
      fx={"glints":vine((565, DW-120), nf=3, sc=0.5, base=1.2, spread=80, tips_at=[0.3,1.0,1.7], sub=False)})
-shot("gym", at("l02",3), "forest_clearing",
+shot("gym", at("l02",6), "forest_clearing",
      [A(x=520, pose="stand", speech=False, adjust=dict(WORRY, **REACH), actions=[["walk",0.0,1.4,{"from":420,"to":520}]])],
      cam=[[0,440,FC,1.0,FEET+60,"lin"],[1,520,FC,1.08,FEET+60,"inout"]],
      fx={"glints":vine(AH(), sc=1.8, tips_at=[0.2,0.6,1.0,1.4,1.8]) + [halo(560, FC-460, 520)]})
-shot("new idea", at("l02",5), "forest_clearing",
+shot("new idea", at("l02",10), "forest_clearing",
      [A(x=480, face=-1, pose="stand", speech=False, adjust=dict(HAPPY, **REACH), actions=[["pose",0.9,0.6,dict(SAD),"soft"]])],
      cam=[[0,420,FC-200,2.7,960,"lin"],[1,415,FC-205,3.0,960,"inout"]], size="medium",
      fx={"glints":vine(AH(), nf=6, sc=1.2, face=-1, spread=140, tips_at=[None,None,None,None,None,0.3], dim=0.75)})
-shot("twenty percent", at("l02",7), "forest_clearing",
+shot("twenty percent", at("l02",12), "forest_clearing",
      [A(x=500, pose="stand", speech=False, adjust=dict(SAD, arm_near=[60,40], hn=1), actions=[["pose",0.5,0.6,{"nod":16},"soft"]])],
      cam=[[0,500,FC-150,2.0,930,"lin"],[1,500,FC-150,2.15,930,"inout"]], size="medium",
      fx={"glints":vine((600, FC-200), nf=5, sc=1.3, dim=0.45, base=0.7) + [halo(600, FC-380, 380, base=0.18)]})
@@ -129,33 +129,33 @@ shot("about the mind", at("l03",8), "cosmic",
      fx={"spark":ember([[0,540,1250],[0.9,KH(),{"ease":"out","arc":30}],[2.2,KH(30,-50),{"flutter":1}]], size=50, color=VINE, gkeys=[[0,1.0],[0.9,1.7]])},
      after=[["bloom",0.6,1.4,560,1080,420,0.2]])
 # ============ l04: Krishna: the resolved mind is one ============
-shot("kurunandan", at("l04",0,0.9), "gold_army",
+shot("kurunandan", at("l04",0,0.45), "gold_army",
      [K(x=560, face=-1, pose="stand", adjust=CALM, actions=[["pose",0.1,0.8,{"smile":0.8,"nod":-3},"soft"]] + BLINK(1.2))],
      cam=[[0,556,GA-HEAD+4,5.0,800,"lin"],[1,556,GA-HEAD+4,5.8,800,"out"]], size="medium",
      fx={"glints":[crown("krishna", size=120, base=0.2, at=[0.5])], "spark":ember([[0,460,1180],[3.0,460,1170]], size=26, color=GOLD, flutter=2)})
-shot("resolved", at("l04",1), "gold_army",
+shot("resolved", at("l04",5), "gold_army",
      [A(x=400, pose="stand", speech=False, adjust=dict(WORRY, arm_near=[60,40], hn=1)),
       K(x=640, face=-1, pose="stand", adjust=dict(CALM, arm_near=[120,30], hn=1), actions=[["pose",0.3,0.5,{"nod":4},"soft"]])],
      cam=[[0,520,GA-160,1.9,930,"lin"],[1,525,GA-165,2.05,930,"inout"]], size="medium",
      fx={"glints":stem(KH(-10,-30), L=150, sc=0.8, grow=400)})
-shot("only one", at("l04",5), "forest_clearing",
+shot("only one", at("l04",9), "forest_clearing",
      [A(x=420, pose="stand", speech=False, adjust=dict(CALM, **REACH), actions=[["pose",0.3,0.6,{"smile":0.6,"nod":-3},"soft"]])],
      cam=[[0,480,FC-330,3.0,960,"lin"],[1,480,FC-340,3.3,960,"inout"]], size="medium",
      fx={"glints":stem(AH(), L=180, grow=500) + [halo(500, FC-520, 360, color=GOLD)]})
 # ============ l05: but the irresolute mind is many-branched, endless ============
-shot("but those", at("l05",0,0.9), "gold_army",
+shot("but those", at("l05",0,0.3), "gold_army",
      [K(x=600, pose="stand", adjust=CALM, actions=[["pose",0.2,0.6,{"smile":1.0,"nod":5},"soft"],["pose",1.0,0.5,{"arm_near":[110,40],"hn":4},"soft"]])],
      cam=[[0,620,GA-170,2.4,930,"lin"],[1,630,GA-175,2.6,930,"inout"]], size="medium",
      fx={"glints":[crown("krishna", size=110)], "spark":ember([[0,KH(10,-40)],[2.5,KH(10,-44)]], size=40, color=VINE, flutter=1, gkeys=[[0,1.4]])})
-shot("their thoughts", at("l05",5), "dwaraka",
+shot("their thoughts", at("l05",7), "dwaraka",
      [A(x=460, face=-1, pose="stand", speech=False, adjust=dict(TENSE, **REACH), actions=[["pose",0.4,0.5,{"eye":1.0},"soft"]])],
      cam=[[0,380,DW-210,2.6,960,"lin"],[1,375,DW-215,2.9,960,"inout"]], size="medium",
      fx={"glints":vine(AH(), nf=8, face=-1, sc=1.15, spread=160, grow=(0.0, 300), dim=0.8)})
-shot("many branches", at("l05",7), "dwaraka",
+shot("many branches", at("l05",10), "dwaraka",
      [A(x=600, pose="stand", speech=False, adjust=dict(WORRY, **REACH), actions=[["pose",0.4,0.6,{"nod":-6,"brow":2.0},"soft"]])],
      cam=[[0,620,DW,1.0,FEET+60,"lin"],[1,600,DW,1.1,FEET+60,"inout"]],
      fx={"glints":vine(AH(), nf=9, sc=2.4, L=70, l2=120, spread=170, dim=0.7) + [halo(640, DW-520, 700)]})
-shot("endless", at("l05",10), "cosmic",
+shot("endless", at("l05",12), "cosmic",
      [A(x=540, pose="stand", speech=False, adjust=dict(SAD, eye=1.0), actions=[["pose",0.4,0.6,{"nod":10},"soft"]])],
      cam=[[0,540,COS-150,1.6,900,"lin"],[1,540,COS-150,1.4,900,"inout"]],
      fx={"glints":vine((540, COS-330), nf=9, sc=2.6, L=40, l2=140, spread=200, dim=0.55, grow=(0.0, 320))})
@@ -164,7 +164,7 @@ shot("more branches", at("l06",0), "forest_clearing",
      [A(x=500, face=-1, pose="stand", speech=False, adjust=dict(CALM, **REACH), actions=[["pose",0.3,0.6,{"nod":4},"soft"]])],
      cam=[[0,430,FC-210,2.5,960,"lin"],[1,425,FC-215,2.75,960,"inout"]], size="medium",
      fx={"glints":vine(AH(), nf=7, face=-1, sc=1.2, spread=150, dim=0.8)})
-shot("thinner", at("l06",3), "forest_clearing",
+shot("thinner", at("l06",4), "forest_clearing",
      [A(x=500, face=-1, pose="stand", speech=False, adjust=dict(CALM, **REACH))],
      cam=[[0,410,FC-400,3.8,960,"lin"],[1,410,FC-400,4.2,960,"out"]],
      fx={"glints":vine(AH(), nf=7, face=-1, sc=1.0, spread=150, dim=0.9, tips_at=[None,None,None,0.3])})
@@ -172,22 +172,22 @@ shot("other four", at("l06",7), "dwaraka",
      [A(x=440, pose="stand", speech=False, adjust=dict(CALM, **REACH), actions=[["pose",0.4,0.6,{"smile":0.6,"nod":3},"soft"]])],
      cam=[[0,520,DW-215,2.4,960,"lin"],[1,522,DW-220,2.6,960,"inout"]], size="medium",
      fx={"glints":vine(AH(), sc=1.25, tips_at=[None,None,0.2,None,None], dim=0.5) + stem(AH(), L=80, sc=0.9, base=0.8)})
-shot("let them wait", at("l06",11), "dwaraka",
+shot("let them wait", at("l06",14), "dwaraka",
      [A(x=500, pose="stand", speech=False, adjust=dict(CALM, eye=1.0), actions=[["pose",0.4,0.6,{"smile":0.9,"nod":4},"soft"]] + BLINK(0.9))],
      cam=[[0,494,DW-HEAD+4,5.6,820,"lin"],[1,496,DW-HEAD+4,6.3,820,"inout"]], size="medium",
      fx={"glints":vine((560, DW-110), nf=4, sc=0.5, base=1.3, spread=100, dim=0.45, sub=False) + [crown("arjuna", color=GOLD, size=100, base=0.2)]})
-shot("pick one", at("l06",14), "gold_army",
+shot("pick one", at("l06",18), "gold_army",
      [A(x=520, pose="stand", speech=False, adjust=dict(CALM, **REACH), actions=[["pose",0.6,0.6,{"smile":0.8,"nod":-2},"soft"]])],
      cam=[[0,560,GA,1.3,FEET+40,"lin"],[1,550,GA,1.42,FEET+40,"inout"]],
      fx={"glints":vine(AH(), sc=1.8, dim=0.7, off=0.7) + stem(AH(), L=200, sc=1.3, t_on=0.5, grow=450) + [halo(570, GA-560, 520, color=GOLD, on=[0.6,99])],
          "spark":ember([[0,AH(-80,-200)],[0.6,AH(0,-90),{"ease":"inout","arc":-30}],[1.4,AH(0,-260),{"ease":"out"}]], size=70, trail=0.5)},
      after=[["bloom",0.6,1.2,560,1000,480,0.18]])
-shot("finish it", at("l06",17), "gold_army",
+shot("finish it", at("l06",22), "gold_army",
      [A(x=500, face=-1, pose="stand", speech=False, adjust=dict(HAPPY, eye=1.0), actions=[["pose",0.3,0.5,{"brow":0.0,"nod":-4},"soft"]] + BLINK(0.6))],
      cam=[[0,494,GA-HEAD+4,5.4,820,"lin"],[1,494,GA-HEAD+4,6.0,820,"inout"]], size="medium",
      fx={"glints":stem((440, GA-110), L=160, sc=0.6, base=1.4)})
 # ============ verse card (one dark shot) + loop ============
-shot("card", at("l06",19), "dwaraka",
+shot("card", at("l07",0), "dwaraka",
      [A(x=500, pose="stand", speech=False, adjust=dict(CALM, smile=0.8), actions=[["walk",0.2,3.0,{"from":440,"to":580}]])],
      cam=[[0,500,DW,1.3,FEET,"lin"],[1,540,DW,1.4,FEET,"inout"]], verse_card="l07",
      fx={"spark":ember([[0,AH(0,-20)],[9,AH(0,-22)]], size=30, flutter=1)})

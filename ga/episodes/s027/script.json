@@ -21,66 +21,88 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "पाँच काम शुरू किए, पूरा एक भी नहीं? कृष्ण ने ऐसी बुद्धि का नाम रखा था: बहुत शाखाओं वाली।",
-   "en": "Five things started, not one finished? Krishna had a name for that kind of mind: many-branched.",
+   "text": "Five things started, but you still haven't finished one? Krishna had a name for that kind of mind: many-branched.",
+   "en": "Five things started, but you still haven't finished one? Krishna had a name for that kind of mind: many-branched.",
    "source": "modern illustration, not a Mahabharata event (the viewer's five unfinished projects); the name 'many-branched' is the word of Gita 2.41",
-   "tts": "[curious] पाँच काम शुरू किए, पूरा एक भी नहीं? [warmly] कृष्ण ने ऐसी बुद्धि का नाम रखा था: बहुत शाखाओं वाली।",
+   "tts": "[curious] Five things started, but you still haven't finished one? [calm] Krishna had a name for that kind of mind: many-branched.",
    "cap": [
     [
      "Five things started,",
      0
     ],
     [
-     "not one finished?",
-     4
+     "but you still haven't",
+     3
+    ],
+    [
+     "finished one?",
+     7
     ],
     [
      "Krishna had a name",
-     8
+     9
     ],
     [
-     "for that kind of mind:",
-     10
+     "for that kind",
+     13
+    ],
+    [
+     "of mind:",
+     16
     ],
     [
      "many-branched.",
-     16
+     18
     ]
-   ]
+   ],
+   "hi": "पाँच काम शुरू किए, पूरा एक भी नहीं? कृष्ण ने ऐसी बुद्धि का नाम रखा था: बहुत शाखाओं वाली।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "कोर्स, साइड बिज़नेस, जिम, ब्लॉग, नया आइडिया… सब बीस प्रतिशत पर अटके हैं।",
-   "en": "A course, a side business, the gym, a blog, a new idea… all stuck at twenty percent.",
+   "text": "A course, a side business, the gym, a blog, a new idea… all stuck a fifth of the way in.",
+   "en": "A course, a side business, the gym, a blog, a new idea… all stuck a fifth of the way in.",
    "source": "modern illustration, not a Mahabharata event (the viewer's five unfinished projects)",
-   "tts": "[sighs] कोर्स, साइड बिज़नेस, जिम, ब्लॉग, नया आइडिया… [frustrated] सब बीस प्रतिशत पर अटके हैं।",
+   "tts": "[sighs] A course, a side business, the gym, a blog, a new idea… all stuck a fifth of the way in.",
    "cap": [
     [
-     "A course, a side business,",
+     "A course,",
      0
     ],
     [
-     "the gym, a blog,",
-     3
+     "a side business,",
+     2
     ],
     [
-     "a new idea…",
+     "the gym,",
      5
     ],
     [
-     "all stuck at twenty percent.",
+     "a blog,",
      7
+    ],
+    [
+     "a new idea…",
+     9
+    ],
+    [
+     "all stuck a fifth",
+     12
+    ],
+    [
+     "of the way in.",
+     16
     ]
-   ]
+   ],
+   "hi": "कोर्स, साइड बिज़नेस, जिम, ब्लॉग, नया आइडिया… सब बीस प्रतिशत पर अटके हैं।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "युद्ध से ठीक पहले, कृष्ण ने अर्जुन को बुद्धि के बारे में ये बताया।",
+   "text": "Right before the battle, Krishna told Arjuna this about the mind.",
    "en": "Right before the battle, Krishna told Arjuna this about the mind.",
    "source": "narrator link to Gita 2.41 (said on the battlefield, in Krishna's teaching on buddhi)",
-   "tts": "[calm] युद्ध से ठीक पहले, कृष्ण ने अर्जुन को बुद्धि के बारे में ये बताया।",
+   "tts": "[calm] Right before the battle, Krishna told Arjuna this about the mind.",
    "cap": [
     [
      "Right before the battle,",
@@ -92,61 +114,68 @@
     ],
     [
      "this about the mind.",
-     8
+     7
     ]
-   ]
+   ],
+   "hi": "युद्ध से ठीक पहले, कृष्ण ने अर्जुन को बुद्धि के बारे में ये बताया।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "कुरुनंदन, पक्के इरादे वाली बुद्धि एक ही होती है।",
-   "en": "Joy of the Kurus, a resolved mind is only one.",
+   "text": "Joy of the Kurus, a firmly resolved mind is only one.",
+   "en": "Joy of the Kurus, a firmly resolved mind is only one.",
    "source": "Gita 2.41a (paraphrase)",
-   "tts": "[calm] कुरुनंदन, पक्के इरादे वाली बुद्धि एक ही होती है।",
+   "tts": "[determined] Joy of the Kurus, a firmly resolved mind is only one.",
    "cap": [
     [
      "Joy of the Kurus,",
      0
     ],
     [
-     "a mind that is resolved",
-     1
+     "a firmly resolved mind",
+     4
     ],
     [
      "is only one.",
-     5
+     8
     ]
-   ]
+   ],
+   "hi": "कुरुनंदन, पक्के इरादे वाली बुद्धि एक ही होती है।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "पर जिनका इरादा पक्का नहीं, उनकी सोच बहुत शाखाओं वाली और अंतहीन होती है।",
+   "text": "But those whose resolve is not firm, their thoughts are many-branched and endless.",
    "en": "But those whose resolve is not firm, their thoughts are many-branched and endless.",
    "source": "Gita 2.41b (paraphrase)",
-   "tts": "[gentle laugh] पर जिनका इरादा पक्का नहीं, [warmly] उनकी सोच बहुत शाखाओं वाली और अंतहीन होती है।",
+   "tts": "[calm] But those whose resolve is not firm, their thoughts are many-branched and endless.",
    "cap": [
     [
-     "But for the irresolute,",
+     "But those whose resolve",
      0
     ],
     [
-     "thoughts are many-branched",
-     5
+     "is not firm,",
+     4
+    ],
+    [
+     "their thoughts are many-branched",
+     7
     ],
     [
      "and endless.",
-     10
+     11
     ]
-   ]
+   ],
+   "hi": "पर जिनका इरादा पक्का नहीं, उनकी सोच बहुत शाखाओं वाली और अंतहीन होती है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "शाखाएँ जितनी ज़्यादा, हर शाखा उतनी पतली। बाक़ी चार फेंको मत, बस रुकने दो। आज एक चुनो… और उसे पूरा करो।",
-   "en": "The more branches, the thinner each one. Don't throw the other four away, just let them wait. Today pick one… and finish it.",
+   "text": "The more branches, the thinner each one. The other four? Don't throw them out. Just let them wait. Today, pick one… and finish it.",
+   "en": "The more branches, the thinner each one. The other four? Don't throw them out. Just let them wait. Today, pick one… and finish it.",
    "source": "narrator's plain reading of 2.41 (Krishna speaks of a resolved mind; the five projects are the narrator's example)",
-   "tts": "[reassuring] शाखाएँ जितनी ज़्यादा, हर शाखा उतनी पतली। बाक़ी चार फेंको मत, बस रुकने दो। [determined] आज एक चुनो… और उसे पूरा करो।",
+   "tts": "[calm] The more branches, the thinner each one. The other four? Don't throw them out. Just let them wait. [determined] Today, pick one… and finish it.",
    "cap": [
     [
      "The more branches,",
@@ -157,51 +186,64 @@
      3
     ],
     [
-     "Don't throw the other four,",
+     "The other four?",
      7
     ],
     [
-     "just let them wait.",
-     11
+     "Don't throw them out.",
+     10
     ],
     [
-     "Today, pick one…",
+     "Just let them wait.",
      14
     ],
     [
+     "Today,",
+     18
+    ],
+    [
+     "pick one…",
+     19
+    ],
+    [
      "and finish it.",
-     17
+     21
     ]
-   ]
+   ],
+   "hi": "शाखाएँ जितनी ज़्यादा, हर शाखा उतनी पतली। बाक़ी चार फेंको मत, बस रुकने दो। आज एक चुनो… और उसे पूरा करो।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक इकतालीस। पाँच शुरू किए हैं? पहले एक पूरा करो।",
-   "en": "Gita, chapter two, verse forty-one. Started five? Finish one first.",
-   "tts": "[calm] गीता, अध्याय दो, श्लोक इकतालीस। [playful] पाँच शुरू किए हैं? पहले एक पूरा करो।",
+   "text": "Gita, chapter two, verse forty-one. Five things started? Finish one first.",
+   "en": "Gita, chapter two, verse forty-one. Five things started? Finish one first.",
+   "tts": "[calm] Gita, chapter two, verse forty-one. [playful] Five things started? Finish one first.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Started five?",
+     "Five things started?",
      5
     ],
     [
      "Finish one first.",
-     9
+     8
     ]
    ],
    "verse_card": {
     "ref_en": "Bhagavad Gita 2.41",
     "sa": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन ।\nबहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥",
     "en": "The determinate Reason is but one-pointed, O joy of the Kurus; many-branched and endless are the thoughts of the irresolute."
-   }
+   },
+   "hi": "गीता, अध्याय दो, श्लोक इकतालीस। पाँच शुरू किए हैं? पहले एक पूरा करो।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

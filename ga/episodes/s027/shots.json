@@ -76,7 +76,7 @@
    "name": "none finished",
    "at": {
     "line": "l01",
-    "word": 4,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -117,7 +117,7 @@
    "name": "krishna name",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -168,7 +168,7 @@
    "name": "that mind",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 14,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -230,7 +230,7 @@
    "name": "many branched",
    "at": {
     "line": "l01",
-    "word": 16,
+    "word": 18,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -281,7 +281,7 @@
    "name": "course",
    "at": {
     "line": "l02",
-    "word": 0,
+    "word": 1,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -345,7 +345,7 @@
    "name": "gym",
    "at": {
     "line": "l02",
-    "word": 3,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -395,7 +395,7 @@
    "name": "new idea",
    "at": {
     "line": "l02",
-    "word": 5,
+    "word": 10,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -451,7 +451,7 @@
    "name": "twenty percent",
    "at": {
     "line": "l02",
-    "word": 7,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -693,7 +693,7 @@
    "at": {
     "line": "l04",
     "word": 0,
-    "lead": 0.9
+    "lead": 0.45
    },
    "set": "gold_army",
    "camera": [
@@ -754,7 +754,7 @@
    "name": "resolved",
    "at": {
     "line": "l04",
-    "word": 1,
+    "word": 5,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -820,7 +820,7 @@
    "name": "only one",
    "at": {
     "line": "l04",
-    "word": 5,
+    "word": 9,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -872,7 +872,7 @@
    "at": {
     "line": "l05",
     "word": 0,
-    "lead": 0.9
+    "lead": 0.3
    },
    "set": "gold_army",
    "camera": [
@@ -929,7 +929,7 @@
    "name": "their thoughts",
    "at": {
     "line": "l05",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -983,7 +983,7 @@
    "name": "many branches",
    "at": {
     "line": "l05",
-    "word": 7,
+    "word": 10,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1034,7 +1034,7 @@
    "name": "endless",
    "at": {
     "line": "l05",
-    "word": 10,
+    "word": 12,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1133,7 +1133,7 @@
    "name": "thinner",
    "at": {
     "line": "l06",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1223,7 +1223,7 @@
    "name": "let them wait",
    "at": {
     "line": "l06",
-    "word": 11,
+    "word": 14,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1286,7 +1286,7 @@
    "name": "pick one",
    "at": {
     "line": "l06",
-    "word": 14,
+    "word": 18,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1347,7 +1347,7 @@
    "name": "finish it",
    "at": {
     "line": "l06",
-    "word": 17,
+    "word": 22,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1411,11 +1411,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l06",
-    "word": 19,
-    "lead": 0.06
-   },
+   "at": 41.55,
    "set": "dwaraka",
    "camera": [
     [
@@ -1456,7 +1452,7 @@
   },
   {
    "name": "loop",
-   "at": 49.56666666666667,
+   "at": 49.166666666666664,
    "loop": true
   }
  ]

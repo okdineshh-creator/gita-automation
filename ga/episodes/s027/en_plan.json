@@ -1,0 +1,89 @@
+{
+ "lines": {
+  "l01": {
+   "text": "Five things started, but you still haven't finished one? Krishna had a name for that kind of mind: many-branched.",
+   "tts": "[curious] Five things started, but you still haven't finished one? [calm] Krishna had a name for that kind of mind: many-branched."
+  },
+  "l02": {
+   "text": "A course, a side business, the gym, a blog, a new idea… all stuck a fifth of the way in.",
+   "tts": "[sighs] A course, a side business, the gym, a blog, a new idea… all stuck a fifth of the way in."
+  },
+  "l03": {
+   "text": "Right before the battle, Krishna told Arjuna this about the mind.",
+   "tts": "[calm] Right before the battle, Krishna told Arjuna this about the mind."
+  },
+  "l04": {
+   "text": "Joy of the Kurus, a firmly resolved mind is only one.",
+   "tts": "[determined] Joy of the Kurus, a firmly resolved mind is only one."
+  },
+  "l05": {
+   "text": "But those whose resolve is not firm, their thoughts are many-branched and endless.",
+   "tts": "[calm] But those whose resolve is not firm, their thoughts are many-branched and endless."
+  },
+  "l06": {
+   "text": "The more branches, the thinner each one. The other four? Don't throw them out. Just let them wait. Today, pick one… and finish it.",
+   "tts": "[calm] The more branches, the thinner each one. The other four? Don't throw them out. Just let them wait. [determined] Today, pick one… and finish it."
+  },
+  "l07": {
+   "text": "Gita, chapter two, verse forty-one. Five things started? Finish one first.",
+   "tts": "[calm] Gita, chapter two, verse forty-one. [playful] Five things started? Finish one first."
+  }
+ },
+ "map": {
+  "l01": {
+   "4": 7,
+   "8": 9,
+   "10": 14,
+   "16": 18
+  },
+  "l02": {
+   "0": 1,
+   "3": 6,
+   "5": 10,
+   "7": 12
+  },
+  "l03": {
+   "0": 0,
+   "4": 4,
+   "8": 10
+  },
+  "l04": {
+   "0": 0,
+   "1": 5,
+   "5": 10
+  },
+  "l05": {
+   "0": 0,
+   "5": 7,
+   "7": 10,
+   "10": 11
+  },
+  "l06": {
+   "0": 0,
+   "3": 5,
+   "7": 7,
+   "11": 14,
+   "14": 18,
+   "17": 21,
+   "19": 22
+  }
+ },
+ "meta": {
+  "yt_title": "Five things started, but you still haven't finished one?",
+  "yt_description": "A course, a side business, the gym plan, a blog, a new idea. All stuck at twenty percent.\nKrishna had one word for a mind like that: many-branched. Pick one today, let the other four wait, and finish it.\n#BhagavadGita #Krishna #Focus #Productivity #SideHustle",
+  "yt_tags": [
+   "bhagavad gita",
+   "krishna",
+   "arjuna",
+   "focus",
+   "procrastination",
+   "unfinished projects",
+   "productivity",
+   "side hustle",
+   "bhagavad gita in english",
+   "one pointed mind",
+   "spiritual shorts"
+  ],
+  "ig_caption": "Five things started, but you still haven't finished one? A course, a side hustle, a gym plan, a blog, a startup idea. All at twenty percent. Krishna had one word for that mind. Send this to the friend with forty open tabs. #bhagavadgita #focus #krishna #productivity #sidehustle"
+ }
+}
