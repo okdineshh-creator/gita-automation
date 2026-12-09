@@ -83,7 +83,7 @@
    "name": "three years",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 2,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -189,7 +189,7 @@
    "name": "every fire",
    "at": {
     "line": "l01",
-    "word": 13,
+    "word": 11,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -380,7 +380,7 @@
    "name": "then start",
    "at": {
     "line": "l02",
-    "word": 7,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -495,7 +495,7 @@
    "name": "told arjuna",
    "at": {
     "line": "l03",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -633,7 +633,7 @@
    "name": "yours by nature",
    "at": {
     "line": "l04",
-    "word": 3,
+    "word": 5,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -696,7 +696,7 @@
    "name": "even with flaws",
    "at": {
     "line": "l04",
-    "word": 7,
+    "word": 9,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -881,7 +881,7 @@
    "name": "lights it",
    "at": {
     "line": "l05",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -947,7 +947,7 @@
    "name": "as fire",
    "at": {
     "line": "l05",
-    "word": 7,
+    "word": 6,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1083,7 +1083,7 @@
    "name": "mistakes",
    "at": {
     "line": "l06",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1152,7 +1152,7 @@
    "name": "rough",
    "at": {
     "line": "l06",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1268,7 +1268,7 @@
    "name": "never light",
    "at": {
     "line": "l07",
-    "word": 10,
+    "word": 9,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1512,7 +1512,7 @@
    "name": "fire shows",
    "at": {
     "line": "l08",
-    "word": 12,
+    "word": 14,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1574,11 +1574,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l09",
-    "word": 0,
-    "lead": 0.2
-   },
+   "at": 46.266666666666666,
    "set": "forest_ashram",
    "camera": [
     [
@@ -1683,7 +1679,7 @@
   },
   {
    "name": "loop",
-   "at": 55.43333333333333,
+   "at": 53.86666666666667,
    "loop": true
   }
  ]

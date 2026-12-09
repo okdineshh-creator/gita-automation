@@ -45,7 +45,7 @@ shot("waiting", 0, "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(WORRY, **HALF),
         actions=[["pose",0.5,0.6,{"arm_near":[55,60]},"soft"],["pose",1.2,0.5,dict(HALF),"soft"]] + BL(1.0))],
      cam=c, fx={"glints":[coals(LX, LY)]}, size="medium")
-shot("three years", at("l01",5), "forest_ashram",
+shot("three years", at("l01",2), "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(WORRY, **HALF), actions=[["pose",0.3,1.0,dict(SAD, arm_near=[40,50]),"soft"]])],
      cam=[[0,560,FA,1.35,FEET,"lin"],[1,520,FA,1.22,FEET,"out"]],
      fx={"glints":[coals(LX, LY, size=60), {"world":[820,1020],"size":70,"base":0.15,"peak":0.3,"period":3.0,"color":COOL}]})
@@ -56,7 +56,7 @@ shot("krishna said", at("l01",9), "dwaraka",
                   "path":[[0,860,1100],[0.7,{"who":"krishna","joint":"hand","dx":30,"dy":-44},{"ease":"out","arc":50,"flutter":2}],[3.0,{"who":"krishna","joint":"hand","dx":30,"dy":-46},{"flutter":1.2}]]},
          "glints":[crown("krishna", color=COOL, at=[0.6])]})
 c = [[0,668,DW-225,4.4,900,"lin"],[1,672,DW-238,5.0,900,"inout"]]
-shot("every fire", at("l01",13), "dwaraka",
+shot("every fire", at("l01",11), "dwaraka",
      [K(x=560, pose="stand", speech=False, adjust=dict(KP, smile=0.7), actions=[["pose",0.6,1.2,{"arm_near":[80,30],"nod":3},"soft"]])],
      cam=c, size="medium",
      fx={"spark":held("krishna",6,-18,[[0,0.6],[0.8,0.45],[1.8,1.1]]), "wind":smoke(c, DW-260, 0.2)})
@@ -70,7 +70,7 @@ shot("everything ready", at("l02",4), "forest_clearing",
      [A(x=460, pose="stand", speech=False, adjust=dict(WORRY, nod=-4), actions=[["pose",0.2,0.6,{"brow":2.0,"nod":4},"soft"]] + BL(1.0))],
      cam=[[0,468,FC-HEAD+4,5.4,820,"lin"],[1,468,FC-HEAD+4,6.1,820,"inout"]], size="medium",
      fx={"glints":[crown("arjuna", color=COOL, size=100, base=0.12, peak=0.4)]})
-shot("then start", at("l02",7), "forest_ashram",
+shot("then start", at("l02",6), "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(WORRY, **HALF), actions=[["pose",0.3,0.8,{"arm_near":[24,14],"hn":0,"nod":12},"soft"]])],
      cam=[[0,500,FA-120,3.6,1000,"lin"],[1,515,FA-70,3.9,1100,"inout"]], size="medium",
      fx={"glints":[coals(LX, LY, base=0.1)]})
@@ -80,7 +80,7 @@ shot("never comes", at("l03",0), "forest_clearing",
      cam=[[0,560,FC,1.3,FEET,"lin"],[1,540,FC,1.4,FEET,"inout"]],
      fx={"glints":[{"world":[760,680],"size":160,"base":0.3,"peak":0.4,"period":2.2,"color":COOL,"on":[0,1.3]}]},
      after=[["grass",1.5,3,1545,-300,1400,6,2.0]])
-shot("told arjuna", at("l03",6), "battlefield",
+shot("told arjuna", at("l03",5), "battlefield",
      [A(x=400, pose="stand", speech=False, adjust=WORRY, actions=[["pose",0.8,0.7,{"nod":10,"brow":2.0},"soft"]]),
       K(x=690, support="chariot", pose="reins", speech=False, actions=[["pose",1.0,0.6,{"nod":6},"soft"]])],
      cam=[[0,620,BF,1.45,FEET,"lin"],[1,440,BF,1.25,FEET,"inout"]], chariot=CH,
@@ -91,12 +91,12 @@ shot("kuntiputra", at("l04",0), "battlefield",
      [K(x=660, support="chariot", face=-1, pose="listen", actions=[["pose",0.2,0.6,{"smile":0.7,"nod":4},"soft"],["pose",0.9,0.5,dict(KP),"soft"]]) ],
      cam=[[0,620,BF-230,2.5,900,"lin"],[1,632,BF-240,2.85,900,"inout"]], chariot=CH, size="medium",
      fx={"glints":[crown("krishna", color=COOL, at=[0.5])], "spark":held("krishna",-6,-18,[[0,0.0],[0.9,0.0],[1.4,0.8]])})
-shot("yours by nature", at("l04",3), "battlefield",
+shot("yours by nature", at("l04",5), "battlefield",
      [A(x=420, pose="stand", speech=False, adjust=dict(CALM, brow=0.8), actions=[["pose",0.3,0.8,{"nod":-4,"smile":0.4},"soft"]] + BL(1.1))],
      cam=[[0,428,BF-HEAD+4,5.6,820,"lin"],[1,426,BF-HEAD+4,6.3,820,"inout"]], size="medium",
      fx={"glints":[{"who":"arjuna","joint":"heart","dy":-10,"size":110,"base":0.25,"peak":0.6,"period":1.8,"color":WARM}]})
 c = [[0,540,CO-70,1.9,1300,"lin"],[1,540,CO-80,2.1,1300,"inout"]]
-shot("even with flaws", at("l04",7), "cosmic",
+shot("even with flaws", at("l04",9), "cosmic",
      [K(x=540, pose="stand", adjust=dict(KP, smile=0.5), actions=[["pose",0.3,0.8,{"nod":5},"soft"]])],
      cam=c, fx={"spark":held("krishna",6,-18,[[0,1.0],[0.6,0.45],[1.3,0.9]]), "wind":smoke(c, CO-250, 0.14)},
      after=[["bloom",0.0,1.4,540,1000,520,0.14]])
@@ -111,12 +111,12 @@ shot("every beginning", at("l05",0,0.95), "dwaraka",
      cam=c, fx={"spark":held("krishna",6,-18,[[0,0.0],[0.9,0.0],[1.4,0.7]]), "wind":smoke(c, DW-250, 0.12, t_in=1.0),
                 "glints":[crown("krishna", color=COOL, size=110)]})
 c = [[0,500,FA-90,3.2,1100,"lin"],[1,508,FA-90,3.6,1100,"inout"]]
-shot("lights it", at("l05",2), "forest_ashram",
+shot("lights it", at("l05",3), "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(WORRY, **HALF), actions=[["pose",0.15,0.6,{"arm_near":[78,88],"hn":4,"lean":4},"soft"],["pose",1.0,0.6,{"lean":0,"brow":2.0},"soft"]])],
      cam=c, size="medium",
      fx={"spark":flame(LX, LY, [[0,0.0],[0.5,0.3],[1.9,0.4]]), "wind":smoke(c, LY-80, 0.24, t_in=0.5)})
 c = [[0,540,CO,1.4,FEET+120,"lin"],[1,540,CO,1.2,FEET+120,"out"]]
-shot("as fire", at("l05",7), "cosmic",
+shot("as fire", at("l05",6), "cosmic",
      [K(x=540, pose="stand", adjust=dict(KP, smile=0.8), actions=[["pose",0.5,0.6,{"nod":-4,"smile":1.0},"soft"]])],
      cam=c, fx={"spark":held("krishna",6,-18,[[0,0.6],[0.9,1.5]], size=30), "wind":smoke(c, CO-250, 0.16, t_out=0.9)},
      after=[["bloom",0.8,1.2,560,1000,520,0.22]])
@@ -125,12 +125,12 @@ c = [[0,470,FA,1.5,FEET,"lin"],[1,500,FA,1.4,FEET,"inout"]]
 shot("smoke means", at("l06",0), "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(TENSE, eye=1.0, lean=-2), actions=[["pose",0.2,0.5,{"arm_near":[120,60],"hn":4,"lean":-4},"soft"],["pose",0.9,0.4,{"arm_near":[90,40]},"soft"],["pose",1.3,0.4,{"arm_near":[120,60]},"soft"]])],
      cam=c, fx={"spark":flame(LX, LY, [[0,0.4],[1.0,0.3]]), "wind":smoke(c, LY-80, 0.26)})
-shot("mistakes", at("l06",2), "forest_clearing",
+shot("mistakes", at("l06",3), "forest_clearing",
      [A(x=460, pose="stand", speech=False, adjust=dict(TENSE, eye=1.0), actions=[["pose",0.2,0.7,{"arm_near":[120,150],"hn":4,"nod":14},"soft"]] + BL(1.2))],
      cam=[[0,470,FC-200,2.6,900,"lin"],[1,465,FC-212,3.0,900,"inout"]], size="medium",
      fx={"glints":[{"who":"arjuna","joint":"hand","size":80,"base":0.2,"peak":0.4,"period":1.6,"color":WARM}]})
 c = [[0,520,FA-60,4.0,1150,"lin"],[1,525,FA-55,4.4,1150,"inout"]]
-shot("rough", at("l06",6), "forest_ashram",
+shot("rough", at("l06",5), "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(WORRY, nod=10, lean=4, arm_near=[60,40], hn=1), actions=[["pose",0.3,0.6,{"lean":6,"smile":0.2},"soft"]])],
      cam=c, size="medium", fx={"spark":flame(LX, LY, [[0,0.5],[0.5,0.2],[1.2,0.5]]), "wind":smoke(c, LY-60, 0.2)})
 # ============ whoever never lights it, never gets the light ============
@@ -138,7 +138,7 @@ shot("afraid", at("l07",0), "battlefield",
      [A(x=520, pose="stand", speech=False, adjust=WORRY, actions=[["walk",0.1,1.4,{"from":520,"to":420}],["pose",1.6,0.6,{"nod":12,"brow":2.0},"soft"]])],
      cam=[[0,520,BF,1.7,FEET,"lin"],[1,470,BF,1.6,FEET,"inout"]],
      fx={"spark":flame(700, BF-12, [[0,0.8]], size=30)}, after=[["dust",1.3,9,36]])
-shot("never light", at("l07",10), "dwaraka",
+shot("never light", at("l07",9), "dwaraka",
      [A(x=500, pose="stand", speech=False, adjust=SAD, actions=[["pose",0.4,1.0,{"nod":18},"soft"]])],
      cam=[[0,500,DW,1.3,FEET,"lin"],[1,500,DW,1.18,FEET,"out"]],
      fx={"glints":[crown("arjuna", color=COLD, size=130, base=0.45, peak=0.2, period=3, on=[0,1.2])]})
@@ -156,7 +156,7 @@ shot("smoke clears", at("l08",10), "forest_ashram",
      [A(x=AX, pose="kneel", speech=False, adjust=dict(HAPPY, arm_near=[30,30], hn=1), actions=[["pose",0.4,0.8,{"nod":-6},"soft"]])],
      cam=c, fx={"spark":flame(LX, LY, [[0,1.0],[0.8,1.45]], size=32), "wind":smoke(c, LY-80, 0.16, t_out=0.7)},
      after=[["embers",1.0,3,16,LX,LY-30]])
-shot("fire shows", at("l08",12), "dwaraka",
+shot("fire shows", at("l08",14), "dwaraka",
      [A(x=500, pose="stand", speech=False, adjust=HAPPY, actions=[["pose",0.2,0.6,{"nod":-6,"smile":1.0},"soft"]] + BL(0.9))],
      cam=[[0,508,DW-HEAD+4,5.4,820,"lin"],[1,508,DW-HEAD+4,6.0,820,"inout"]], size="medium",
      fx={"glints":[{"who":"arjuna","joint":"heart","dy":-10,"size":140,"base":0.4,"peak":0.6,"period":1.6,"color":WARM}]})

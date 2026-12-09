@@ -1,689 +1,664 @@
 {
- "duration": 56.833333333333336,
+ "duration": 55.266666666666666,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "परफ़ेक्ट प्लान के इंतज़ार में तीन साल निकल गए? कृष्ण ने कहा था — हर आग के साथ धुआँ आता ही है।",
+   "text": "Planning for three years, but you still haven't started? Krishna said every fire comes with smoke.",
    "start": 0.08,
-   "end": 7.322,
+   "end": 7.035,
    "words": [
     {
-     "text": "परफ़ेक्ट",
-     "start": 0.113,
-     "end": 0.46
+     "text": "Planning",
+     "start": 0.08,
+     "end": 0.395
     },
     {
-     "text": "प्लान",
-     "start": 0.54,
-     "end": 0.7
+     "text": "for",
+     "start": 0.475,
+     "end": 0.635
     },
     {
-     "text": "के",
-     "start": 0.78,
-     "end": 0.9
+     "text": "three",
+     "start": 0.715,
+     "end": 0.955
     },
     {
-     "text": "इंतज़ार",
-     "start": 0.94,
-     "end": 1.34
+     "text": "years",
+     "start": 1.115,
+     "end": 1.755
     },
     {
-     "text": "में",
-     "start": 1.42,
-     "end": 1.58
+     "text": "but",
+     "start": 1.915,
+     "end": 2.235
     },
     {
-     "text": "तीन",
-     "start": 1.82,
-     "end": 2.06
+     "text": "you",
+     "start": 2.315,
+     "end": 2.475
     },
     {
-     "text": "साल",
-     "start": 2.14,
-     "end": 2.3
+     "text": "still",
+     "start": 2.555,
+     "end": 2.715
     },
     {
-     "text": "निकल",
-     "start": 2.327,
-     "end": 2.54
+     "text": "havent",
+     "start": 2.795,
+     "end": 3.035
     },
     {
-     "text": "गए",
-     "start": 2.58,
-     "end": 3.02
+     "text": "started",
+     "start": 3.275,
+     "end": 3.715
     },
     {
-     "text": "कृष्ण",
-     "start": 3.327,
-     "end": 3.58
+     "text": "Krishna",
+     "start": 3.995,
+     "end": 4.395
     },
     {
-     "text": "ने",
-     "start": 3.66,
-     "end": 3.74
+     "text": "said",
+     "start": 4.475,
+     "end": 4.715
     },
     {
-     "text": "कहा",
-     "start": 3.82,
-     "end": 3.98
+     "text": "every",
+     "start": 5.115,
+     "end": 5.435
     },
     {
-     "text": "था",
-     "start": 4.06,
-     "end": 4.3
+     "text": "fire",
+     "start": 5.515,
+     "end": 5.915
     },
     {
-     "text": "हर",
-     "start": 4.86,
-     "end": 5.1
+     "text": "comes",
+     "start": 5.995,
+     "end": 6.235
     },
     {
-     "text": "आग",
-     "start": 5.18,
-     "end": 5.34
+     "text": "with",
+     "start": 6.315,
+     "end": 6.395
     },
     {
-     "text": "के",
-     "start": 5.42,
-     "end": 5.58
-    },
-    {
-     "text": "साथ",
-     "start": 5.66,
-     "end": 6.06
-    },
-    {
-     "text": "धुआँ",
-     "start": 6.14,
-     "end": 6.46
-    },
-    {
-     "text": "आता",
-     "start": 6.54,
-     "end": 6.82
-    },
-    {
-     "text": "ही",
-     "start": 6.86,
-     "end": 6.98
-    },
-    {
-     "text": "है",
-     "start": 7.02,
-     "end": 7.322
+     "text": "smoke",
+     "start": 6.515,
+     "end": 7.035
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "पहले सही वक़्त आए, सब तैयार हो… फिर शुरू करेंगे।",
-   "start": 7.562,
-   "end": 12.827,
+   "text": "First, the right time. Everything ready… then I'll start.",
+   "start": 7.275,
+   "end": 13.054,
    "words": [
     {
-     "text": "पहले",
-     "start": 8.54,
-     "end": 8.86
+     "text": "First",
+     "start": 8.232,
+     "end": 8.912
     },
     {
-     "text": "सही",
-     "start": 8.94,
-     "end": 9.18
+     "text": "the",
+     "start": 9.112,
+     "end": 9.192
     },
     {
-     "text": "वक़्त",
-     "start": 9.22,
-     "end": 9.46
+     "text": "right",
+     "start": 9.272,
+     "end": 9.512
     },
     {
-     "text": "आए",
-     "start": 9.5,
-     "end": 10.14
+     "text": "time",
+     "start": 9.592,
+     "end": 10.312
     },
     {
-     "text": "सब",
-     "start": 10.22,
-     "end": 10.46
+     "text": "Everything",
+     "start": 10.632,
+     "end": 11.032
     },
     {
-     "text": "तैयार",
-     "start": 10.54,
-     "end": 10.86
+     "text": "ready",
+     "start": 11.112,
+     "end": 11.992
     },
     {
-     "text": "हो",
-     "start": 10.94,
-     "end": 11.74
+     "text": "then",
+     "start": 12.152,
+     "end": 12.312
     },
     {
-     "text": "फिर",
-     "start": 11.82,
-     "end": 11.98
+     "text": "Ill",
+     "start": 12.352,
+     "end": 12.472
     },
     {
-     "text": "शुरू",
-     "start": 12.02,
-     "end": 12.22
-    },
-    {
-     "text": "करेंगे",
-     "start": 12.3,
-     "end": 12.827
+     "text": "start",
+     "start": 12.552,
+     "end": 13.054
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "पर वो दिन आता ही नहीं। कृष्ण ने अर्जुन को यही समझाया।",
-   "start": 13.067,
-   "end": 17.627,
+   "text": "But that day never comes. Krishna told Arjuna exactly this.",
+   "start": 13.294,
+   "end": 18.069,
    "words": [
     {
-     "text": "पर",
-     "start": 13.073,
-     "end": 13.193
+     "text": "But",
+     "start": 13.294,
+     "end": 13.435
     },
     {
-     "text": "वो",
-     "start": 13.233,
-     "end": 13.393
+     "text": "that",
+     "start": 13.555,
+     "end": 13.675
     },
     {
-     "text": "दिन",
-     "start": 13.473,
-     "end": 13.713
+     "text": "day",
+     "start": 13.755,
+     "end": 13.915
     },
     {
-     "text": "आता",
-     "start": 14.033,
-     "end": 14.273
+     "text": "never",
+     "start": 14.155,
+     "end": 14.395
     },
     {
-     "text": "ही",
-     "start": 14.353,
-     "end": 14.433
+     "text": "comes",
+     "start": 14.475,
+     "end": 15.235
     },
     {
-     "text": "नहीं",
-     "start": 14.513,
-     "end": 14.833
+     "text": "Krishna",
+     "start": 15.515,
+     "end": 15.915
     },
     {
-     "text": "कृष्ण",
-     "start": 15.313,
-     "end": 15.633
+     "text": "told",
+     "start": 15.955,
+     "end": 16.155
     },
     {
-     "text": "ने",
-     "start": 15.713,
-     "end": 16.033
+     "text": "Arjuna",
+     "start": 16.235,
+     "end": 16.715
     },
     {
-     "text": "अर्जुन",
-     "start": 16.073,
-     "end": 16.353
+     "text": "exactly",
+     "start": 16.795,
+     "end": 17.515
     },
     {
-     "text": "को",
-     "start": 16.433,
-     "end": 16.593
-    },
-    {
-     "text": "यही",
-     "start": 16.673,
-     "end": 16.833
-    },
-    {
-     "text": "समझाया",
-     "start": 16.913,
-     "end": 17.627
+     "text": "this",
+     "start": 17.715,
+     "end": 18.069
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "कुंतीपुत्र, जो काम स्वभाव से तुम्हारा है, उसमें कमी हो तब भी उसे मत छोड़ो।",
-   "start": 17.947,
-   "end": 23.99,
+   "text": "Son of Kunti, the work born of your nature, even with flaws, do not abandon it.",
+   "start": 18.389,
+   "end": 24.572,
    "words": [
     {
-     "text": "कुंतीपुत्र",
-     "start": 17.947,
-     "end": 19.057
+     "text": "Son",
+     "start": 18.492,
+     "end": 18.572
     },
     {
-     "text": "जो",
-     "start": 19.217,
-     "end": 19.377
+     "text": "of",
+     "start": 18.652,
+     "end": 18.732
     },
     {
-     "text": "काम",
-     "start": 19.457,
-     "end": 19.697
+     "text": "Kunti",
+     "start": 18.812,
+     "end": 19.772
     },
     {
-     "text": "स्वभाव",
-     "start": 19.777,
-     "end": 20.177
+     "text": "the",
+     "start": 19.932,
+     "end": 20.012
     },
     {
-     "text": "से",
-     "start": 20.257,
-     "end": 20.417
+     "text": "work",
+     "start": 20.172,
+     "end": 20.332
     },
     {
-     "text": "तुम्हारा",
-     "start": 20.444,
-     "end": 20.817
+     "text": "born",
+     "start": 20.412,
+     "end": 20.572
     },
     {
-     "text": "है",
-     "start": 20.897,
-     "end": 21.297
+     "text": "of",
+     "start": 20.652,
+     "end": 20.732
     },
     {
-     "text": "उसमें",
-     "start": 21.604,
-     "end": 21.937
+     "text": "your",
+     "start": 20.812,
+     "end": 20.892
     },
     {
-     "text": "कमी",
-     "start": 21.977,
-     "end": 22.257
+     "text": "nature",
+     "start": 20.972,
+     "end": 21.772
     },
     {
-     "text": "हो",
-     "start": 22.297,
-     "end": 22.417
+     "text": "even",
+     "start": 21.852,
+     "end": 22.092
     },
     {
-     "text": "तब",
-     "start": 22.737,
-     "end": 22.897
+     "text": "with",
+     "start": 22.172,
+     "end": 22.252
     },
     {
-     "text": "भी",
-     "start": 22.937,
-     "end": 23.057
+     "text": "flaws",
+     "start": 22.412,
+     "end": 23.212
     },
     {
-     "text": "उसे",
-     "start": 23.097,
-     "end": 23.297
+     "text": "do",
+     "start": 23.292,
+     "end": 23.372
     },
     {
-     "text": "मत",
-     "start": 23.337,
-     "end": 23.457
+     "text": "not",
+     "start": 23.452,
+     "end": 23.692
     },
     {
-     "text": "छोड़ो",
-     "start": 23.537,
-     "end": 23.99
+     "text": "abandon",
+     "start": 23.772,
+     "end": 24.172
+    },
+    {
+     "text": "it",
+     "start": 24.252,
+     "end": 24.572
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "हर शुरुआत कमी से ढकी होती है… जैसे आग धुएँ से।",
-   "start": 24.23,
-   "end": 30.3,
+   "text": "Every beginning is covered by flaws… as fire by smoke.",
+   "start": 24.812,
+   "end": 29.561,
    "words": [
     {
-     "text": "हर",
-     "start": 25.252,
-     "end": 25.412
+     "text": "Every",
+     "start": 24.812,
+     "end": 25.04
     },
     {
-     "text": "शुरुआत",
-     "start": 25.492,
-     "end": 26.092
+     "text": "beginning",
+     "start": 25.12,
+     "end": 25.68
     },
     {
-     "text": "कमी",
-     "start": 26.212,
-     "end": 26.452
+     "text": "is",
+     "start": 25.92,
+     "end": 26.08
     },
     {
-     "text": "से",
-     "start": 26.532,
-     "end": 26.612
+     "text": "covered",
+     "start": 26.16,
+     "end": 26.4
     },
     {
-     "text": "ढकी",
-     "start": 26.692,
-     "end": 26.932
+     "text": "by",
+     "start": 26.48,
+     "end": 26.64
     },
     {
-     "text": "होती",
-     "start": 26.985,
-     "end": 27.212
+     "text": "flaws",
+     "start": 26.72,
+     "end": 27.56
     },
     {
-     "text": "है",
-     "start": 27.252,
-     "end": 27.972
+     "text": "as",
+     "start": 27.84,
+     "end": 28.0
     },
     {
-     "text": "जैसे",
-     "start": 28.119,
-     "end": 28.532
+     "text": "fire",
+     "start": 28.16,
+     "end": 28.56
     },
     {
-     "text": "आग",
-     "start": 28.932,
-     "end": 29.252
+     "text": "by",
+     "start": 28.72,
+     "end": 28.88
     },
     {
-     "text": "धुएँ",
-     "start": 29.572,
-     "end": 29.892
-    },
-    {
-     "text": "से",
-     "start": 29.972,
-     "end": 30.3
+     "text": "smoke",
+     "start": 28.96,
+     "end": 29.561
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "धुआँ मतलब — शुरू में गलतियाँ होंगी, काम कच्चा लगेगा।",
-   "start": 30.62,
-   "end": 35.41,
+   "text": "Smoke means mistakes at first. The work will feel rough.",
+   "start": 29.881,
+   "end": 33.863,
    "words": [
     {
-     "text": "धुआँ",
-     "start": 30.841,
-     "end": 31.214
+     "text": "Smoke",
+     "start": 29.943,
+     "end": 30.263
     },
     {
-     "text": "मतलब",
-     "start": 31.241,
-     "end": 31.721
+     "text": "means",
+     "start": 30.343,
+     "end": 30.663
     },
     {
-     "text": "शुरू",
-     "start": 32.281,
-     "end": 32.521
+     "text": "mistakes",
+     "start": 30.743,
+     "end": 31.223
     },
     {
-     "text": "में",
-     "start": 32.601,
-     "end": 32.761
+     "text": "at",
+     "start": 31.303,
+     "end": 31.383
     },
     {
-     "text": "गलतियाँ",
-     "start": 32.801,
-     "end": 33.201
+     "text": "first",
+     "start": 31.463,
+     "end": 32.063
     },
     {
-     "text": "होंगी",
-     "start": 33.241,
-     "end": 33.961
+     "text": "The",
+     "start": 32.263,
+     "end": 32.343
     },
     {
-     "text": "काम",
-     "start": 34.001,
-     "end": 34.281
+     "text": "work",
+     "start": 32.423,
+     "end": 32.663
     },
     {
-     "text": "कच्चा",
-     "start": 34.441,
-     "end": 34.761
+     "text": "will",
+     "start": 32.743,
+     "end": 32.983
     },
     {
-     "text": "लगेगा",
-     "start": 34.801,
-     "end": 35.41
+     "text": "feel",
+     "start": 33.063,
+     "end": 33.303
+    },
+    {
+     "text": "rough",
+     "start": 33.503,
+     "end": 33.863
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "पर धुएँ के डर से जो आग ही नहीं जलाता… उसे रोशनी कभी नहीं मिलती।",
-   "start": 35.65,
-   "end": 40.616,
+   "text": "But whoever fears the smoke never lights the fire. And never gets the light.",
+   "start": 34.103,
+   "end": 39.472,
    "words": [
     {
-     "text": "पर",
-     "start": 35.65,
-     "end": 35.851
+     "text": "But",
+     "start": 34.112,
+     "end": 34.272
     },
     {
-     "text": "धुएँ",
-     "start": 35.891,
-     "end": 36.171
+     "text": "whoever",
+     "start": 34.352,
+     "end": 34.752
     },
     {
-     "text": "के",
-     "start": 36.251,
-     "end": 36.331
+     "text": "fears",
+     "start": 34.832,
+     "end": 35.152
     },
     {
-     "text": "डर",
-     "start": 36.411,
-     "end": 36.571
+     "text": "the",
+     "start": 35.192,
+     "end": 35.232
     },
     {
-     "text": "से",
-     "start": 36.651,
-     "end": 36.731
+     "text": "smoke",
+     "start": 35.312,
+     "end": 35.792
     },
     {
-     "text": "जो",
-     "start": 36.891,
-     "end": 37.131
+     "text": "never",
+     "start": 36.272,
+     "end": 36.512
     },
     {
-     "text": "आग",
-     "start": 37.211,
-     "end": 37.371
+     "text": "lights",
+     "start": 36.672,
+     "end": 36.832
     },
     {
-     "text": "ही",
-     "start": 37.411,
-     "end": 37.491
+     "text": "the",
+     "start": 36.872,
+     "end": 36.912
     },
     {
-     "text": "नहीं",
-     "start": 37.531,
-     "end": 37.691
+     "text": "fire",
+     "start": 36.992,
+     "end": 37.672
     },
     {
-     "text": "जलाता",
-     "start": 37.731,
-     "end": 38.731
+     "text": "And",
+     "start": 37.952,
+     "end": 38.112
     },
     {
-     "text": "उसे",
-     "start": 38.771,
-     "end": 39.051
+     "text": "never",
+     "start": 38.272,
+     "end": 38.512
     },
     {
-     "text": "रोशनी",
-     "start": 39.091,
-     "end": 39.611
+     "text": "gets",
+     "start": 38.592,
+     "end": 38.752
     },
     {
-     "text": "कभी",
-     "start": 39.691,
-     "end": 39.931
+     "text": "the",
+     "start": 38.832,
+     "end": 38.912
     },
     {
-     "text": "नहीं",
-     "start": 39.971,
-     "end": 40.131
-    },
-    {
-     "text": "मिलती",
-     "start": 40.171,
-     "end": 40.616
+     "text": "light",
+     "start": 38.992,
+     "end": 39.472
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "तो आज जलाओ, कच्चा ही सही। अपना रास्ता शुरू करो… धुआँ छँटेगा, और आग दिखेगी।",
-   "start": 40.856,
-   "end": 47.9,
+   "text": "So light it today, even rough. Start your own path. The smoke will clear, and the fire will show.",
+   "start": 39.712,
+   "end": 46.624,
    "words": [
     {
-     "text": "तो",
-     "start": 40.877,
-     "end": 41.048
+     "text": "So",
+     "start": 39.775,
+     "end": 39.855
     },
     {
-     "text": "आज",
-     "start": 41.128,
-     "end": 41.368
+     "text": "light",
+     "start": 40.015,
+     "end": 40.255
     },
     {
-     "text": "जलाओ",
-     "start": 41.448,
-     "end": 42.008
+     "text": "it",
+     "start": 40.295,
+     "end": 40.335
     },
     {
-     "text": "कच्चा",
-     "start": 42.168,
-     "end": 42.528
+     "text": "today",
+     "start": 40.415,
+     "end": 40.895
     },
     {
-     "text": "ही",
-     "start": 42.568,
-     "end": 42.648
+     "text": "even",
+     "start": 41.055,
+     "end": 41.295
     },
     {
-     "text": "सही",
-     "start": 42.728,
-     "end": 43.208
+     "text": "rough",
+     "start": 41.375,
+     "end": 41.895
     },
     {
-     "text": "अपना",
-     "start": 43.585,
-     "end": 43.808
+     "text": "Start",
+     "start": 42.095,
+     "end": 42.415
     },
     {
-     "text": "रास्ता",
-     "start": 43.848,
-     "end": 44.248
+     "text": "your",
+     "start": 42.535,
+     "end": 42.655
     },
     {
-     "text": "शुरू",
-     "start": 44.328,
-     "end": 44.541
+     "text": "own",
+     "start": 42.735,
+     "end": 42.895
     },
     {
-     "text": "करो",
-     "start": 44.568,
-     "end": 45.168
+     "text": "path",
+     "start": 42.975,
+     "end": 43.575
     },
     {
-     "text": "धुआँ",
-     "start": 45.448,
-     "end": 45.768
+     "text": "The",
+     "start": 43.842,
+     "end": 43.855
     },
     {
-     "text": "छँटेगा",
-     "start": 45.848,
-     "end": 46.648
+     "text": "smoke",
+     "start": 44.015,
+     "end": 44.255
     },
     {
-     "text": "और",
-     "start": 46.728,
-     "end": 46.968
+     "text": "will",
+     "start": 44.335,
+     "end": 44.495
     },
     {
-     "text": "आग",
-     "start": 47.048,
-     "end": 47.248
+     "text": "clear",
+     "start": 44.575,
+     "end": 45.268
     },
     {
-     "text": "दिखेगी",
-     "start": 47.288,
-     "end": 47.9
+     "text": "and",
+     "start": 45.322,
+     "end": 45.375
+    },
+    {
+     "text": "the",
+     "start": 45.455,
+     "end": 45.535
+    },
+    {
+     "text": "fire",
+     "start": 45.615,
+     "end": 45.935
+    },
+    {
+     "text": "will",
+     "start": 46.015,
+     "end": 46.175
+    },
+    {
+     "text": "show",
+     "start": 46.255,
+     "end": 46.624
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय अठारह, श्लोक अड़तालीस। प्लान बाद में बनता रहेगा… पहले आग जलाओ।",
-   "start": 48.14,
-   "end": 55.278,
+   "text": "Gita, chapter eighteen, verse forty-eight. Planning can wait… light the fire first.",
+   "start": 46.864,
+   "end": 53.238,
    "words": [
     {
-     "text": "गीता",
-     "start": 48.247,
-     "end": 48.967
+     "text": "Gita",
+     "start": 46.918,
+     "end": 47.518
     },
     {
-     "text": "अध्याय",
-     "start": 49.047,
-     "end": 49.447
+     "text": "chapter",
+     "start": 47.718,
+     "end": 48.038
     },
     {
-     "text": "अठारह",
-     "start": 49.527,
-     "end": 50.327
+     "text": "eighteen",
+     "start": 48.118,
+     "end": 48.758
     },
     {
-     "text": "श्लोक",
-     "start": 50.367,
-     "end": 50.727
+     "text": "verse",
+     "start": 48.918,
+     "end": 49.158
     },
     {
-     "text": "अड़तालीस",
-     "start": 50.807,
-     "end": 51.927
+     "text": "fortyeight",
+     "start": 49.238,
+     "end": 50.078
     },
     {
-     "text": "प्लान",
-     "start": 51.987,
-     "end": 52.327
+     "text": "Planning",
+     "start": 50.358,
+     "end": 50.678
     },
     {
-     "text": "बाद",
-     "start": 52.407,
-     "end": 52.647
+     "text": "can",
+     "start": 50.758,
+     "end": 50.918
     },
     {
-     "text": "में",
-     "start": 52.727,
-     "end": 52.807
+     "text": "wait",
+     "start": 51.118,
+     "end": 51.598
     },
     {
-     "text": "बनता",
-     "start": 52.847,
-     "end": 53.127
+     "text": "light",
+     "start": 51.878,
+     "end": 52.038
     },
     {
-     "text": "रहेगा",
-     "start": 53.167,
-     "end": 54.007
+     "text": "the",
+     "start": 52.118,
+     "end": 52.198
     },
     {
-     "text": "पहले",
-     "start": 54.047,
-     "end": 54.447
+     "text": "fire",
+     "start": 52.278,
+     "end": 52.598
     },
     {
-     "text": "आग",
-     "start": 54.567,
-     "end": 54.807
-    },
-    {
-     "text": "जलाओ",
-     "start": 54.847,
-     "end": 55.278
+     "text": "first",
+     "start": 52.678,
+     "end": 53.238
     }
    ]
   }

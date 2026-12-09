@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.08,0:00:01.92,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Planning for three years,
+Dialogue: 2,0:00:01.92,0:00:03.28,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}but you still haven't
+Dialogue: 2,0:00:03.28,0:00:04.00,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}started?
+Dialogue: 2,0:00:04.00,0:00:06.00,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna said every {\c&H006AD3FF}fire{\c&H00FFFFFF}
+Dialogue: 2,0:00:06.00,0:00:07.22,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}comes with {\c&H006AD3FF}smoke.{\c&H00FFFFFF}
+Dialogue: 2,0:00:08.23,0:00:09.11,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}First,
+Dialogue: 2,0:00:09.11,0:00:10.63,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the right time.
+Dialogue: 2,0:00:10.63,0:00:12.15,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Everything ready…
+Dialogue: 2,0:00:12.15,0:00:13.24,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}then I'll {\c&H006AD3FF}start.{\c&H00FFFFFF}
+Dialogue: 2,0:00:13.29,0:00:14.48,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}But that day never
+Dialogue: 2,0:00:14.48,0:00:15.52,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}comes.
+Dialogue: 2,0:00:15.52,0:00:18.34,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna told Arjuna exactly this.
+Dialogue: 2,0:00:18.49,0:00:19.93,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Son of Kunti,
+Dialogue: 2,0:00:19.93,0:00:20.65,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the work born
+Dialogue: 2,0:00:20.65,0:00:21.85,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}of your nature,
+Dialogue: 2,0:00:21.85,0:00:23.29,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}even with {\c&H006AD3FF}flaws,{\c&H00BEE7FF}
+Dialogue: 2,0:00:23.29,0:00:24.76,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}do not {\c&H006AD3FF}abandon{\c&H00BEE7FF} it.
+Dialogue: 2,0:00:24.81,0:00:26.48,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Every beginning is covered
+Dialogue: 2,0:00:26.48,0:00:27.84,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}by {\c&H006AD3FF}flaws…{\c&H00BEE7FF}
+Dialogue: 2,0:00:27.84,0:00:29.83,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}as {\c&H006AD3FF}fire{\c&H00BEE7FF} by smoke.
+Dialogue: 2,0:00:29.94,0:00:31.30,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Smoke{\c&H00FFFFFF} means mistakes
+Dialogue: 2,0:00:31.30,0:00:32.26,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}at first.
+Dialogue: 2,0:00:32.26,0:00:34.05,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The work will feel {\c&H006AD3FF}rough.{\c&H00FFFFFF}
+Dialogue: 2,0:00:34.11,0:00:35.19,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}But whoever fears
+Dialogue: 2,0:00:35.19,0:00:36.87,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the {\c&H006AD3FF}smoke{\c&H00FFFFFF} never lights
+Dialogue: 2,0:00:36.87,0:00:37.95,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the {\c&H006AD3FF}fire.{\c&H00FFFFFF}
+Dialogue: 2,0:00:37.95,0:00:39.66,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}And never gets the {\c&H006AD3FF}light.{\c&H00FFFFFF}
+Dialogue: 2,0:00:39.78,0:00:41.06,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}So {\c&H006AD3FF}light{\c&H00FFFFFF} it today,
+Dialogue: 2,0:00:41.06,0:00:42.10,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}even {\c&H006AD3FF}rough.{\c&H00FFFFFF}
+Dialogue: 2,0:00:42.10,0:00:43.84,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Start{\c&H00FFFFFF} your own path.
+Dialogue: 2,0:00:43.84,0:00:45.32,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The {\c&H006AD3FF}smoke{\c&H00FFFFFF} will clear,
+Dialogue: 2,0:00:45.32,0:00:46.81,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and the {\c&H006AD3FF}fire{\c&H00FFFFFF} will show.
+Dialogue: 0,0:00:46.27,0:00:53.87,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 18.48
+Dialogue: 1,0:00:46.27,0:00:53.87,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 18.48
+Dialogue: 1,0:00:46.27,0:00:53.87,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:46.42,0:00:53.87,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् ।
+Dialogue: 1,0:00:46.42,0:00:53.87,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥
+Dialogue: 1,0:00:46.72,0:00:53.87,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}Congenital duty, O son of Kunti, though defective, ought not to be abandoned. All undertakings indeed are clouded by defects as fire by smoke.

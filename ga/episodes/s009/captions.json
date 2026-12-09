@@ -1,56 +1,56 @@
 {
  "l01": [
   [
-   "Waiting for the perfect plan…",
+   "Planning for three years,",
    0
   ],
   [
-   "three years gone?",
-   5
+   "but you still haven't",
+   4
   ],
   [
-   "Krishna said:",
+   "started?",
+   8
+  ],
+  [
+   "Krishna said every fire",
    9
   ],
   [
-   "every fire",
-   13
-  ],
-  [
    "comes with smoke.",
-   16
+   13
   ]
  ],
  "l02": [
   [
-   "First the right time,",
+   "First,",
    0
   ],
   [
-   "everything ready…",
+   "the right time.",
+   1
+  ],
+  [
+   "Everything ready…",
    4
   ],
   [
-   "then we'll start.",
-   7
+   "then I'll start.",
+   6
   ]
  ],
  "l03": [
   [
-   "But that day",
+   "But that day never",
    0
   ],
   [
-   "never comes.",
-   3
+   "comes.",
+   4
   ],
   [
-   "Krishna told Arjuna",
-   6
-  ],
-  [
-   "exactly this.",
-   10
+   "Krishna told Arjuna exactly this.",
+   5
   ]
  ],
  "l04": [
@@ -59,16 +59,16 @@
    0
   ],
   [
-   "the work that is yours",
-   1
-  ],
-  [
-   "by nature,",
+   "the work born",
    3
   ],
   [
+   "of your nature,",
+   6
+  ],
+  [
    "even with flaws,",
-   7
+   9
   ],
   [
    "do not abandon it.",
@@ -77,52 +77,48 @@
  ],
  "l05": [
   [
-   "Every beginning",
+   "Every beginning is covered",
    0
   ],
   [
-   "is clouded by flaws…",
-   2
+   "by flaws…",
+   4
   ],
   [
-   "as fire",
-   7
-  ],
-  [
-   "by smoke.",
-   9
+   "as fire by smoke.",
+   6
   ]
  ],
  "l06": [
   [
-   "Smoke means:",
+   "Smoke means mistakes",
    0
   ],
   [
-   "at first, mistakes.",
-   2
+   "at first.",
+   3
   ],
   [
-   "the work will feel rough.",
-   6
+   "The work will feel rough.",
+   5
   ]
  ],
  "l07": [
   [
-   "But whoever,",
+   "But whoever fears",
    0
   ],
   [
-   "afraid of the smoke,",
-   1
+   "the smoke never lights",
+   3
   ],
   [
-   "never lights the fire…",
-   6
+   "the fire.",
+   7
   ],
   [
-   "never gets the light.",
-   10
+   "And never gets the light.",
+   9
   ]
  ],
  "l08": [
@@ -131,20 +127,20 @@
    0
   ],
   [
-   "rough as it is.",
-   3
+   "even rough.",
+   4
   ],
   [
-   "Start on your own path…",
+   "Start your own path.",
    6
   ],
   [
-   "the smoke will clear,",
+   "The smoke will clear,",
    10
   ],
   [
    "and the fire will show.",
-   12
+   14
   ]
  ],
  "l09": [
@@ -153,12 +149,12 @@
    0
   ],
   [
-   "The plan can keep growing later…",
+   "Planning can wait…",
    5
   ],
   [
-   "first, light the fire.",
-   10
+   "light the fire first.",
+   8
   ]
  ]
 }
