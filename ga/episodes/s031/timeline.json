@@ -1,730 +1,630 @@
 {
- "duration": 53.733333333333334,
+ "duration": 48.166666666666664,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "फ़ोन में पाँच सौ कॉन्टैक्ट, और रात को बात करने वाला एक भी नहीं? कृष्ण ने कहा था: एक नज़र ऐसी है जिससे देखो, तो मैं कभी ओझल नहीं होता।",
+   "text": "Five hundred contacts, but nobody you can call tonight? Krishna said: there's a way of seeing in which I'm never out of sight.",
    "start": 0.08,
-   "end": 11.754,
+   "end": 9.919,
    "words": [
     {
-     "text": "फ़ोन",
-     "start": 1.036,
-     "end": 1.276
+     "text": "Five",
+     "start": 1.124,
+     "end": 1.364
     },
     {
-     "text": "में",
-     "start": 1.356,
-     "end": 1.436
+     "text": "hundred",
+     "start": 1.444,
+     "end": 1.684
     },
     {
-     "text": "पाँच",
-     "start": 1.676,
-     "end": 1.836
+     "text": "contacts",
+     "start": 1.764,
+     "end": 2.804
     },
     {
-     "text": "सौ",
-     "start": 1.916,
-     "end": 2.103
+     "text": "but",
+     "start": 2.884,
+     "end": 3.044
     },
     {
-     "text": "कॉन्टैक्ट",
-     "start": 2.156,
-     "end": 2.916
+     "text": "nobody",
+     "start": 3.284,
+     "end": 3.684
     },
     {
-     "text": "और",
-     "start": 3.196,
-     "end": 3.316
+     "text": "you",
+     "start": 3.764,
+     "end": 3.844
     },
     {
-     "text": "रात",
-     "start": 3.356,
-     "end": 3.596
+     "text": "can",
+     "start": 3.924,
+     "end": 4.004
     },
     {
-     "text": "को",
-     "start": 3.676,
-     "end": 3.729
+     "text": "call",
+     "start": 4.084,
+     "end": 4.244
     },
     {
-     "text": "बात",
-     "start": 3.756,
-     "end": 3.916
+     "text": "tonight",
+     "start": 4.364,
+     "end": 4.924
     },
     {
-     "text": "करने",
-     "start": 3.996,
-     "end": 4.236
+     "text": "Krishna",
+     "start": 5.257,
+     "end": 5.524
     },
     {
-     "text": "वाला",
-     "start": 4.276,
-     "end": 4.596
+     "text": "said",
+     "start": 5.604,
+     "end": 6.084
     },
     {
-     "text": "एक",
-     "start": 4.716,
-     "end": 4.836
+     "text": "theres",
+     "start": 6.324,
+     "end": 6.564
     },
     {
-     "text": "भी",
-     "start": 4.876,
-     "end": 4.996
+     "text": "a",
+     "start": 6.644,
+     "end": 6.684
     },
     {
-     "text": "नहीं",
-     "start": 5.036,
-     "end": 5.516
+     "text": "way",
+     "start": 6.724,
+     "end": 6.884
     },
     {
-     "text": "कृष्ण",
-     "start": 5.823,
-     "end": 6.076
+     "text": "of",
+     "start": 6.964,
+     "end": 7.044
     },
     {
-     "text": "ने",
-     "start": 6.156,
-     "end": 6.236
+     "text": "seeing",
+     "start": 7.124,
+     "end": 7.604
     },
     {
-     "text": "कहा",
-     "start": 6.316,
-     "end": 6.476
+     "text": "in",
+     "start": 7.844,
+     "end": 7.924
     },
     {
-     "text": "था",
-     "start": 6.556,
-     "end": 7.076
+     "text": "which",
+     "start": 8.004,
+     "end": 8.244
     },
     {
-     "text": "एक",
-     "start": 7.356,
-     "end": 7.516
+     "text": "Im",
+     "start": 8.404,
+     "end": 8.564
     },
     {
-     "text": "नज़र",
-     "start": 7.596,
-     "end": 7.916
+     "text": "never",
+     "start": 8.724,
+     "end": 8.964
     },
     {
-     "text": "ऐसी",
-     "start": 8.076,
-     "end": 8.316
+     "text": "out",
+     "start": 9.044,
+     "end": 9.204
     },
     {
-     "text": "है",
-     "start": 8.396,
-     "end": 8.796
+     "text": "of",
+     "start": 9.244,
+     "end": 9.284
     },
     {
-     "text": "जिससे",
-     "start": 8.849,
-     "end": 9.196
-    },
-    {
-     "text": "देखो",
-     "start": 9.236,
-     "end": 9.916
-    },
-    {
-     "text": "तो",
-     "start": 9.996,
-     "end": 10.076
-    },
-    {
-     "text": "मैं",
-     "start": 10.116,
-     "end": 10.316
-    },
-    {
-     "text": "कभी",
-     "start": 10.396,
-     "end": 10.636
-    },
-    {
-     "text": "ओझल",
-     "start": 10.716,
-     "end": 11.036
-    },
-    {
-     "text": "नहीं",
-     "start": 11.076,
-     "end": 11.276
-    },
-    {
-     "text": "होता",
-     "start": 11.316,
-     "end": 11.754
+     "text": "sight",
+     "start": 9.364,
+     "end": 9.919
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बत्तियाँ एक-एक करके बुझती हैं, और बगल की जगह ख़ाली लगती है।",
-   "start": 11.994,
-   "end": 17.304,
+   "text": "The lights go out one by one, and the space beside you feels empty.",
+   "start": 10.159,
+   "end": 15.105,
    "words": [
     {
-     "text": "बत्तियाँ",
-     "start": 12.012,
-     "end": 12.572
+     "text": "The",
+     "start": 10.186,
+     "end": 10.226
     },
     {
-     "text": "एकएक",
-     "start": 12.812,
-     "end": 13.132
+     "text": "lights",
+     "start": 10.266,
+     "end": 10.586
     },
     {
-     "text": "करके",
-     "start": 13.212,
-     "end": 13.492
+     "text": "go",
+     "start": 10.666,
+     "end": 10.746
     },
     {
-     "text": "बुझती",
-     "start": 13.532,
-     "end": 13.932
+     "text": "out",
+     "start": 10.826,
+     "end": 11.066
     },
     {
-     "text": "हैं",
-     "start": 14.012,
-     "end": 14.572
+     "text": "one",
+     "start": 11.226,
+     "end": 11.386
     },
     {
-     "text": "और",
-     "start": 14.892,
-     "end": 15.012
+     "text": "by",
+     "start": 11.466,
+     "end": 11.626
     },
     {
-     "text": "बगल",
-     "start": 15.052,
-     "end": 15.372
+     "text": "one",
+     "start": 11.786,
+     "end": 12.266
     },
     {
-     "text": "की",
-     "start": 15.412,
-     "end": 15.492
+     "text": "and",
+     "start": 12.506,
+     "end": 12.666
     },
     {
-     "text": "जगह",
-     "start": 15.532,
-     "end": 15.932
+     "text": "the",
+     "start": 12.706,
+     "end": 12.746
     },
     {
-     "text": "ख़ाली",
-     "start": 16.252,
-     "end": 16.572
+     "text": "space",
+     "start": 12.826,
+     "end": 13.146
     },
     {
-     "text": "लगती",
-     "start": 16.652,
-     "end": 16.972
+     "text": "beside",
+     "start": 13.226,
+     "end": 13.626
     },
     {
-     "text": "है",
-     "start": 17.012,
-     "end": 17.304
+     "text": "you",
+     "start": 13.706,
+     "end": 13.866
+    },
+    {
+     "text": "feels",
+     "start": 14.186,
+     "end": 14.506
+    },
+    {
+     "text": "empty",
+     "start": 14.586,
+     "end": 15.105
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन से कहा था…",
-   "start": 17.544,
-   "end": 19.481,
+   "text": "Krishna told Arjuna…",
+   "start": 15.345,
+   "end": 16.878,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 17.544,
-     "end": 17.858
+     "text": "Krishna",
+     "start": 15.345,
+     "end": 15.703
     },
     {
-     "text": "ने",
-     "start": 17.938,
-     "end": 18.178
+     "text": "told",
+     "start": 15.783,
+     "end": 16.023
     },
     {
-     "text": "अर्जुन",
-     "start": 18.258,
-     "end": 18.538
-    },
-    {
-     "text": "से",
-     "start": 18.578,
-     "end": 18.738
-    },
-    {
-     "text": "कहा",
-     "start": 18.778,
-     "end": 18.978
-    },
-    {
-     "text": "था",
-     "start": 19.058,
-     "end": 19.481
+     "text": "Arjuna",
+     "start": 16.183,
+     "end": 16.878
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जो मुझे हर जगह देखता है, और सब कुछ मुझमें देखता है…",
-   "start": 19.801,
-   "end": 24.126,
+   "text": "Whoever sees Me everywhere, and sees everything in Me…",
+   "start": 17.198,
+   "end": 21.41,
    "words": [
     {
-     "text": "जो",
-     "start": 19.939,
-     "end": 20.019
+     "text": "Whoever",
+     "start": 17.284,
+     "end": 17.684
     },
     {
-     "text": "मुझे",
-     "start": 20.059,
-     "end": 20.419
+     "text": "sees",
+     "start": 17.844,
+     "end": 18.084
     },
     {
-     "text": "हर",
-     "start": 20.499,
-     "end": 20.659
+     "text": "Me",
+     "start": 18.164,
+     "end": 18.404
     },
     {
-     "text": "जगह",
-     "start": 20.739,
-     "end": 20.979
+     "text": "everywhere",
+     "start": 18.484,
+     "end": 19.324
     },
     {
-     "text": "देखता",
-     "start": 21.059,
-     "end": 21.419
+     "text": "and",
+     "start": 19.604,
+     "end": 19.764
     },
     {
-     "text": "है",
-     "start": 21.459,
-     "end": 22.179
+     "text": "sees",
+     "start": 19.844,
+     "end": 20.164
     },
     {
-     "text": "और",
-     "start": 22.259,
-     "end": 22.419
+     "text": "everything",
+     "start": 20.244,
+     "end": 20.804
     },
     {
-     "text": "सब",
-     "start": 22.499,
-     "end": 22.739
+     "text": "in",
+     "start": 20.884,
+     "end": 20.964
     },
     {
-     "text": "कुछ",
-     "start": 22.779,
-     "end": 22.979
-    },
-    {
-     "text": "मुझमें",
-     "start": 23.059,
-     "end": 23.379
-    },
-    {
-     "text": "देखता",
-     "start": 23.419,
-     "end": 23.739
-    },
-    {
-     "text": "है",
-     "start": 23.779,
-     "end": 24.126
+     "text": "Me",
+     "start": 21.044,
+     "end": 21.41
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "उसके लिए मैं कभी ओझल नहीं होता, और वो मेरे लिए कभी ओझल नहीं होता।",
-   "start": 24.366,
-   "end": 29.388,
+   "text": "for them, I am never out of sight, and they are never out of My sight.",
+   "start": 21.65,
+   "end": 26.127,
    "words": [
     {
-     "text": "उसके",
-     "start": 24.508,
-     "end": 24.641
+     "text": "for",
+     "start": 21.727,
+     "end": 21.807
     },
     {
-     "text": "लिए",
-     "start": 24.681,
-     "end": 24.961
+     "text": "them",
+     "start": 21.887,
+     "end": 22.327
     },
     {
-     "text": "मैं",
-     "start": 25.001,
-     "end": 25.201
+     "text": "I",
+     "start": 22.527,
+     "end": 22.567
     },
     {
-     "text": "कभी",
-     "start": 25.281,
-     "end": 25.561
+     "text": "am",
+     "start": 22.607,
+     "end": 22.847
     },
     {
-     "text": "ओझल",
-     "start": 25.601,
-     "end": 25.921
+     "text": "never",
+     "start": 22.927,
+     "end": 23.167
     },
     {
-     "text": "नहीं",
-     "start": 25.961,
-     "end": 26.161
+     "text": "out",
+     "start": 23.247,
+     "end": 23.327
     },
     {
-     "text": "होता",
-     "start": 26.214,
-     "end": 26.881
+     "text": "of",
+     "start": 23.407,
+     "end": 23.487
     },
     {
-     "text": "और",
-     "start": 26.961,
-     "end": 27.121
+     "text": "sight",
+     "start": 23.567,
+     "end": 24.007
     },
     {
-     "text": "वो",
-     "start": 27.161,
-     "end": 27.361
+     "text": "and",
+     "start": 24.207,
+     "end": 24.367
     },
     {
-     "text": "मेरे",
-     "start": 27.388,
-     "end": 27.561
+     "text": "they",
+     "start": 24.407,
+     "end": 24.447
     },
     {
-     "text": "लिए",
-     "start": 27.601,
-     "end": 28.001
+     "text": "are",
+     "start": 24.607,
+     "end": 24.767
     },
     {
-     "text": "कभी",
-     "start": 28.081,
-     "end": 28.321
+     "text": "never",
+     "start": 24.847,
+     "end": 25.087
     },
     {
-     "text": "ओझल",
-     "start": 28.401,
-     "end": 28.641
+     "text": "out",
+     "start": 25.167,
+     "end": 25.247
     },
     {
-     "text": "नहीं",
-     "start": 28.721,
-     "end": 28.881
+     "text": "of",
+     "start": 25.327,
+     "end": 25.407
     },
     {
-     "text": "होता",
-     "start": 28.921,
-     "end": 29.388
+     "text": "My",
+     "start": 25.527,
+     "end": 25.647
+    },
+    {
+     "text": "sight",
+     "start": 25.687,
+     "end": 26.127
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "इसका मतलब ये नहीं कि तुम्हें लोगों की ज़रूरत नहीं। वादा उसके लिए है, जो उसे हर जगह देखना सीखता है।",
-   "start": 29.708,
-   "end": 37.04,
+   "text": "This doesn't mean you don't need people. The promise is for whoever learns to see Him everywhere.",
+   "start": 26.447,
+   "end": 32.807,
    "words": [
     {
-     "text": "इसका",
-     "start": 29.734,
-     "end": 29.947
+     "text": "This",
+     "start": 26.447,
+     "end": 26.661
     },
     {
-     "text": "मतलब",
-     "start": 29.974,
-     "end": 30.294
+     "text": "doesnt",
+     "start": 26.741,
+     "end": 27.061
     },
     {
-     "text": "ये",
-     "start": 30.454,
-     "end": 30.534
+     "text": "mean",
+     "start": 27.141,
+     "end": 27.301
     },
     {
-     "text": "नहीं",
-     "start": 30.614,
-     "end": 30.934
+     "text": "you",
+     "start": 27.381,
+     "end": 27.541
     },
     {
-     "text": "कि",
-     "start": 31.014,
-     "end": 31.094
+     "text": "dont",
+     "start": 27.621,
+     "end": 27.861
     },
     {
-     "text": "तुम्हें",
-     "start": 31.174,
-     "end": 31.414
+     "text": "need",
+     "start": 27.941,
+     "end": 28.101
     },
     {
-     "text": "लोगों",
-     "start": 31.494,
-     "end": 31.734
+     "text": "people",
+     "start": 28.181,
+     "end": 28.821
     },
     {
-     "text": "की",
-     "start": 31.774,
-     "end": 31.894
+     "text": "The",
+     "start": 29.194,
+     "end": 29.221
     },
     {
-     "text": "ज़रूरत",
-     "start": 31.974,
-     "end": 32.374
+     "text": "promise",
+     "start": 29.301,
+     "end": 29.781
     },
     {
-     "text": "नहीं",
-     "start": 32.414,
-     "end": 33.174
+     "text": "is",
+     "start": 29.861,
+     "end": 30.021
     },
     {
-     "text": "वादा",
-     "start": 33.254,
-     "end": 33.574
+     "text": "for",
+     "start": 30.141,
+     "end": 30.261
     },
     {
-     "text": "उसके",
-     "start": 33.614,
-     "end": 33.894
+     "text": "whoever",
+     "start": 30.381,
+     "end": 30.741
     },
     {
-     "text": "लिए",
-     "start": 33.974,
-     "end": 34.134
+     "text": "learns",
+     "start": 30.821,
+     "end": 31.141
     },
     {
-     "text": "है",
-     "start": 34.214,
-     "end": 34.774
+     "text": "to",
+     "start": 31.221,
+     "end": 31.301
     },
     {
-     "text": "जो",
-     "start": 34.814,
-     "end": 34.934
+     "text": "see",
+     "start": 31.381,
+     "end": 31.541
     },
     {
-     "text": "उसे",
-     "start": 34.974,
-     "end": 35.254
+     "text": "Him",
+     "start": 31.581,
+     "end": 31.941
     },
     {
-     "text": "हर",
-     "start": 35.334,
-     "end": 35.494
-    },
-    {
-     "text": "जगह",
-     "start": 35.574,
-     "end": 35.814
-    },
-    {
-     "text": "देखना",
-     "start": 35.894,
-     "end": 36.294
-    },
-    {
-     "text": "सीखता",
-     "start": 36.374,
-     "end": 36.734
-    },
-    {
-     "text": "है",
-     "start": 36.774,
-     "end": 37.04
+     "text": "everywhere",
+     "start": 32.021,
+     "end": 32.807
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "आज रात उसे इस एक जलती रोशनी में ढूँढो। और कल, किसी एक दोस्त को फ़ोन कर लेना।",
-   "start": 37.28,
-   "end": 43.843,
+   "text": "Tonight, look for Him in this one light still burning. And tomorrow, call one friend.",
+   "start": 33.047,
+   "end": 39.441,
    "words": [
     {
-     "text": "आज",
-     "start": 37.343,
-     "end": 37.503
+     "text": "Tonight",
+     "start": 33.047,
+     "end": 33.761
     },
     {
-     "text": "रात",
-     "start": 37.583,
-     "end": 37.903
+     "text": "look",
+     "start": 34.001,
+     "end": 34.161
     },
     {
-     "text": "उसे",
-     "start": 38.223,
-     "end": 38.543
+     "text": "for",
+     "start": 34.241,
+     "end": 34.321
     },
     {
-     "text": "इस",
-     "start": 38.583,
-     "end": 38.863
+     "text": "Him",
+     "start": 34.401,
+     "end": 34.641
     },
     {
-     "text": "एक",
-     "start": 38.943,
-     "end": 39.183
+     "text": "in",
+     "start": 34.721,
+     "end": 34.801
     },
     {
-     "text": "जलती",
-     "start": 39.263,
-     "end": 39.583
+     "text": "this",
+     "start": 34.881,
+     "end": 35.121
     },
     {
-     "text": "रोशनी",
-     "start": 39.663,
-     "end": 39.983
+     "text": "one",
+     "start": 35.281,
+     "end": 35.441
     },
     {
-     "text": "में",
-     "start": 40.063,
-     "end": 40.143
+     "text": "light",
+     "start": 35.521,
+     "end": 35.761
     },
     {
-     "text": "ढूँढो",
-     "start": 40.183,
-     "end": 40.623
+     "text": "still",
+     "start": 35.921,
+     "end": 36.241
     },
     {
-     "text": "और",
-     "start": 41.103,
-     "end": 41.263
+     "text": "burning",
+     "start": 36.321,
+     "end": 37.041
     },
     {
-     "text": "कल",
-     "start": 41.343,
-     "end": 41.823
+     "text": "And",
+     "start": 37.418,
+     "end": 37.441
     },
     {
-     "text": "किसी",
-     "start": 42.063,
-     "end": 42.263
+     "text": "tomorrow",
+     "start": 37.561,
+     "end": 38.161
     },
     {
-     "text": "एक",
-     "start": 42.303,
-     "end": 42.423
+     "text": "call",
+     "start": 38.401,
+     "end": 38.561
     },
     {
-     "text": "दोस्त",
-     "start": 42.463,
-     "end": 42.743
+     "text": "one",
+     "start": 38.721,
+     "end": 38.881
     },
     {
-     "text": "को",
-     "start": 42.783,
-     "end": 42.943
-    },
-    {
-     "text": "फ़ोन",
-     "start": 42.983,
-     "end": 43.183
-    },
-    {
-     "text": "कर",
-     "start": 43.263,
-     "end": 43.343
-    },
-    {
-     "text": "लेना",
-     "start": 43.423,
-     "end": 43.843
+     "text": "friend",
+     "start": 38.961,
+     "end": 39.441
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय छह, श्लोक तीस। पाँच सौ नाम हैं… पर एक रोशनी अब भी जल रही है।",
-   "start": 44.083,
-   "end": 52.155,
+   "text": "Gita, chapter six, verse thirty. Five hundred contacts… but one light is still on.",
+   "start": 39.681,
+   "end": 46.599,
    "words": [
     {
-     "text": "गीता",
-     "start": 44.205,
-     "end": 44.845
+     "text": "Gita",
+     "start": 39.737,
+     "end": 40.337
     },
     {
-     "text": "अध्याय",
-     "start": 45.085,
-     "end": 45.485
+     "text": "chapter",
+     "start": 40.537,
+     "end": 40.857
     },
     {
-     "text": "छह",
-     "start": 45.645,
-     "end": 46.125
+     "text": "six",
+     "start": 40.937,
+     "end": 41.457
     },
     {
-     "text": "श्लोक",
-     "start": 46.365,
-     "end": 46.685
+     "text": "verse",
+     "start": 41.577,
+     "end": 41.817
     },
     {
-     "text": "तीस",
-     "start": 46.765,
-     "end": 47.525
+     "text": "thirty",
+     "start": 41.897,
+     "end": 42.497
     },
     {
-     "text": "पाँच",
-     "start": 47.885,
-     "end": 48.125
+     "text": "Five",
+     "start": 42.857,
+     "end": 43.097
     },
     {
-     "text": "सौ",
-     "start": 48.205,
-     "end": 48.392
+     "text": "hundred",
+     "start": 43.257,
+     "end": 43.497
     },
     {
-     "text": "नाम",
-     "start": 48.445,
-     "end": 48.685
+     "text": "contacts",
+     "start": 43.657,
+     "end": 44.497
     },
     {
-     "text": "हैं",
-     "start": 48.765,
-     "end": 49.325
+     "text": "but",
+     "start": 44.697,
+     "end": 44.937
     },
     {
-     "text": "पर",
-     "start": 49.645,
-     "end": 49.885
+     "text": "one",
+     "start": 45.017,
+     "end": 45.177
     },
     {
-     "text": "एक",
-     "start": 49.965,
-     "end": 50.125
+     "text": "light",
+     "start": 45.257,
+     "end": 45.497
     },
     {
-     "text": "रोशनी",
-     "start": 50.205,
-     "end": 50.925
+     "text": "is",
+     "start": 45.657,
+     "end": 45.817
     },
     {
-     "text": "अब",
-     "start": 51.005,
-     "end": 51.125
+     "text": "still",
+     "start": 45.977,
+     "end": 46.137
     },
     {
-     "text": "भी",
-     "start": 51.165,
-     "end": 51.325
-    },
-    {
-     "text": "जल",
-     "start": 51.405,
-     "end": 51.525
-    },
-    {
-     "text": "रही",
-     "start": 51.565,
-     "end": 51.805
-    },
-    {
-     "text": "है",
-     "start": 51.885,
-     "end": 52.155
+     "text": "on",
+     "start": 46.297,
+     "end": 46.599
     }
    ]
   }

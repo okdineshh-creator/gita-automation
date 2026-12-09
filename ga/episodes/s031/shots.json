@@ -75,7 +75,7 @@
    "name": "no one",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -141,7 +141,7 @@
    "name": "krishna said",
    "at": {
     "line": "l01",
-    "word": 14,
+    "word": 9,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -200,7 +200,7 @@
    "name": "way of seeing",
    "at": {
     "line": "l01",
-    "word": 18,
+    "word": 11,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -259,7 +259,7 @@
    "name": "never out",
    "at": {
     "line": "l01",
-    "word": 24,
+    "word": 16,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -364,7 +364,7 @@
    "name": "beside",
    "at": {
     "line": "l02",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -440,7 +440,7 @@
    "name": "empty",
    "at": {
     "line": "l02",
-    "word": 9,
+    "word": 13,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -592,7 +592,7 @@
    "name": "everywhere",
    "at": {
     "line": "l04",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -650,7 +650,7 @@
    "name": "in me",
    "at": {
     "line": "l04",
-    "word": 6,
+    "word": 4,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -773,7 +773,7 @@
    "name": "never lost",
    "at": {
     "line": "l05",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -822,7 +822,7 @@
    "name": "and he",
    "at": {
     "line": "l05",
-    "word": 7,
+    "word": 8,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1001,7 +1001,7 @@
    "name": "people",
    "at": {
     "line": "l06",
-    "word": 5,
+    "word": 3,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1070,7 +1070,7 @@
    "name": "promise",
    "at": {
     "line": "l06",
-    "word": 10,
+    "word": 7,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1130,7 +1130,7 @@
    "name": "learns",
    "at": {
     "line": "l06",
-    "word": 14,
+    "word": 11,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1277,7 +1277,7 @@
    "name": "tomorrow",
    "at": {
     "line": "l07",
-    "word": 9,
+    "word": 10,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1339,7 +1339,7 @@
    "name": "one friend",
    "at": {
     "line": "l07",
-    "word": 11,
+    "word": 12,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1469,7 +1469,7 @@
   },
   {
    "name": "loop",
-   "at": 52.333333333333336,
+   "at": 46.766666666666666,
    "loop": true
   }
  ]
