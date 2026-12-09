@@ -57,15 +57,15 @@ shot("edge", 0, "bedchamber",
      [SIT(adjust=dict(HEADIN, nod=14), actions=[["pose",0.3,1.0,{"nod":20,"lean":6},"soft"]])],
      cam=[[0,750,1300,2.6,1060,"lin"],[1,745,1300,2.75,1060,"inout"]],
      fx={"glints":[moon()]}, size="medium", before=[BST])
-shot("bad time", at("l01",3), "bedchamber",
+shot("bad time", at("l01",1), "bedchamber",
      [SIT(adjust=dict(HEADIN, nod=20, lean=6), actions=[["pose",0.2,0.6,{"nod":10,"arm_near":[90,120],"hn":1},"soft"],["pose",0.7,0.14,{"eye":0.0}],["pose",0.86,0.16,{"eye":1.0}]])],
      cam=[[0,BX+6,BHY,5.8,860,"lin"],[1,BX+6,BHY,6.4,860,"inout"]],
      fx={"glints":[light(BX+150, BHY-40, size=110, base=0.35)]}, size="medium", before=[BST])
-shot("never end", at("l01",6), "bedchamber",
+shot("never end", at("l01",7), "bedchamber",
      [SIT(adjust=dict(SAD, arm_near=[90,120], hn=1), actions=[["pose",0.4,0.9,dict(HEADIN),"soft"]])],
      cam=[[0,760,1470,1.55,FEET,"lin"],[1,720,1470,1.3,FEET,"out"]],
      fx={"glints":[moon(size=260)]}, before=[BST])
-shot("krishna said", at("l01",10), "palace_night",
+shot("krishna said", at("l01",9), "palace_night",
      [K(x=440, pose="stand", actions=[["right_hand",0.15,0.6,{},"big"],["pose",0.8,0.4,{"smile":0.8,"nod":4}]])],
      cam=[[0,540,PF-150,2.3,1000,"lin"],[0.3,540,PF-160,2.6,980,"whip_in"],[1,550,PF-170,2.8,980,"inout"]],
      fx={"shutter":1.6,"blur_q":1,"glints":[pmoon(size=180), crown("krishna", color=COOL, at=[0.6])]}, size="medium",
@@ -74,7 +74,7 @@ shot("winter summer", at("l01",13), "forest_ashram",
      [A(x=480, pose="stand", speech=False, adjust={"nod":-10,"brow":1.0}, actions=[["pose",0.5,0.8,{"nod":-14,"smile":0.4},"soft"]])],
      cam=[[0,560,1450,1.35,FEET,"lin"],[1,600,1330,1.45,FEET-60,"inout"]],
      fx={"glints":sturn(0.9, size=280)}, after=[["bloom",0.9,1.9,560,1020,420,0.18]])
-shot("comes goes", at("l01",17), "palace_night",
+shot("comes goes", at("l01",16), "palace_night",
      [K(x=520, pose="stand", actions=[["pose",0.1,0.6,{"smile":1.0,"nod":-3},"soft"],["pose",0.9,0.14,{"eye":0.0}],["pose",1.06,0.16,{"eye":1.0}]])],
      cam=[[0,522,PHY+4,5.2,820,"lin"],[1,520,PHY+4,5.8,820,"inout"]], size="medium",
      fx={"glints":turn(600, PHY-50, 0.5, size=90, end=0.95) + [light(600, PHY-50, MOON, 90, on=[0.85,9])]})
@@ -83,11 +83,11 @@ shot("bad week", at("l02",0), "bedchamber",
      [SIT(adjust=dict(SAD, arm_near=[40,40], hn=1), actions=[["pose",0.6,1.2,{"nod":16,"lean":5},"soft"]])],
      cam=[[0,620,1470,1.7,FEET,"lin"],[1,720,1470,1.8,FEET,"inout"]],
      fx={"glints":[moon(size=240)]}, before=[BST])
-shot("bad month", at("l02",2), "bedchamber",
+shot("bad month", at("l02",3), "bedchamber",
      [SIT(adjust=dict(SAD, arm_near=[40,40], hn=1), actions=[["pose",0.3,1.0,dict(HEADIN, nod=22),"soft"]])],
      cam=[[0,BX+20,BHY+40,4.4,900,"lin"],[1,BX+10,BHY+30,5.2,900,"inout"]], size="medium",
      fx={"glints":[light(BX+170, BHY-30, size=120, base=0.4)]}, before=[BST])
-shot("feels like", at("l02",5), "palace_night",
+shot("feels like", at("l02",7), "palace_night",
      [A(x=360, pose="stand", speech=False, adjust=dict(SAD, lean=2), actions=[["walk",0.0,1.8,{"from":300,"to":480}],["pose",1.9,0.6,{"nod":16,"brow":1.0},"soft"]])],
      cam=[[0,380,PF,1.3,FEET,"lin"],[1,470,PF,1.4,FEET,"inout"]],
      fx={"glints":[pmoon(size=240)]}, after=[["chamber_fg",-60]])
@@ -106,15 +106,15 @@ shot("son of kunti", at("l04",0), "cosmic",
      cam=[[0,540,1460,1.2,FEET+120,"lin"],[1,540,1460,1.4,FEET+120,"inout"]],
      fx={"spark":orbit([[0,540,1000],[1.2,540,1040]], size=46, trail=0.2, gkeys=[[0,0.5],[1.0,1.0]])},
      after=[["bloom",0.0,1.2,540,1000,480,0.16]])
-shot("senses", at("l04",1), "palace_night",
+shot("senses", at("l04",3), "palace_night",
      [K(x=560, pose="stand", adjust={"arm_near":[72,24],"hn":1,"smile":0.5}, actions=[["pose",0.5,1.0,{"arm_near":[80,30],"nod":3},"soft"]])],
      cam=[[0,600,PF-120,3.0,1000,"lin"],[1,610,PF-130,3.4,1000,"inout"]], size="medium",
      fx={"spark":orbit([[0,KH(6,-20)],[2.0,KH(8,-30),{"ease":"soft"}]], size=34, trail=0.1)}, after=[["chamber_fg",-60]])
-shot("cold heat", at("l04",6), "forest_ashram",
+shot("cold heat", at("l04",8), "forest_ashram",
      [A(x=STOOLX, support="stool", pose="sit", speech=False, adjust=dict(SAD, nod=6), actions=[["pose",0.4,0.8,{"nod":-10,"brow":1.0,"lean":0},"soft"]])],
      cam=[[0,460,1450+200,1.3,FEET,"lin"],[0.3,470,1450,1.35,FEET,"whip_in"],[1,520,1450,1.45,FEET,"inout"]],
      fx={"shutter":1.6,"blur_q":1,"glints":sturn(0.8, size=300)}, before=[ST], after=[["bloom",0.8,1.4,560,1020,420,0.2]])
-shot("joy pain", at("l04",8), "palace_night",
+shot("joy pain", at("l04",13), "palace_night",
      [K(x=520, pose="stand", actions=[["pose",0.1,0.7,{"smile":0.6,"nod":5},"soft"],["pose",1.0,0.14,{"eye":0.0}],["pose",1.16,0.16,{"eye":1.0}]])],
      cam=[[0,520,PHY+4,5.6,820,"lin"],[1,518,PHY+4,6.4,820,"inout"]], size="medium",
      fx={"glints":[light(440, PHY-40, SUN, 80, base=0.4)]})
@@ -122,7 +122,7 @@ shot("they come", at("l05",0), "forest_ashram",
      [A(x=STOOLX, support="stool", pose="sit", speech=False, adjust={"nod":-10,"brow":0.6}, actions=[["pose",0.2,1.0,{"nod":-6,"smile":0.3},"soft"]])],
      cam=[[0,480,1290,2.4,1000,"lin"],[1,500,1270,2.6,980,"inout"]], before=[ST], size="medium",
      fx={"spark":orbit([[0,260,1120],[1.15,720,1020,{"ease":"inout","arc":40}]], col=SUN, size=44, trail=0.6, gkeys=[[0,0.6],[0.8,1.1]])})
-shot("they go", at("l05",3), "bedchamber",
+shot("they go", at("l05",2), "bedchamber",
      [SIT(adjust=dict(SAD, nod=10), actions=[["pose",0.6,1.0,{"nod":0,"brow":0.6,"lean":0},"soft"]])],
      cam=[[0,820,1470,1.6,FEET,"lin"],[1,780,1470,1.75,FEET,"inout"]],
      fx={"glints":mturn(0.7, size=250, a=SUN, b=MOON)}, before=[BST])
@@ -153,11 +153,11 @@ shot("not you", at("l08",4), "palace_night",
      [A(x=520, pose="stand", speech=False, adjust=dict(CALM, nod=-2), actions=[["pose",0.2,0.6,{"smile":1.0}],["pose",1.0,0.14,{"eye":0.0}],["pose",1.16,0.16,{"eye":1.0}]])],
      cam=[[0,524,PHY+4,5.4,820,"lin"],[1,522,PHY+4,6.0,820,"inout"]], size="medium",
      fx={"glints":[light(600, PHY-60, size=80, base=0.4)]})
-shot("tonight", at("l08",7), "bedchamber",
+shot("tonight", at("l08",8), "bedchamber",
      [A(x=560, support="couch", pose="lie", speech=False, adjust={"eye":1.0,"smile":0.3}, actions=[["pose",1.2,0.6,{"eye":0.0},"soft"]])],
      cam=[[0,620,1470,1.5,FEET,"lin"],[1,580,1440,1.7,FEET-20,"inout"]],
      fx={"glints":[moon(base=0.45)]})
-shot("morning", at("l08",13), "bedchamber",
+shot("morning", at("l08",12), "bedchamber",
      [A(x=560, support="couch", y=1383, pose="lie", speech=False, adjust={"eye":0.0,"smile":0.3},
         actions=[["pose",0.1,0.2,{"eye":1.0}],["sit_up",0.25,0.8,{},"big"],["pose",0.9,0.5,{"smile":1.0,"nod":-4}]])],
      cam=[[0,620,1360,2.2,1120,"lin"],[1,640,1340,2.4,1100,"inout"]], size="medium",

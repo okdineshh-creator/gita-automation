@@ -62,7 +62,7 @@
    "name": "bad time",
    "at": {
     "line": "l01",
-    "word": 3,
+    "word": 1,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -144,7 +144,7 @@
    "name": "never end",
    "at": {
     "line": "l01",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -212,7 +212,7 @@
    "name": "krishna said",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 9,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -323,7 +323,7 @@
    "name": "comes goes",
    "at": {
     "line": "l01",
-    "word": 17,
+    "word": 16,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -443,7 +443,7 @@
    "name": "bad month",
    "at": {
     "line": "l02",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -512,7 +512,7 @@
    "name": "feels like",
    "at": {
     "line": "l02",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -764,7 +764,7 @@
    "name": "senses",
    "at": {
     "line": "l04",
-    "word": 1,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -823,7 +823,7 @@
    "name": "cold heat",
    "at": {
     "line": "l04",
-    "word": 6,
+    "word": 8,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -892,7 +892,7 @@
    "name": "joy pain",
    "at": {
     "line": "l04",
-    "word": 8,
+    "word": 13,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1006,7 +1006,7 @@
    "name": "they go",
    "at": {
     "line": "l05",
-    "word": 3,
+    "word": 2,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1422,7 +1422,7 @@
    "name": "tonight",
    "at": {
     "line": "l08",
-    "word": 7,
+    "word": 8,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1468,7 +1468,7 @@
    "name": "morning",
    "at": {
     "line": "l08",
-    "word": 13,
+    "word": 12,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1540,11 +1540,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l09",
-    "word": 0,
-    "lead": 0.06
-   },
+   "at": 42.06666666666667,
    "set": "palace_night",
    "camera": [
     [
@@ -1642,7 +1638,7 @@
   },
   {
    "name": "loop",
-   "at": 49.46666666666667,
+   "at": 49.666666666666664,
    "loop": true
   }
  ]

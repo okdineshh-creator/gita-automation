@@ -1,599 +1,619 @@
 {
- "duration": 50.86666666666667,
+ "duration": 51.06666666666667,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "लग रहा है ये बुरा वक़्त कभी ख़त्म नहीं होगा? कृष्ण ने इसे सर्दी-गर्मी जैसा बताया था — आता है, चला जाता है।",
+   "text": "Three bad months, and you still see no end? Krishna said it's like winter and summer. It comes, it goes.",
    "start": 0.08,
-   "end": 8.451,
+   "end": 7.94,
    "words": [
     {
-     "text": "लग",
-     "start": 0.203,
-     "end": 0.363
+     "text": "Three",
+     "start": 0.276,
+     "end": 0.34
     },
     {
-     "text": "रहा",
-     "start": 0.443,
-     "end": 0.683
+     "text": "bad",
+     "start": 0.42,
+     "end": 0.66
     },
     {
-     "text": "है",
-     "start": 0.763,
-     "end": 1.003
+     "text": "months",
+     "start": 0.74,
+     "end": 1.3
     },
     {
-     "text": "ये",
-     "start": 1.403,
-     "end": 1.563
+     "text": "and",
+     "start": 1.46,
+     "end": 1.54
     },
     {
-     "text": "बुरा",
-     "start": 1.643,
-     "end": 1.883
+     "text": "you",
+     "start": 1.62,
+     "end": 1.78
     },
     {
-     "text": "वक़्त",
-     "start": 1.963,
-     "end": 2.283
+     "text": "still",
+     "start": 1.86,
+     "end": 2.1
     },
     {
-     "text": "कभी",
-     "start": 2.363,
-     "end": 2.603
+     "text": "see",
+     "start": 2.18,
+     "end": 2.34
     },
     {
-     "text": "ख़त्म",
-     "start": 2.643,
-     "end": 2.843
+     "text": "no",
+     "start": 2.42,
+     "end": 2.5
     },
     {
-     "text": "नहीं",
-     "start": 2.923,
-     "end": 3.083
+     "text": "end",
+     "start": 2.58,
+     "end": 3.06
     },
     {
-     "text": "होगा",
-     "start": 3.136,
-     "end": 3.603
+     "text": "Krishna",
+     "start": 3.367,
+     "end": 3.7
     },
     {
-     "text": "कृष्ण",
-     "start": 3.883,
-     "end": 4.203
+     "text": "said",
+     "start": 3.78,
+     "end": 4.02
     },
     {
-     "text": "ने",
-     "start": 4.283,
-     "end": 4.363
+     "text": "its",
+     "start": 4.26,
+     "end": 4.5
     },
     {
-     "text": "इसे",
-     "start": 4.443,
-     "end": 4.763
+     "text": "like",
+     "start": 4.62,
+     "end": 4.74
     },
     {
-     "text": "सर्दीगर्मी",
-     "start": 4.843,
-     "end": 5.403
+     "text": "winter",
+     "start": 4.82,
+     "end": 5.22
     },
     {
-     "text": "जैसा",
-     "start": 5.483,
-     "end": 5.723
+     "text": "and",
+     "start": 5.3,
+     "end": 5.38
     },
     {
-     "text": "बताया",
-     "start": 5.763,
-     "end": 6.043
+     "text": "summer",
+     "start": 5.46,
+     "end": 6.18
     },
     {
-     "text": "था",
-     "start": 6.123,
-     "end": 6.683
+     "text": "It",
+     "start": 6.26,
+     "end": 6.42
     },
     {
-     "text": "आता",
-     "start": 6.763,
-     "end": 7.043
+     "text": "comes",
+     "start": 6.66,
+     "end": 7.14
     },
     {
-     "text": "है",
-     "start": 7.083,
-     "end": 7.563
+     "text": "it",
+     "start": 7.22,
+     "end": 7.3
     },
     {
-     "text": "चला",
-     "start": 7.643,
-     "end": 7.803
-    },
-    {
-     "text": "जाता",
-     "start": 7.883,
-     "end": 8.163
-    },
-    {
-     "text": "है",
-     "start": 8.203,
-     "end": 8.451
+     "text": "goes",
+     "start": 7.38,
+     "end": 7.94
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बुरा हफ़्ता… फिर बुरा महीना… और लगता है, अब यही मेरी ज़िंदगी है।",
-   "start": 8.691,
-   "end": 15.39,
+   "text": "A bad week. Then a bad month. And you think: this is my life now.",
+   "start": 8.18,
+   "end": 15.22,
    "words": [
     {
-     "text": "बुरा",
-     "start": 8.691,
-     "end": 8.99
+     "text": "A",
+     "start": 9.051,
+     "end": 9.131
     },
     {
-     "text": "हफ़्ता",
-     "start": 9.07,
-     "end": 9.951
+     "text": "bad",
+     "start": 9.371,
+     "end": 9.691
     },
     {
-     "text": "फिर",
-     "start": 10.658,
-     "end": 10.83
+     "text": "week",
+     "start": 9.771,
+     "end": 10.251
     },
     {
-     "text": "बुरा",
-     "start": 10.91,
-     "end": 11.151
+     "text": "Then",
+     "start": 10.811,
+     "end": 11.131
     },
     {
-     "text": "महीना",
-     "start": 11.231,
-     "end": 11.871
+     "text": "a",
+     "start": 11.451,
+     "end": 11.491
     },
     {
-     "text": "और",
-     "start": 12.51,
-     "end": 12.631
+     "text": "bad",
+     "start": 11.531,
+     "end": 11.771
     },
     {
-     "text": "लगता",
-     "start": 12.67,
-     "end": 13.031
+     "text": "month",
+     "start": 11.851,
+     "end": 12.611
     },
     {
-     "text": "है",
-     "start": 13.071,
-     "end": 13.391
+     "text": "And",
+     "start": 12.891,
+     "end": 12.971
     },
     {
-     "text": "अब",
-     "start": 13.791,
-     "end": 13.951
+     "text": "you",
+     "start": 13.051,
+     "end": 13.131
     },
     {
-     "text": "यही",
-     "start": 14.031,
-     "end": 14.271
+     "text": "think",
+     "start": 13.291,
+     "end": 13.731
     },
     {
-     "text": "मेरी",
-     "start": 14.35,
-     "end": 14.551
+     "text": "this",
+     "start": 14.011,
+     "end": 14.091
     },
     {
-     "text": "ज़िंदगी",
-     "start": 14.591,
-     "end": 14.99
+     "text": "is",
+     "start": 14.171,
+     "end": 14.251
     },
     {
-     "text": "है",
-     "start": 15.071,
-     "end": 15.39
+     "text": "my",
+     "start": 14.331,
+     "end": 14.411
+    },
+    {
+     "text": "life",
+     "start": 14.491,
+     "end": 14.731
+    },
+    {
+     "text": "now",
+     "start": 14.811,
+     "end": 15.22
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "अर्जुन भी ऐसे ही दुख में डूबा था।",
-   "start": 15.63,
-   "end": 18.334,
+   "text": "Arjuna too was drowning in grief like this.",
+   "start": 15.46,
+   "end": 18.855,
    "words": [
     {
-     "text": "अर्जुन",
-     "start": 15.63,
-     "end": 16.011
+     "text": "Arjuna",
+     "start": 15.46,
+     "end": 15.913
     },
     {
-     "text": "भी",
-     "start": 16.091,
-     "end": 16.331
+     "text": "too",
+     "start": 16.073,
+     "end": 16.313
     },
     {
-     "text": "ऐसे",
-     "start": 16.651,
-     "end": 16.971
+     "text": "was",
+     "start": 16.633,
+     "end": 16.873
     },
     {
-     "text": "ही",
-     "start": 17.051,
-     "end": 17.131
+     "text": "drowning",
+     "start": 16.953,
+     "end": 17.433
     },
     {
-     "text": "दुख",
-     "start": 17.211,
-     "end": 17.371
+     "text": "in",
+     "start": 17.473,
+     "end": 17.513
     },
     {
-     "text": "में",
-     "start": 17.451,
-     "end": 17.571
+     "text": "grief",
+     "start": 17.673,
+     "end": 17.993
     },
     {
-     "text": "डूबा",
-     "start": 17.611,
-     "end": 17.851
+     "text": "like",
+     "start": 18.073,
+     "end": 18.233
     },
     {
-     "text": "था",
-     "start": 17.931,
-     "end": 18.334
+     "text": "this",
+     "start": 18.313,
+     "end": 18.855
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "कुंतीपुत्र, इंद्रियों को जो छूता है, वही सर्दी-गर्मी, सुख-दुख देता है।",
-   "start": 18.654,
-   "end": 24.399,
+   "text": "Son of Kunti, what touches the senses is what brings cold and heat, joy and pain.",
+   "start": 19.175,
+   "end": 25.693,
    "words": [
     {
-     "text": "कुंतीपुत्र",
-     "start": 18.654,
-     "end": 19.603
+     "text": "Son",
+     "start": 19.293,
+     "end": 19.373
     },
     {
-     "text": "इंद्रियों",
-     "start": 19.883,
-     "end": 20.323
+     "text": "of",
+     "start": 19.453,
+     "end": 19.533
     },
     {
-     "text": "को",
-     "start": 20.363,
-     "end": 20.443
+     "text": "Kunti",
+     "start": 19.613,
+     "end": 20.653
     },
     {
-     "text": "जो",
-     "start": 20.523,
-     "end": 20.603
+     "text": "what",
+     "start": 20.733,
+     "end": 20.893
     },
     {
-     "text": "छूता",
-     "start": 20.683,
-     "end": 21.003
+     "text": "touches",
+     "start": 21.093,
+     "end": 21.293
     },
     {
-     "text": "है",
-     "start": 21.083,
-     "end": 21.643
+     "text": "the",
+     "start": 21.373,
+     "end": 21.453
     },
     {
-     "text": "वही",
-     "start": 21.723,
-     "end": 21.963
+     "text": "senses",
+     "start": 21.493,
+     "end": 22.093
     },
     {
-     "text": "सर्दीगर्मी",
-     "start": 22.123,
-     "end": 23.163
+     "text": "is",
+     "start": 22.253,
+     "end": 22.413
     },
     {
-     "text": "सुखदुख",
-     "start": 23.203,
-     "end": 23.643
+     "text": "what",
+     "start": 22.493,
+     "end": 22.573
     },
     {
-     "text": "देता",
-     "start": 23.723,
-     "end": 24.003
+     "text": "brings",
+     "start": 22.653,
+     "end": 22.893
     },
     {
-     "text": "है",
-     "start": 24.043,
-     "end": 24.399
+     "text": "cold",
+     "start": 22.973,
+     "end": 23.373
+    },
+    {
+     "text": "and",
+     "start": 23.453,
+     "end": 23.533
+    },
+    {
+     "text": "heat",
+     "start": 23.613,
+     "end": 24.333
+    },
+    {
+     "text": "joy",
+     "start": 24.413,
+     "end": 24.893
+    },
+    {
+     "text": "and",
+     "start": 25.013,
+     "end": 25.133
+    },
+    {
+     "text": "pain",
+     "start": 25.333,
+     "end": 25.693
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "ये आते हैं, चले जाते हैं… टिकते नहीं।",
-   "start": 24.639,
-   "end": 28.071,
+   "text": "They come, they go… they do not stay.",
+   "start": 25.933,
+   "end": 29.172,
    "words": [
     {
-     "text": "ये",
-     "start": 24.761,
-     "end": 24.814
+     "text": "They",
+     "start": 26.06,
+     "end": 26.14
     },
     {
-     "text": "आते",
-     "start": 24.894,
-     "end": 25.214
+     "text": "come",
+     "start": 26.22,
+     "end": 27.02
     },
     {
-     "text": "हैं",
-     "start": 25.294,
-     "end": 25.774
+     "text": "they",
+     "start": 27.1,
+     "end": 27.26
     },
     {
-     "text": "चले",
-     "start": 25.934,
-     "end": 26.094
+     "text": "go",
+     "start": 27.42,
+     "end": 28.14
     },
     {
-     "text": "जाते",
-     "start": 26.174,
-     "end": 26.534
+     "text": "they",
+     "start": 28.22,
+     "end": 28.3
     },
     {
-     "text": "हैं",
-     "start": 26.574,
-     "end": 27.014
+     "text": "do",
+     "start": 28.34,
+     "end": 28.38
     },
     {
-     "text": "टिकते",
-     "start": 27.214,
-     "end": 27.534
+     "text": "not",
+     "start": 28.46,
+     "end": 28.62
     },
     {
-     "text": "नहीं",
-     "start": 27.614,
-     "end": 28.071
+     "text": "stay",
+     "start": 28.7,
+     "end": 29.172
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "इन्हें सह लो, भारत।",
-   "start": 28.311,
-   "end": 31.334,
+   "text": "Endure them, O Bharata.",
+   "start": 29.412,
+   "end": 31.276,
    "words": [
     {
-     "text": "इन्हें",
-     "start": 29.319,
-     "end": 29.639
+     "text": "Endure",
+     "start": 29.623,
+     "end": 29.943
     },
     {
-     "text": "सह",
-     "start": 29.719,
-     "end": 29.959
+     "text": "them",
+     "start": 30.023,
+     "end": 30.343
     },
     {
-     "text": "लो",
-     "start": 29.999,
-     "end": 30.599
+     "text": "O",
+     "start": 30.423,
+     "end": 30.503
     },
     {
-     "text": "भारत",
-     "start": 30.679,
-     "end": 31.334
+     "text": "Bharata",
+     "start": 30.583,
+     "end": 31.276
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "सर्दी को देखो — कितनी भी लंबी हो, जाती ज़रूर है।",
-   "start": 31.654,
-   "end": 35.837,
+   "text": "Look at winter. However long it lasts, it always leaves.",
+   "start": 31.596,
+   "end": 35.775,
    "words": [
     {
-     "text": "सर्दी",
-     "start": 31.774,
-     "end": 32.094
+     "text": "Look",
+     "start": 31.632,
+     "end": 31.712
     },
     {
-     "text": "को",
-     "start": 32.134,
-     "end": 32.214
+     "text": "at",
+     "start": 31.792,
+     "end": 31.872
     },
     {
-     "text": "देखो",
-     "start": 32.254,
-     "end": 32.654
+     "text": "winter",
+     "start": 31.952,
+     "end": 32.592
     },
     {
-     "text": "कितनी",
-     "start": 33.107,
-     "end": 33.454
+     "text": "However",
+     "start": 32.832,
+     "end": 33.232
     },
     {
-     "text": "भी",
-     "start": 33.534,
-     "end": 33.614
+     "text": "long",
+     "start": 33.312,
+     "end": 33.472
     },
     {
-     "text": "लंबी",
-     "start": 33.694,
-     "end": 34.014
+     "text": "it",
+     "start": 33.552,
+     "end": 33.632
     },
     {
-     "text": "हो",
-     "start": 34.054,
-     "end": 34.334
+     "text": "lasts",
+     "start": 33.872,
+     "end": 34.432
     },
     {
-     "text": "जाती",
-     "start": 34.734,
-     "end": 35.054
+     "text": "it",
+     "start": 34.552,
+     "end": 34.672
     },
     {
-     "text": "ज़रूर",
-     "start": 35.134,
-     "end": 35.454
+     "text": "always",
+     "start": 34.752,
+     "end": 35.152
     },
     {
-     "text": "है",
-     "start": 35.494,
-     "end": 35.837
+     "text": "leaves",
+     "start": 35.232,
+     "end": 35.775
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "ये एक मौसम है, तुम्हारी पहचान नहीं। आज की रात बस सह लो… सुबह होगी।",
-   "start": 36.077,
-   "end": 42.495,
+   "text": "This is a season, not who you are. Tonight, just endure it. Morning will come.",
+   "start": 36.015,
+   "end": 41.983,
    "words": [
     {
-     "text": "ये",
-     "start": 36.153,
-     "end": 36.393
+     "text": "This",
+     "start": 36.081,
+     "end": 36.241
     },
     {
-     "text": "एक",
-     "start": 36.433,
-     "end": 36.633
+     "text": "is",
+     "start": 36.281,
+     "end": 36.321
     },
     {
-     "text": "मौसम",
-     "start": 36.713,
-     "end": 37.113
+     "text": "a",
+     "start": 36.401,
+     "end": 36.561
     },
     {
-     "text": "है",
-     "start": 37.193,
-     "end": 37.833
+     "text": "season",
+     "start": 36.841,
+     "end": 37.321
     },
     {
-     "text": "तुम्हारी",
-     "start": 37.86,
-     "end": 38.233
+     "text": "not",
+     "start": 37.521,
+     "end": 37.761
     },
     {
-     "text": "पहचान",
-     "start": 38.273,
-     "end": 38.713
+     "text": "who",
+     "start": 37.841,
+     "end": 37.921
     },
     {
-     "text": "नहीं",
-     "start": 38.753,
-     "end": 39.513
+     "text": "you",
+     "start": 38.001,
+     "end": 38.161
     },
     {
-     "text": "आज",
-     "start": 39.593,
-     "end": 39.753
+     "text": "are",
+     "start": 38.241,
+     "end": 38.721
     },
     {
-     "text": "की",
-     "start": 39.833,
-     "end": 39.953
+     "text": "Tonight",
+     "start": 39.372,
+     "end": 39.641
     },
     {
-     "text": "रात",
-     "start": 39.993,
-     "end": 40.313
+     "text": "just",
+     "start": 39.841,
+     "end": 40.001
     },
     {
-     "text": "बस",
-     "start": 40.633,
-     "end": 40.793
+     "text": "endure",
+     "start": 40.081,
+     "end": 40.401
     },
     {
-     "text": "सह",
-     "start": 40.833,
-     "end": 40.953
+     "text": "it",
+     "start": 40.481,
+     "end": 41.041
     },
     {
-     "text": "लो",
-     "start": 41.033,
-     "end": 41.673
+     "text": "Morning",
+     "start": 41.121,
+     "end": 41.361
     },
     {
-     "text": "सुबह",
-     "start": 41.753,
-     "end": 41.993
+     "text": "will",
+     "start": 41.441,
+     "end": 41.601
     },
     {
-     "text": "होगी",
-     "start": 42.073,
-     "end": 42.495
+     "text": "come",
+     "start": 41.721,
+     "end": 41.983
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक चौदह। ये मौसम भी बदलेगा… बस सह लो।",
-   "start": 42.735,
-   "end": 49.315,
+   "text": "Gita, chapter two, verse fourteen. This bad season will end too…",
+   "start": 42.223,
+   "end": 47.752,
    "words": [
     {
-     "text": "गीता",
-     "start": 42.852,
-     "end": 43.652
+     "text": "Gita",
+     "start": 42.286,
+     "end": 42.926
     },
     {
-     "text": "अध्याय",
-     "start": 43.732,
-     "end": 44.132
+     "text": "chapter",
+     "start": 43.166,
+     "end": 43.486
     },
     {
-     "text": "दो",
-     "start": 44.292,
-     "end": 44.852
+     "text": "two",
+     "start": 43.646,
+     "end": 44.006
     },
     {
-     "text": "श्लोक",
-     "start": 44.892,
-     "end": 45.252
+     "text": "verse",
+     "start": 44.206,
+     "end": 44.446
     },
     {
-     "text": "चौदह",
-     "start": 45.332,
-     "end": 45.892
+     "text": "fourteen",
+     "start": 44.566,
+     "end": 45.206
     },
     {
-     "text": "ये",
-     "start": 46.372,
-     "end": 46.532
+     "text": "This",
+     "start": 45.566,
+     "end": 45.726
     },
     {
-     "text": "मौसम",
-     "start": 46.612,
-     "end": 46.932
+     "text": "bad",
+     "start": 45.886,
+     "end": 46.126
     },
     {
-     "text": "भी",
-     "start": 47.012,
-     "end": 47.172
+     "text": "season",
+     "start": 46.206,
+     "end": 46.606
     },
     {
-     "text": "बदलेगा",
-     "start": 47.212,
-     "end": 48.212
+     "text": "will",
+     "start": 46.686,
+     "end": 46.926
     },
     {
-     "text": "बस",
-     "start": 48.292,
-     "end": 48.532
+     "text": "end",
+     "start": 47.006,
+     "end": 47.246
     },
     {
-     "text": "सह",
-     "start": 48.772,
-     "end": 49.012
-    },
-    {
-     "text": "लो",
-     "start": 49.052,
-     "end": 49.315
+     "text": "too",
+     "start": 47.406,
+     "end": 47.752
     }
    ]
   }
