@@ -69,15 +69,15 @@ OPEN_CAST = lambda: [A(x=CX, support="couch", y=CY, pose="lie", speech=False, ad
                        actions=[["sit_up",0.05,0.7,{},"big"],["pose",0.8,0.5,dict(WORRY, nod=14, brow=2.5),"soft"]] + BLINK(1.6))]
 OPEN_FX = lambda: water(440, 740, 1445, n=6, rows=3, rise=0.3, size=80, gain=1.5, dy=40)
 shot("sits up", 0, "bedchamber", OPEN_CAST(), cam=OPEN_CAM, fx={"glints":OPEN_FX()}, size="medium")
-shot("every night", at("l01",3), "bedchamber",
+shot("every night", at("l01",9), "bedchamber",
      [A(x=CX, support="couch", y=CY, pose="sit_up", speech=False, adjust=dict(SAD, eye=1.0))],
      cam=[[0,640,BED,1.2,FEET+60,"lin"],[1,600,BED,1.1,FEET+60,"out"]],
      fx={"glints":water(250, 1000, 1455, n=10, rows=3, size=90, gain=1.4, dy=46)})
-shot("same reel", at("l01",6), "bedchamber",
+shot("same reel", at("l01",11), "bedchamber",
      [A(x=CX, support="couch", y=CY, pose="sit_up", speech=False, adjust=dict(TENSE, eye=1.0), actions=[["pose",0.3,0.4,{"nod":16}]] + BLINK(0.9))],
      cam=[[0,560,1220,4.4,900,"lin"],[1,560,1220,4.9,900,"inout"]], size="medium",
      fx={"glints":water(470, 680, 1330, n=4, rows=2, size=40, gain=1.3, dy=40)})
-shot("krishna said", at("l01",12), "cosmic",
+shot("krishna said", at("l01",14), "cosmic",
      [K(x=540, pose="stand", actions=[["pose",0.1,0.6,{"smile":0.8,"nod":4},"soft"]] + BLINK(1.2))],
      cam=[[0,540,COS-200,2.4,900,"lin"],[1,540,COS-215,2.8,900,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, at=[0.5])] + raft(540, COS-120, w=170, on=0.4, size=30)},
@@ -91,7 +91,7 @@ shot("close eyes", at("l02",0), "bedchamber",
      [A(x=CX, support="couch", y=CY, pose="lie", speech=False, adjust={"eye":1.0,"brow":1.5}, actions=[["pose",0.4,0.5,{"eye":0.0,"brow":2.5},"soft"]])],
      cam=[[0,480,1340,3.0,1120,"lin"],[1,470,1345,3.3,1120,"inout"]], size="medium",
      fx={"glints":water(380, 640, 1420, n=6, rows=2, rise=0.5, size=50, gain=1.4)})
-shot("that day", at("l02",4), "forest_ashram",
+shot("that day", at("l02",2), "forest_ashram",
      [A(x=520, face=-1, pose="stand", speech=False, adjust=TENSE, actions=[["pose",0.2,0.5,{"lean":7,"nod":16},"soft"]])],
      cam=[[0,520,ASH-150,3.0,1000,"lin"],[0.25,525,ASH-150,2.6,1000,"whip_out"],[1,525,ASH-150,2.5,1000,"inout"]],
      fx={"blur_q":1,"glints":water(330, 720, ASH+5, n=6, rows=2, size=64, gain=1.5)})
@@ -118,12 +118,12 @@ shot("worst sinner", at("l04",5), "seaside_army",
      [A(x=420, pose="stand", speech=False, adjust=dict(WORRY, eye=1.0, brow=2.0), actions=[["pose",0.4,0.5,{"nod":14,"brow":2.6},"soft"]] + BLINK(1.0))],
      cam=[[0,428,SEA-HEAD+4,5.6,820,"lin"],[1,428,SEA-HEAD+4,6.2,820,"inout"]], size="medium",
      fx={"glints":water(330, 520, SEA-HEAD+130, n=4, rows=1, size=34, gain=1.2)})
-shot("raft of wisdom", at("l04",12), "seaside_army",
+shot("raft of wisdom", at("l04",9), "seaside_army",
      [A(x=480, pose="stand", speech=False, adjust=dict(WORRY, nod=10), actions=[["pose",0.5,0.8,{"nod":-10,"brow":0.2,"smile":0.4},"soft"]])],
      cam=[[0,480,SEA,1.25,FEET+60,"lin"],[0.35,480,SEA-60,2.0,FEET-20,"whip_in"],[1,480,SEA-60,2.2,FEET-20,"inout"]],
      fx={"blur_q":1,"glints":water(200, 780, SEA+15, n=9, rows=2, size=80, gain=1.3) + raft(0, RF, w=250, who="arjuna", on=0.45, size=46)},
      after=[["bloom",0.5,1.2,480,1300,420,0.2]])
-shot("carried", at("l04",16), "seaside_army",
+shot("carried", at("l04",14), "seaside_army",
      [A(x=360, pose="stand", speech=False, adjust=CALM, actions=[["walk",0.0,1.4,{"from":360,"to":600}],["pose",1.3,0.5,{"smile":0.9,"nod":-4},"soft"]])],
      cam=[[0,380,SEA-120,2.1,1100,"lin"],[1,600,SEA-120,2.1,1100,"inout"]], size="medium",
      fx={"glints":water(240, 760, SEA+12, n=9, rows=1, size=56, gain=1.2, off=0.6) + raft(0, RF, w=220, who="arjuna", size=42)})
@@ -134,12 +134,12 @@ shot("burning fire", at("l05",0), "forest_ashram",
      cam=[[0,560,ASH,1.6,FEET,"lin"],[1,590,ASH,1.75,FEET,"inout"]],
      fx={"spark":fire(FIREX, ASH-30, [[0,1.0],[1.0,1.4]], size=100), "glints":[crown("krishna", color=COOL, at=[0.6])]},
      after=[["bloom",0.0,1.2,FIREX,1380,320,0.2]])
-shot("wood to ash", at("l05",3), "forest_ashram",
+shot("wood to ash", at("l05",5), "forest_ashram",
      [K(x=500, pose="stand", speech=False)],
      cam=[[0,FIREX,ASH-40,4.6,1000,"lin"],[1,FIREX,ASH-40,5.2,1000,"inout"]], size="medium",
      fx={"spark":fire(FIREX, ASH-30, [[0,1.3],[1.6,0.5]], size=64),
          "glints":water(FIREX-70, FIREX+70, ASH-10, n=5, rows=1, size=26, gain=1.1, off=0.9)})
-shot("fire of wisdom", at("l05",9), "cosmic",
+shot("fire of wisdom", at("l05",8), "cosmic",
      [K(x=540, pose="stand", actions=[["open_palms",0.2,0.8,{},"soft"],["pose",1.3,0.5,{"nod":-4,"smile":0.7}]])],
      cam=[[0,540,COS,1.15,FEET+120,"lin"],[1,540,COS,1.35,FEET+120,"inout"]],
      fx={"spark":fire(540, COS-150, [[0,0.4],[1.0,1.5]], size=56, color=WHITE), "glints":[crown("krishna", color=COOL, at=[0.4])]},
@@ -164,12 +164,12 @@ shot("you hurt", at("l07",0), "forest_ashram",
      cam=[[0,530,ASH-170,2.0,1000,"lin"],[1,530,ASH-180,2.2,1000,"inout"]], size="medium",
      fx={"glints":[{"world":[530,ASH-150],"size":70,"base":0.6,"peak":0.5,"period":1.8,"color":RED,"on":[0,1.4]},
                    {"world":[530,ASH-150],"size":70,"base":0.8,"peak":0.4,"period":2.6,"color":WHITE,"on":[1.3,99]}]})
-shot("fix it", at("l07",6), "forest_ashram",
+shot("fix it", at("l07",7), "forest_ashram",
      [M(x=420, pose="stand", adjust=HAPPY, actions=[["pose",0.3,0.6,{"nod":6},"soft"]]),
       A(x=700, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["open_palms",0.2,0.8,{},"soft"]])],
      cam=[[0,560,ASH,1.3,FEET+40,"lin"],[1,600,ASH,1.4,FEET+40,"out"]],
      fx={"glints":raft(560, ASH-10, w=260, on=0.3, size=40)})
-shot("reel off", at("l07",10), "bedchamber",
+shot("reel off", at("l07",11), "bedchamber",
      [SIT(adjust=dict(WORRY, nod=12), actions=[["pose",0.4,0.8,{"nod":-6,"brow":0.2,"smile":0.4,"lean":0},"soft"]])],
      cam=[[0,800,1300,2.5,1060,"lin"],[1,795,1300,2.7,1060,"inout"]], before=[BST], size="medium",
      fx={"glints":water(640, 980, 1440, n=6, rows=2, size=60, gain=1.4, off=0.35) + raft(BX-10, 1445, w=260, on=0.6, size=44)})
@@ -178,7 +178,7 @@ shot("one day", at("l08",0), "seaside_army",
      [A(x=360, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.4,0.8,{"nod":-8,"smile":0.9},"soft"]])],
      cam=[[0,560,SEA,1.15,FEET+90,"lin"],[1,600,SEA,1.0,FEET+90,"out"]],
      fx={"glints":raft(0, RF, w=250, who="arjuna", size=52) + water(560, 900, SEA+15, n=4, rows=1, size=40, gain=0.6)})
-shot("whole story", at("l08",6), "forest_ashram",
+shot("whole story", at("l08",5), "forest_ashram",
      [A(x=500, pose="stand", speech=False, adjust=dict(CALM, smile=1.0), actions=[["pose",0.1,0.5,{"nod":-4}]] + BLINK(0.8))],
      cam=[[0,506,ASH-HEAD+4,5.8,820,"lin"],[1,506,ASH-HEAD+4,6.4,820,"inout"]], size="medium",
      fx={"glints":[{"world":[580,ASH-HEAD+120],"size":50,"base":0.7,"peak":0.4,"period":2.4,"color":WHITE}]})

@@ -19,30 +19,34 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "एक पुरानी ग़लती, और हर रात वही रील दिमाग़ में चलती है? कृष्ण ने कहा था: सबसे बड़ा पापी भी पार उतर सकता है।",
-   "en": "One old mistake, and the same reel plays in your head every night? Krishna said: even the worst sinner can cross over.",
+   "text": "Still can't forgive your mistake from ten years ago? Every night, the same replay? Krishna said: even the worst sinner can cross over.",
+   "en": "Still can't forgive your mistake from ten years ago? Every night, the same replay? Krishna said: even the worst sinner can cross over.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old mistake replaying at night); promise drawn from Gita 4.36",
-   "tts": "[worried] एक पुरानी ग़लती, और हर रात वही रील दिमाग़ में चलती है? [calm] कृष्ण ने कहा था: सबसे बड़ा पापी भी पार उतर सकता है।",
+   "tts": "[worried] Still can't forgive your mistake from ten years ago? Every night, the same replay? [calm] Krishna said: even the worst sinner can cross over.",
    "cap": [
     [
-     "One old mistake,",
+     "Still can't forgive",
      0
     ],
     [
-     "and every night",
+     "your mistake from ten",
      3
     ],
     [
-     "the same reel plays",
-     6
+     "years ago?",
+     7
     ],
     [
-     "in your head?",
-     8
+     "Every night,",
+     9
+    ],
+    [
+     "the same replay?",
+     11
     ],
     [
      "Krishna said:",
-     12
+     14
     ],
     [
      "even the worst sinner",
@@ -52,97 +56,101 @@
      "can cross over.",
      20
     ]
-   ]
+   ],
+   "hi": "एक पुरानी ग़लती, और हर रात वही रील दिमाग़ में चलती है? कृष्ण ने कहा था: सबसे बड़ा पापी भी पार उतर सकता है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "आँखें बंद करते ही वही दिन… और लगता है, मैं कभी अच्छा नहीं बन सकता।",
-   "en": "The moment you close your eyes, that day is back… and it feels like: I can never be good.",
+   "text": "Eyes closed… that same day again. And you think: I'll never be good.",
+   "en": "Eyes closed… that same day again. And you think: I'll never be good.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old mistake replaying at night)",
-   "tts": "[sighs] आँखें बंद करते ही वही दिन… और लगता है, मैं कभी अच्छा नहीं बन सकता।",
+   "tts": "[sighs] Eyes closed… that same day again. And you think: I'll never be good.",
    "cap": [
     [
-     "Close your eyes,",
+     "Eyes closed…",
      0
     ],
     [
-     "and that day is back…",
-     4
+     "that same day again.",
+     2
     ],
     [
-     "and it feels like:",
+     "And you think:",
      6
     ],
     [
-     "I can never be good.",
+     "I'll never be good.",
      9
     ]
-   ]
+   ],
+   "hi": "आँखें बंद करते ही वही दिन… और लगता है, मैं कभी अच्छा नहीं बन सकता।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "सुनो, कृष्ण ने अर्जुन से क्या कहा।",
-   "en": "Listen to what Krishna told Arjuna.",
+   "text": "Listen. Krishna told Arjun:",
+   "en": "Listen. Krishna told Arjun:",
    "source": "narrator link to Gita 4.36",
-   "tts": "[softly] सुनो, कृष्ण ने अर्जुन से क्या कहा।",
+   "tts": "[calm] Listen. Krishna told Arjuna:",
    "cap": [
     [
-     "Listen to what Krishna",
+     "Listen.",
      0
     ],
     [
-     "told Arjuna.",
-     3
+     "Krishna told Arjun:",
+     1
     ]
-   ]
+   ],
+   "hi": "सुनो, कृष्ण ने अर्जुन से क्या कहा।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "अगर तुम सारे पापियों में सबसे बड़े पापी भी हो… तब भी ज्ञान की नाव से, सारे पाप के पार उतर जाओगे।",
-   "en": "Even if you are the most sinful of all sinners… you will still cross over all sin on the raft of wisdom.",
+   "text": "Even if you are the worst of all sinners… on the raft of wisdom, you will cross over all sin.",
+   "en": "Even if you are the worst of all sinners… on the raft of wisdom, you will cross over all sin.",
    "source": "Gita 4.36 (paraphrase)",
-   "tts": "[calm] अगर तुम सारे पापियों में सबसे बड़े पापी भी हो… [warmly] तब भी ज्ञान की नाव से, सारे पाप के पार उतर जाओगे।",
+   "tts": "[reassuring] Even if you are the worst of all sinners… on the raft of wisdom, you will cross over all sin.",
    "cap": [
     [
      "Even if you",
      0
     ],
     [
-     "among all sinners",
-     2
+     "are the worst",
+     3
     ],
     [
-     "are the most sinful…",
-     5
+     "of all sinners…",
+     6
     ],
     [
-     "even then,",
-     10
+     "on the raft",
+     9
     ],
     [
-     "on the raft of wisdom,",
+     "of wisdom,",
      12
     ],
     [
-     "over all sin",
-     16
+     "you will cross over",
+     14
     ],
     [
-     "you will cross.",
-     20
+     "all sin.",
+     18
     ]
-   ]
+   ],
+   "hi": "अगर तुम सारे पापियों में सबसे बड़े पापी भी हो… तब भी ज्ञान की नाव से, सारे पाप के पार उतर जाओगे।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जैसे जलती आग लकड़ी को राख कर देती है, वैसे ही ज्ञान की आग सारे कर्मों को राख कर देती है।",
+   "text": "As a burning fire turns wood to ash, so the fire of wisdom turns all actions to ash.",
    "en": "As a burning fire turns wood to ash, so the fire of wisdom turns all actions to ash.",
    "source": "Gita 4.37 (paraphrase)",
-   "tts": "[warmly] जैसे जलती आग लकड़ी को राख कर देती है, [reassuring] वैसे ही ज्ञान की आग सारे कर्मों को राख कर देती है।",
+   "tts": "[calm] As a burning fire turns wood to ash, so the fire of wisdom turns all actions to ash.",
    "cap": [
     [
      "As a burning fire",
@@ -150,110 +158,122 @@
     ],
     [
      "turns wood to ash,",
-     3
+     4
     ],
     [
-     "so the fire of wisdom",
-     9
+     "so the fire",
+     8
     ],
     [
-     "turns all actions",
-     14
+     "of wisdom turns all",
+     11
     ],
     [
-     "to ash.",
-     17
+     "actions to ash.",
+     15
     ]
-   ]
+   ],
+   "hi": "जैसे जलती आग लकड़ी को राख कर देती है, वैसे ही ज्ञान की आग सारे कर्मों को राख कर देती है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "ध्यान दो: पार ले जाती है समझ, भूल जाना नहीं।",
-   "en": "Notice: what carries you across is understanding, not forgetting.",
+   "text": "Notice: what carries you across is wisdom… not forgetting.",
+   "en": "Notice: what carries you across is wisdom… not forgetting.",
    "source": "narrator's honest reading of 4.36: jnana (wisdom) is the raft, not forgetting",
-   "tts": "[curious] ध्यान दो: पार ले जाती है समझ, भूल जाना नहीं।",
+   "tts": "[calm] Notice: what carries you across is wisdom… not forgetting.",
    "cap": [
     [
-     "Notice this:",
+     "Notice:",
      0
     ],
     [
      "what carries you across",
-     2
+     1
     ],
     [
-     "is understanding,",
+     "is wisdom…",
      5
     ],
     [
      "not forgetting.",
      7
     ]
-   ]
+   ],
+   "hi": "ध्यान दो: पार ले जाती है समझ, भूल जाना नहीं।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "जिसे दुख दिया, उससे माफ़ी माँगो। जो सुधर सके, सुधारो। फिर रील बंद करो।",
-   "en": "Ask forgiveness of the one you hurt. Fix what can be fixed. Then switch the reel off.",
+   "text": "Say sorry to the one you hurt. Fix what you can. Then stop the replay.",
+   "en": "Say sorry to the one you hurt. Fix what you can. Then stop the replay.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old mistake replaying at night); a wrong still needs repair (narrator)",
-   "tts": "[reassuring] जिसे दुख दिया, उससे माफ़ी माँगो। जो सुधर सके, सुधारो। [determined] फिर रील बंद करो।",
+   "tts": "[warmly] Say sorry to the one you hurt. Fix what you can. Then stop the replay.",
    "cap": [
     [
-     "The one you hurt,",
+     "Say sorry",
      0
     ],
     [
-     "ask their forgiveness.",
-     3
+     "to the one you",
+     2
     ],
     [
-     "Fix what can be fixed.",
+     "hurt.",
      6
     ],
     [
-     "Then switch the reel off.",
-     10
+     "Fix what you can.",
+     7
+    ],
+    [
+     "Then stop the replay.",
+     11
     ]
-   ]
+   ],
+   "hi": "जिसे दुख दिया, उससे माफ़ी माँगो। जो सुधर सके, सुधारो। फिर रील बंद करो।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "वो ग़लती तुम्हारा एक दिन थी… पूरी कहानी नहीं।",
-   "en": "That mistake was one day of yours… not your whole story.",
+   "text": "That mistake was one day… not your whole story.",
+   "en": "That mistake was one day… not your whole story.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old mistake replaying at night)",
-   "tts": "[warmly] वो ग़लती तुम्हारा एक दिन थी… पूरी कहानी नहीं।",
+   "tts": "[reassuring] That mistake was one day… not your whole story.",
    "cap": [
     [
-     "That mistake",
+     "That mistake was one",
      0
     ],
     [
-     "was one day of yours…",
-     2
+     "day…",
+     4
     ],
     [
      "not your whole story.",
-     6
+     5
     ]
-   ]
+   ],
+   "hi": "वो ग़लती तुम्हारा एक दिन थी… पूरी कहानी नहीं।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय चार, श्लोक छत्तीस। आज रात रील चले, तो नाव याद रखना।",
-   "en": "Gita, chapter four, verse thirty-six. If the reel plays tonight, remember the raft.",
-   "tts": "[calm] गीता, अध्याय चार, श्लोक छत्तीस। [warmly] आज रात रील चले, तो नाव याद रखना।",
+   "text": "Gita, chapter four, verse thirty-six. If that mistake replays tonight… remember the raft.",
+   "en": "Gita, chapter four, verse thirty-six. If that mistake replays tonight… remember the raft.",
+   "tts": "[calm] Gita, chapter four, verse thirty-six. [warmly] If that mistake replays tonight… remember the raft.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "If the reel plays tonight,",
+     "If that mistake replays",
      5
+    ],
+    [
+     "tonight…",
+     9
     ],
     [
      "remember the raft.",
@@ -264,10 +284,14 @@
     "ref_en": "Bhagavad Gita 4.36",
     "sa": "अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः ।\nसर्वं ज्ञानप्लवेनैव वृजिनं सन्तरिष्यसि ॥",
     "en": "Even if thou art the most sinful of all sinners, yet shalt thou cross over all sin by the raft of wisdom."
-   }
+   },
+   "hi": "गीता, अध्याय चार, श्लोक छत्तीस। आज रात रील चले, तो नाव याद रखना।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

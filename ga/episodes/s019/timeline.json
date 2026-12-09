@@ -1,759 +1,704 @@
 {
- "duration": 58.2,
+ "duration": 55.5,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "एक पुरानी ग़लती, और हर रात वही रील दिमाग़ में चलती है? कृष्ण ने कहा था: सबसे बड़ा पापी भी पार उतर सकता है।",
+   "text": "Still can't forgive your mistake from ten years ago? Every night, the same replay? Krishna said: even the worst sinner can cross over.",
    "start": 0.08,
-   "end": 9.106,
+   "end": 9.215,
    "words": [
     {
-     "text": "एक",
-     "start": 0.113,
-     "end": 0.273
+     "text": "Still",
+     "start": 0.191,
+     "end": 0.431
     },
     {
-     "text": "पुरानी",
-     "start": 0.353,
-     "end": 0.753
+     "text": "cant",
+     "start": 0.511,
+     "end": 0.751
     },
     {
-     "text": "ग़लती",
-     "start": 0.833,
-     "end": 1.793
+     "text": "forgive",
+     "start": 0.831,
+     "end": 1.071
     },
     {
-     "text": "और",
-     "start": 1.873,
-     "end": 2.033
+     "text": "your",
+     "start": 1.151,
+     "end": 1.231
     },
     {
-     "text": "हर",
-     "start": 2.193,
-     "end": 2.353
+     "text": "mistake",
+     "start": 1.351,
+     "end": 1.631
     },
     {
-     "text": "रात",
-     "start": 2.433,
-     "end": 2.753
+     "text": "from",
+     "start": 1.751,
+     "end": 1.871
     },
     {
-     "text": "वही",
-     "start": 2.833,
-     "end": 3.153
+     "text": "ten",
+     "start": 1.951,
+     "end": 2.111
     },
     {
-     "text": "रील",
-     "start": 3.193,
-     "end": 3.393
+     "text": "years",
+     "start": 2.191,
+     "end": 2.351
     },
     {
-     "text": "दिमाग़",
-     "start": 3.433,
-     "end": 3.745
+     "text": "ago",
+     "start": 2.431,
+     "end": 3.231
     },
     {
-     "text": "में",
-     "start": 3.761,
-     "end": 3.833
+     "text": "Every",
+     "start": 3.311,
+     "end": 3.551
     },
     {
-     "text": "चलती",
-     "start": 3.873,
-     "end": 4.153
+     "text": "night",
+     "start": 3.711,
+     "end": 4.191
     },
     {
-     "text": "है",
-     "start": 4.193,
-     "end": 4.433
+     "text": "the",
+     "start": 4.271,
+     "end": 4.351
     },
     {
-     "text": "कृष्ण",
-     "start": 4.9,
-     "end": 5.153
+     "text": "same",
+     "start": 4.471,
+     "end": 4.591
     },
     {
-     "text": "ने",
-     "start": 5.233,
-     "end": 5.313
+     "text": "replay",
+     "start": 4.711,
+     "end": 5.311
     },
     {
-     "text": "कहा",
-     "start": 5.393,
-     "end": 5.553
+     "text": "Krishna",
+     "start": 5.618,
+     "end": 5.871
     },
     {
-     "text": "था",
-     "start": 5.633,
-     "end": 5.873
+     "text": "said",
+     "start": 5.951,
+     "end": 6.551
     },
     {
-     "text": "सबसे",
-     "start": 6.433,
-     "end": 6.753
+     "text": "even",
+     "start": 6.831,
+     "end": 7.071
     },
     {
-     "text": "बड़ा",
-     "start": 6.833,
-     "end": 7.073
+     "text": "the",
+     "start": 7.151,
+     "end": 7.231
     },
     {
-     "text": "पापी",
-     "start": 7.153,
-     "end": 7.473
+     "text": "worst",
+     "start": 7.391,
+     "end": 7.711
     },
     {
-     "text": "भी",
-     "start": 7.553,
-     "end": 7.713
+     "text": "sinner",
+     "start": 7.791,
+     "end": 8.111
     },
     {
-     "text": "पार",
-     "start": 7.953,
-     "end": 8.193
+     "text": "can",
+     "start": 8.191,
+     "end": 8.351
     },
     {
-     "text": "उतर",
-     "start": 8.233,
-     "end": 8.433
+     "text": "cross",
+     "start": 8.511,
+     "end": 8.671
     },
     {
-     "text": "सकता",
-     "start": 8.513,
-     "end": 8.793
-    },
-    {
-     "text": "है",
-     "start": 8.833,
-     "end": 9.106
+     "text": "over",
+     "start": 8.831,
+     "end": 9.215
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "आँखें बंद करते ही वही दिन… और लगता है, मैं कभी अच्छा नहीं बन सकता।",
-   "start": 9.346,
-   "end": 16.161,
+   "text": "Eyes closed… that same day again. And you think: I'll never be good.",
+   "start": 9.455,
+   "end": 16.383,
    "words": [
     {
-     "text": "आँखें",
-     "start": 10.328,
-     "end": 10.648
+     "text": "Eyes",
+     "start": 10.407,
+     "end": 10.647
     },
     {
-     "text": "बंद",
-     "start": 10.728,
-     "end": 10.968
+     "text": "closed",
+     "start": 10.727,
+     "end": 11.647
     },
     {
-     "text": "करते",
-     "start": 11.008,
-     "end": 11.368
+     "text": "that",
+     "start": 11.927,
+     "end": 12.167
     },
     {
-     "text": "ही",
-     "start": 11.408,
-     "end": 11.528
+     "text": "same",
+     "start": 12.327,
+     "end": 12.567
     },
     {
-     "text": "वही",
-     "start": 11.608,
-     "end": 11.848
+     "text": "day",
+     "start": 12.647,
+     "end": 12.807
     },
     {
-     "text": "दिन",
-     "start": 11.928,
-     "end": 12.328
+     "text": "again",
+     "start": 13.087,
+     "end": 13.607
     },
     {
-     "text": "और",
-     "start": 13.128,
-     "end": 13.288
+     "text": "And",
+     "start": 13.847,
+     "end": 13.927
     },
     {
-     "text": "लगता",
-     "start": 13.328,
-     "end": 13.648
+     "text": "you",
+     "start": 14.007,
+     "end": 14.087
     },
     {
-     "text": "है",
-     "start": 13.688,
-     "end": 14.128
+     "text": "think",
+     "start": 14.167,
+     "end": 14.487
     },
     {
-     "text": "मैं",
-     "start": 14.328,
-     "end": 14.568
+     "text": "Ill",
+     "start": 14.967,
+     "end": 15.207
     },
     {
-     "text": "कभी",
-     "start": 14.648,
-     "end": 14.888
+     "text": "never",
+     "start": 15.367,
+     "end": 15.607
     },
     {
-     "text": "अच्छा",
-     "start": 14.968,
-     "end": 15.208
+     "text": "be",
+     "start": 15.687,
+     "end": 15.767
     },
     {
-     "text": "नहीं",
-     "start": 15.248,
-     "end": 15.408
-    },
-    {
-     "text": "बन",
-     "start": 15.448,
-     "end": 15.528
-    },
-    {
-     "text": "सकता",
-     "start": 15.608,
-     "end": 16.161
+     "text": "good",
+     "start": 15.847,
+     "end": 16.383
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "सुनो, कृष्ण ने अर्जुन से क्या कहा।",
-   "start": 16.401,
-   "end": 19.091,
+   "text": "Listen. Krishna told Arjun:",
+   "start": 16.623,
+   "end": 19.111,
    "words": [
     {
-     "text": "सुनो",
-     "start": 16.451,
-     "end": 16.851
+     "text": "Listen",
+     "start": 16.669,
+     "end": 17.389
     },
     {
-     "text": "कृष्ण",
-     "start": 17.331,
-     "end": 17.651
+     "text": "Krishna",
+     "start": 17.709,
+     "end": 18.109
     },
     {
-     "text": "ने",
-     "start": 17.731,
-     "end": 17.811
+     "text": "told",
+     "start": 18.189,
+     "end": 18.429
     },
     {
-     "text": "अर्जुन",
-     "start": 17.851,
-     "end": 18.131
-    },
-    {
-     "text": "से",
-     "start": 18.211,
-     "end": 18.371
-    },
-    {
-     "text": "क्या",
-     "start": 18.411,
-     "end": 18.571
-    },
-    {
-     "text": "कहा",
-     "start": 18.611,
-     "end": 19.091
+     "text": "Arjun",
+     "start": 18.509,
+     "end": 18.989
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "अगर तुम सारे पापियों में सबसे बड़े पापी भी हो… तब भी ज्ञान की नाव से, सारे पाप के पार उतर जाओगे।",
-   "start": 19.411,
-   "end": 27.142,
+   "text": "Even if you are the worst of all sinners… on the raft of wisdom, you will cross over all sin.",
+   "start": 19.431,
+   "end": 25.52,
    "words": [
     {
-     "text": "अगर",
-     "start": 19.411,
-     "end": 19.615
+     "text": "Even",
+     "start": 19.489,
+     "end": 19.649
     },
     {
-     "text": "तुम",
-     "start": 19.695,
-     "end": 19.935
+     "text": "if",
+     "start": 19.729,
+     "end": 19.809
     },
     {
-     "text": "सारे",
-     "start": 20.015,
-     "end": 20.335
+     "text": "you",
+     "start": 19.889,
+     "end": 19.969
     },
     {
-     "text": "पापियों",
-     "start": 20.415,
-     "end": 20.775
+     "text": "are",
+     "start": 20.009,
+     "end": 20.049
     },
     {
-     "text": "में",
-     "start": 20.815,
-     "end": 21.135
+     "text": "the",
+     "start": 20.129,
+     "end": 20.289
     },
     {
-     "text": "सबसे",
-     "start": 21.215,
-     "end": 21.695
+     "text": "worst",
+     "start": 20.369,
+     "end": 20.689
     },
     {
-     "text": "बड़े",
-     "start": 21.735,
-     "end": 21.935
+     "text": "of",
+     "start": 20.769,
+     "end": 21.009
     },
     {
-     "text": "पापी",
-     "start": 22.015,
-     "end": 22.255
+     "text": "all",
+     "start": 21.089,
+     "end": 21.249
     },
     {
-     "text": "भी",
-     "start": 22.335,
-     "end": 22.495
+     "text": "sinners",
+     "start": 21.409,
+     "end": 22.249
     },
     {
-     "text": "हो",
-     "start": 22.535,
-     "end": 23.135
+     "text": "on",
+     "start": 22.289,
+     "end": 22.369
     },
     {
-     "text": "तब",
-     "start": 23.215,
-     "end": 23.375
+     "text": "the",
+     "start": 22.409,
+     "end": 22.449
     },
     {
-     "text": "भी",
-     "start": 23.455,
-     "end": 23.855
+     "text": "raft",
+     "start": 22.529,
+     "end": 22.769
     },
     {
-     "text": "ज्ञान",
-     "start": 23.882,
-     "end": 24.175
+     "text": "of",
+     "start": 22.849,
+     "end": 23.009
     },
     {
-     "text": "की",
-     "start": 24.255,
-     "end": 24.335
+     "text": "wisdom",
+     "start": 23.089,
+     "end": 23.676
     },
     {
-     "text": "नाव",
-     "start": 24.415,
-     "end": 24.655
+     "text": "you",
+     "start": 23.702,
+     "end": 23.729
     },
     {
-     "text": "से",
-     "start": 24.735,
-     "end": 25.255
+     "text": "will",
+     "start": 23.809,
+     "end": 23.969
     },
     {
-     "text": "सारे",
-     "start": 25.295,
-     "end": 25.615
+     "text": "cross",
+     "start": 24.049,
+     "end": 24.289
     },
     {
-     "text": "पाप",
-     "start": 25.655,
-     "end": 25.855
+     "text": "over",
+     "start": 24.369,
+     "end": 24.769
     },
     {
-     "text": "के",
-     "start": 25.895,
-     "end": 26.095
+     "text": "all",
+     "start": 24.849,
+     "end": 25.089
     },
     {
-     "text": "पार",
-     "start": 26.135,
-     "end": 26.295
-    },
-    {
-     "text": "उतर",
-     "start": 26.335,
-     "end": 26.535
-    },
-    {
-     "text": "जाओगे",
-     "start": 26.575,
-     "end": 27.142
+     "text": "sin",
+     "start": 25.249,
+     "end": 25.52
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जैसे जलती आग लकड़ी को राख कर देती है, वैसे ही ज्ञान की आग सारे कर्मों को राख कर देती है।",
-   "start": 27.382,
-   "end": 34.501,
+   "text": "As a burning fire turns wood to ash, so the fire of wisdom turns all actions to ash.",
+   "start": 25.76,
+   "end": 32.446,
    "words": [
     {
-     "text": "जैसे",
-     "start": 27.535,
-     "end": 27.809
+     "text": "As",
+     "start": 25.76,
+     "end": 25.886
     },
     {
-     "text": "जलती",
-     "start": 27.849,
-     "end": 28.289
+     "text": "a",
+     "start": 25.926,
+     "end": 25.966
     },
     {
-     "text": "आग",
-     "start": 28.369,
-     "end": 28.689
+     "text": "burning",
+     "start": 26.046,
+     "end": 26.366
     },
     {
-     "text": "लकड़ी",
-     "start": 28.769,
-     "end": 29.089
+     "text": "fire",
+     "start": 26.526,
+     "end": 26.846
     },
     {
-     "text": "को",
-     "start": 29.129,
-     "end": 29.249
+     "text": "turns",
+     "start": 27.006,
+     "end": 27.326
     },
     {
-     "text": "राख",
-     "start": 29.329,
-     "end": 29.569
+     "text": "wood",
+     "start": 27.406,
+     "end": 27.646
     },
     {
-     "text": "कर",
-     "start": 29.649,
-     "end": 29.769
+     "text": "to",
+     "start": 27.726,
+     "end": 27.806
     },
     {
-     "text": "देती",
-     "start": 29.809,
-     "end": 30.129
+     "text": "ash",
+     "start": 27.966,
+     "end": 28.566
     },
     {
-     "text": "है",
-     "start": 30.169,
-     "end": 30.769
+     "text": "so",
+     "start": 28.846,
+     "end": 29.086
     },
     {
-     "text": "वैसे",
-     "start": 30.849,
-     "end": 31.209
+     "text": "the",
+     "start": 29.166,
+     "end": 29.326
     },
     {
-     "text": "ही",
-     "start": 31.249,
-     "end": 31.489
+     "text": "fire",
+     "start": 29.486,
+     "end": 29.646
     },
     {
-     "text": "ज्ञान",
-     "start": 31.569,
-     "end": 31.809
+     "text": "of",
+     "start": 29.726,
+     "end": 29.806
     },
     {
-     "text": "की",
-     "start": 31.889,
-     "end": 32.049
+     "text": "wisdom",
+     "start": 29.886,
+     "end": 30.366
     },
     {
-     "text": "आग",
-     "start": 32.129,
-     "end": 32.529
+     "text": "turns",
+     "start": 30.446,
+     "end": 30.846
     },
     {
-     "text": "सारे",
-     "start": 32.609,
-     "end": 32.929
+     "text": "all",
+     "start": 30.926,
+     "end": 31.166
     },
     {
-     "text": "कर्मों",
-     "start": 33.009,
-     "end": 33.249
+     "text": "actions",
+     "start": 31.246,
+     "end": 31.726
     },
     {
-     "text": "को",
-     "start": 33.329,
-     "end": 33.409
+     "text": "to",
+     "start": 31.806,
+     "end": 31.886
     },
     {
-     "text": "राख",
-     "start": 33.449,
-     "end": 33.649
-    },
-    {
-     "text": "कर",
-     "start": 33.729,
-     "end": 33.849
-    },
-    {
-     "text": "देती",
-     "start": 33.889,
-     "end": 34.169
-    },
-    {
-     "text": "है",
-     "start": 34.209,
-     "end": 34.501
+     "text": "ash",
+     "start": 31.966,
+     "end": 32.446
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "ध्यान दो: पार ले जाती है समझ, भूल जाना नहीं।",
-   "start": 34.821,
-   "end": 38.882,
+   "text": "Notice: what carries you across is wisdom… not forgetting.",
+   "start": 32.766,
+   "end": 37.781,
    "words": [
     {
-     "text": "ध्यान",
-     "start": 34.939,
-     "end": 35.179
+     "text": "Notice",
+     "start": 32.798,
+     "end": 33.838
     },
     {
-     "text": "दो",
-     "start": 35.259,
-     "end": 35.899
+     "text": "what",
+     "start": 33.918,
+     "end": 34.078
     },
     {
-     "text": "पार",
-     "start": 35.979,
-     "end": 36.219
+     "text": "carries",
+     "start": 34.158,
+     "end": 34.478
     },
     {
-     "text": "ले",
-     "start": 36.299,
-     "end": 36.379
+     "text": "you",
+     "start": 34.558,
+     "end": 34.638
     },
     {
-     "text": "जाती",
-     "start": 36.459,
-     "end": 36.739
+     "text": "across",
+     "start": 34.758,
+     "end": 35.277
     },
     {
-     "text": "है",
-     "start": 36.779,
-     "end": 36.859
+     "text": "is",
+     "start": 35.438,
+     "end": 35.598
     },
     {
-     "text": "समझ",
-     "start": 36.939,
-     "end": 37.739
+     "text": "wisdom",
+     "start": 35.678,
+     "end": 36.718
     },
     {
-     "text": "भूल",
-     "start": 37.819,
-     "end": 38.059
+     "text": "not",
+     "start": 36.798,
+     "end": 36.957
     },
     {
-     "text": "जाना",
-     "start": 38.139,
-     "end": 38.379
-    },
-    {
-     "text": "नहीं",
-     "start": 38.419,
-     "end": 38.882
+     "text": "forgetting",
+     "start": 37.038,
+     "end": 37.781
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "जिसे दुख दिया, उससे माफ़ी माँगो। जो सुधर सके, सुधारो। फिर रील बंद करो।",
-   "start": 39.122,
-   "end": 45.462,
+   "text": "Say sorry to the one you hurt. Fix what you can. Then stop the replay.",
+   "start": 38.021,
+   "end": 43.253,
    "words": [
     {
-     "text": "जिसे",
-     "start": 39.24,
-     "end": 39.48
+     "text": "Say",
+     "start": 38.088,
+     "end": 38.248
     },
     {
-     "text": "दुख",
-     "start": 39.56,
-     "end": 39.8
+     "text": "sorry",
+     "start": 38.408,
+     "end": 38.728
     },
     {
-     "text": "दिया",
-     "start": 39.84,
-     "end": 40.387
+     "text": "to",
+     "start": 38.808,
+     "end": 38.888
     },
     {
-     "text": "उससे",
-     "start": 40.52,
-     "end": 40.76
+     "text": "the",
+     "start": 38.968,
+     "end": 39.048
     },
     {
-     "text": "माफ़ी",
-     "start": 40.84,
-     "end": 41.12
+     "text": "one",
+     "start": 39.128,
+     "end": 39.208
     },
     {
-     "text": "माँगो",
-     "start": 41.16,
-     "end": 41.96
+     "text": "you",
+     "start": 39.288,
+     "end": 39.448
     },
     {
-     "text": "जो",
-     "start": 42.04,
-     "end": 42.12
+     "text": "hurt",
+     "start": 39.581,
+     "end": 40.248
     },
     {
-     "text": "सुधर",
-     "start": 42.2,
-     "end": 42.48
+     "text": "Fix",
+     "start": 40.328,
+     "end": 40.568
     },
     {
-     "text": "सके",
-     "start": 42.52,
-     "end": 43.16
+     "text": "what",
+     "start": 40.648,
+     "end": 40.728
     },
     {
-     "text": "सुधारो",
-     "start": 43.2,
-     "end": 44.04
+     "text": "you",
+     "start": 40.808,
+     "end": 40.888
     },
     {
-     "text": "फिर",
-     "start": 44.12,
-     "end": 44.28
+     "text": "can",
+     "start": 40.968,
+     "end": 41.688
     },
     {
-     "text": "रील",
-     "start": 44.44,
-     "end": 44.76
+     "text": "Then",
+     "start": 41.768,
+     "end": 42.248
     },
     {
-     "text": "बंद",
-     "start": 44.84,
-     "end": 45.08
+     "text": "stop",
+     "start": 42.408,
+     "end": 42.568
     },
     {
-     "text": "करो",
-     "start": 45.12,
-     "end": 45.462
+     "text": "the",
+     "start": 42.608,
+     "end": 42.648
+    },
+    {
+     "text": "replay",
+     "start": 42.768,
+     "end": 43.253
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "वो ग़लती तुम्हारा एक दिन थी… पूरी कहानी नहीं।",
-   "start": 45.702,
-   "end": 49.451,
+   "text": "That mistake was one day… not your whole story.",
+   "start": 43.493,
+   "end": 46.82,
    "words": [
     {
-     "text": "वो",
-     "start": 45.798,
-     "end": 45.894
+     "text": "That",
+     "start": 43.567,
+     "end": 43.727
     },
     {
-     "text": "ग़लती",
-     "start": 45.974,
-     "end": 46.294
+     "text": "mistake",
+     "start": 43.887,
+     "end": 44.207
     },
     {
-     "text": "तुम्हारा",
-     "start": 46.374,
-     "end": 46.934
+     "text": "was",
+     "start": 44.327,
+     "end": 44.447
     },
     {
-     "text": "एक",
-     "start": 47.014,
-     "end": 47.174
+     "text": "one",
+     "start": 44.527,
+     "end": 44.687
     },
     {
-     "text": "दिन",
-     "start": 47.254,
-     "end": 47.414
+     "text": "day",
+     "start": 44.767,
+     "end": 45.487
     },
     {
-     "text": "थी",
-     "start": 47.494,
-     "end": 48.214
+     "text": "not",
+     "start": 45.567,
+     "end": 45.727
     },
     {
-     "text": "पूरी",
-     "start": 48.254,
-     "end": 48.454
+     "text": "your",
+     "start": 45.807,
+     "end": 45.967
     },
     {
-     "text": "कहानी",
-     "start": 48.534,
-     "end": 48.854
+     "text": "whole",
+     "start": 46.087,
+     "end": 46.207
     },
     {
-     "text": "नहीं",
-     "start": 48.934,
-     "end": 49.451
+     "text": "story",
+     "start": 46.287,
+     "end": 46.82
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय चार, श्लोक छत्तीस। आज रात रील चले, तो नाव याद रखना।",
-   "start": 49.691,
-   "end": 56.342,
+   "text": "Gita, chapter four, verse thirty-six. If that mistake replays tonight… remember the raft.",
+   "start": 47.06,
+   "end": 53.95,
    "words": [
     {
-     "text": "गीता",
-     "start": 49.813,
-     "end": 50.533
+     "text": "Gita",
+     "start": 47.108,
+     "end": 47.708
     },
     {
-     "text": "अध्याय",
-     "start": 50.613,
-     "end": 51.013
+     "text": "chapter",
+     "start": 47.908,
+     "end": 48.228
     },
     {
-     "text": "चार",
-     "start": 51.173,
-     "end": 51.813
+     "text": "four",
+     "start": 48.388,
+     "end": 48.788
     },
     {
-     "text": "श्लोक",
-     "start": 51.893,
-     "end": 52.213
+     "text": "verse",
+     "start": 48.948,
+     "end": 49.188
     },
     {
-     "text": "छत्तीस",
-     "start": 52.293,
-     "end": 53.173
+     "text": "thirtysix",
+     "start": 49.268,
+     "end": 50.148
     },
     {
-     "text": "आज",
-     "start": 53.493,
-     "end": 53.733
+     "text": "If",
+     "start": 50.588,
+     "end": 50.628
     },
     {
-     "text": "रात",
-     "start": 53.773,
-     "end": 53.973
+     "text": "that",
+     "start": 50.708,
+     "end": 50.788
     },
     {
-     "text": "रील",
-     "start": 54.053,
-     "end": 54.293
+     "text": "mistake",
+     "start": 50.868,
+     "end": 51.268
     },
     {
-     "text": "चले",
-     "start": 54.373,
-     "end": 54.893
+     "text": "replays",
+     "start": 51.348,
+     "end": 51.748
     },
     {
-     "text": "तो",
-     "start": 55.093,
-     "end": 55.253
+     "text": "tonight",
+     "start": 51.828,
+     "end": 52.508
     },
     {
-     "text": "नाव",
-     "start": 55.293,
-     "end": 55.493
+     "text": "remember",
+     "start": 52.788,
+     "end": 53.188
     },
     {
-     "text": "याद",
-     "start": 55.573,
-     "end": 55.773
+     "text": "the",
+     "start": 53.228,
+     "end": 53.268
     },
     {
-     "text": "रखना",
-     "start": 55.813,
-     "end": 56.342
+     "text": "raft",
+     "start": 53.348,
+     "end": 53.95
     }
    ]
   }

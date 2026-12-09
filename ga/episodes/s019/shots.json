@@ -72,7 +72,7 @@
    "name": "every night",
    "at": {
     "line": "l01",
-    "word": 3,
+    "word": 9,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -111,7 +111,7 @@
    "name": "same reel",
    "at": {
     "line": "l01",
-    "word": 6,
+    "word": 11,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -176,7 +176,7 @@
    "name": "krishna said",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 14,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -341,7 +341,7 @@
    "name": "that day",
    "at": {
     "line": "l02",
-    "word": 4,
+    "word": 2,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -705,7 +705,7 @@
    "name": "raft of wisdom",
    "at": {
     "line": "l04",
-    "word": 12,
+    "word": 9,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -763,7 +763,7 @@
    "name": "carried",
    "at": {
     "line": "l04",
-    "word": 16,
+    "word": 14,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -886,7 +886,7 @@
    "name": "wood to ash",
    "at": {
     "line": "l05",
-    "word": 3,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -917,7 +917,7 @@
    "name": "fire of wisdom",
    "at": {
     "line": "l05",
-    "word": 9,
+    "word": 8,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1213,7 +1213,7 @@
    "name": "fix it",
    "at": {
     "line": "l07",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1279,7 +1279,7 @@
    "name": "reel off",
    "at": {
     "line": "l07",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1382,7 +1382,7 @@
    "name": "whole story",
    "at": {
     "line": "l08",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1440,7 +1440,11 @@
   },
   {
    "name": "card",
-   "at": 49.2,
+   "at": {
+    "line": "l09",
+    "word": 0,
+    "lead": 0.86
+   },
    "set": "cosmic",
    "camera": [
     [
@@ -1490,7 +1494,7 @@
   },
   {
    "name": "loop",
-   "at": 56.8,
+   "at": 54.1,
    "loop": true
   }
  ]
