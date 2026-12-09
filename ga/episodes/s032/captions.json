@@ -1,160 +1,160 @@
 {
  "l01": [
   [
-   "Snoozed the alarm",
+   "Five snoozes,",
    0
   ],
   [
-   "five times…",
-   1
+   "and you already hate",
+   2
   ],
   [
-   "and now you're angry",
-   5
+   "yourself before eight?",
+   6
   ],
   [
-   "at yourself?",
-   7
+   "The Gita describes",
+   9
   ],
   [
-   "The Gita describes a grip",
-   13
-  ],
-  [
-   "that simply won't",
-   21
+   "a grip that won't",
+   12
   ],
   [
    "let go of sleep.",
-   22
+   16
   ]
  ],
  "l02": [
   [
-   "Every time, just",
+   "Every time,",
    0
   ],
   [
    "five more minutes…",
-   3
+   2
   ],
   [
    "and every time,",
-   6
+   5
   ],
   [
-   "the blanket back",
-   9
+   "the blanket back up",
+   8
   ],
   [
-   "up to the shoulder.",
+   "to your shoulders.",
    12
   ]
  ],
  "l03": [
   [
-   "Real exhaustion",
+   "Real tiredness needs rest.",
    0
   ],
   [
-   "is different;",
-   2
+   "This grip is different:",
+   4
   ],
   [
-   "it needs rest.",
-   5
-  ],
-  [
-   "This is the grip",
+   "even awake,",
    8
   ],
   [
-   "that, even awake,",
-   12
-  ],
-  [
-   "won't let you rise.",
-   15
+   "you can't get up.",
+   10
   ]
  ],
  "l04": [
   [
-   "Partha, the grip",
+   "Partha,",
    0
   ],
   [
-   "by which the foolish",
-   3
+   "the grip by which",
+   1
   ],
   [
-   "cling to sleep, fear,",
-   6
+   "the foolish cling",
+   5
   ],
   [
-   "grief, despair and pride",
+   "to sleep,",
    8
   ],
   [
-   "and never let go…",
+   "fear,",
+   10
+  ],
+  [
+   "grief,",
+   11
+  ],
+  [
+   "despair and pride…",
    12
+  ],
+  [
+   "and never let go…",
+   15
   ]
  ],
  "l05": [
   [
-   "that firmness",
+   "that firmness is of darkness.",
    0
-  ],
-  [
-   "is dark.",
-   2
   ]
  ],
  "l06": [
   [
-   "Sleep is first",
+   "On that list,",
    0
   ],
   [
-   "on the list,",
-   1
+   "sleep comes first.",
+   3
   ],
   [
-   "and despair",
-   5
+   "Despair is on it",
+   6
   ],
   [
-   "is on it too.",
-   7
+   "too.",
+   10
   ],
   [
-   "Cursing yourself",
+   "Cursing yourself only tightens",
    11
   ],
   [
-   "only tightens the grip.",
-   14
+   "the grip.",
+   15
   ]
  ],
  "l07": [
   [
-   "So don't fight it,",
+   "So don't fight it.",
    0
   ],
   [
-   "just let go.",
-   3
+   "Just let go.",
+   4
   ],
   [
-   "Once, let the blanket",
-   5
+   "Once,",
+   7
   ],
   [
-   "slip off your shoulders…",
+   "let the blanket slip",
    8
   ],
   [
-   "and let the light in.",
+   "off your shoulders.",
    12
+  ],
+  [
+   "And let the light in.",
+   15
   ]
  ],
  "l08": [
@@ -163,16 +163,20 @@
    0
   ],
   [
-   "Tomorrow, when the alarm rings…",
+   "Tomorrow,",
    5
   ],
   [
-   "not the fifth time,",
-   9
+   "rise at the first",
+   6
   ],
   [
-   "rise the first time.",
-   12
+   "alarm.",
+   10
+  ],
+  [
+   "Not after five snoozes.",
+   11
   ]
  ]
 }

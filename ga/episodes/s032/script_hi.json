@@ -1,0 +1,281 @@
+{
+ "id": "s032",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "title": "Snoozed the alarm five times again?",
+ "caption_keywords": [
+  "snoozed",
+  "five",
+  "angry",
+  "grip",
+  "sleep",
+  "blanket",
+  "exhaustion",
+  "rest",
+  "fear",
+  "grief",
+  "despair",
+  "pride",
+  "dark",
+  "let go",
+  "light",
+  "first"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "अलार्म पाँच बार स्नूज़ किया… और अब ख़ुद पर ग़ुस्सा आ रहा है? गीता में एक ऐसी पकड़ का ज़िक्र है, जो नींद को छोड़ती ही नहीं।",
+   "en": "Snoozed the alarm five times… and now you're angry at yourself? The Gita describes a grip that simply won't let go of sleep.",
+   "source": "modern illustration, not a Mahabharata event (the snoozing morning is the narrator's picture); promise drawn from Gita 18.35",
+   "cap": [
+    [
+     "Snoozed the alarm",
+     0
+    ],
+    [
+     "five times…",
+     1
+    ],
+    [
+     "and now you're angry",
+     5
+    ],
+    [
+     "at yourself?",
+     7
+    ],
+    [
+     "The Gita describes a grip",
+     13
+    ],
+    [
+     "that simply won't",
+     21
+    ],
+    [
+     "let go of sleep.",
+     22
+    ]
+   ],
+   "tts": "[frustrated] अलार्म पाँच बार स्नूज़ किया… और अब ख़ुद पर ग़ुस्सा आ रहा है? गीता में एक ऐसी पकड़ का ज़िक्र है, जो नींद को छोड़ती ही नहीं।",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "हर बार बस पाँच मिनट और… और हर बार, कंबल फिर से कंधे तक।",
+   "en": "Every time, just five more minutes… and every time, the blanket back up to the shoulder.",
+   "source": "modern illustration, not a Mahabharata event (the snoozing morning is the narrator's picture)",
+   "cap": [
+    [
+     "Every time, just",
+     0
+    ],
+    [
+     "five more minutes…",
+     3
+    ],
+    [
+     "and every time,",
+     6
+    ],
+    [
+     "the blanket back",
+     9
+    ],
+    [
+     "up to the shoulder.",
+     12
+    ]
+   ],
+   "tts": "[sighs] हर बार बस पाँच मिनट और… और हर बार, कंबल फिर से कंधे तक।",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "सच्ची थकान अलग बात है, उसमें आराम चाहिए। ये वो पकड़ है जो जागकर भी उठने नहीं देती।",
+   "en": "Real exhaustion is different; it needs rest. This is the grip that won't let you rise even when awake.",
+   "source": "narrator's honesty line: real exhaustion (s013) is a different thing; Gita 18.35 names a grip",
+   "cap": [
+    [
+     "Real exhaustion",
+     0
+    ],
+    [
+     "is different;",
+     2
+    ],
+    [
+     "it needs rest.",
+     5
+    ],
+    [
+     "This is the grip",
+     8
+    ],
+    [
+     "that, even awake,",
+     12
+    ],
+    [
+     "won't let you rise.",
+     15
+    ]
+   ],
+   "tts": "[calm] सच्ची थकान अलग बात है, उसमें आराम चाहिए। ये वो पकड़ है जो जागकर भी उठने नहीं देती।",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "पार्थ, जिस पकड़ से नासमझ इंसान नींद, डर, शोक, निराशा और घमंड को छोड़ता ही नहीं…",
+   "en": "Partha, the grip by which the foolish cling to sleep, fear, grief, despair and pride, and never let go…",
+   "source": "Gita 18.35a (paraphrase)",
+   "cap": [
+    [
+     "Partha, the grip",
+     0
+    ],
+    [
+     "by which the foolish",
+     3
+    ],
+    [
+     "cling to sleep, fear,",
+     6
+    ],
+    [
+     "grief, despair and pride",
+     8
+    ],
+    [
+     "and never let go…",
+     12
+    ]
+   ],
+   "tts": "[calm] पार्थ, जिस पकड़ से नासमझ इंसान नींद, डर, शोक, निराशा और घमंड को छोड़ता ही नहीं…",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "वो धृति तामसी है।",
+   "en": "that firmness is tamasic, dark.",
+   "source": "Gita 18.35b (paraphrase)",
+   "cap": [
+    [
+     "that firmness",
+     0
+    ],
+    [
+     "is dark.",
+     2
+    ]
+   ],
+   "tts": "[warmly] वो धृति तामसी है।",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "सूची में नींद पहली है, और निराशा भी उसी में है। ख़ुद को कोसना, पकड़ को और कसता है।",
+   "en": "Sleep is first on the list, and despair is on it too. Cursing yourself only tightens the grip.",
+   "source": "narrator's reading of Gita 18.35 (sleep and despair are both in the list); self-blame is the narrator's link",
+   "cap": [
+    [
+     "Sleep is first",
+     0
+    ],
+    [
+     "on the list,",
+     1
+    ],
+    [
+     "and despair",
+     5
+    ],
+    [
+     "is on it too.",
+     7
+    ],
+    [
+     "Cursing yourself",
+     11
+    ],
+    [
+     "only tightens the grip.",
+     14
+    ]
+   ],
+   "tts": "[reassuring] सूची में नींद पहली है, और निराशा भी उसी में है। ख़ुद को कोसना, पकड़ को और कसता है।",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "तो लड़ो मत, बस छोड़ो। एक बार, कंबल कंधे से सरकने दो… और रोशनी अंदर आने दो।",
+   "en": "So don't fight it, just let go. Once, let the blanket slip off your shoulders… and let the light in.",
+   "source": "modern illustration, not a Mahabharata event (the snoozing morning is the narrator's picture); the blanket of light is the narrator's picture",
+   "cap": [
+    [
+     "So don't fight it,",
+     0
+    ],
+    [
+     "just let go.",
+     3
+    ],
+    [
+     "Once, let the blanket",
+     5
+    ],
+    [
+     "slip off your shoulders…",
+     8
+    ],
+    [
+     "and let the light in.",
+     12
+    ]
+   ],
+   "tts": "[warmly] तो लड़ो मत, बस छोड़ो। एक बार, कंबल कंधे से सरकने दो… और रोशनी अंदर आने दो।",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "गीता, अध्याय अठारह, श्लोक पैंतीस। कल अलार्म बजे… तो पाँचवीं बार नहीं, पहली बार उठना।",
+   "en": "Gita, chapter eighteen, verse thirty-five. Tomorrow when the alarm rings… rise the first time, not the fifth.",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Tomorrow, when the alarm rings…",
+     5
+    ],
+    [
+     "not the fifth time,",
+     9
+    ],
+    [
+     "rise the first time.",
+     12
+    ]
+   ],
+   "tts": "[calm] गीता, अध्याय अठारह, श्लोक पैंतीस। कल अलार्म बजे… तो पाँचवीं बार नहीं, पहली बार उठना।",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 18.35",
+    "sa": "यया स्वप्नं भयं शोकं विषादं मदमेव च ।\nन विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी ॥",
+    "en": "That by which one from stupidity doth not abandon sleep, fear, grief, despair, and also vanity, that firmness, O Partha, is dark."
+   }
+  }
+ ],
+ "sound": {
+  "cues": []
+ }
+}

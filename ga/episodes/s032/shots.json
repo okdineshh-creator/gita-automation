@@ -93,7 +93,7 @@
    "name": "angry",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 2,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -182,7 +182,7 @@
    "name": "grip wide",
    "at": {
     "line": "l01",
-    "word": 13,
+    "word": 9,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -228,7 +228,7 @@
    "name": "wont let go",
    "at": {
     "line": "l01",
-    "word": 22,
+    "word": 19,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -314,7 +314,7 @@
      "actions": [
       [
        "pose",
-       1.33,
+       1.09,
        0.25,
        {
         "arm_near": [
@@ -327,7 +327,7 @@
       ],
       [
        "pose",
-       1.9300000000000002,
+       1.69,
        0.45,
        {
         "arm_near": [
@@ -364,7 +364,7 @@
    "name": "every time",
    "at": {
     "line": "l02",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -411,7 +411,7 @@
       ],
       [
        "pose",
-       1.1199999999999999,
+       1.3599999999999999,
        0.3,
        {
         "arm_near": [
@@ -423,7 +423,7 @@
       ],
       [
        "pose",
-       1.92,
+       2.16,
        0.6,
        {
         "eye": 0.0
@@ -477,7 +477,7 @@
      "actions": [
       [
        "pose",
-       0.73,
+       0.97,
        0.25,
        {
         "arm_near": [
@@ -490,7 +490,7 @@
       ],
       [
        "pose",
-       1.33,
+       1.5699999999999998,
        0.45,
        {
         "arm_near": [
@@ -552,7 +552,7 @@
    "name": "this grip",
    "at": {
     "line": "l03",
-    "word": 8,
+    "word": 4,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -621,7 +621,7 @@
    "name": "cant rise",
    "at": {
     "line": "l03",
-    "word": 13,
+    "word": 8,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -754,7 +754,7 @@
    "name": "the foolish",
    "at": {
     "line": "l04",
-    "word": 3,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -820,7 +820,7 @@
    "name": "sleep fear grief",
    "at": {
     "line": "l04",
-    "word": 6,
+    "word": 9,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -884,7 +884,7 @@
       ],
       [
        "pose",
-       0.61,
+       0.53,
        0.25,
        {
         "arm_near": [
@@ -897,7 +897,7 @@
       ],
       [
        "pose",
-       1.06,
+       0.98,
        0.45,
        {
         "arm_near": [
@@ -910,7 +910,7 @@
       ],
       [
        "pose",
-       1.25,
+       1.33,
        0.25,
        {
         "arm_near": [
@@ -923,7 +923,7 @@
       ],
       [
        "pose",
-       1.7,
+       1.78,
        0.45,
        {
         "arm_near": [
@@ -951,7 +951,7 @@
    "name": "despair pride",
    "at": {
     "line": "l04",
-    "word": 9,
+    "word": 12,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1005,7 +1005,7 @@
       ],
       [
        "pose",
-       0.61,
+       0.69,
        0.25,
        {
         "arm_near": [
@@ -1017,7 +1017,7 @@
       ],
       [
        "pose",
-       1.26,
+       1.3399999999999999,
        0.5,
        {
         "eye": 0.0
@@ -1033,7 +1033,7 @@
    "name": "never lets go",
    "at": {
     "line": "l04",
-    "word": 13,
+    "word": 16,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1221,7 +1221,7 @@
    "name": "despair too",
    "at": {
     "line": "l06",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1336,7 +1336,7 @@
       ],
       [
        "pose",
-       2.2199999999999998,
+       1.1500000000000001,
        0.6,
        {
         "brow": -1.0,
@@ -1433,7 +1433,7 @@
    "name": "slips off",
    "at": {
     "line": "l07",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1469,7 +1469,7 @@
      "actions": [
       [
        "pose",
-       2.1,
+       1.74,
        0.8,
        {
         "smile": 1.0,
@@ -1510,7 +1510,7 @@
    "after": [
     [
      "bloom",
-     3.0,
+     2.64,
      1.2,
      640,
      1278,
@@ -1523,7 +1523,7 @@
    "name": "light in",
    "at": {
     "line": "l07",
-    "word": 12,
+    "word": 15,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1605,7 +1605,7 @@
    "name": "warm face",
    "at": {
     "line": "l07",
-    "word": 14,
+    "word": 19,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1721,7 +1721,7 @@
   },
   {
    "name": "loop",
-   "at": 57.766666666666666,
+   "at": 56.8,
    "loop": true
   }
  ]
