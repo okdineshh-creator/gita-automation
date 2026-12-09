@@ -42,3 +42,5 @@ Workdir ga/ ; python .venv/bin/python ; never print/commit tools/elevenlabs.key 
   rajasic. Prefer plain words; verify_voice now understands "2.3" citations, "Geeta", "%", and checks with the large model
   before flagging, so a CHECK is real.
 - Krishna/Arjuna lines keep EVERY item the verse lists (s016 dropped two foods of 17.9 to save time: shorten narrator lines instead).
+
+- **Re-anchor cuts after a language change (10 Dec 2026).** English lines are shorter than Hindi ones; cuts left on Hindi word numbers made 0.02-0.48 s flash shots (s032 had a 1-frame shot) and cue scripts with W[line][n] pointed past the end. After any re-voice: re-point every `at(line, word)` and every `W[...][n]` to the new words, keep the breath lead before the verse card short enough that the last shot keeps 0.6 s+, and run tools/short_shots.py (the runner gate now fails any shot under 0.5 s).

@@ -134,7 +134,8 @@ English re-edits (hook score from hookscore.py, 9 Dec ~18:40 IST):
 | Item | Status | Location | Notes |
 |---|---|---|---|
 | English conversion s003-s032 | done, all {"bad": []} | episodes/sNNN | backup ~/GitaFolder/en_backup_2026-12-09 |
-| Render + ship runner | running (bg), `--hours 10` from 16:31 | ga/en_rollout.log | ~10-15 min per Short; s009 → s010 → then s014-s032 |
+| Render + ship runner | DONE 00:41 IST 10 Dec | ga/en_rollout.log | all 30 English re-edits shipped: s003-s010 in media posts_en/ (YouTube backlog), s011-s032 at their Instagram slots (English file replaced the Hindi one). Pass 1 failed s023 (cue script used Hindi word numbers) and s027 (cut order); fixed in pass 2 |
+| Flash-shot fix | DONE 10 Dec | tools/short_shots.py (runner gate: fails any shot < 0.5 s) | English lines are shorter, so cuts on Hindi word numbers left 0.02-0.48 s shots (s032 'warm face' was 1 frame). Re-anchored cuts in build_s007/s014/s017/s022/s023/s027/s029/s032; shortest shot in all 30 is now 0.52 s (deliberate quick cuts in s020/s025). s032 frames 880-884 'pops' = fast arm gesture with motion blur, not a glitch |
 | Hold watcher | running (nohup) | — | renames EN_VOICED_HOLD → EN_VOICED for s014-s032 once s004-s010 shipped/failed |
 | Instagram | working, English versions replace Hindi at slots | queue/queue.json | |
 | YouTube | NOTHING uploaded yet | — | blocked, see section 12 |
@@ -147,7 +148,7 @@ English re-edits (hook score from hookscore.py, 9 Dec ~18:40 IST):
 ## 11. Next steps
 1. **Next action:** unblock one YouTube upload route (section 12), upload s003 publicly, and check it shows as public on the channel before anything else.
 2. Upload s004 → s010 in order (~3 h apart), each verified public.
-3. Keep the runner going until s032 is shipped; check en_rollout.log for EN_FAIL.
+3. Done 10 Dec: all 30 English re-edits shipped and checked (frames, black, pops, loudness, shots >= 0.5 s).
 4. Then YouTube for s011-s032 at their slots; build poster/yt_upload.py into the slot posting once a key works.
 5. Check tonight's 20:13 IST producer run followed the English override (handoff/RUNLOG.md).
 

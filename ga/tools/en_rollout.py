@@ -31,6 +31,8 @@ def gate(ep):
     if c["black"]: bad.append(f"black {c['black'][:3]}")
     if any(float(v) >= 15 for v in pops if isinstance(v, (int, float))): bad.append(f"pops {c['pops'][:3]}")
     if c.get("frozen"): bad.append(f"frozen {c['frozen']}")
+    r = subprocess.run([PY, "tools/short_shots.py", ep.name, "0.5"], cwd=GA, capture_output=True, text=True)
+    if r.returncode: bad.append("flash shot " + r.stdout.strip()[-160:])
     lu = (ep / "out/loudness.txt").read_text(); i = float(re.search(r"I:\s*(-?[\d.]+)", lu)[1])
     if not -16.0 <= i <= -13.0: bad.append(f"loudness {i}")
     return bad, c
