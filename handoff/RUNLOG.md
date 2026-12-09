@@ -31,3 +31,4 @@
 - 2026-12-09 worker3: s036 slot 2026-12-13T20:00 queued (checks pass)
 - 2026-12-09 worker3: s039 slot 2026-12-14T10:30 queued (checks pass, pop 8.1 ok)
 - 2026-12-09 worker1: s034 slot 2026-12-13T13:00 queued (checked, all pass); s037 slot 2026-12-13T22:00 queued (checked, all pass)
+- 2026-12-09 worker2: s035 slot 2026-12-13T17:30 queued (checks pass); s038 slot 2026-12-14T07:30 queued (checks pass)
