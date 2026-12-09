@@ -28,3 +28,5 @@
 - Minor: s034/s036 run 47.7 s (just under 48 s target); s036 card ~7.3 s may need card_fix.py; idea-objects weak against gold_army/seaside suns.
 - 2026-12-09 20:50 IST main chat: setup_session.sh now pins "av<16" (fixes the verify_voice crash with faster-whisper 1.2.1 that tonight's producer reported; resolves to av 15.1.0).
 - 2026-12-09 22:10 IST main chat: YouTube posting restored through YouTube Studio in Claude's built-in browser. s003 public; s004-s022 scheduled natively (9-11 Dec). See handoff/HANDOFF_GITA_2026-12-09_2210_YOUTUBE_STUDIO.md.
+- 2026-12-09 worker3: s036 slot 2026-12-13T20:00 queued (checks pass)
+- 2026-12-09 worker3: s039 slot 2026-12-14T10:30 queued (checks pass, pop 8.1 ok)
