@@ -2,6 +2,12 @@
 
 **Handoff #1** · 2026-12-09 · Lineage: #1 (2026-12-09): 2.5D Shorts s002-s020 rendered and queued; Instagram auto-posting works; YouTube via Composio found broken (uploads hidden); moving YouTube to Dinesh's own Google project like Umar's, blocked on 2-Step Verification.
 
+## ENGLISH RECIPE OVERRIDE (Dinesh approved 9 Dec 2026, 15:10 IST) — read this first, it beats anything below
+- From s033 every Short is in ENGLISH: narrator = "Dinesh (English)" `PiugkJEYUcLFTilZkV22`, Krishna/Arjuna speak English in their usual voices. Ignore "Hindi voice" in your own task prompt.
+- PRODUCER: follow plan/PRODUCER_PROMPT.md (steps 1-9). It replaces your built-in steps; in particular do step 5 (voice_check gate) and step 7 (Fable reviewer appends notes to plan/BUILDER_BRIEF.md) every night.
+- BUILDERS: plan/BUILDER_BRIEF.md steps 1-2 are the English rules (hook >= 80 with tools/hookscore.py, at most 8 spoken words; tools/verify_voice.py must pass; never re-record lines that passed: ElevenLabs credits are limited, ~350 per Short).
+- Reference Short: s033 (script, build_s033.py, cues_s033.py), Fable verdict SHIP. Queued for 13 Dec 10:30 IST.
+
 ## 0. Instructions for Claude (read first)
 
 You are continuing work from a previous chat. That chat is gone; this file is the complete context and the source of truth.

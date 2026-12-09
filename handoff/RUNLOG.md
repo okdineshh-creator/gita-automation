@@ -22,3 +22,4 @@
 2026-12-08 worker1 s026 slot=2026-12-12T07:30 queued (all checks pass)
 2026-12-08 worker1 s029 slot=2026-12-12T17:30 queued (all checks pass)
 2026-12-08 worker1 s032 slot=2026-12-13T07:30 queued (all checks pass)
+- 2026-12-09 main chat (Mac): s033 = first ENGLISH Short (Dinesh (English) voice, hook 81, Whisper check pass, Fable SHIP); rendered on the Mac in 6 min, queued 13 Dec 10:30. Recipe switched to English; producer + workers re-enabled.
