@@ -82,7 +82,7 @@
    "name": "still empty",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -156,7 +156,7 @@
    "name": "ocean answer",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 10,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -444,7 +444,7 @@
    "name": "emptiness",
    "at": {
     "line": "l02",
-    "word": 9,
+    "word": 11,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -563,7 +563,7 @@
    "name": "one more",
    "at": {
     "line": "l03",
-    "word": 4,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -628,7 +628,7 @@
    "name": "fill up",
    "at": {
     "line": "l03",
-    "word": 10,
+    "word": 7,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -768,7 +768,7 @@
    "name": "the ocean",
    "at": {
     "line": "l04",
-    "word": 4,
+    "word": 6,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -867,7 +867,7 @@
    "name": "full ocean",
    "at": {
     "line": "l05",
-    "word": 4,
+    "word": 6,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -969,7 +969,7 @@
    "name": "all desires",
    "at": {
     "line": "l06",
-    "word": 2,
+    "word": 4,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1025,7 +1025,7 @@
    "name": "peace",
    "at": {
     "line": "l06",
-    "word": 7,
+    "word": 10,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1096,7 +1096,7 @@
    "name": "chaser",
    "at": {
     "line": "l06",
-    "word": 12,
+    "word": 11,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1204,7 +1204,7 @@
    "name": "does not move",
    "at": {
     "line": "l07",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1497,7 +1497,7 @@
   },
   {
    "name": "card a",
-   "at": 50.03333333333333,
+   "at": 49.1,
    "set": "cosmic",
    "camera": [
     [
@@ -1586,7 +1586,7 @@
   },
   {
    "name": "loop",
-   "at": 57.63333333333333,
+   "at": 56.7,
    "loop": true
   }
  ]

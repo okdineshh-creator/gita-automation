@@ -18,38 +18,39 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "जो चाहिए था, मिल गया। फिर भी अंदर ख़ाली-ख़ाली क्यों लगता है? जवाब एक समंदर में छिपा है।",
-   "en": "You got what you wanted. So why does it still feel empty inside? The answer is hidden in an ocean.",
+   "text": "New phone, but you're still empty two days later? The answer is hidden in an ocean.",
+   "en": "New phone, but you're still empty two days later? The answer is hidden in an ocean.",
    "source": "modern illustration, not a Mahabharata event (the viewer's own feeling); promise drawn from Gita 2.70",
    "cap": [
     [
-     "You got what you wanted.",
+     "New phone,",
      0
     ],
     [
-     "So why does it still",
-     5
+     "but you're still empty",
+     2
     ],
     [
-     "feel empty inside?",
-     7
+     "two days later?",
+     6
     ],
     [
      "The answer is hidden",
-     12
+     9
     ],
     [
      "in an ocean.",
      13
     ]
    ],
-   "tts": "[curious] जो चाहिए था, मिल गया। फिर भी अंदर ख़ाली-ख़ाली क्यों लगता है? [warmly] जवाब एक समंदर में छिपा है।"
+   "tts": "[worried] New phone, but you're still empty two days later? [calm] The answer is hidden in an ocean.",
+   "hi": "जो चाहिए था, मिल गया। फिर भी अंदर ख़ाली-ख़ाली क्यों लगता है? जवाब एक समंदर में छिपा है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "नया फ़ोन, नई नौकरी, नया शहर। कुछ दिन ख़ुशी, फिर वही ख़ालीपन।",
-   "en": "New phone, new job, new city… a few days of joy, then the same emptiness.",
+   "text": "New phone, new job, new city. A few days of joy. Then the same emptiness.",
+   "en": "New phone, new job, new city. A few days of joy. Then the same emptiness.",
    "source": "modern illustration, not a Mahabharata event (the viewer's life)",
    "cap": [
     [
@@ -65,42 +66,48 @@
      4
     ],
     [
-     "a few days of joy,",
+     "A few days",
      6
     ],
     [
-     "then the same emptiness.",
+     "of joy.",
      9
+    ],
+    [
+     "Then the same emptiness.",
+     11
     ]
    ],
-   "tts": "[excited] नया फ़ोन, नई नौकरी, नया शहर। [sighs] कुछ दिन ख़ुशी, फिर वही ख़ालीपन।"
+   "tts": "[sighs] New phone, new job, new city. A few days of joy. Then the same emptiness.",
+   "hi": "नया फ़ोन, नई नौकरी, नया शहर। कुछ दिन ख़ुशी, फिर वही ख़ालीपन।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "और हम सोचते हैं — बस एक चीज़ और मिल जाए, तो सब भर जाएगा।",
-   "en": "And we think: just one more thing, and it will all fill up.",
+   "text": "And we think: just one more thing. Then everything fills up.",
+   "en": "And we think: just one more thing. Then everything fills up.",
    "source": "modern illustration, not a Mahabharata event (the viewer's thought)",
    "cap": [
     [
-     "And we think…",
+     "And we think:",
      0
     ],
     [
-     "just one more thing,",
-     4
+     "just one more thing.",
+     3
     ],
     [
-     "and it'll all fill up.",
-     10
+     "Then everything fills up.",
+     7
     ]
    ],
-   "tts": "[frustrated] और हम सोचते हैं — बस एक चीज़ और मिल जाए, तो सब भर जाएगा।"
+   "tts": "[curious] And we think: just one more thing. Then everything fills up.",
+   "hi": "और हम सोचते हैं — बस एक चीज़ और मिल जाए, तो सब भर जाएगा।"
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन को एक समंदर की मिसाल दी।",
+   "text": "Krishna gave Arjuna the picture of an ocean.",
    "en": "Krishna gave Arjuna the picture of an ocean.",
    "source": "narrator; the ocean simile is Krishna's own (Gita 2.70)",
    "cap": [
@@ -110,103 +117,111 @@
     ],
     [
      "the picture of an ocean.",
-     4
+     3
     ]
    ],
-   "tts": "[calm] कृष्ण ने अर्जुन को एक समंदर की मिसाल दी।"
+   "tts": "[calm] Krishna gave Arjuna the picture of an ocean.",
+   "hi": "कृष्ण ने अर्जुन को एक समंदर की मिसाल दी।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जैसे नदियाँ भरे हुए अडिग समंदर में समा जाती हैं…",
+   "text": "As rivers flow into the full, unmoving ocean…",
    "en": "As rivers flow into the full, unmoving ocean…",
    "source": "Gita 2.70a (paraphrase)",
    "cap": [
     [
-     "As rivers",
+     "As rivers flow into",
      0
     ],
     [
-     "flow into the full,",
-     2
+     "the full,",
+     4
     ],
     [
      "unmoving ocean…",
-     4
+     6
     ]
    ],
-   "tts": "[calm] जैसे नदियाँ भरे हुए अडिग समंदर में समा जाती हैं…"
+   "tts": "[calm] As rivers flow into the full, unmoving ocean…",
+   "hi": "जैसे नदियाँ भरे हुए अडिग समंदर में समा जाती हैं…"
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "वैसे ही जिसमें सारी इच्छाएँ समा जाएँ, शांति उसी को मिलती है… इच्छाओं के पीछे भागने वाले को नहीं।",
+   "text": "So too, the one into whom all desires flow finds peace… not the one who runs after desires.",
    "en": "So too, the one into whom all desires flow finds peace… not the one who runs after desires.",
    "source": "Gita 2.70b (paraphrase)",
    "cap": [
     [
-     "So too, the one",
+     "So too,",
      0
     ],
     [
-     "into whom all desires flow",
+     "the one into whom",
      2
     ],
     [
-     "finds peace…",
-     7
+     "all desires flow finds",
+     6
+    ],
+    [
+     "peace…",
+     10
     ],
     [
      "not the one",
-     12
+     11
     ],
     [
      "who runs after desires.",
      14
     ]
    ],
-   "tts": "[warmly] वैसे ही जिसमें सारी इच्छाएँ समा जाएँ, शांति उसी को मिलती है… [gentle laugh] इच्छाओं के पीछे भागने वाले को नहीं।"
+   "tts": "[calm] So too, the one into whom all desires flow finds peace… not the one who runs after desires.",
+   "hi": "वैसे ही जिसमें सारी इच्छाएँ समा जाएँ, शांति उसी को मिलती है… इच्छाओं के पीछे भागने वाले को नहीं।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "समंदर में रोज़ नदियाँ गिरती हैं, फिर भी वो अपनी जगह से नहीं हिलता।",
-   "en": "Every day rivers pour into the sea, yet it does not move from its place.",
+   "text": "The ocean takes in rivers every day. Yet it never moves from its place.",
+   "en": "The ocean takes in rivers every day. Yet it never moves from its place.",
    "source": "narrator's plain reading of 'filled, yet unmoved' (2.70)",
    "cap": [
     [
-     "Every day, rivers",
+     "The ocean takes",
      0
     ],
     [
-     "pour into the sea,",
+     "in rivers every day.",
      3
     ],
     [
-     "yet it",
-     6
+     "Yet it never moves",
+     7
     ],
     [
-     "does not move an inch.",
-     9
+     "from its place.",
+     11
     ]
    ],
-   "tts": "[curious] समंदर में रोज़ नदियाँ गिरती हैं, [calm] फिर भी वो अपनी जगह से नहीं हिलता।"
+   "tts": "[calm] The ocean takes in rivers every day. Yet it never moves from its place.",
+   "hi": "समंदर में रोज़ नदियाँ गिरती हैं, फिर भी वो अपनी जगह से नहीं हिलता।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "चीज़ें आएँ, अच्छी बात है। पर अपनी शांति उन पर मत टिकाओ।",
-   "en": "Let things come, that's fine. But don't rest your peace on them.",
+   "text": "Things will come. That's fine. But don't rest your peace on them.",
+   "en": "Things will come. That's fine. But don't rest your peace on them.",
    "source": "narrator's plain reading of 2.70",
    "cap": [
     [
-     "Let things come.",
+     "Things will come.",
      0
     ],
     [
      "That's fine.",
-     2
+     3
     ],
     [
      "But don't rest",
@@ -214,38 +229,40 @@
     ],
     [
      "your peace on them.",
-     6
+     8
     ]
    ],
-   "tts": "[warmly] चीज़ें आएँ, अच्छी बात है। [reassuring] पर अपनी शांति उन पर मत टिकाओ।"
+   "tts": "[warmly] Things will come. That's fine. [reassuring] But don't rest your peace on them.",
+   "hi": "चीज़ें आएँ, अच्छी बात है। पर अपनी शांति उन पर मत टिकाओ।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "पीछा छोड़ोगे, तभी अंदर ठहराव मिलेगा।",
-   "en": "Stop chasing, and only then will you find stillness inside.",
+   "text": "Stop chasing. Only then will you find stillness inside.",
+   "en": "Stop chasing. Only then will you find stillness inside.",
    "source": "narrator, echoing 'not he who desireth desires' (2.70)",
    "cap": [
     [
-     "Stop chasing,",
+     "Stop chasing.",
      0
     ],
     [
-     "and only then",
+     "Only then will you",
      2
     ],
     [
-     "you'll find stillness inside.",
-     3
+     "find stillness inside.",
+     6
     ]
    ],
-   "tts": "[determined] पीछा छोड़ोगे, [calm] तभी अंदर ठहराव मिलेगा।"
+   "tts": "[determined] Stop chasing. [warmly] Only then will you find stillness inside.",
+   "hi": "पीछा छोड़ोगे, तभी अंदर ठहराव मिलेगा।"
   },
   {
    "id": "l10",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक सत्तर। अगली बार जो चाहिए, वो मिल जाए…",
-   "en": "Gita, chapter two, verse seventy. Next time you get what you want…",
+   "text": "Gita, chapter two, verse seventy. Next time you get a new phone…",
+   "en": "Gita, chapter two, verse seventy. Next time you get a new phone…",
    "source": "verse card + loop line back to frame 1",
    "cap": [
     [
@@ -253,23 +270,27 @@
      0
     ],
     [
-     "Next time",
+     "Next time you get",
      5
     ],
     [
-     "you get what you want…",
-     7
+     "a new phone…",
+     9
     ]
    ],
-   "tts": "[calm] गीता, अध्याय दो, श्लोक सत्तर। [warmly] अगली बार जो चाहिए, वो मिल जाए…",
+   "tts": "[calm] Gita, chapter two, verse seventy. [warmly] Next time you get a new phone…",
    "verse_card": {
     "ref_en": "Bhagavad Gita 2.70",
     "sa": "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् ।\nतद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥",
     "en": "He attaineth Peace, into whom all desires flow as rivers flow into the ocean, which is filled with water, but remaineth unmoved—not he who desireth desires."
-   }
+   },
+   "hi": "गीता, अध्याय दो, श्लोक सत्तर। अगली बार जो चाहिए, वो मिल जाए…"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

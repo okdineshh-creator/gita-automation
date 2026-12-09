@@ -1,0 +1,62 @@
+{
+ "lines": {
+  "l01": {
+   "text": "New phone, but you're still empty two days later? The answer is hidden in an ocean.",
+   "tts": "[worried] New phone, but you're still empty two days later? [calm] The answer is hidden in an ocean."
+  },
+  "l02": {
+   "text": "New phone, new job, new city. A few days of joy. Then the same emptiness.",
+   "tts": "[sighs] New phone, new job, new city. A few days of joy. Then the same emptiness."
+  },
+  "l03": {
+   "text": "And we think: just one more thing. Then everything fills up.",
+   "tts": "[curious] And we think: just one more thing. Then everything fills up."
+  },
+  "l04": {
+   "text": "Krishna gave Arjuna the picture of an ocean.",
+   "tts": "[calm] Krishna gave Arjuna the picture of an ocean."
+  },
+  "l05": {
+   "text": "As rivers flow into the full, unmoving ocean…",
+   "tts": "[calm] As rivers flow into the full, unmoving ocean…"
+  },
+  "l06": {
+   "text": "So too, the one into whom all desires flow finds peace… not the one who runs after desires.",
+   "tts": "[calm] So too, the one into whom all desires flow finds peace… not the one who runs after desires."
+  },
+  "l07": {
+   "text": "The ocean takes in rivers every day. Yet it never moves from its place.",
+   "tts": "[calm] The ocean takes in rivers every day. Yet it never moves from its place."
+  },
+  "l08": {
+   "text": "Things will come. That's fine. But don't rest your peace on them.",
+   "tts": "[warmly] Things will come. That's fine. [reassuring] But don't rest your peace on them."
+  },
+  "l09": {
+   "text": "Stop chasing. Only then will you find stillness inside.",
+   "tts": "[determined] Stop chasing. [warmly] Only then will you find stillness inside."
+  },
+  "l10": {
+   "text": "Gita, chapter two, verse seventy. Next time you get a new phone…",
+   "tts": "[calm] Gita, chapter two, verse seventy. [warmly] Next time you get a new phone…"
+  }
+ },
+ "map": {
+  "l01": {"5": 4, "12": 10},
+  "l02": {"0": 0, "2": 2, "4": 4, "6": 6, "9": 11},
+  "l03": {"0": 0, "4": 3, "10": 7},
+  "l04": {"0": 0, "4": 6},
+  "l05": {"0": 0, "4": 6},
+  "l06": {"0": 0, "2": 4, "7": 10, "12": 11},
+  "l07": {"0": 0, "6": 7},
+  "l08": {"0": 0, "5": 5},
+  "l09": {"0": 0, "2": 2},
+  "l10": {"0": 0, "5": 5}
+ },
+ "meta": {
+  "yt_title": "New phone, but you're still empty two days later?",
+  "yt_description": "New phone, but you're still empty two days later?\nNew job, new city. A few days of joy, then the same empty feeling.\nKrishna gave Arjuna the picture of an ocean that rivers pour into every day, and it never moves.\nThis is where peace comes from, and where it does not.\n#BhagavadGita #Krishna #InnerPeace #Desire #LifeLessons",
+  "yt_tags": ["bhagavad gita", "krishna", "inner peace", "desire", "feeling empty", "arjuna", "krishna motivation", "life lessons", "gita shorts", "contentment", "bhagavad gita in english"],
+  "ig_caption": "New phone, but you're still empty two days later? New job, new city, a few days of joy, then the same emptiness. The answer is hidden in an ocean. #bhagavadgita #krishna #innerpeace #desire #lifelessons"
+ }
+}

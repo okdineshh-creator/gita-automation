@@ -1,723 +1,708 @@
 {
- "duration": 59.03333333333333,
+ "duration": 58.1,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "जो चाहिए था, मिल गया। फिर भी अंदर ख़ाली-ख़ाली क्यों लगता है? जवाब एक समंदर में छिपा है।",
+   "text": "New phone, but you're still empty two days later? The answer is hidden in an ocean.",
    "start": 0.08,
-   "end": 8.096,
+   "end": 6.268,
    "words": [
     {
-     "text": "जो",
-     "start": 0.252,
-     "end": 0.352
+     "text": "New",
+     "start": 0.141,
+     "end": 0.301
     },
     {
-     "text": "चाहिए",
-     "start": 0.432,
-     "end": 0.912
+     "text": "phone",
+     "start": 0.461,
+     "end": 1.101
     },
     {
-     "text": "था",
-     "start": 0.992,
-     "end": 1.432
+     "text": "but",
+     "start": 1.341,
+     "end": 1.421
     },
     {
-     "text": "मिल",
-     "start": 1.632,
-     "end": 1.792
+     "text": "youre",
+     "start": 1.501,
+     "end": 1.661
     },
     {
-     "text": "गया",
-     "start": 1.872,
-     "end": 2.672
+     "text": "still",
+     "start": 1.821,
+     "end": 1.981
     },
     {
-     "text": "फिर",
-     "start": 2.712,
-     "end": 2.832
+     "text": "empty",
+     "start": 2.061,
+     "end": 2.461
     },
     {
-     "text": "भी",
-     "start": 2.912,
-     "end": 3.312
+     "text": "two",
+     "start": 2.541,
+     "end": 2.621
     },
     {
-     "text": "अंदर",
-     "start": 3.352,
-     "end": 3.712
+     "text": "days",
+     "start": 2.701,
+     "end": 2.941
     },
     {
-     "text": "ख़ालीख़ाली",
-     "start": 3.792,
-     "end": 4.352
+     "text": "later",
+     "start": 3.021,
+     "end": 3.621
     },
     {
-     "text": "क्यों",
-     "start": 4.392,
-     "end": 4.539
+     "text": "The",
+     "start": 3.981,
+     "end": 4.061
     },
     {
-     "text": "लगता",
-     "start": 4.565,
-     "end": 4.859
+     "text": "answer",
+     "start": 4.141,
+     "end": 4.541
     },
     {
-     "text": "है",
-     "start": 4.885,
-     "end": 5.072
+     "text": "is",
+     "start": 4.781,
+     "end": 4.941
     },
     {
-     "text": "जवाब",
-     "start": 5.632,
-     "end": 6.112
+     "text": "hidden",
+     "start": 5.021,
+     "end": 5.261
     },
     {
-     "text": "एक",
-     "start": 6.432,
-     "end": 6.592
+     "text": "in",
+     "start": 5.341,
+     "end": 5.421
     },
     {
-     "text": "समंदर",
-     "start": 6.752,
-     "end": 7.232
+     "text": "an",
+     "start": 5.501,
+     "end": 5.581
     },
     {
-     "text": "में",
-     "start": 7.272,
-     "end": 7.392
-    },
-    {
-     "text": "छिपा",
-     "start": 7.432,
-     "end": 7.712
-    },
-    {
-     "text": "है",
-     "start": 7.752,
-     "end": 8.096
+     "text": "ocean",
+     "start": 5.661,
+     "end": 6.268
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "नया फ़ोन, नई नौकरी, नया शहर। कुछ दिन ख़ुशी, फिर वही ख़ालीपन।",
-   "start": 8.336,
-   "end": 15.517,
+   "text": "New phone, new job, new city. A few days of joy. Then the same emptiness.",
+   "start": 6.508,
+   "end": 15.241,
    "words": [
     {
-     "text": "नया",
-     "start": 8.438,
-     "end": 8.758
+     "text": "New",
+     "start": 7.442,
+     "end": 7.602
     },
     {
-     "text": "फ़ोन",
-     "start": 8.838,
-     "end": 9.398
+     "text": "phone",
+     "start": 7.762,
+     "end": 8.562
     },
     {
-     "text": "नई",
-     "start": 9.558,
-     "end": 9.718
+     "text": "new",
+     "start": 8.642,
+     "end": 8.802
     },
     {
-     "text": "नौकरी",
-     "start": 9.798,
-     "end": 10.598
+     "text": "job",
+     "start": 8.962,
+     "end": 9.682
     },
     {
-     "text": "नया",
-     "start": 10.678,
-     "end": 10.838
+     "text": "new",
+     "start": 9.762,
+     "end": 9.922
     },
     {
-     "text": "शहर",
-     "start": 10.998,
-     "end": 11.678
+     "text": "city",
+     "start": 10.082,
+     "end": 10.482
     },
     {
-     "text": "कुछ",
-     "start": 12.918,
-     "end": 13.078
+     "text": "A",
+     "start": 11.122,
+     "end": 11.202
     },
     {
-     "text": "दिन",
-     "start": 13.158,
-     "end": 13.318
+     "text": "few",
+     "start": 11.282,
+     "end": 11.442
     },
     {
-     "text": "ख़ुशी",
-     "start": 13.398,
-     "end": 14.278
+     "text": "days",
+     "start": 11.522,
+     "end": 11.682
     },
     {
-     "text": "फिर",
-     "start": 14.358,
-     "end": 14.518
+     "text": "of",
+     "start": 11.762,
+     "end": 11.842
     },
     {
-     "text": "वही",
-     "start": 14.598,
-     "end": 14.798
+     "text": "joy",
+     "start": 11.922,
+     "end": 12.402
     },
     {
-     "text": "ख़ालीपन",
-     "start": 14.838,
-     "end": 15.517
+     "text": "Then",
+     "start": 12.962,
+     "end": 13.282
+    },
+    {
+     "text": "the",
+     "start": 13.682,
+     "end": 13.762
+    },
+    {
+     "text": "same",
+     "start": 13.922,
+     "end": 14.242
+    },
+    {
+     "text": "emptiness",
+     "start": 14.402,
+     "end": 15.241
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "और हम सोचते हैं — बस एक चीज़ और मिल जाए, तो सब भर जाएगा।",
-   "start": 15.757,
-   "end": 20.349,
+   "text": "And we think: just one more thing. Then everything fills up.",
+   "start": 15.481,
+   "end": 19.939,
    "words": [
     {
-     "text": "और",
-     "start": 15.793,
-     "end": 15.913
+     "text": "And",
+     "start": 15.481,
+     "end": 15.619
     },
     {
-     "text": "हम",
-     "start": 15.953,
-     "end": 16.113
+     "text": "we",
+     "start": 15.699,
+     "end": 15.779
     },
     {
-     "text": "सोचते",
-     "start": 16.193,
-     "end": 16.513
+     "text": "think",
+     "start": 15.859,
+     "end": 16.419
     },
     {
-     "text": "हैं",
-     "start": 16.593,
-     "end": 16.753
+     "text": "just",
+     "start": 16.659,
+     "end": 16.899
     },
     {
-     "text": "बस",
-     "start": 17.206,
-     "end": 17.473
+     "text": "one",
+     "start": 17.139,
+     "end": 17.299
     },
     {
-     "text": "एक",
-     "start": 17.553,
-     "end": 17.793
+     "text": "more",
+     "start": 17.379,
+     "end": 17.539
     },
     {
-     "text": "चीज़",
-     "start": 17.873,
-     "end": 18.086
+     "text": "thing",
+     "start": 17.699,
+     "end": 18.099
     },
     {
-     "text": "और",
-     "start": 18.113,
-     "end": 18.273
+     "text": "Then",
+     "start": 18.339,
+     "end": 18.659
     },
     {
-     "text": "मिल",
-     "start": 18.313,
-     "end": 18.433
+     "text": "everything",
+     "start": 18.739,
+     "end": 19.219
     },
     {
-     "text": "जाए",
-     "start": 18.513,
-     "end": 19.073
+     "text": "fills",
+     "start": 19.299,
+     "end": 19.539
     },
     {
-     "text": "तो",
-     "start": 19.113,
-     "end": 19.313
-    },
-    {
-     "text": "सब",
-     "start": 19.353,
-     "end": 19.473
-    },
-    {
-     "text": "भर",
-     "start": 19.553,
-     "end": 19.713
-    },
-    {
-     "text": "जाएगा",
-     "start": 19.753,
-     "end": 20.349
+     "text": "up",
+     "start": 19.619,
+     "end": 19.939
     }
    ]
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन को एक समंदर की मिसाल दी।",
-   "start": 20.589,
-   "end": 23.837,
+   "text": "Krishna gave Arjuna the picture of an ocean.",
+   "start": 20.179,
+   "end": 23.351,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 20.589,
-     "end": 20.869
+     "text": "Krishna",
+     "start": 20.179,
+     "end": 20.555
     },
     {
-     "text": "ने",
-     "start": 20.949,
-     "end": 21.189
+     "text": "gave",
+     "start": 20.635,
+     "end": 20.795
     },
     {
-     "text": "अर्जुन",
-     "start": 21.349,
-     "end": 21.669
+     "text": "Arjuna",
+     "start": 20.955,
+     "end": 21.435
     },
     {
-     "text": "को",
-     "start": 21.829,
-     "end": 22.069
+     "text": "the",
+     "start": 21.675,
+     "end": 21.755
     },
     {
-     "text": "एक",
-     "start": 22.149,
-     "end": 22.309
+     "text": "picture",
+     "start": 21.835,
+     "end": 22.235
     },
     {
-     "text": "समंदर",
-     "start": 22.389,
-     "end": 22.869
+     "text": "of",
+     "start": 22.315,
+     "end": 22.475
     },
     {
-     "text": "की",
-     "start": 22.909,
-     "end": 23.029
+     "text": "an",
+     "start": 22.555,
+     "end": 22.635
     },
     {
-     "text": "मिसाल",
-     "start": 23.069,
-     "end": 23.429
-    },
-    {
-     "text": "दी",
-     "start": 23.509,
-     "end": 23.837
+     "text": "ocean",
+     "start": 22.715,
+     "end": 23.351
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जैसे नदियाँ भरे हुए अडिग समंदर में समा जाती हैं…",
-   "start": 24.157,
-   "end": 27.955,
+   "text": "As rivers flow into the full, unmoving ocean…",
+   "start": 23.671,
+   "end": 27.417,
    "words": [
     {
-     "text": "जैसे",
-     "start": 24.25,
-     "end": 24.57
+     "text": "As",
+     "start": 23.671,
+     "end": 23.806
     },
     {
-     "text": "नदियाँ",
-     "start": 24.65,
-     "end": 25.05
+     "text": "rivers",
+     "start": 23.886,
+     "end": 24.286
     },
     {
-     "text": "भरे",
-     "start": 25.13,
-     "end": 25.37
+     "text": "flow",
+     "start": 24.446,
+     "end": 24.766
     },
     {
-     "text": "हुए",
-     "start": 25.45,
-     "end": 25.77
+     "text": "into",
+     "start": 24.926,
+     "end": 25.166
     },
     {
-     "text": "अडिग",
-     "start": 25.81,
-     "end": 26.09
+     "text": "the",
+     "start": 25.246,
+     "end": 25.326
     },
     {
-     "text": "समंदर",
-     "start": 26.17,
-     "end": 26.57
+     "text": "full",
+     "start": 25.406,
+     "end": 25.886
     },
     {
-     "text": "में",
-     "start": 26.65,
-     "end": 26.81
+     "text": "unmoving",
+     "start": 26.046,
+     "end": 26.606
     },
     {
-     "text": "समा",
-     "start": 26.89,
-     "end": 27.13
-    },
-    {
-     "text": "जाती",
-     "start": 27.21,
-     "end": 27.53
-    },
-    {
-     "text": "हैं",
-     "start": 27.57,
-     "end": 27.955
+     "text": "ocean",
+     "start": 26.766,
+     "end": 27.417
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "वैसे ही जिसमें सारी इच्छाएँ समा जाएँ, शांति उसी को मिलती है… इच्छाओं के पीछे भागने वाले को नहीं।",
-   "start": 28.195,
-   "end": 36.571,
+   "text": "So too, the one into whom all desires flow finds peace… not the one who runs after desires.",
+   "start": 27.657,
+   "end": 34.98,
    "words": [
     {
-     "text": "वैसे",
-     "start": 28.319,
-     "end": 28.639
+     "text": "So",
+     "start": 27.78,
+     "end": 27.94
     },
     {
-     "text": "ही",
-     "start": 28.719,
-     "end": 28.879
+     "text": "too",
+     "start": 28.02,
+     "end": 28.42
     },
     {
-     "text": "जिसमें",
-     "start": 29.279,
-     "end": 29.599
+     "text": "the",
+     "start": 28.9,
+     "end": 28.98
     },
     {
-     "text": "सारी",
-     "start": 29.679,
-     "end": 29.999
+     "text": "one",
+     "start": 29.06,
+     "end": 29.22
     },
     {
-     "text": "इच्छाएँ",
-     "start": 30.079,
-     "end": 30.479
+     "text": "into",
+     "start": 29.34,
+     "end": 29.46
     },
     {
-     "text": "समा",
-     "start": 30.519,
-     "end": 30.719
+     "text": "whom",
+     "start": 29.54,
+     "end": 29.86
     },
     {
-     "text": "जाएँ",
-     "start": 30.799,
-     "end": 31.399
+     "text": "all",
+     "start": 29.94,
+     "end": 30.1
     },
     {
-     "text": "शांति",
-     "start": 31.519,
-     "end": 32.159
+     "text": "desires",
+     "start": 30.18,
+     "end": 30.66
     },
     {
-     "text": "उसी",
-     "start": 32.239,
-     "end": 32.399
+     "text": "flow",
+     "start": 30.74,
+     "end": 31.06
     },
     {
-     "text": "को",
-     "start": 32.479,
-     "end": 32.599
+     "text": "finds",
+     "start": 31.3,
+     "end": 31.62
     },
     {
-     "text": "मिलती",
-     "start": 32.639,
-     "end": 32.919
+     "text": "peace",
+     "start": 31.7,
+     "end": 32.74
     },
     {
-     "text": "है",
-     "start": 32.959,
-     "end": 33.519
+     "text": "not",
+     "start": 32.82,
+     "end": 32.98
     },
     {
-     "text": "इच्छाओं",
-     "start": 34.399,
-     "end": 34.879
+     "text": "the",
+     "start": 33.02,
+     "end": 33.06
     },
     {
-     "text": "के",
-     "start": 34.932,
-     "end": 35.039
+     "text": "one",
+     "start": 33.14,
+     "end": 33.3
     },
     {
-     "text": "पीछे",
-     "start": 35.092,
-     "end": 35.359
+     "text": "who",
+     "start": 33.38,
+     "end": 33.54
     },
     {
-     "text": "भागने",
-     "start": 35.399,
-     "end": 35.759
+     "text": "runs",
+     "start": 33.62,
+     "end": 33.86
     },
     {
-     "text": "वाले",
-     "start": 35.786,
-     "end": 35.999
+     "text": "after",
+     "start": 33.94,
+     "end": 34.18
     },
     {
-     "text": "को",
-     "start": 36.026,
-     "end": 36.079
-    },
-    {
-     "text": "नहीं",
-     "start": 36.159,
-     "end": 36.571
+     "text": "desires",
+     "start": 34.3,
+     "end": 34.98
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "समंदर में रोज़ नदियाँ गिरती हैं, फिर भी वो अपनी जगह से नहीं हिलता।",
-   "start": 36.891,
-   "end": 42.307,
+   "text": "The ocean takes in rivers every day. Yet it never moves from its place.",
+   "start": 35.3,
+   "end": 40.896,
    "words": [
     {
-     "text": "समंदर",
-     "start": 37.062,
-     "end": 37.482
+     "text": "The",
+     "start": 35.3,
+     "end": 35.376
     },
     {
-     "text": "में",
-     "start": 37.562,
-     "end": 37.882
+     "text": "ocean",
+     "start": 35.456,
+     "end": 35.856
     },
     {
-     "text": "रोज़",
-     "start": 37.962,
-     "end": 38.255
+     "text": "takes",
+     "start": 35.936,
+     "end": 36.176
     },
     {
-     "text": "नदियाँ",
-     "start": 38.282,
-     "end": 38.575
+     "text": "in",
+     "start": 36.256,
+     "end": 36.336
     },
     {
-     "text": "गिरती",
-     "start": 38.602,
-     "end": 38.922
+     "text": "rivers",
+     "start": 36.416,
+     "end": 36.896
     },
     {
-     "text": "हैं",
-     "start": 39.002,
-     "end": 39.642
+     "text": "every",
+     "start": 37.056,
+     "end": 37.296
     },
     {
-     "text": "फिर",
-     "start": 39.789,
-     "end": 39.962
+     "text": "day",
+     "start": 37.456,
+     "end": 38.016
     },
     {
-     "text": "भी",
-     "start": 40.042,
-     "end": 40.282
+     "text": "Yet",
+     "start": 38.336,
+     "end": 38.576
     },
     {
-     "text": "वो",
-     "start": 40.602,
-     "end": 40.682
+     "text": "it",
+     "start": 38.976,
+     "end": 39.136
     },
     {
-     "text": "अपनी",
-     "start": 40.762,
-     "end": 41.002
+     "text": "never",
+     "start": 39.216,
+     "end": 39.456
     },
     {
-     "text": "जगह",
-     "start": 41.042,
-     "end": 41.322
+     "text": "moves",
+     "start": 39.536,
+     "end": 39.856
     },
     {
-     "text": "से",
-     "start": 41.375,
-     "end": 41.482
+     "text": "from",
+     "start": 39.936,
+     "end": 40.016
     },
     {
-     "text": "नहीं",
-     "start": 41.522,
-     "end": 41.722
+     "text": "its",
+     "start": 40.096,
+     "end": 40.256
     },
     {
-     "text": "हिलता",
-     "start": 41.762,
-     "end": 42.307
+     "text": "place",
+     "start": 40.336,
+     "end": 40.896
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "चीज़ें आएँ, अच्छी बात है। पर अपनी शांति उन पर मत टिकाओ।",
-   "start": 42.547,
-   "end": 46.943,
+   "text": "Things will come. That's fine. But don't rest your peace on them.",
+   "start": 41.136,
+   "end": 45.395,
    "words": [
     {
-     "text": "चीज़ें",
-     "start": 42.659,
-     "end": 42.915
+     "text": "Things",
+     "start": 41.181,
+     "end": 41.421
     },
     {
-     "text": "आएँ",
-     "start": 42.995,
-     "end": 43.535
+     "text": "will",
+     "start": 41.541,
+     "end": 41.661
     },
     {
-     "text": "अच्छी",
-     "start": 43.635,
-     "end": 43.915
+     "text": "come",
+     "start": 41.821,
+     "end": 42.181
     },
     {
-     "text": "बात",
-     "start": 43.955,
-     "end": 44.235
+     "text": "Thats",
+     "start": 42.381,
+     "end": 42.621
     },
     {
-     "text": "है",
-     "start": 44.275,
-     "end": 44.835
+     "text": "fine",
+     "start": 42.861,
+     "end": 43.301
     },
     {
-     "text": "पर",
-     "start": 44.984,
-     "end": 45.035
+     "text": "But",
+     "start": 43.581,
+     "end": 43.741
     },
     {
-     "text": "अपनी",
-     "start": 45.075,
+     "text": "dont",
+     "start": 43.821,
+     "end": 44.061
+    },
+    {
+     "text": "rest",
+     "start": 44.181,
+     "end": 44.301
+    },
+    {
+     "text": "your",
+     "start": 44.381,
+     "end": 44.541
+    },
+    {
+     "text": "peace",
+     "start": 44.661,
+     "end": 44.781
+    },
+    {
+     "text": "on",
+     "start": 44.861,
+     "end": 45.021
+    },
+    {
+     "text": "them",
+     "start": 45.141,
      "end": 45.395
-    },
-    {
-     "text": "शांति",
-     "start": 45.475,
-     "end": 45.875
-    },
-    {
-     "text": "उन",
-     "start": 45.955,
-     "end": 46.035
-    },
-    {
-     "text": "पर",
-     "start": 46.115,
-     "end": 46.235
-    },
-    {
-     "text": "मत",
-     "start": 46.275,
-     "end": 46.435
-    },
-    {
-     "text": "टिकाओ",
-     "start": 46.462,
-     "end": 46.943
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "पीछा छोड़ोगे, तभी अंदर ठहराव मिलेगा।",
-   "start": 47.183,
-   "end": 50.866,
+   "text": "Stop chasing. Only then will you find stillness inside.",
+   "start": 45.635,
+   "end": 49.931,
    "words": [
     {
-     "text": "पीछा",
-     "start": 47.183,
-     "end": 47.484
+     "text": "Stop",
+     "start": 45.71,
+     "end": 46.03
     },
     {
-     "text": "छोड़ोगे",
-     "start": 47.644,
-     "end": 48.484
+     "text": "chasing",
+     "start": 46.19,
+     "end": 46.95
     },
     {
-     "text": "तभी",
-     "start": 48.844,
-     "end": 49.324
+     "text": "Only",
+     "start": 47.31,
+     "end": 47.63
     },
     {
-     "text": "अंदर",
-     "start": 49.404,
-     "end": 49.724
+     "text": "then",
+     "start": 47.79,
+     "end": 48.03
     },
     {
-     "text": "ठहराव",
-     "start": 49.804,
-     "end": 50.204
+     "text": "will",
+     "start": 48.11,
+     "end": 48.27
     },
     {
-     "text": "मिलेगा",
-     "start": 50.284,
-     "end": 50.866
+     "text": "you",
+     "start": 48.35,
+     "end": 48.43
+    },
+    {
+     "text": "find",
+     "start": 48.55,
+     "end": 48.67
+    },
+    {
+     "text": "stillness",
+     "start": 48.83,
+     "end": 49.23
+    },
+    {
+     "text": "inside",
+     "start": 49.31,
+     "end": 49.931
     }
    ]
   },
   {
    "id": "l10",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक सत्तर। अगली बार जो चाहिए, वो मिल जाए…",
-   "start": 51.106,
-   "end": 57.355,
+   "text": "Gita, chapter two, verse seventy. Next time you get a new phone…",
+   "start": 50.171,
+   "end": 55.249,
    "words": [
     {
-     "text": "गीता",
-     "start": 51.226,
-     "end": 52.026
+     "text": "Gita",
+     "start": 50.22,
+     "end": 51.02
     },
     {
-     "text": "अध्याय",
-     "start": 52.106,
-     "end": 52.506
+     "text": "chapter",
+     "start": 51.1,
+     "end": 51.42
     },
     {
-     "text": "दो",
-     "start": 52.666,
-     "end": 53.226
+     "text": "two",
+     "start": 51.58,
+     "end": 52.06
     },
     {
-     "text": "श्लोक",
-     "start": 53.306,
-     "end": 53.626
+     "text": "verse",
+     "start": 52.18,
+     "end": 52.3
     },
     {
-     "text": "सत्तर",
-     "start": 53.706,
-     "end": 54.666
+     "text": "seventy",
+     "start": 52.38,
+     "end": 53.34
     },
     {
-     "text": "अगली",
-     "start": 54.803,
-     "end": 54.986
+     "text": "Next",
+     "start": 53.42,
+     "end": 53.66
     },
     {
-     "text": "बार",
-     "start": 55.066,
-     "end": 55.306
+     "text": "time",
+     "start": 53.78,
+     "end": 53.9
     },
     {
-     "text": "जो",
-     "start": 55.386,
-     "end": 55.546
+     "text": "you",
+     "start": 53.94,
+     "end": 53.98
     },
     {
-     "text": "चाहिए",
-     "start": 55.626,
-     "end": 56.506
+     "text": "get",
+     "start": 54.06,
+     "end": 54.14
     },
     {
-     "text": "वो",
-     "start": 56.586,
-     "end": 56.746
+     "text": "a",
+     "start": 54.22,
+     "end": 54.26
     },
     {
-     "text": "मिल",
-     "start": 56.786,
-     "end": 56.906
+     "text": "new",
+     "start": 54.3,
+     "end": 54.46
     },
     {
-     "text": "जाए",
-     "start": 56.986,
-     "end": 57.355
+     "text": "phone",
+     "start": 54.54,
+     "end": 55.249
     }
    ]
   }

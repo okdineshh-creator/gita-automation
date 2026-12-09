@@ -1,20 +1,20 @@
 {
  "l01": [
   [
-   "You got what you wanted.",
+   "New phone,",
    0
   ],
   [
-   "So why does it still",
-   5
+   "but you're still empty",
+   2
   ],
   [
-   "feel empty inside?",
-   7
+   "two days later?",
+   6
   ],
   [
    "The answer is hidden",
-   12
+   9
   ],
   [
    "in an ocean.",
@@ -35,26 +35,30 @@
    4
   ],
   [
-   "a few days of joy,",
+   "A few days",
    6
   ],
   [
-   "then the same emptiness.",
+   "of joy.",
    9
+  ],
+  [
+   "Then the same emptiness.",
+   11
   ]
  ],
  "l03": [
   [
-   "And we think…",
+   "And we think:",
    0
   ],
   [
-   "just one more thing,",
-   4
+   "just one more thing.",
+   3
   ],
   [
-   "and it'll all fill up.",
-   10
+   "Then everything fills up.",
+   7
   ]
  ],
  "l04": [
@@ -64,39 +68,43 @@
   ],
   [
    "the picture of an ocean.",
-   4
+   3
   ]
  ],
  "l05": [
   [
-   "As rivers",
+   "As rivers flow into",
    0
   ],
   [
-   "flow into the full,",
-   2
+   "the full,",
+   4
   ],
   [
    "unmoving ocean…",
-   4
+   6
   ]
  ],
  "l06": [
   [
-   "So too, the one",
+   "So too,",
    0
   ],
   [
-   "into whom all desires flow",
+   "the one into whom",
    2
   ],
   [
-   "finds peace…",
-   7
+   "all desires flow finds",
+   6
+  ],
+  [
+   "peace…",
+   10
   ],
   [
    "not the one",
-   12
+   11
   ],
   [
    "who runs after desires.",
@@ -105,30 +113,30 @@
  ],
  "l07": [
   [
-   "Every day, rivers",
+   "The ocean takes",
    0
   ],
   [
-   "pour into the sea,",
+   "in rivers every day.",
    3
   ],
   [
-   "yet it",
-   6
+   "Yet it never moves",
+   7
   ],
   [
-   "does not move an inch.",
-   9
+   "from its place.",
+   11
   ]
  ],
  "l08": [
   [
-   "Let things come.",
+   "Things will come.",
    0
   ],
   [
    "That's fine.",
-   2
+   3
   ],
   [
    "But don't rest",
@@ -136,21 +144,21 @@
   ],
   [
    "your peace on them.",
-   6
+   8
   ]
  ],
  "l09": [
   [
-   "Stop chasing,",
+   "Stop chasing.",
    0
   ],
   [
-   "and only then",
+   "Only then will you",
    2
   ],
   [
-   "you'll find stillness inside.",
-   3
+   "find stillness inside.",
+   6
   ]
  ],
  "l10": [
@@ -159,12 +167,12 @@
    0
   ],
   [
-   "Next time",
+   "Next time you get",
    5
   ],
   [
-   "you get what you want…",
-   7
+   "a new phone…",
+   9
   ]
  ]
 }
