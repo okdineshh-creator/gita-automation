@@ -1,110 +1,122 @@
 {
  "l01": [
   [
-   "\"I'm just being honest\":",
+   "'Just being honest' already",
    0
   ],
   [
-   "how many have you stung",
-   6
+   "lost you two friends?",
+   4
   ],
   [
-   "with that line?",
-   10
+   "Krishna set four conditions",
+   8
   ],
   [
-   "Krishna set four",
+   "for speech.",
    12
   ],
   [
-   "conditions for speech.",
-   17
+   "Truth is only one",
+   14
   ],
   [
-   "Truth is only",
-   20
-  ],
-  [
-   "one of them.",
-   22
+   "of them.",
+   18
   ]
  ],
  "l02": [
   [
-   "It was true…",
+   "It was true.",
    0
   ],
   [
-   "but the one it hit",
+   "But it hit",
    3
   ],
   [
-   "went quiet.",
+   "a friend,",
    6
+  ],
+  [
+   "and he went quiet.",
+   8
   ]
  ],
  "l03": [
   [
-   "And those words",
+   "And to this day,",
    0
   ],
   [
-   "are still stuck",
-   3
+   "those words are stuck",
+   4
   ],
   [
    "inside him.",
-   5
+   8
   ]
  ],
  "l04": [
   [
-   "Words that cause",
+   "Words that cause no",
    0
   ],
   [
-   "no one unrest,",
-   3
+   "one distress.",
+   4
   ],
   [
-   "that are true, pleasant",
-   8
+   "Words that are true,",
+   6
   ],
   [
-   "and beneficial…",
-   13
+   "pleasant and beneficial…",
+   10
   ]
  ],
  "l05": [
   [
-   "and steady study of scripture:",
+   "And the regular study",
    0
   ],
   [
+   "of scripture:",
+   4
+  ],
+  [
    "this is called",
-   5
+   6
   ],
   [
    "the austerity of speech.",
-   6
+   9
   ]
  ],
  "l06": [
   [
-   "Causes no unrest,",
+   "No distress.",
    0
   ],
   [
-   "true, pleasant, beneficial.",
+   "True.",
+   2
+  ],
+  [
+   "Pleasant.",
    3
   ],
   [
-   "Truth is just",
-   9
+   "Beneficial.",
+   4
   ],
   [
-   "one of the four.",
-   11
+   "Truth is just one",
+   5
+  ],
+  [
+   "of the four.",
+   9
   ]
  ],
  "l07": [
@@ -113,12 +125,16 @@
    0
   ],
   [
-   "Just let it",
-   3
+   "Just don't let it",
+   4
   ],
   [
-   "lift, not sting.",
-   5
+   "sting.",
+   8
+  ],
+  [
+   "Let it lift.",
+   9
   ]
  ],
  "l08": [
@@ -127,16 +143,16 @@
    0
   ],
   [
-   "Next time, before",
+   "Next time you're 'just",
    5
   ],
   [
-   "you're \"just honest\"…",
-   7
+   "being honest'…",
+   9
   ],
   [
-   "check the other three.",
-   12
+   "check the other three too.",
+   11
   ]
  ]
 }

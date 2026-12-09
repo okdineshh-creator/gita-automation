@@ -87,7 +87,7 @@
    "name": "stung face",
    "at": {
     "line": "l01",
-    "word": 6,
+    "word": 3,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -153,7 +153,7 @@
    "name": "shrug wide",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -239,7 +239,7 @@
    "name": "four",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 8,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -302,7 +302,7 @@
    "after": [
     [
      "bloom",
-     1.34,
+     0.81,
      1.2,
      560,
      1050,
@@ -315,7 +315,7 @@
    "name": "only one",
    "at": {
     "line": "l01",
-    "word": 20,
+    "word": 14,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -534,7 +534,7 @@
    "name": "unbothered",
    "at": {
     "line": "l02",
-    "word": 6,
+    "word": 9,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -654,7 +654,7 @@
    "name": "still stuck",
    "at": {
     "line": "l03",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -827,7 +827,7 @@
    "name": "true pleasant",
    "at": {
     "line": "l04",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -885,7 +885,7 @@
    "name": "beneficial",
    "at": {
     "line": "l04",
-    "word": 13,
+    "word": 11,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1012,7 +1012,7 @@
    "name": "austerity",
    "at": {
     "line": "l05",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1107,7 +1107,7 @@
      "actions": [
       [
        "pose",
-       1.58,
+       1.42,
        0.5,
        {
         "nod": -6,
@@ -1117,7 +1117,7 @@
       ],
       [
        "pose",
-       3.62,
+       3.26,
        0.5,
        {
         "nod": -8,
@@ -1134,7 +1134,7 @@
    "name": "one of four",
    "at": {
     "line": "l06",
-    "word": 9,
+    "word": 5,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1284,7 +1284,7 @@
    "name": "lifts",
    "at": {
     "line": "l07",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1348,7 +1348,7 @@
    "name": "gentle",
    "at": {
     "line": "l07",
-    "word": 5,
+    "word": 8,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1452,7 +1452,7 @@
   },
   {
    "name": "loop",
-   "at": 49.9,
+   "at": 47.9,
    "loop": true
   }
  ]

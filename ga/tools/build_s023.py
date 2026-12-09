@@ -66,25 +66,25 @@ OPEN = lambda: [A(x=420, pose="stand", speech=False, adjust=SMUG, actions=[["pos
 shot("blunt", 0, "forest_ashram", OPEN(),
      cam=[[0,515,FA-190,2.7,960,"lin"],[1,518,FA-190,2.9,960,"inout"]], size="medium",
      fx={"spark":dart(1, 175, 0.08, 0.5, size=62), "glints":stuck(1, 0.5, 120)})
-shot("stung face", at("l01",6), "forest_ashram",
+shot("stung face", at("l01",3), "forest_ashram",
      [L(x=610, face=-1, pose="stand", adjust=HURT, actions=[["pose",0.3,0.14,{"eye":0.0}],["pose",0.44,0.16,{"eye":1.0}],["pose",0.8,0.6,{"nod":20,"brow":3.0},"soft"]])],
      cam=[[0,602,FA-HEAD+30,5.0,800,"lin"],[1,602,FA-HEAD+30,5.6,800,"inout"]], size="medium",
      fx={"glints":stuck(1, 0, 90)})
-shot("shrug wide", at("l01",10), "forest_ashram",
+shot("shrug wide", at("l01",6), "forest_ashram",
      [A(x=430, pose="stand", speech=False, adjust=SMUG, actions=[["open_palms",0.1,0.6,{},"soft"],["pose",0.8,0.4,dict(SMUG, **DOWN),"soft"]]),
       L(x=640, face=-1, pose="stand", adjust=HURT, actions=[["pose",0.2,0.8,{"lean":9,"nod":22},"soft"]])],
      cam=[[0,520,FA,1.42,FEET,"lin"],[1,530,FA,1.32,FEET,"out"]],
      fx={"glints":stuck(1, 0, 100)})
 # ============ Krishna set four conditions ============
-P4 = [rel("l01",12,"l01",16) + 0.14*k for k in range(4)]
-shot("four", at("l01",12), "palace_night",
+P4 = [rel("l01",8,"l01",10) + 0.14*k for k in range(4)]
+shot("four", at("l01",8), "palace_night",
      [K(x=560, pose="stand", speech=False, actions=[["right_hand",0.2,0.6,{},"big"],["pose",1.2,0.5,{"smile":0.7,"nod":4}],["pose",2.1,0.14,{"eye":0.0}],["pose",2.26,0.16,{"eye":1.0}]])],
      cam=[[0,560,PN-210,2.4,900,"lin"],[1,562,PN-225,2.8,900,"inout"]], size="medium",
      fx={"glints":four("krishna", P4, size=50)}, after=[["bloom",P4[0],1.2,560,1050,420,0.18]])
-shot("only one", at("l01",20), "battlefield",
+shot("only one", at("l01",14), "battlefield",
      [A(x=500, pose="stand", speech=False, adjust=dict(WORRY, **DOWN), actions=[["pose",0.5,0.5,{"brow":2.2,"nod":-4},"soft"],["pose",1.6,0.14,{"eye":0.0}],["pose",1.76,0.16,{"eye":1.0}]])],
      cam=[[0,470,BF-230,3.2,940,"lin"],[1,490,BF-240,2.9,940,"out"]], size="medium",
-     fx={"glints":four("arjuna", None, lit=1, dim_at=rel("l01",20,"l01",23), size=56)})
+     fx={"glints":four("arjuna", None, lit=1, dim_at=rel("l01",14,"l01",17), size=56)})
 # ============ it was true... the one it hit went quiet ============
 shot("true", at("l02",0), "palace_night",
      [A(x=640, face=-1, pose="stand", speech=False, adjust=SMUG, actions=[["pose",0.0,0.3,{"nod":-8,"brow":1.2}],["pose",0.8,0.5,dict(SMUG, **SHRUG),"soft"]]),
@@ -95,7 +95,7 @@ shot("hit face", at("l02",3), "palace_night",
      [L(x=430, pose="stand", adjust=HURT, actions=[["pose",0.4,0.14,{"eye":0.0}],["pose",0.56,0.16,{"eye":1.0}],["pose",0.9,0.5,{"nod":22,"smile":-1.0},"soft"]])],
      cam=[[0,438,PN-HEAD+30,6.2,820,"lin"],[1,438,PN-HEAD+30,5.6,820,"out"]], size="medium",
      fx={"glints":stuck(-1, 0, 90)})
-shot("unbothered", at("l02",6), "palace_night",
+shot("unbothered", at("l02",9), "palace_night",
      [A(x=640, face=-1, pose="stand", speech=False, adjust=SMUG, actions=[["open_palms",0.1,0.6,{},"soft"],["pose",0.9,0.14,{"eye":0.0}],["pose",1.04,0.16,{"eye":1.0}]])],
      cam=[[0,690,PN-210,2.9,940,"lin"],[1,660,PN-215,2.7,940,"out"]], size="medium",
      fx={"spark":{"size":30,"color":RED,"trail":0.15,"flutter":2.5,"path":[[0,MOUTH(f=-1,dx=-20)],[3,MOUTH(f=-1,dx=-30,dy=-6)]],"gkeys":[[0,0.6],[0.5,1.2]]}})
@@ -104,10 +104,10 @@ shot("alone wide", at("l03",0), "battlefield",
      [L(x=600, face=-1, pose="stand", adjust=HURT, actions=[["walk",0.2,1.0,{"from":600,"to":520}],["pose",1.3,0.6,{"lean":8,"nod":22},"soft"]])],
      cam=[[0,560,BF,1.4,FEET,"lin"],[1,540,BF,1.5,FEET,"inout"]],
      fx={"glints":stuck(1, 0, 130)})
-shot("still stuck", at("l03",3), "battlefield",
+shot("still stuck", at("l03",4), "battlefield",
      [L(x=520, face=-1, pose="stand", adjust=HURT, actions=[["pose",0.3,0.14,{"eye":0.0}],["pose",0.46,0.16,{"eye":1.0}],["pose",0.8,0.8,{"nod":24},"soft"]])],
      cam=[[0,540,BF-170,2.6,1000,"lin"],[1,525,BF-175,2.9,1000,"inout"]], size="medium",
-     fx={"glints":stuck(1, 0, 70, at=[rel("l03",3,"l03",7)], flash=0.5)})
+     fx={"glints":stuck(1, 0, 70, at=[rel("l03",1,"l03",7)], flash=0.5)})
 # ============ Krishna 17.15 ============
 shot("words that", at("l04",0), "cosmic",
      [K(x=540, pose="stand", speech=False, actions=[["open_palms",0.2,0.8,{},"soft"],["pose",1.0,0.5,{"nod":-4,"smile":0.7}]])],
@@ -118,11 +118,11 @@ shot("no unrest", at("l04",5), "palace_night",
      cam=[[0,590,PN-200,2.5,900,"lin"],[1,585,PN-212,2.9,900,"inout"]], size="medium",
      fx={"spark":{"size":30,"color":GOLD,"trail":0.1,"flutter":1.2,"path":[[0,KH(-30,-44)],[3,KH(-30,-48)]],"gkeys":[[0,0.8],[0.8,1.3]]},
          "glints":[crown("krishna", color=COOL, at=[0.6])]})
-shot("true pleasant", at("l04",8), "forest_ashram",
+shot("true pleasant", at("l04",7), "forest_ashram",
      [K(x=560, pose="stand", actions=[["pose",0.1,0.6,{"smile":0.9,"nod":4},"soft"],["pose",1.0,0.14,{"eye":0.0}],["pose",1.16,0.16,{"eye":1.0}]])],
      cam=[[0,566,FA-HEAD+4,5.2,800,"lin"],[1,566,FA-HEAD+4,5.9,800,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=GOLD, size=120, base=0.24, at=[0.4])]})
-shot("beneficial", at("l04",13), "battlefield",
+shot("beneficial", at("l04",11), "battlefield",
      [K(x=400, pose="stand", actions=[["open_palms",0.1,0.7,{},"soft"]]),
       A(x=640, face=-1, pose="stand", speech=False, adjust=dict(WORRY, **DOWN), actions=[["pose",0.9,0.6,{"nod":-4,"smile":0.4,"brow":0.2},"soft"]])],
      cam=[[0,520,BF,1.55,FEET,"lin"],[1,525,BF-20,1.7,FEET,"inout"]],
@@ -132,20 +132,20 @@ shot("study", at("l05",0), "palace_night",
      [A(x=500, pose="stand", speech=False, adjust=CALM, actions=[["namaste",0.2,0.8,{},"soft"],["pose",1.4,0.14,{"eye":0.0}],["pose",1.56,0.16,{"eye":1.0}]])],
      cam=[[0,420,PN-240,3.0,940,"lin"],[1,470,PN-245,3.1,940,"inout"]], size="medium",
      fx={"spark":{"size":30,"color":GOLD,"trail":0.1,"flutter":1.5,"path":[[0,HEART("arjuna",4,-6)],[3,HEART("arjuna",4,-14)]],"gkeys":[[0,0.7],[1.0,1.3]]}})
-shot("austerity", at("l05",5), "cosmic",
+shot("austerity", at("l05",6), "cosmic",
      [K(x=540, pose="stand", speech=False, adjust={"arm_near":[60,40],"hn":1}, actions=[["pose",0.2,0.8,{"nod":-6,"smile":0.8},"soft"]])],
      cam=[[0,540,CO-120,1.6,1060,"lin"],[1,540,CO-120,1.8,1060,"inout"]],
      fx={"spark":wisp((820,1000), KH(10,-50), 0.01, 1.2), "glints":[crown("krishna", color=COOL, at=[1.1])]}, after=[["bloom",1.0,1.0,540,1050,460,0.22]])
 # ============ narrator: the four tests; truth is one ============
-P6 = [rel("l06",0,"l06",w) for w in (0,3,5,7)]
+P6 = [rel("l06",0,"l06",w) for w in (0,2,3,4)]
 shot("four tests", at("l06",0), "forest_ashram",
      [A(x=540, pose="stand", speech=False, adjust=dict(WORRY, **DOWN), actions=[["pose",P6[1],0.5,{"nod":-6,"brow":1.4},"soft"],["pose",P6[3],0.5,{"nod":-8,"smile":0.4},"soft"]])],
      cam=[[0,540,FA-140,2.0,1000,"lin"],[1,540,FA-150,2.25,1000,"inout"]], size="medium",
      fx={"glints":four("arjuna", P6, size=62)})
-shot("one of four", at("l06",9), "palace_night",
+shot("one of four", at("l06",5), "palace_night",
      [A(x=600, face=-1, pose="stand", speech=False, adjust=dict(TENSE, eye=1.0, **DOWN), actions=[["pose",0.5,0.6,{"nod":-4,"brow":2.0},"soft"],["pose",1.6,0.14,{"eye":0.0}],["pose",1.76,0.16,{"eye":1.0}]])],
      cam=[[0,640,PN-230,3.3,940,"lin"],[1,610,PN-235,3.0,940,"out"]], size="medium",
-     fx={"glints":four("arjuna", None, lit=1, size=38) + [dict(g, at=[rel("l06",9,"l06",15)], flash=0.7) for g in four("arjuna", None, lit=1, size=38)[2:4]]})
+     fx={"glints":four("arjuna", None, lit=1, size=38) + [dict(g, at=[rel("l06",5,"l06",8)], flash=0.7) for g in four("arjuna", None, lit=1, size=38)[2:4]]})
 # ============ don't drop the truth: let it lift, not sting ============
 shot("gold wisp", at("l07",0), "forest_ashram",
      [A(x=640, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.3,0.6,dict(HAPPY, arm_near=[60,30], hn=1),"soft"]]),
@@ -153,11 +153,11 @@ shot("gold wisp", at("l07",0), "forest_ashram",
      cam=[[0,530,FA,1.5,FEET,"lin"],[1,530,FA-30,1.7,FEET,"inout"]],
      fx={"spark":wisp(MOUTH(f=-1), HEART("dhrishtadyumna", 24, -36), 0.15, 1.2, size=38),
          "glints":stuck(-1, 0, 80, on=[-1, 1.3])})
-shot("lifts", at("l07",3), "forest_ashram",
+shot("lifts", at("l07",4), "forest_ashram",
      [L(x=420, pose="stand", adjust=dict(WORRY, nod=10), actions=[["pose",0.2,0.9,dict(HAPPY, nod=-6),"soft"],["pose",1.4,0.14,{"eye":0.0}],["pose",1.56,0.16,{"eye":1.0}]])],
      cam=[[0,428,FA-HEAD+20,5.6,820,"lin"],[1,428,FA-HEAD+10,6.2,820,"inout"]], size="medium",
      fx={"glints":[{"who":"dhrishtadyumna","joint":"heart","dx":10,"dy":-20,"size":120,"base":0.8,"peak":0.5,"period":1.8,"color":GOLD}]})
-shot("gentle", at("l07",5), "battlefield",
+shot("gentle", at("l07",8), "battlefield",
      [A(x=480, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.2,0.7,dict(HAPPY, arm_near=[40,60], hn=1),"soft"]])],
      cam=[[0,430,BF-170,2.4,1000,"lin"],[1,460,BF-175,2.6,1000,"inout"]], size="medium",
      fx={"spark":{"size":32,"color":GOLD,"trail":0.2,"flutter":2,"path":[[0,MOUTH(f=1)],[1.2,MOUTH(f=1,dx=60,dy=-30),{"ease":"out"}],[4,MOUTH(f=1,dx=70,dy=-40)]],"gkeys":[[0,0.8],[1.0,1.3]]}})

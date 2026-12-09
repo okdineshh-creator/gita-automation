@@ -20,170 +20,188 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "'मैं तो बस सच बोलता हूँ', ये कहकर कितनों को चुभे हो? कृष्ण ने बोलने की चार शर्तें रखी थीं। सच उनमें सिर्फ़ एक है।",
-   "en": "'I'm just being honest': how many people have you stung with that line? Krishna set four conditions for speech. Truth is only one of them.",
+   "text": "'Just being honest' already lost you two friends? Krishna set four conditions for speech. Truth is only one of them.",
+   "en": "'Just being honest' already lost you two friends? Krishna set four conditions for speech. Truth is only one of them.",
    "source": "modern illustration, not a Mahabharata event (the blunt speaker and the stung listener are unnamed); promise drawn from Gita 17.15",
    "cap": [
     [
-     "\"I'm just being honest\":",
+     "'Just being honest' already",
      0
     ],
     [
-     "how many have you stung",
-     6
+     "lost you two friends?",
+     4
     ],
     [
-     "with that line?",
-     10
+     "Krishna set four conditions",
+     8
     ],
     [
-     "Krishna set four",
+     "for speech.",
      12
     ],
     [
-     "conditions for speech.",
-     17
+     "Truth is only one",
+     14
     ],
     [
-     "Truth is only",
-     20
-    ],
-    [
-     "one of them.",
-     22
+     "of them.",
+     18
     ]
    ],
-   "tts": "[curious] 'मैं तो बस सच बोलता हूँ', ये कहकर कितनों को चुभे हो? कृष्ण ने बोलने की चार शर्तें रखी थीं। सच उनमें सिर्फ़ एक है।",
-   "gap": 0.2
+   "tts": "[curious] 'Just being honest' already lost you two friends? [calm] Krishna set four conditions for speech. Truth is only one of them.",
+   "gap": 0.2,
+   "hi": "'मैं तो बस सच बोलता हूँ', ये कहकर कितनों को चुभे हो? कृष्ण ने बोलने की चार शर्तें रखी थीं। सच उनमें सिर्फ़ एक है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बात सच थी… पर जिसे लगी, वो चुप हो गया।",
-   "en": "It was true… but the one it hit went quiet.",
+   "text": "It was true. But it hit a friend, and he went quiet.",
+   "en": "It was true. But it hit a friend, and he went quiet.",
    "source": "modern illustration, not a Mahabharata event (the blunt speaker and the stung listener are unnamed)",
    "cap": [
     [
-     "It was true…",
+     "It was true.",
      0
     ],
     [
-     "but the one it hit",
+     "But it hit",
      3
     ],
     [
-     "went quiet.",
+     "a friend,",
      6
+    ],
+    [
+     "and he went quiet.",
+     8
     ]
    ],
-   "tts": "[sighs] बात सच थी… पर जिसे लगी, वो चुप हो गया।",
-   "gap": 0.2
+   "tts": "[sighs] It was true. But it hit a friend, and he went quiet.",
+   "gap": 0.2,
+   "hi": "बात सच थी… पर जिसे लगी, वो चुप हो गया।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "और वो बात, आज तक उसके अंदर अटकी है।",
-   "en": "And those words are still stuck inside him.",
+   "text": "And to this day, those words are stuck inside him.",
+   "en": "And to this day, those words are stuck inside him.",
    "source": "modern illustration, not a Mahabharata event (the blunt speaker and the stung listener are unnamed)",
    "cap": [
     [
-     "And those words",
+     "And to this day,",
      0
     ],
     [
-     "are still stuck",
-     3
+     "those words are stuck",
+     4
     ],
     [
      "inside him.",
-     5
+     8
     ]
    ],
-   "tts": "[softly] और वो बात, आज तक उसके अंदर अटकी है।",
-   "gap": 0.2
+   "tts": "[worried] And to this day, those words are stuck inside him.",
+   "gap": 0.2,
+   "hi": "और वो बात, आज तक उसके अंदर अटकी है।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "ऐसी बात जो किसी को बेचैन न करे, जो सच हो, प्यारी हो और भला करने वाली हो…",
-   "en": "Words that cause no one unrest, that are true, pleasant and beneficial…",
+   "text": "Words that cause no one distress. Words that are true, pleasant and beneficial…",
+   "en": "Words that cause no one distress. Words that are true, pleasant and beneficial…",
    "source": "Gita 17.15a (paraphrase)",
    "cap": [
     [
-     "Words that cause",
+     "Words that cause no",
      0
     ],
     [
-     "no one unrest,",
-     3
+     "one distress.",
+     4
     ],
     [
-     "that are true, pleasant",
-     8
+     "Words that are true,",
+     6
     ],
     [
-     "and beneficial…",
-     13
+     "pleasant and beneficial…",
+     10
     ]
    ],
-   "tts": "[warmly] ऐसी बात जो किसी को बेचैन न करे, जो सच हो, प्यारी हो और भला करने वाली हो…",
-   "gap": 0.2
+   "tts": "[calm] Words that cause no one distress. Words that are true, pleasant and beneficial…",
+   "gap": 0.2,
+   "hi": "ऐसी बात जो किसी को बेचैन न करे, जो सच हो, प्यारी हो और भला करने वाली हो…"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "और शास्त्रों का नियमित पाठ: इसे वाणी का तप कहा जाता है।",
-   "en": "and the steady study of scripture: this is called the austerity of speech.",
+   "text": "And the regular study of scripture: this is called the austerity of speech.",
+   "en": "And the regular study of scripture: this is called the austerity of speech.",
    "source": "Gita 17.15b (paraphrase)",
    "cap": [
     [
-     "and steady study of scripture:",
+     "And the regular study",
      0
     ],
     [
+     "of scripture:",
+     4
+    ],
+    [
      "this is called",
-     5
+     6
     ],
     [
      "the austerity of speech.",
-     6
+     9
     ]
    ],
-   "tts": "[calm] और शास्त्रों का नियमित पाठ: इसे वाणी का तप कहा जाता है।",
-   "gap": 0.2
+   "tts": "[calm] And the regular study of scripture: this is called the austerity of speech.",
+   "gap": 0.2,
+   "hi": "और शास्त्रों का नियमित पाठ: इसे वाणी का तप कहा जाता है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "बेचैन न करे, सच हो, प्यारी हो, भला करे। सच इन चार में से बस एक है।",
-   "en": "No unrest, true, pleasant, beneficial. Truth is just one of the four.",
+   "text": "No distress. True. Pleasant. Beneficial. Truth is just one of the four.",
+   "en": "No distress. True. Pleasant. Beneficial. Truth is just one of the four.",
    "source": "narrator's plain reading of Gita 17.15 (the four qualities of speech)",
    "cap": [
     [
-     "Causes no unrest,",
+     "No distress.",
      0
     ],
     [
-     "true, pleasant, beneficial.",
+     "True.",
+     2
+    ],
+    [
+     "Pleasant.",
      3
     ],
     [
-     "Truth is just",
-     9
+     "Beneficial.",
+     4
     ],
     [
-     "one of the four.",
-     11
+     "Truth is just one",
+     5
+    ],
+    [
+     "of the four.",
+     9
     ]
    ],
-   "tts": "[calm] बेचैन न करे, सच हो, प्यारी हो, भला करे। सच इन चार में से बस एक है।",
-   "gap": 0.2
+   "tts": "[warmly] No distress. True. Pleasant. Beneficial. [curious] Truth is just one of the four.",
+   "gap": 0.2,
+   "hi": "बेचैन न करे, सच हो, प्यारी हो, भला करे। सच इन चार में से बस एक है।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "सच मत छोड़ो। बस उसे चुभाओ नहीं, उठाओ।",
-   "en": "Don't drop the truth. Just let it lift, not sting.",
+   "text": "Don't drop the truth. Just don't let it sting. Let it lift.",
+   "en": "Don't drop the truth. Just don't let it sting. Let it lift.",
    "source": "narrator, from Gita 17.15; modern illustration, not a Mahabharata event (the blunt speaker and the stung listener are unnamed)",
    "cap": [
     [
@@ -191,50 +209,59 @@
      0
     ],
     [
-     "Just let it",
-     3
+     "Just don't let it",
+     4
     ],
     [
-     "lift, not sting.",
-     5
+     "sting.",
+     8
+    ],
+    [
+     "Let it lift.",
+     9
     ]
    ],
-   "tts": "[warmly] सच मत छोड़ो। बस उसे चुभाओ नहीं, उठाओ।",
-   "gap": 0.2
+   "tts": "[reassuring] Don't drop the truth. [warmly] Just don't let it sting. Let it lift.",
+   "gap": 0.2,
+   "hi": "सच मत छोड़ो। बस उसे चुभाओ नहीं, उठाओ।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय सत्रह, श्लोक पंद्रह। अगली बार 'बस सच' बोलने से पहले… बाकी तीन भी पूछ लेना।",
-   "en": "Gita, chapter seventeen, verse fifteen. Next time before you're 'just honest'… check the other three too.",
+   "text": "Gita, chapter seventeen, verse fifteen. Next time you're 'just being honest'… check the other three too.",
+   "en": "Gita, chapter seventeen, verse fifteen. Next time you're 'just being honest'… check the other three too.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Next time, before",
+     "Next time you're 'just",
      5
     ],
     [
-     "you're \"just honest\"…",
-     7
+     "being honest'…",
+     9
     ],
     [
-     "check the other three.",
-     12
+     "check the other three too.",
+     11
     ]
    ],
-   "tts": "[calm] गीता, अध्याय सत्रह, श्लोक पंद्रह। अगली बार 'बस सच' बोलने से पहले… बाकी तीन भी पूछ लेना।",
+   "tts": "[calm] Gita, chapter seventeen, verse fifteen. [playful] Next time you're 'just being honest'… check the other three too.",
    "gap": 0.2,
    "verse_card": {
     "ref_en": "Bhagavad Gita 17.15",
     "sa": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।\nस्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ॥",
     "en": "Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity of speech."
-   }
+   },
+   "hi": "गीता, अध्याय सत्रह, श्लोक पंद्रह। अगली बार 'बस सच' बोलने से पहले… बाकी तीन भी पूछ लेना।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

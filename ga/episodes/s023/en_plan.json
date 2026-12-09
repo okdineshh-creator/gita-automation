@@ -1,0 +1,55 @@
+{
+ "lines": {
+  "l01": {
+   "text": "'Just being honest' already lost you two friends? Krishna set four conditions for speech. Truth is only one of them.",
+   "tts": "[curious] 'Just being honest' already lost you two friends? [calm] Krishna set four conditions for speech. Truth is only one of them."
+  },
+  "l02": {
+   "text": "It was true. But it hit a friend, and he went quiet.",
+   "tts": "[sighs] It was true. But it hit a friend, and he went quiet."
+  },
+  "l03": {
+   "text": "And to this day, those words are stuck inside him.",
+   "tts": "[worried] And to this day, those words are stuck inside him."
+  },
+  "l04": {
+   "text": "Words that cause no one distress. Words that are true, pleasant and beneficial…",
+   "tts": "[calm] Words that cause no one distress. Words that are true, pleasant and beneficial…"
+  },
+  "l05": {
+   "text": "And the regular study of scripture: this is called the austerity of speech.",
+   "tts": "[calm] And the regular study of scripture: this is called the austerity of speech."
+  },
+  "l06": {
+   "text": "No distress. True. Pleasant. Beneficial. Truth is just one of the four.",
+   "tts": "[warmly] No distress. True. Pleasant. Beneficial. [curious] Truth is just one of the four."
+  },
+  "l07": {
+   "text": "Don't drop the truth. Just don't let it sting. Let it lift.",
+   "tts": "[reassuring] Don't drop the truth. [warmly] Just don't let it sting. Let it lift."
+  },
+  "l08": {
+   "text": "Gita, chapter seventeen, verse fifteen. Next time you're 'just being honest'… check the other three too.",
+   "tts": "[calm] Gita, chapter seventeen, verse fifteen. [playful] Next time you're 'just being honest'… check the other three too."
+  }
+ },
+ "map": {
+  "l01": {"6": 3, "10": 6, "12": 8, "16": 10, "20": 14, "23": 17},
+  "l02": {"0": 0, "3": 3, "6": 9},
+  "l03": {"0": 0, "3": 1, "7": 7},
+  "l04": {"0": 0, "5": 5, "8": 7, "13": 11},
+  "l05": {"0": 0, "5": 6},
+  "l06": {"0": 0, "9": 5, "15": 8},
+  "l07": {"0": 0, "3": 4, "5": 8},
+  "l08": {"0": 0}
+ },
+ "patches": [
+  ["P6 = [rel(\"l06\",0,\"l06\",w) for w in (0,3,5,7)]", "P6 = [rel(\"l06\",0,\"l06\",w) for w in (0,2,3,4)]"]
+ ],
+ "meta": {
+  "yt_title": "\"Just being honest\" already lost you two friends?",
+  "yt_description": "\"Just being honest\" already lost you two friends? It has ended more friendships than lies have.\nKrishna set four tests for speech, and true is only one of them.\nDon't drop the truth. Just don't let it sting. Let it lift.\n#BhagavadGita #Krishna #Honesty #Communication #Relationships",
+  "yt_tags": ["bhagavad gita", "krishna", "honesty", "brutal honesty", "speech", "kind words", "communication", "relationships", "gita shorts", "bhagavad gita in english", "krishna teachings"],
+  "ig_caption": "\"Just being honest\" already lost you two friends? Krishna set four tests for speech, and true is only one. Send this to your most \"blunt\" friend. #bhagavadgita #speech #krishna #honesty #relationships"
+ }
+}

@@ -31,10 +31,10 @@ amb("card", "card", "amb_cosmic", 0.42); amb("loop", "loop", "amb_forest", 0.5)
 dart("blunt", 0.06, 0.5); c("blunt", 0.8, "cloth_rustle", 0.3, -0.3)
 c("stung face", 0.3, "breath_sigh", 0.36); c("stung face", 0.8, "heartbeat", 0.36)
 c("shrug wide", 0.1, "cloth_rustle", 0.32, -0.2); c("shrug wide", 0.4, "footstep_dirt", 0.28, 0.3)
-c("four", 0.0, "whoosh_deep", 0.34); w0 = W["l01"][16] - T["four"]
+c("four", 0.0, "whoosh_deep", 0.34); w0 = W["l01"][10] - T["four"]
 for k in range(4): c("four", w0 + 0.14 * k, "bell_soft" if k == 0 else "glint", 0.3, -0.3 + 0.2 * k)
 c("four", w0, "bloom_pad", 0.38)
-c("only one", 0.1, "drum_low", 0.32); c("only one", W["l01"][23] - T["only one"], "tick", 0.3)
+c("only one", 0.1, "drum_low", 0.32); c("only one", W["l01"][17] - T["only one"], "tick", 0.3)
 # it was true... went quiet
 dart("true", 0.15, 0.62, 0.3, -0.3); c("hit face", 0.4, "breath_sigh", 0.4); c("hit face", 0.9, "heartbeat", 0.4)
 c("unbothered", 0.1, "cloth_rustle", 0.3, 0.2); c("unbothered", 0.6, "shimmer", 0.2, 0.2)
@@ -47,8 +47,8 @@ c("true pleasant", 0.3, "glint", 0.34, 0.2); c("true pleasant", 0.4, "bell_soft"
 c("beneficial", 0.3, "swish_long", 0.3, pan_from=-0.4, pan_to=0.3); c("beneficial", 1.1, "shimmer", 0.38, 0.3)
 c("study", 0.2, "cloth_rustle", 0.3); c("study", 0.8, "bell_soft", 0.3)
 c("austerity", 0.0, "swish_soft", 0.3); c("austerity", 1.0, "bloom_pad", 0.46); c("austerity", 1.2, "glint", 0.42, 0.2)
-for k, w in enumerate((0, 3, 5, 7)): c("four tests", W["l06"][w] - T["four tests"], "glint" if k else "bell_soft", 0.34, -0.3 + 0.2 * k)
-c("one of four", 0.2, "drum_low", 0.3); c("one of four", W["l06"][15] - T["one of four"], "chime_cloud", 0.32)
+for k, w in enumerate((0, 2, 3, 4)): c("four tests", W["l06"][w] - T["four tests"], "glint" if k else "bell_soft", 0.34, -0.3 + 0.2 * k)
+c("one of four", 0.2, "drum_low", 0.3); c("one of four", W["l06"][8] - T["one of four"], "chime_cloud", 0.32)
 # gold wisp: lift, not sting
 c("gold wisp", 0.15, "swish_long", 0.3, pan_from=0.3, pan_to=-0.3); c("gold wisp", 1.2, "shimmer", 0.42, -0.3); c("gold wisp", 1.3, "bloom_pad", 0.4)
 c("lifts", 0.2, "cloth_rustle", 0.28); c("lifts", 0.6, "bell_soft", 0.3)
