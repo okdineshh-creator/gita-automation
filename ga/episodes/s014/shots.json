@@ -965,7 +965,7 @@
    "name": "better",
    "at": {
     "line": "l04",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1032,7 +1032,7 @@
    "at": {
     "line": "l05",
     "word": 0,
-    "lead": 0.9
+    "lead": 0.5
    },
    "set": "battlefield",
    "camera": [
@@ -1523,7 +1523,7 @@
   },
   {
    "name": "card a",
-   "at": 43.78333333333333,
+   "at": 43.8,
    "set": "cosmic",
    "camera": [
     [

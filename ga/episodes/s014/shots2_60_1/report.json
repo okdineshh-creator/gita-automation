@@ -86,14 +86,14 @@
  "16": {
   "i": 15,
   "name": "better",
-  "t0": 26.566666666666666,
-  "t1": 26.933333333333334,
-  "frames": 22,
-  "sec_per_frame": 0.866,
+  "t0": 26.366666666666667,
+  "t1": 27.333333333333332,
+  "frames": 58,
+  "sec_per_frame": 0.298,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.376
+  "motion_med": 2.2478
  },
  "11": {
   "i": 10,
@@ -111,13 +111,13 @@
   "i": 14,
   "name": "doing",
   "t0": 25.45,
-  "t1": 26.566666666666666,
-  "frames": 67,
-  "sec_per_frame": 1.111,
+  "t1": 26.366666666666667,
+  "frames": 55,
+  "sec_per_frame": 0.307,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.3009
+  "motion_med": 2.3796
  },
  "13": {
   "i": 12,
@@ -194,26 +194,26 @@
  "17": {
   "i": 16,
   "name": "krishna laughs",
-  "t0": 26.933333333333334,
+  "t0": 27.333333333333332,
   "t1": 29.5,
-  "frames": 154,
-  "sec_per_frame": 1.471,
+  "frames": 130,
+  "sec_per_frame": 0.262,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.1528
+  "motion_med": 2.1789
  },
  "24": {
   "i": 23,
   "name": "not thinking",
   "t0": 42.78333333333333,
-  "t1": 43.78333333333333,
-  "frames": 60,
-  "sec_per_frame": 2.203,
+  "t1": 43.8,
+  "frames": 61,
+  "sec_per_frame": 0.467,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 1.6999
+  "motion_med": 1.6918
  },
  "7": {
   "i": 6,
@@ -290,14 +290,14 @@
  "25": {
   "i": 24,
   "name": "card a",
-  "t0": 43.78333333333333,
+  "t0": 43.8,
   "t1": 47.233333333333334,
-  "frames": 207,
-  "sec_per_frame": 0.898,
+  "frames": 206,
+  "sec_per_frame": 0.244,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.0824
+  "motion_med": 2.0837
  },
  "19": {
   "i": 18,

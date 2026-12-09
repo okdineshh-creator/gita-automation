@@ -110,11 +110,11 @@ shot("doing", at("l04",5), "dwaraka",
      [K(x=560, pose="stand", actions=[["pose",0.1,0.6,{"smile":0.9,"nod":-3},"soft"],*BLINK(1.0)])],
      cam=[[0,568,DW-HEAD+4,5.2,820,"lin"],[1,566,DW-HEAD+4,5.9,820,"inout"]], size="close",
      fx={"glints":[crown("krishna", color=COOL, size=120, base=0.22, at=[0.4])]})
-shot("better", at("l04",8), "cosmic",
+shot("better", at("l04",7), "cosmic",
      [K(x=540, pose="stand", adjust={"arm_near":[60,40],"hn":1}, actions=[["open_palms",0.2,0.8,{},"soft"],["pose",1.2,0.6,{"nod":-5,"smile":0.6},"soft"]])],
      cam=[[0,540,CO,1.15,FEET+120,"lin"],[1,540,CO,1.35,FEET+120,"inout"]],
      fx={"spark":flyer([[0,820,1000],[1.3,620,900,{"arc":40,"flutter":4}]],flutter=4)}, after=[["bloom",0.0,1.4,540,1000,520,0.18]])
-shot("krishna laughs", at("l05",0,0.9), "battlefield",
+shot("krishna laughs", at("l05",0,0.5), "battlefield",
      [K(x=660, support="chariot", face=-1, pose="listen", actions=[["pose",0.1,0.8,{"smile":1.0,"nod":-4},"soft"],*BLINK(1.0),["pose",1.4,0.5,{"nod":6}]])],
      cam=[[0,600,BF-120,2.5,1000,"lin"],[1,630,BF-120,2.8,1000,"out"]], chariot=CH, size="medium",
      fx={"glints":[crown("krishna", color=COOL, size=110, base=0.2, at=[0.4, 1.6])]})

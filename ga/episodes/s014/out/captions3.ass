@@ -51,9 +51,9 @@ Dialogue: 2,0:00:38.77,0:00:40.61,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}An
 Dialogue: 2,0:00:40.61,0:00:41.73,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}A path gets clear
 Dialogue: 2,0:00:41.73,0:00:42.85,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}by walking,
 Dialogue: 2,0:00:42.85,0:00:44.06,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}not by thinking.
-Dialogue: 0,0:00:43.78,0:00:51.40,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 3.8
-Dialogue: 1,0:00:43.78,0:00:51.40,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 3.8
-Dialogue: 1,0:00:43.78,0:00:51.40,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
-Dialogue: 1,0:00:43.93,0:00:51.40,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।
-Dialogue: 1,0:00:43.93,0:00:51.40,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥
-Dialogue: 1,0:00:44.23,0:00:51.40,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}Perform thou right action, for action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible.
+Dialogue: 0,0:00:43.80,0:00:51.40,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 3.8
+Dialogue: 1,0:00:43.80,0:00:51.40,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 3.8
+Dialogue: 1,0:00:43.80,0:00:51.40,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:43.95,0:00:51.40,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।
+Dialogue: 1,0:00:43.95,0:00:51.40,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥
+Dialogue: 1,0:00:44.25,0:00:51.40,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}Perform thou right action, for action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible.
