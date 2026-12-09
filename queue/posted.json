@@ -133,7 +133,19 @@
   {
     "id": "s009",
     "slot_ist": "2026-12-09T10:30",
-    "status": "in_progress",
-    "claimed_at": "2026-12-09T05:02:01Z"
+    "status": "posted",
+    "youtube": {
+      "video_id": "FhZl2Fm5G3M",
+      "url": "https://youtu.be/FhZl2Fm5G3M",
+      "at": "2026-12-09T05:05:23Z"
+    },
+    "instagram": {
+      "media_id": "18137017207845222",
+      "permalink": "https://www.instagram.com/reel/DgtyaJpiqJR/",
+      "at": "2026-12-09T05:06:33Z"
+    },
+    "notes": [
+      "YT 429 burst on attempts 1-2; succeeded on attempt 3"
+    ]
   }
 ]
