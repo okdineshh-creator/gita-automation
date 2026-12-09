@@ -85,3 +85,11 @@ Looked at the s002 and s003 contact sheets (14 frames each). Verdict: s003 match
 5. (ig-reel beat check on s033) No spoken sentence longer than about 4 s: split long narrator lines into two lines (e.g. s033 l07 ran
    6.9 s). Run `python3 tools/beats.py <script.txt> --target <seconds>` if available; fix "hook past 3 s" and loop flags; ignore
    its "no number" flag when the caption shows the number (₹500) and its static-frame flag when shots cut inside the line.
+
+## Lessons from the English re-edit of s003-s032 (9 Dec)
+- hookscore.py counts any Capitalised mid-line word as "concrete": never capitalise to win points; judge the hook by a real
+  viewer's first 3 s. The hook QUESTION must end by ~3 s (s014/s018 ran 5 s: too long).
+- Words ElevenLabs/Whisper confuse: pills/bills, team/teen, reining/raining, verse/worst, reel/real, mine/mind, tamasic/domestic,
+  rajasic. Prefer plain words; verify_voice now understands "2.3" citations, "Geeta", "%", and checks with the large model
+  before flagging, so a CHECK is real.
+- Krishna/Arjuna lines keep EVERY item the verse lists (s016 dropped two foods of 17.9 to save time: shorten narrator lines instead).

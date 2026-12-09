@@ -30,6 +30,15 @@ Workdir ga/ ; python .venv/bin/python ; never print/commit tools/elevenlabs.key 
    verify_voice already asks the large Whisper model before flagging, so a CHECK is real: do not run extra models yourself.
    If the voice said a different word with the SAME meaning (e.g. "calls" for "called"), change the script text/cap to
    match the audio instead of paying for a re-take. en_convert.py apply can be re-run safely after editing en_plan.json.
-5. Do NOT render. Report in <= 6 lines: hook + score, duration, re-takes used, anything you were unsure about.
+5. When the word check passes (voice_check.txt says {"bad": []}), `touch episodes/sNNN/EN_VOICED`: a runner on this Mac then
+   renders and ships it. Do NOT render, do not git commit/push. Report in <= 6 lines: hook + score, duration, re-takes used, anything you were unsure about.
 6. Be brief: read only the brief and the prep output; no exploring other files. Batch: when given several Shorts, do them
    one after another with the same rules (voice runs one at a time).
+
+## Lessons from the English re-edit of s003-s032 (9 Dec)
+- hookscore.py counts any Capitalised mid-line word as "concrete": never capitalise to win points; judge the hook by a real
+  viewer's first 3 s. The hook QUESTION must end by ~3 s (s014/s018 ran 5 s: too long).
+- Words ElevenLabs/Whisper confuse: pills/bills, team/teen, reining/raining, verse/worst, reel/real, mine/mind, tamasic/domestic,
+  rajasic. Prefer plain words; verify_voice now understands "2.3" citations, "Geeta", "%", and checks with the large model
+  before flagging, so a CHECK is real.
+- Krishna/Arjuna lines keep EVERY item the verse lists (s016 dropped two foods of 17.9 to save time: shorten narrator lines instead).

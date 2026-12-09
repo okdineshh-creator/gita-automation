@@ -15,7 +15,9 @@ def say(n):
     if n < 100000: return say(n // 1000) + " thousand" + ("" if n % 1000 == 0 else " " + say(n % 1000))
     return str(n)
 def norm(s):
-    s = s.lower().replace("₹", " rupees ").replace("rs.", " rupees ").replace("-", " ")
+    s = re.sub(r"\b(\d+)\.(\d+)\b", r" chapter \1 verse \2 ", s)   # Whisper writes "chapter two, verse three" as "2.3"
+    s = s.lower().replace("₹", " rupees ").replace("-", " ").replace("geeta", "gita").replace("%", " percent ")
+    s = re.sub(r"\brs\.?\s*(?=\d)", " rupees ", s)            # "Rs. 500" only (not "hours.")
     s = re.sub(r"\d+", lambda m: " " + say(m.group()) + " ", s)
     return [w for w in re.sub(r"[^a-z ]", " ", s).split() if w not in ("and",)]
 def transcribe(paths, big=False):
