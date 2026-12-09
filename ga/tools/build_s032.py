@@ -192,12 +192,12 @@ shot("light in", at("l07",15), "seaside_army",
      [A(x=460, pose="stand", speech=False, adjust=dict(CALM, **TUCK), actions=[["walk",0.0,1.0,{"from":460,"to":540}],["pose",0.9,0.6,dict(HAPPY, arm_near=[40,60], hn=1),"soft"]])],
      cam=[[0,500,SEA,1.6,FEET,"lin"],[1,540,SEA-10,1.75,FEET,"inout"]],
      fx={"glints":[dawn(780, 1120, 340), dawn(540, SEA - 210, 160, base=0.4, peak=0.3)]}, after=[["dust",0.2,9,36],["bloom",0.3,1.4,700,1150,520,0.2]])
-shot("warm face", at("l07",19), "seaside_army",
+shot("warm face", at("l07",18), "seaside_army",
      [A(x=540, pose="stand", speech=False, adjust=HAPPY, actions=BLINK(0.4) + [["pose",0.8,0.6,{"smile":1.0,"nod":-6},"soft"]])],
      cam=[[0,548,SEA-HEAD+4,5.0,800,"lin"],[1,548,SEA-HEAD+4,5.6,800,"inout"]],
      fx={"glints":[dawn(650, SEA - 240, 220), dawn(560, SEA - 205, 120, base=0.35, peak=0.2)]}, size="medium")
 # ============ verse card (one dark shot) + loop ============
-shot("card", at("l08",0,0.66), "cosmic",
+shot("card", at("l08",0,0.1), "cosmic",
      [A(x=540, pose="stand", speech=False, adjust=CALM, actions=[["namaste",0.6,1.0,{},"soft"]])],
      cam=[[0,540,CO,1.5,FEET+170,"lin"],[1,540,CO,1.62,FEET+170,"inout"]], verse_card="l08",
      fx={"spark":{"size":26,"color":DAWN,"flutter":2,"trail":0.2,"path":[[0,560,1150],[7.5,600,900,{"ease":"inout"}]]}}, after=[["bloom",0.0,3.2,540,1100,520,0.16]])

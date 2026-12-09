@@ -158,14 +158,14 @@
  "23": {
   "i": 22,
   "name": "warm face",
-  "t0": 48.61666666666667,
-  "t1": 48.63333333333333,
-  "frames": 1,
-  "sec_per_frame": 0.495,
+  "t0": 48.416666666666664,
+  "t1": 49.18333333333333,
+  "frames": 46,
+  "sec_per_frame": 0.289,
   "black": 0,
   "pops": [],
-  "still_frames": 1,
-  "motion_med": 0.0
+  "still_frames": 0,
+  "motion_med": 2.214
  },
  "14": {
   "i": 13,
@@ -183,13 +183,13 @@
   "i": 21,
   "name": "light in",
   "t0": 47.75,
-  "t1": 48.61666666666667,
-  "frames": 52,
-  "sec_per_frame": 0.726,
+  "t1": 48.416666666666664,
+  "frames": 40,
+  "sec_per_frame": 0.287,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.2304
+  "motion_med": 2.264
  },
  "18": {
   "i": 17,
@@ -290,13 +290,13 @@
  "24": {
   "i": 23,
   "name": "card",
-  "t0": 48.63333333333333,
+  "t0": 49.18333333333333,
   "t1": 56.8,
-  "frames": 490,
-  "sec_per_frame": 0.399,
+  "frames": 457,
+  "sec_per_frame": 0.215,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.0819
+  "motion_med": 2.0828
  }
 }

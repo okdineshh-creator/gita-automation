@@ -454,7 +454,7 @@
   "t": 47.63,
   "sound": "amb_battlefield",
   "gain": 0.28,
-  "dur": 1.183,
+  "dur": 1.733,
   "fade": 0.25
  },
  {
@@ -478,38 +478,38 @@
   "seed": 4
  },
  {
-  "t": 48.513,
-  "sound": "amb_cosmic",
-  "gain": 0.42,
-  "dur": 8.467,
-  "fade": 0.25
- },
- {
-  "t": 48.633,
-  "sound": "boom_sub",
-  "gain": 0.32,
-  "pan": 0.0
- },
- {
-  "t": 48.733,
-  "sound": "bloom_pad",
-  "gain": 0.45,
-  "pan": 0.0
- },
- {
-  "t": 49.017,
+  "t": 48.817,
   "sound": "shimmer",
   "gain": 0.3,
   "pan": 0.0
  },
  {
-  "t": 49.133,
+  "t": 49.063,
+  "sound": "amb_cosmic",
+  "gain": 0.42,
+  "dur": 7.917,
+  "fade": 0.25
+ },
+ {
+  "t": 49.183,
+  "sound": "boom_sub",
+  "gain": 0.32,
+  "pan": 0.0
+ },
+ {
+  "t": 49.283,
+  "sound": "bloom_pad",
+  "gain": 0.45,
+  "pan": 0.0
+ },
+ {
+  "t": 49.683,
   "sound": "bell_soft",
   "gain": 0.38,
   "pan": 0.0
  },
  {
-  "t": 52.633,
+  "t": 53.183,
   "sound": "chime_cloud",
   "gain": 0.26,
   "pan": 0.0
