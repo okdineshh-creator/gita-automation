@@ -18,19 +18,32 @@ def norm(s):
     s = s.lower().replace("₹", " rupees ").replace("rs.", " rupees ").replace("-", " ")
     s = re.sub(r"\d+", lambda m: " " + say(m.group()) + " ", s)
     return [w for w in re.sub(r"[^a-z ]", " ", s).split() if w not in ("and",)]
-def transcribe(paths):
+def transcribe(paths, big=False):
+    """small model for every line; big=True is the second opinion for flagged lines (free, local) before any paid re-take"""
     try:
         import mlx_whisper
-        return [mlx_whisper.transcribe(str(p), path_or_hf_repo="mlx-community/whisper-small.en-mlx", language="en")["text"] for p in paths]
+        repo = "mlx-community/whisper-large-v3-turbo" if big else "mlx-community/whisper-small.en-mlx"
+        return [mlx_whisper.transcribe(str(p), path_or_hf_repo=repo, language="en")["text"] for p in paths]
     except ImportError:
         from faster_whisper import WhisperModel
-        m = WhisperModel("base.en", device="cpu", compute_type="int8")
+        m = WhisperModel("large-v3" if big else "base.en", device="cpu", compute_type="int8")
         return [" ".join(s.text for s in m.transcribe(str(p), language="en", beam_size=5)[0]) for p in paths]
+def judge(text, h):
+    a, b = norm(text), norm(h); sm = difflib.SequenceMatcher(None, a, b); r = sm.ratio()
+    miss = [" ".join(a[i1:i2]) + "->" + " ".join(b[j1:j2]) for op, i1, i2, j1, j2 in sm.get_opcodes() if op in ("replace", "delete")]
+    return r, miss
 ep = Path(sys.argv[1]); sc = json.loads((ep / "script.json").read_text(encoding="utf-8")); bad = []
 heard = transcribe([ep / "takes" / f"{l['id']}.mp3" for l in sc["lines"]])
-for l, h in zip(sc["lines"], heard):
-    r = difflib.SequenceMatcher(None, norm(l["text"]), norm(h)).ratio()
-    print(("OK   " if r >= 0.9 else "CHECK"), l["id"], f"{r:.2f}", "|", h.strip())
-    if r < 0.9: bad.append(l["id"])
+res = {l["id"]: judge(l["text"], h) + (h,) for l, h in zip(sc["lines"], heard)}
+flag = [l for l in sc["lines"] if res[l["id"]][1] or res[l["id"]][0] < 0.9]
+if flag:   # second opinion from the large model: a small-model mishearing must not cost a paid re-take
+    for l, h in zip(flag, transcribe([ep / "takes" / f"{l['id']}.mp3" for l in flag], big=True)):
+        r2, m2 = judge(l["text"], h)
+        if r2 >= 0.9 and not m2: res[l["id"]] = (r2, [], h + "   (small model misheard; large model confirms)")
+        else: res[l["id"]] = (r2, m2, h)
+for l in sc["lines"]:
+    r, miss, h = res[l["id"]]; ok = r >= 0.9 and not miss
+    print(("OK   " if ok else "CHECK"), l["id"], f"{r:.2f}", "|", h.strip(), ("| MISHEARD: " + "; ".join(miss)) if miss else "")
+    if not ok: bad.append(l["id"])
 (ep / "voice_check.txt").write_text(json.dumps({"bad": bad}) + "\n")
 print("lines to re-take:", bad or "none"); sys.exit(1 if bad else 0)
