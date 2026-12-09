@@ -19,119 +19,127 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "मेहनत तुमने की, प्रमोशन किसी और को मिला? गीता की सबसे मशहूर बात ठीक इसी दिन के लिए कही गई थी।",
-   "en": "You did the work, someone else got the promotion? The most famous line of the Gita was said for exactly this day.",
+   "text": "Two years' overtime, but he still got your promotion? The Gita's most famous line is for exactly this day.",
+   "en": "Two years' overtime, but he still got your promotion? The Gita's most famous line is for exactly this day.",
    "source": "modern illustration (the viewer's workplace), promise drawn from Gita 2.47",
    "cap": [
     [
-     "You did the work,",
+     "Two years' overtime,",
      0
     ],
     [
-     "the promotion",
+     "but he still got",
      3
     ],
     [
-     "went to someone else?",
-     4
+     "your promotion?",
+     7
     ],
     [
-     "The Gita's most famous line",
-     8
+     "The Gita's most famous",
+     9
     ],
     [
-     "was said for this exact day.",
+     "line is for exactly",
      13
+    ],
+    [
+     "this day.",
+     17
     ]
    ],
-   "tts": "[frustrated] मेहनत तुमने की, प्रमोशन किसी और को मिला? [warmly] गीता की सबसे मशहूर बात ठीक इसी दिन के लिए कही गई थी।"
+   "tts": "[worried] Two years' overtime, but he still got your promotion? [calm] The Gita's most famous line is for exactly this day.",
+   "hi": "मेहनत तुमने की, प्रमोशन किसी और को मिला? गीता की सबसे मशहूर बात ठीक इसी दिन के लिए कही गई थी।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "रातें जागे, सब कुछ दिया… और नाम किसी और का हुआ। फिर मन कहता है — अब मेहनत किसलिए?",
-   "en": "Nights awake, gave it everything… and the credit went to someone else. Then the mind says: why work hard now?",
+   "text": "Late nights. You gave everything… and someone else got the credit. Then you ask: why bother now?",
+   "en": "Late nights. You gave everything… and someone else got the credit. Then you ask: why bother now?",
    "cap": [
     [
-     "Nights awake,",
+     "Late nights.",
      0
     ],
     [
-     "gave it everything…",
+     "You gave everything…",
      2
     ],
     [
-     "and the credit",
+     "and someone else got",
      5
     ],
     [
-     "went to someone else.",
-     6
+     "the credit.",
+     9
     ],
     [
-     "Then the mind says…",
+     "Then you ask:",
      11
     ],
     [
-     "why work hard now?",
-     15
+     "why bother now?",
+     14
     ]
    ],
-   "tts": "[sighs] रातें जागे, सब कुछ दिया… और नाम किसी और का हुआ। [frustrated] फिर मन कहता है — अब मेहनत किसलिए?"
+   "tts": "[sighs] Late nights. You gave everything… and someone else got the credit. Then you ask: why bother now?",
+   "hi": "रातें जागे, सब कुछ दिया… और नाम किसी और का हुआ। फिर मन कहता है — अब मेहनत किसलिए?"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "अर्जुन भी धनुष रखकर बैठ गया था। तब कृष्ण ने कहा —",
-   "en": "Arjuna too had put down his bow and sat down. Then Krishna said:",
+   "text": "Arjuna too dropped his bow and sat down. Then Krishna said:",
+   "en": "Arjuna too dropped his bow and sat down. Then Krishna said:",
    "source": "Gita 1.47 (Arjuna sinks down on the chariot seat, casting away bow and arrows)",
    "cap": [
     [
-     "Arjuna too",
+     "Arjuna too dropped",
      0
     ],
     [
-     "put down his bow",
-     2
+     "his bow and sat",
+     3
     ],
     [
-     "and sat down.",
-     4
-    ],
-    [
-     "Then Krishna said…",
+     "down.",
      7
+    ],
+    [
+     "Then Krishna said:",
+     8
     ]
    ],
-   "tts": "[softly] अर्जुन भी धनुष रखकर बैठ गया था। [calm] तब कृष्ण ने कहा —"
+   "tts": "[calm] Arjuna too dropped his bow and sat down. Then Krishna said:",
+   "hi": "अर्जुन भी धनुष रखकर बैठ गया था। तब कृष्ण ने कहा —"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "तुम्हारा अधिकार सिर्फ़ कर्म पर है, उसके फल पर कभी नहीं।",
-   "en": "Your right is to the action alone, never to its fruit.",
+   "text": "Your right is only to the action, never to its fruit.",
+   "en": "Your right is only to the action, never to its fruit.",
    "source": "Gita 2.47a (paraphrase)",
    "cap": [
     [
-     "Your right",
+     "Your right is only",
      0
     ],
     [
-     "is to the action alone,",
-     2
+     "to the action,",
+     4
     ],
     [
      "never to its fruit.",
-     6
+     7
     ]
    ],
-   "tts": "[calm] तुम्हारा अधिकार सिर्फ़ कर्म पर है, [warmly] उसके फल पर कभी नहीं।"
+   "tts": "[determined] Your right is only to the action, never to its fruit.",
+   "hi": "तुम्हारा अधिकार सिर्फ़ कर्म पर है, उसके फल पर कभी नहीं।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "फल को अपने कर्म की वजह मत बनाओ… और कर्म छोड़कर बैठ भी मत जाओ।",
-   "en": "Don't make the fruit the reason for your work… and don't quit working and sit down either.",
+   "text": "Don't make the fruit your reason to work… and don't quit and sit idle either.",
+   "en": "Don't make the fruit your reason to work… and don't quit and sit idle either.",
    "source": "Gita 2.47b (paraphrase)",
    "cap": [
     [
@@ -139,38 +147,35 @@
      0
     ],
     [
-     "the reason for your work…",
-     2
+     "your reason to work…",
+     4
     ],
     [
-     "and don't quit the work",
+     "and don't quit",
      8
     ],
     [
-     "and sit down either.",
+     "and sit idle either.",
      11
     ]
    ],
-   "tts": "[calm] फल को अपने कर्म की वजह मत बनाओ… [gentle laugh] और कर्म छोड़कर बैठ भी मत जाओ।"
+   "tts": "[calm] Don't make the fruit your reason to work… and don't quit and sit idle either.",
+   "hi": "फल को अपने कर्म की वजह मत बनाओ… और कर्म छोड़कर बैठ भी मत जाओ।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "मतलब — प्रमोशन तुम्हारे हाथ में नहीं था। पर तुम्हारी मेहनत, तुम्हारा हुनर… वो तुमसे कोई नहीं छीन सकता।",
-   "en": "Meaning: the promotion was never in your hands. But your effort, your skill… no one can take that from you.",
+   "text": "The promotion was never in your hands. But your effort, your skill… no one can take that.",
+   "en": "The promotion was never in your hands. But your effort, your skill… no one can take that.",
    "source": "narrator's plain reading of 2.47",
    "cap": [
     [
-     "So,",
+     "The promotion was never",
      0
     ],
     [
-     "the promotion",
-     1
-    ],
-    [
-     "was never in your hands.",
-     2
+     "in your hands.",
+     4
     ],
     [
      "But your effort,",
@@ -181,17 +186,18 @@
      10
     ],
     [
-     "no one can take that from you.",
+     "no one can take that.",
      12
     ]
    ],
-   "tts": "[reassuring] मतलब — प्रमोशन तुम्हारे हाथ में नहीं था। [determined] पर तुम्हारी मेहनत, तुम्हारा हुनर… वो तुमसे कोई नहीं छीन सकता।"
+   "tts": "[reassuring] The promotion was never in your hands. [warmly] But your effort, your skill… no one can take that.",
+   "hi": "मतलब — प्रमोशन तुम्हारे हाथ में नहीं था। पर तुम्हारी मेहनत, तुम्हारा हुनर… वो तुमसे कोई नहीं छीन सकता।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तो कल फिर पूरा ज़ोर लगाओ — इनाम के लिए नहीं, अपने काम के लिए।",
-   "en": "So tomorrow, give it everything again: not for the reward, for your own work.",
+   "text": "So tomorrow, give everything again. Not for the reward, for your own work.",
+   "en": "So tomorrow, give everything again. Not for the reward, for your own work.",
    "source": "narrator, echoing 2.47 (don't be attached to inaction)",
    "cap": [
     [
@@ -199,25 +205,26 @@
      0
     ],
     [
-     "give it everything again…",
+     "give everything again.",
      2
     ],
     [
-     "not for the reward,",
-     6
+     "Not for the reward,",
+     5
     ],
     [
      "for your own work.",
-     10
+     9
     ]
    ],
-   "tts": "[determined] तो कल फिर पूरा ज़ोर लगाओ — इनाम के लिए नहीं, अपने काम के लिए।"
+   "tts": "[determined] So tomorrow, give everything again. Not for the reward, for your own work.",
+   "hi": "तो कल फिर पूरा ज़ोर लगाओ — इनाम के लिए नहीं, अपने काम के लिए।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक सैंतालीस। अब उठो… और फिर से निशाना लगाओ।",
-   "en": "Gita, chapter two, verse forty-seven. Now get up… and take aim again.",
+   "text": "Gita, chapter two, verse forty-seven. Now get up… your overtime was never wasted.",
+   "en": "Gita, chapter two, verse forty-seven. Now get up… your overtime was never wasted.",
    "cap": [
     [
      "​",
@@ -228,8 +235,8 @@
      5
     ],
     [
-     "and take aim again.",
-     7
+     "your overtime was never wasted.",
+     8
     ]
    ],
    "verse_card": {
@@ -237,10 +244,14 @@
     "sa": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
     "en": "Thy business is with the action only, never with its fruits; so let not the fruit of action be thy motive, nor be thou to inaction attached."
    },
-   "tts": "[calm] गीता, अध्याय दो, श्लोक सैंतालीस। [warmly] अब उठो… और फिर से निशाना लगाओ।"
+   "tts": "[calm] Gita, chapter two, verse forty-seven. [warmly] Now get up… your overtime was never wasted.",
+   "hi": "गीता, अध्याय दो, श्लोक सैंतालीस। अब उठो… और फिर से निशाना लगाओ।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

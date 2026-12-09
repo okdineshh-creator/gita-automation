@@ -1,82 +1,86 @@
 {
  "l01": [
   [
-   "You did the work,",
+   "Two years' overtime,",
    0
   ],
   [
-   "the promotion",
+   "but he still got",
    3
   ],
   [
-   "went to someone else?",
-   4
+   "your promotion?",
+   7
   ],
   [
-   "The Gita's most famous line",
-   8
+   "The Gita's most famous",
+   9
   ],
   [
-   "was said for this exact day.",
+   "line is for exactly",
    13
+  ],
+  [
+   "this day.",
+   17
   ]
  ],
  "l02": [
   [
-   "Nights awake,",
+   "Late nights.",
    0
   ],
   [
-   "gave it everything…",
+   "You gave everything…",
    2
   ],
   [
-   "and the credit",
+   "and someone else got",
    5
   ],
   [
-   "went to someone else.",
-   6
+   "the credit.",
+   9
   ],
   [
-   "Then the mind says…",
+   "Then you ask:",
    11
   ],
   [
-   "why work hard now?",
-   15
+   "why bother now?",
+   14
   ]
  ],
  "l03": [
   [
-   "Arjuna too",
+   "Arjuna too dropped",
    0
   ],
   [
-   "put down his bow",
-   2
+   "his bow and sat",
+   3
   ],
   [
-   "and sat down.",
-   4
-  ],
-  [
-   "Then Krishna said…",
+   "down.",
    7
+  ],
+  [
+   "Then Krishna said:",
+   8
   ]
  ],
  "l04": [
   [
-   "Your right",
+   "Your right is only",
    0
   ],
   [
-   "is to the action alone,",
-   2
+   "to the action,",
+   4
   ],
   [
    "never to its fruit.",
-   6
+   7
   ]
  ],
  "l05": [
@@ -85,30 +89,26 @@
    0
   ],
   [
-   "the reason for your work…",
-   2
+   "your reason to work…",
+   4
   ],
   [
-   "and don't quit the work",
+   "and don't quit",
    8
   ],
   [
-   "and sit down either.",
+   "and sit idle either.",
    11
   ]
  ],
  "l06": [
   [
-   "So,",
+   "The promotion was never",
    0
   ],
   [
-   "the promotion",
-   1
-  ],
-  [
-   "was never in your hands.",
-   2
+   "in your hands.",
+   4
   ],
   [
    "But your effort,",
@@ -119,7 +119,7 @@
    10
   ],
   [
-   "no one can take that from you.",
+   "no one can take that.",
    12
   ]
  ],
@@ -129,16 +129,16 @@
    0
   ],
   [
-   "give it everything again…",
+   "give everything again.",
    2
   ],
   [
-   "not for the reward,",
-   6
+   "Not for the reward,",
+   5
   ],
   [
    "for your own work.",
-   10
+   9
   ]
  ],
  "l08": [
@@ -151,8 +151,8 @@
    5
   ],
   [
-   "and take aim again.",
-   7
+   "your overtime was never wasted.",
+   8
   ]
  ]
 }

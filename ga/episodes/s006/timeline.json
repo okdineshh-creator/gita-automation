@@ -1,675 +1,655 @@
 {
- "duration": 53.7,
+ "duration": 51.0,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "मेहनत तुमने की, प्रमोशन किसी और को मिला? गीता की सबसे मशहूर बात ठीक इसी दिन के लिए कही गई थी।",
+   "text": "Two years' overtime, but he still got your promotion? The Gita's most famous line is for exactly this day.",
    "start": 0.08,
-   "end": 7.373,
+   "end": 7.526,
    "words": [
     {
-     "text": "मेहनत",
-     "start": 0.199,
-     "end": 0.599
+     "text": "Two",
+     "start": 0.08,
+     "end": 0.288
     },
     {
-     "text": "तुमने",
-     "start": 0.626,
-     "end": 0.919
+     "text": "years",
+     "start": 0.368,
+     "end": 0.688
     },
     {
-     "text": "की",
-     "start": 0.999,
-     "end": 1.559
+     "text": "overtime",
+     "start": 0.768,
+     "end": 1.608
     },
     {
-     "text": "प्रमोशन",
-     "start": 1.612,
-     "end": 1.959
+     "text": "but",
+     "start": 1.808,
+     "end": 1.888
     },
     {
-     "text": "किसी",
-     "start": 2.039,
-     "end": 2.199
+     "text": "he",
+     "start": 1.968,
+     "end": 2.048
     },
     {
-     "text": "और",
-     "start": 2.279,
-     "end": 2.399
+     "text": "still",
+     "start": 2.128,
+     "end": 2.368
     },
     {
-     "text": "को",
-     "start": 2.439,
-     "end": 2.519
+     "text": "got",
+     "start": 2.448,
+     "end": 2.528
     },
     {
-     "text": "मिला",
-     "start": 2.559,
-     "end": 2.839
+     "text": "your",
+     "start": 2.608,
+     "end": 2.688
     },
     {
-     "text": "गीता",
-     "start": 3.466,
-     "end": 3.759
+     "text": "promotion",
+     "start": 2.768,
+     "end": 3.568
     },
     {
-     "text": "की",
-     "start": 3.799,
-     "end": 4.039
+     "text": "The",
+     "start": 3.941,
+     "end": 3.968
     },
     {
-     "text": "सबसे",
-     "start": 4.119,
-     "end": 4.519
+     "text": "Gitas",
+     "start": 4.008,
+     "end": 4.448
     },
     {
-     "text": "मशहूर",
-     "start": 4.599,
-     "end": 4.919
+     "text": "most",
+     "start": 4.608,
+     "end": 4.768
     },
     {
-     "text": "बात",
-     "start": 4.999,
-     "end": 5.399
+     "text": "famous",
+     "start": 4.928,
+     "end": 5.328
     },
     {
-     "text": "ठीक",
-     "start": 5.479,
-     "end": 5.799
+     "text": "line",
+     "start": 5.408,
+     "end": 5.728
     },
     {
-     "text": "इसी",
-     "start": 5.879,
-     "end": 6.039
+     "text": "is",
+     "start": 5.808,
+     "end": 5.888
     },
     {
-     "text": "दिन",
-     "start": 6.119,
-     "end": 6.239
+     "text": "for",
+     "start": 5.968,
+     "end": 6.048
     },
     {
-     "text": "के",
-     "start": 6.279,
-     "end": 6.399
+     "text": "exactly",
+     "start": 6.208,
+     "end": 6.848
     },
     {
-     "text": "लिए",
-     "start": 6.439,
-     "end": 6.599
+     "text": "this",
+     "start": 6.928,
+     "end": 7.088
     },
     {
-     "text": "कही",
-     "start": 6.639,
-     "end": 6.799
-    },
-    {
-     "text": "गई",
-     "start": 6.839,
-     "end": 6.999
-    },
-    {
-     "text": "थी",
-     "start": 7.079,
-     "end": 7.373
+     "text": "day",
+     "start": 7.168,
+     "end": 7.526
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "रातें जागे, सब कुछ दिया… और नाम किसी और का हुआ। फिर मन कहता है — अब मेहनत किसलिए?",
-   "start": 7.613,
-   "end": 16.202,
+   "text": "Late nights. You gave everything… and someone else got the credit. Then you ask: why bother now?",
+   "start": 7.766,
+   "end": 16.258,
    "words": [
     {
-     "text": "रातें",
-     "start": 8.645,
-     "end": 9.045
+     "text": "Late",
+     "start": 8.566,
+     "end": 8.806
     },
     {
-     "text": "जागे",
-     "start": 9.125,
-     "end": 10.005
+     "text": "nights",
+     "start": 8.886,
+     "end": 9.446
     },
     {
-     "text": "सब",
-     "start": 10.085,
-     "end": 10.245
+     "text": "You",
+     "start": 10.086,
+     "end": 10.166
     },
     {
-     "text": "कुछ",
-     "start": 10.325,
-     "end": 10.565
+     "text": "gave",
+     "start": 10.246,
+     "end": 10.566
     },
     {
-     "text": "दिया",
-     "start": 10.645,
-     "end": 11.605
+     "text": "everything",
+     "start": 10.646,
+     "end": 11.846
     },
     {
-     "text": "और",
-     "start": 11.685,
-     "end": 11.765
+     "text": "and",
+     "start": 11.926,
+     "end": 12.006
     },
     {
-     "text": "नाम",
-     "start": 11.845,
-     "end": 12.085
+     "text": "someone",
+     "start": 12.086,
+     "end": 12.406
     },
     {
-     "text": "किसी",
-     "start": 12.165,
-     "end": 12.405
+     "text": "else",
+     "start": 12.486,
+     "end": 12.726
     },
     {
-     "text": "और",
-     "start": 12.485,
-     "end": 12.645
+     "text": "got",
+     "start": 12.806,
+     "end": 12.966
     },
     {
-     "text": "का",
-     "start": 12.725,
-     "end": 12.805
+     "text": "the",
+     "start": 13.006,
+     "end": 13.046
     },
     {
-     "text": "हुआ",
-     "start": 12.885,
-     "end": 13.205
+     "text": "credit",
+     "start": 13.126,
+     "end": 13.806
     },
     {
-     "text": "फिर",
-     "start": 13.834,
-     "end": 13.925
+     "text": "Then",
+     "start": 14.086,
+     "end": 14.246
     },
     {
-     "text": "मन",
-     "start": 14.005,
-     "end": 14.165
+     "text": "you",
+     "start": 14.286,
+     "end": 14.326
     },
     {
-     "text": "कहता",
-     "start": 14.245,
-     "end": 14.525
+     "text": "ask",
+     "start": 14.406,
+     "end": 14.966
     },
     {
-     "text": "है",
-     "start": 14.565,
-     "end": 14.645
+     "text": "why",
+     "start": 15.206,
+     "end": 15.366
     },
     {
-     "text": "अब",
-     "start": 15.098,
-     "end": 15.205
+     "text": "bother",
+     "start": 15.446,
+     "end": 15.686
     },
     {
-     "text": "मेहनत",
-     "start": 15.285,
-     "end": 15.605
-    },
-    {
-     "text": "किसलिए",
-     "start": 15.645,
-     "end": 16.202
+     "text": "now",
+     "start": 15.766,
+     "end": 16.258
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "अर्जुन भी धनुष रखकर बैठ गया था। तब कृष्ण ने कहा —",
-   "start": 16.442,
-   "end": 20.698,
+   "text": "Arjuna too dropped his bow and sat down. Then Krishna said:",
+   "start": 16.498,
+   "end": 20.973,
    "words": [
     {
-     "text": "अर्जुन",
-     "start": 16.482,
-     "end": 16.802
+     "text": "Arjuna",
+     "start": 16.498,
+     "end": 16.953
     },
     {
-     "text": "भी",
-     "start": 16.882,
-     "end": 17.122
+     "text": "too",
+     "start": 17.033,
+     "end": 17.273
     },
     {
-     "text": "धनुष",
-     "start": 17.362,
-     "end": 17.682
+     "text": "dropped",
+     "start": 17.353,
+     "end": 17.673
     },
     {
-     "text": "रखकर",
-     "start": 17.722,
-     "end": 18.082
+     "text": "his",
+     "start": 17.753,
+     "end": 17.833
     },
     {
-     "text": "बैठ",
-     "start": 18.122,
-     "end": 18.322
+     "text": "bow",
+     "start": 17.913,
+     "end": 18.233
     },
     {
-     "text": "गया",
-     "start": 18.402,
-     "end": 18.562
+     "text": "and",
+     "start": 18.393,
+     "end": 18.553
     },
     {
-     "text": "था",
-     "start": 18.642,
-     "end": 19.082
+     "text": "sat",
+     "start": 18.633,
+     "end": 18.873
     },
     {
-     "text": "तब",
-     "start": 19.495,
-     "end": 19.602
+     "text": "down",
+     "start": 19.073,
+     "end": 19.593
     },
     {
-     "text": "कृष्ण",
-     "start": 19.762,
-     "end": 20.042
+     "text": "Then",
+     "start": 19.913,
+     "end": 20.073
     },
     {
-     "text": "ने",
-     "start": 20.082,
-     "end": 20.242
+     "text": "Krishna",
+     "start": 20.153,
+     "end": 20.473
     },
     {
-     "text": "कहा",
-     "start": 20.282,
-     "end": 20.482
+     "text": "said",
+     "start": 20.553,
+     "end": 20.973
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "तुम्हारा अधिकार सिर्फ़ कर्म पर है, उसके फल पर कभी नहीं।",
-   "start": 21.018,
-   "end": 25.751,
+   "text": "Your right is only to the action, never to its fruit.",
+   "start": 21.293,
+   "end": 24.927,
    "words": [
     {
-     "text": "तुम्हारा",
-     "start": 21.018,
-     "end": 21.323
+     "text": "Your",
+     "start": 21.328,
+     "end": 21.488
     },
     {
-     "text": "अधिकार",
-     "start": 21.403,
-     "end": 21.963
+     "text": "right",
+     "start": 21.568,
+     "end": 21.808
     },
     {
-     "text": "सिर्फ़",
-     "start": 22.363,
-     "end": 22.71
+     "text": "is",
+     "start": 21.888,
+     "end": 22.128
     },
     {
-     "text": "कर्म",
-     "start": 22.763,
-     "end": 23.003
+     "text": "only",
+     "start": 22.208,
+     "end": 22.448
     },
     {
-     "text": "पर",
-     "start": 23.083,
-     "end": 23.203
+     "text": "to",
+     "start": 22.528,
+     "end": 22.608
     },
     {
-     "text": "है",
-     "start": 23.243,
-     "end": 23.483
+     "text": "the",
+     "start": 22.688,
+     "end": 22.768
     },
     {
-     "text": "उसके",
-     "start": 24.107,
-     "end": 24.403
+     "text": "action",
+     "start": 22.848,
+     "end": 23.488
     },
     {
-     "text": "फल",
-     "start": 24.523,
-     "end": 24.683
+     "text": "never",
+     "start": 23.728,
+     "end": 23.968
     },
     {
-     "text": "पर",
-     "start": 24.763,
-     "end": 25.003
+     "text": "to",
+     "start": 24.048,
+     "end": 24.128
     },
     {
-     "text": "कभी",
-     "start": 25.083,
-     "end": 25.283
+     "text": "its",
+     "start": 24.248,
+     "end": 24.368
     },
     {
-     "text": "नहीं",
-     "start": 25.323,
-     "end": 25.751
+     "text": "fruit",
+     "start": 24.568,
+     "end": 24.927
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "फल को अपने कर्म की वजह मत बनाओ… और कर्म छोड़कर बैठ भी मत जाओ।",
-   "start": 25.991,
-   "end": 32.547,
+   "text": "Don't make the fruit your reason to work… and don't quit and sit idle either.",
+   "start": 25.167,
+   "end": 30.031,
    "words": [
     {
-     "text": "फल",
-     "start": 25.991,
-     "end": 26.145
+     "text": "Dont",
+     "start": 25.26,
+     "end": 25.42
     },
     {
-     "text": "को",
-     "start": 26.305,
-     "end": 26.545
+     "text": "make",
+     "start": 25.5,
+     "end": 25.66
     },
     {
-     "text": "अपने",
-     "start": 26.785,
-     "end": 27.145
+     "text": "the",
+     "start": 25.74,
+     "end": 25.82
     },
     {
-     "text": "कर्म",
-     "start": 27.265,
-     "end": 27.505
+     "text": "fruit",
+     "start": 25.9,
+     "end": 26.22
     },
     {
-     "text": "की",
-     "start": 27.585,
-     "end": 27.665
+     "text": "your",
+     "start": 26.3,
+     "end": 26.46
     },
     {
-     "text": "वजह",
-     "start": 27.705,
-     "end": 27.905
+     "text": "reason",
+     "start": 26.62,
+     "end": 26.78
     },
     {
-     "text": "मत",
-     "start": 27.985,
-     "end": 28.145
+     "text": "to",
+     "start": 26.86,
+     "end": 26.94
     },
     {
-     "text": "बनाओ",
-     "start": 28.185,
-     "end": 28.705
+     "text": "work",
+     "start": 27.14,
+     "end": 27.82
     },
     {
-     "text": "और",
-     "start": 30.145,
-     "end": 30.305
+     "text": "and",
+     "start": 27.94,
+     "end": 28.06
     },
     {
-     "text": "कर्म",
-     "start": 30.465,
-     "end": 30.705
+     "text": "dont",
+     "start": 28.1,
+     "end": 28.38
     },
     {
-     "text": "छोड़कर",
-     "start": 30.785,
-     "end": 31.265
+     "text": "quit",
+     "start": 28.46,
+     "end": 28.7
     },
     {
-     "text": "बैठ",
-     "start": 31.505,
-     "end": 31.665
+     "text": "and",
+     "start": 28.78,
+     "end": 28.86
     },
     {
-     "text": "भी",
-     "start": 31.745,
-     "end": 31.865
+     "text": "sit",
+     "start": 28.94,
+     "end": 29.1
     },
     {
-     "text": "मत",
-     "start": 31.905,
-     "end": 32.065
+     "text": "idle",
+     "start": 29.18,
+     "end": 29.42
     },
     {
-     "text": "जाओ",
-     "start": 32.105,
-     "end": 32.547
+     "text": "either",
+     "start": 29.5,
+     "end": 30.031
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "मतलब — प्रमोशन तुम्हारे हाथ में नहीं था। पर तुम्हारी मेहनत, तुम्हारा हुनर… वो तुमसे कोई नहीं छीन सकता।",
-   "start": 32.867,
-   "end": 40.503,
+   "text": "The promotion was never in your hands. But your effort, your skill… no one can take that.",
+   "start": 30.351,
+   "end": 36.814,
    "words": [
     {
-     "text": "मतलब",
-     "start": 32.896,
-     "end": 33.296
+     "text": "The",
+     "start": 30.351,
+     "end": 30.414
     },
     {
-     "text": "प्रमोशन",
-     "start": 33.776,
-     "end": 34.176
+     "text": "promotion",
+     "start": 30.694,
+     "end": 30.974
     },
     {
-     "text": "तुम्हारे",
-     "start": 34.256,
-     "end": 34.616
+     "text": "was",
+     "start": 31.094,
+     "end": 31.214
     },
     {
-     "text": "हाथ",
-     "start": 34.656,
-     "end": 34.816
+     "text": "never",
+     "start": 31.374,
+     "end": 31.614
     },
     {
-     "text": "में",
-     "start": 34.896,
-     "end": 34.976
+     "text": "in",
+     "start": 31.694,
+     "end": 31.774
     },
     {
-     "text": "नहीं",
-     "start": 35.016,
-     "end": 35.189
+     "text": "your",
+     "start": 31.854,
+     "end": 32.014
     },
     {
-     "text": "था",
-     "start": 35.216,
-     "end": 35.536
+     "text": "hands",
+     "start": 32.254,
+     "end": 32.694
     },
     {
-     "text": "पर",
-     "start": 36.0,
-     "end": 36.096
+     "text": "But",
+     "start": 32.974,
+     "end": 33.054
     },
     {
-     "text": "तुम्हारी",
-     "start": 36.176,
-     "end": 36.496
+     "text": "your",
+     "start": 33.134,
+     "end": 33.374
     },
     {
-     "text": "मेहनत",
-     "start": 36.656,
-     "end": 37.376
+     "text": "effort",
+     "start": 33.454,
+     "end": 34.094
     },
     {
-     "text": "तुम्हारा",
-     "start": 37.403,
-     "end": 37.696
+     "text": "your",
+     "start": 34.254,
+     "end": 34.414
     },
     {
-     "text": "हुनर",
-     "start": 37.856,
-     "end": 38.576
+     "text": "skill",
+     "start": 34.494,
+     "end": 35.214
     },
     {
-     "text": "वो",
-     "start": 38.656,
-     "end": 38.816
+     "text": "no",
+     "start": 35.534,
+     "end": 35.694
     },
     {
-     "text": "तुमसे",
-     "start": 38.896,
-     "end": 39.296
+     "text": "one",
+     "start": 35.774,
+     "end": 35.934
     },
     {
-     "text": "कोई",
-     "start": 39.336,
-     "end": 39.536
+     "text": "can",
+     "start": 36.014,
+     "end": 36.094
     },
     {
-     "text": "नहीं",
-     "start": 39.576,
-     "end": 39.736
+     "text": "take",
+     "start": 36.174,
+     "end": 36.334
     },
     {
-     "text": "छीन",
-     "start": 39.776,
-     "end": 39.936
-    },
-    {
-     "text": "सकता",
-     "start": 40.016,
-     "end": 40.503
+     "text": "that",
+     "start": 36.494,
+     "end": 36.814
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तो कल फिर पूरा ज़ोर लगाओ — इनाम के लिए नहीं, अपने काम के लिए।",
-   "start": 40.743,
-   "end": 45.257,
+   "text": "So tomorrow, give everything again. Not for the reward, for your own work.",
+   "start": 37.054,
+   "end": 42.226,
    "words": [
     {
-     "text": "तो",
-     "start": 40.743,
-     "end": 40.841
+     "text": "So",
+     "start": 37.106,
+     "end": 37.186
     },
     {
-     "text": "कल",
-     "start": 40.881,
-     "end": 41.121
+     "text": "tomorrow",
+     "start": 37.266,
+     "end": 37.906
     },
     {
-     "text": "फिर",
-     "start": 41.201,
-     "end": 41.441
+     "text": "give",
+     "start": 38.066,
+     "end": 38.386
     },
     {
-     "text": "पूरा",
-     "start": 41.601,
-     "end": 41.841
+     "text": "everything",
+     "start": 38.466,
+     "end": 38.866
     },
     {
-     "text": "ज़ोर",
-     "start": 41.921,
-     "end": 42.081
+     "text": "again",
+     "start": 38.946,
+     "end": 39.506
     },
     {
-     "text": "लगाओ",
-     "start": 42.121,
-     "end": 42.401
+     "text": "Not",
+     "start": 39.746,
+     "end": 39.906
     },
     {
-     "text": "इनाम",
-     "start": 42.854,
-     "end": 43.121
+     "text": "for",
+     "start": 39.986,
+     "end": 40.066
     },
     {
-     "text": "के",
-     "start": 43.161,
-     "end": 43.241
+     "text": "the",
+     "start": 40.106,
+     "end": 40.146
     },
     {
-     "text": "लिए",
-     "start": 43.281,
-     "end": 43.401
+     "text": "reward",
+     "start": 40.226,
+     "end": 40.866
     },
     {
-     "text": "नहीं",
-     "start": 43.441,
-     "end": 44.001
+     "text": "for",
+     "start": 41.026,
+     "end": 41.106
     },
     {
-     "text": "अपने",
-     "start": 44.081,
-     "end": 44.401
+     "text": "your",
+     "start": 41.186,
+     "end": 41.426
     },
     {
-     "text": "काम",
-     "start": 44.481,
-     "end": 44.721
+     "text": "own",
+     "start": 41.506,
+     "end": 41.666
     },
     {
-     "text": "के",
-     "start": 44.801,
-     "end": 44.881
-    },
-    {
-     "text": "लिए",
-     "start": 44.921,
-     "end": 45.257
+     "text": "work",
+     "start": 41.746,
+     "end": 42.226
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक सैंतालीस। अब उठो… और फिर से निशाना लगाओ।",
-   "start": 45.497,
-   "end": 52.132,
+   "text": "Gita, chapter two, verse forty-seven. Now get up… your overtime was never wasted.",
+   "start": 42.466,
+   "end": 49.325,
    "words": [
     {
-     "text": "गीता",
-     "start": 45.612,
-     "end": 46.492
+     "text": "Gita",
+     "start": 42.53,
+     "end": 43.17
     },
     {
-     "text": "अध्याय",
-     "start": 46.572,
-     "end": 46.972
+     "text": "chapter",
+     "start": 43.41,
+     "end": 43.73
     },
     {
-     "text": "दो",
-     "start": 47.052,
-     "end": 47.692
+     "text": "two",
+     "start": 43.89,
+     "end": 44.25
     },
     {
-     "text": "श्लोक",
-     "start": 47.732,
-     "end": 48.092
+     "text": "verse",
+     "start": 44.45,
+     "end": 44.69
     },
     {
-     "text": "सैंतालीस",
-     "start": 48.172,
-     "end": 48.892
+     "text": "fortyseven",
+     "start": 44.77,
+     "end": 45.65
     },
     {
-     "text": "अब",
-     "start": 49.439,
-     "end": 49.532
+     "text": "Now",
+     "start": 45.97,
+     "end": 46.13
     },
     {
-     "text": "उठो",
-     "start": 49.612,
-     "end": 50.492
+     "text": "get",
+     "start": 46.29,
+     "end": 46.45
     },
     {
-     "text": "और",
-     "start": 50.572,
-     "end": 50.732
+     "text": "up",
+     "start": 46.53,
+     "end": 46.97
     },
     {
-     "text": "फिर",
-     "start": 50.892,
-     "end": 51.052
+     "text": "your",
+     "start": 47.17,
+     "end": 47.33
     },
     {
-     "text": "से",
-     "start": 51.132,
-     "end": 51.212
+     "text": "overtime",
+     "start": 47.41,
+     "end": 47.97
     },
     {
-     "text": "निशाना",
-     "start": 51.252,
-     "end": 51.612
+     "text": "was",
+     "start": 48.05,
+     "end": 48.29
     },
     {
-     "text": "लगाओ",
-     "start": 51.652,
-     "end": 52.132
+     "text": "never",
+     "start": 48.37,
+     "end": 48.61
+    },
+    {
+     "text": "wasted",
+     "start": 48.69,
+     "end": 49.325
     }
    ]
   }

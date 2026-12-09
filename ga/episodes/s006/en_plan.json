@@ -1,0 +1,52 @@
+{
+ "lines": {
+  "l01": {
+   "text": "Two years' overtime, but he still got your promotion? The Gita's most famous line is for exactly this day.",
+   "tts": "[worried] Two years' overtime, but he still got your promotion? [calm] The Gita's most famous line is for exactly this day."
+  },
+  "l02": {
+   "text": "Late nights. You gave everything… and someone else got the credit. Then you ask: why bother now?",
+   "tts": "[sighs] Late nights. You gave everything… and someone else got the credit. Then you ask: why bother now?"
+  },
+  "l03": {
+   "text": "Arjuna too dropped his bow and sat down. Then Krishna said:",
+   "tts": "[calm] Arjuna too dropped his bow and sat down. Then Krishna said:"
+  },
+  "l04": {
+   "text": "Your right is only to the action, never to its fruit.",
+   "tts": "[determined] Your right is only to the action, never to its fruit."
+  },
+  "l05": {
+   "text": "Don't make the fruit your reason to work… and don't quit and sit idle either.",
+   "tts": "[calm] Don't make the fruit your reason to work… and don't quit and sit idle either."
+  },
+  "l06": {
+   "text": "The promotion was never in your hands. But your effort, your skill… no one can take that.",
+   "tts": "[reassuring] The promotion was never in your hands. [warmly] But your effort, your skill… no one can take that."
+  },
+  "l07": {
+   "text": "So tomorrow, give everything again. Not for the reward, for your own work.",
+   "tts": "[determined] So tomorrow, give everything again. Not for the reward, for your own work."
+  },
+  "l08": {
+   "text": "Gita, chapter two, verse forty-seven. Now get up… your overtime was never wasted.",
+   "tts": "[calm] Gita, chapter two, verse forty-seven. [warmly] Now get up… your overtime was never wasted."
+  }
+ },
+ "map": {
+  "l01": {"3": 4, "7": 8, "8": 10, "13": 16},
+  "l02": {"0": 0, "2": 2, "5": 5, "11": 11, "15": 14},
+  "l03": {"0": 0, "7": 8},
+  "l04": {"0": 0, "2": 3, "6": 7},
+  "l05": {"0": 0, "2": 4, "8": 8, "11": 12},
+  "l06": {"1": 1, "7": 7, "12": 12},
+  "l07": {"0": 0, "6": 5, "10": 9},
+  "l08": {"0": 0, "5": 5}
+ },
+ "meta": {
+  "yt_title": "Two years' overtime, but he still got your promotion?",
+  "yt_description": "Two years of late nights, you gave it everything, and the promotion went to someone else.\nThe most famous line of the Gita was said for exactly this day: the work is yours, the result never was.\nSo get up tomorrow and give it everything again, for the work itself.\n#BhagavadGita #Krishna #Karma #WorkLife #Motivation",
+  "yt_tags": ["bhagavad gita", "krishna", "arjuna", "karma", "karma yoga", "promotion", "work life", "motivation", "gita shorts", "hard work", "career", "bhagavad gita in english"],
+  "ig_caption": "Two years' overtime, but he still got your promotion? The most famous line of the Gita is about this exact day. Send it to someone who needs it today. #bhagavadgita #karma #krishna #worklife #motivation"
+ }
+}
