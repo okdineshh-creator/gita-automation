@@ -26,3 +26,4 @@
 - 2026-12-09 producer (cloud): built s034-s039 (English), hooks 87/87/84.4/84.4/84.4/100, voice_check all clean, verse cards verified OK; Fable added rows s039-s050 to SERIES_PLAN and 6 notes to BUILDER_BRIEF.
 - Wrong: verify_voice.py crashes in a fresh venv (faster-whisper 1.2.1 vs av 19: 'metadata_errors'); one builder pinned av<16 in .venv, others used wrappers -> setup_session.sh should pin "av<16". Parallel large-Whisper checks OOM on 7 GB.
 - Minor: s034/s036 run 47.7 s (just under 48 s target); s036 card ~7.3 s may need card_fix.py; idea-objects weak against gold_army/seaside suns.
+- 2026-12-09 20:50 IST main chat: setup_session.sh now pins "av<16" (fixes the verify_voice crash with faster-whisper 1.2.1 that tonight's producer reported; resolves to av 15.1.0).
