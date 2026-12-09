@@ -19,58 +19,59 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "जो चीज़ आज रात अमृत लगती है, वही कल सुबह ज़हर क्यों बन जाती है? कृष्ण ने सुख की ये उलटी चाल खोलकर बताई थी।",
-   "en": "Why does the thing that tastes like nectar tonight turn to poison by morning? Krishna laid this backwards trick of pleasure out plainly.",
+   "text": "Regret your Friday night every Saturday morning? Nectar tonight, poison by morning. Krishna explained this backwards trick of pleasure.",
+   "en": "Regret your Friday night every Saturday morning? Nectar tonight, poison by morning. Krishna explained this backwards trick of pleasure.",
    "source": "modern illustration, not a Mahabharata event (the viewer's Friday night); promise drawn from Gita 18.37-18.38",
    "cap": [
     [
-     "What tastes like nectar tonight,",
+     "Regret your Friday night",
      0
     ],
     [
-     "by morning",
-     8
+     "every Saturday morning?",
+     4
     ],
     [
-     "turns to poison. Why?",
-     10
+     "Nectar tonight,",
+     7
     ],
     [
-     "Krishna laid out",
-     15
+     "poison by morning.",
+     9
     ],
     [
-     "this backwards trick",
-     19
+     "Krishna explained this backwards",
+     12
     ],
     [
-     "of pleasure, plainly.",
-     22
+     "trick of pleasure.",
+     16
     ]
    ],
-   "tts": "[curious] जो चीज़ आज रात अमृत लगती है, वही कल सुबह ज़हर क्यों बन जाती है? [warmly] कृष्ण ने सुख की ये उलटी चाल खोलकर बताई थी।"
+   "tts": "[curious] Regret your Friday night every Saturday morning? Nectar tonight, poison by morning. [calm] Krishna explained this backwards trick of pleasure.",
+   "hi": "जो चीज़ आज रात अमृत लगती है, वही कल सुबह ज़हर क्यों बन जाती है? कृष्ण ने सुख की ये उलटी चाल खोलकर बताई थी।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "शुक्रवार रात: एक और एपिसोड, एक और प्लेट… और शनिवार सुबह: भारी सिर।",
-   "en": "Friday night: one more episode, one more plate… and Saturday morning: a heavy head.",
+   "text": "Friday night. One more episode. One more plate. And Saturday morning: a heavy head.",
+   "en": "Friday night. One more episode. One more plate. And Saturday morning: a heavy head.",
    "source": "modern illustration, not a Mahabharata event",
    "cap": [
     [
-     "Friday night:",
+     "Friday night.",
      0
     ],
     [
-     "one more episode,",
+     "One more episode.",
      2
     ],
     [
-     "one more plate…",
+     "One more plate.",
      5
     ],
     [
-     "and Saturday morning:",
+     "And Saturday morning:",
      8
     ],
     [
@@ -78,12 +79,13 @@
      11
     ]
    ],
-   "tts": "[playful] शुक्रवार रात: एक और एपिसोड, एक और प्लेट… [sighs] और शनिवार सुबह: भारी सिर।"
+   "tts": "[playful] Friday night. One more episode. One more plate. [sighs] And Saturday morning: a heavy head.",
+   "hi": "शुक्रवार रात: एक और एपिसोड, एक और प्लेट… और शनिवार सुबह: भारी सिर।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण कहते हैं:",
+   "text": "Krishna says:",
    "en": "Krishna says:",
    "source": "narrator, introducing Gita 18.37-18.38",
    "cap": [
@@ -92,13 +94,14 @@
      0
     ]
    ],
-   "tts": "[calm] कृष्ण कहते हैं:"
+   "tts": "[calm] Krishna says:",
+   "hi": "कृष्ण कहते हैं:"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जो सुख इंद्रियों और उनके विषयों के मेल से मिलता है, शुरू में अमृत जैसा लगता है पर अंत में ज़हर जैसा… वो सुख राजसी है।",
-   "en": "The pleasure that comes from the senses meeting their objects, at first it is like nectar, but in the end like poison… that pleasure is of passion.",
+   "text": "The pleasure that comes from objects meeting the senses: at first it is like nectar, but in the end, like poison… that is the pleasure of passion.",
+   "en": "The pleasure that comes from objects meeting the senses: at first it is like nectar, but in the end, like poison… that is the pleasure of passion.",
    "source": "Gita 18.38 (paraphrase)",
    "cap": [
     [
@@ -106,37 +109,46 @@
      0
     ],
     [
-     "from the senses",
-     2
-    ],
-    [
-     "meeting their objects,",
+     "from objects meeting",
      4
     ],
     [
-     "at first like nectar,",
-     11
+     "the senses:",
+     7
     ],
     [
-     "but in the end",
-     17
+     "at first it",
+     9
+    ],
+    [
+     "is like nectar,",
+     12
+    ],
+    [
+     "but in the end,",
+     15
     ],
     [
      "like poison…",
-     20
+     19
     ],
     [
-     "that pleasure is of passion.",
-     22
+     "that is the pleasure",
+     21
+    ],
+    [
+     "of passion.",
+     25
     ]
    ],
-   "tts": "[calm] जो सुख इंद्रियों और उनके विषयों के मेल से मिलता है, शुरू में अमृत जैसा लगता है पर अंत में ज़हर जैसा… [gentle laugh] वो सुख राजसी है।"
+   "tts": "[calm] The pleasure that comes from objects meeting the senses: at first it is like nectar, but in the end, like poison… that is the pleasure of passion.",
+   "hi": "जो सुख इंद्रियों और उनके विषयों के मेल से मिलता है, शुरू में अमृत जैसा लगता है पर अंत में ज़हर जैसा… वो सुख राजसी है।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "और जो सुख शुरू में ज़हर जैसा लगे पर अंत में अमृत जैसा हो, जो आत्मा की समझ की प्रसन्नता से पैदा हो… वो सुख सात्त्विक है।",
-   "en": "And the pleasure that feels like poison at first but in the end is like nectar, born of the joy of knowing the Self… that pleasure is pure.",
+   "text": "And the pleasure that at first is like poison, but in the end like nectar, born of the joy of knowing the Self… that pleasure is pure.",
+   "en": "And the pleasure that at first is like poison, but in the end like nectar, born of the joy of knowing the Self… that pleasure is pure.",
    "source": "Gita 18.37 (paraphrase)",
    "cap": [
     [
@@ -144,37 +156,42 @@
      0
     ],
     [
-     "at first feels like poison",
+     "that at first",
      3
     ],
     [
+     "is like poison,",
+     6
+    ],
+    [
      "but in the end",
-     8
+     9
     ],
     [
-     "is like nectar,",
-     11
+     "like nectar,",
+     13
     ],
     [
-     "born of the clear joy",
-     14
+     "born of the joy",
+     15
     ],
     [
      "of knowing the Self…",
-     17
+     19
     ],
     [
      "that pleasure is pure.",
      23
     ]
    ],
-   "tts": "[warmly] और जो सुख शुरू में ज़हर जैसा लगे पर अंत में अमृत जैसा हो, जो आत्मा की समझ की प्रसन्नता से पैदा हो… वो सुख सात्त्विक है।"
+   "tts": "[warmly] And the pleasure that at first is like poison, but in the end like nectar, born of the joy of knowing the Self… that pleasure is pure.",
+   "hi": "और जो सुख शुरू में ज़हर जैसा लगे पर अंत में अमृत जैसा हो, जो आत्मा की समझ की प्रसन्नता से पैदा हो… वो सुख सात्त्विक है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "सुबह की दौड़, समय पर सोना: पहले कड़वे, फिर मीठे।",
-   "en": "A morning run, sleeping on time: bitter first, sweet later.",
+   "text": "A morning run, sleeping on time: first bitter, then sweet.",
+   "en": "A morning run, sleeping on time: first bitter, then sweet.",
    "source": "narrator's examples (not in the verse), reading 18.37",
    "cap": [
     [
@@ -186,26 +203,31 @@
      3
     ],
     [
-     "bitter first,",
+     "first bitter,",
      6
     ],
     [
-     "sweet later.",
+     "then sweet.",
      8
     ]
    ],
-   "tts": "[reassuring] सुबह की दौड़, समय पर सोना: पहले कड़वे, फिर मीठे।"
+   "tts": "[reassuring] A morning run, sleeping on time: first bitter, then sweet.",
+   "hi": "सुबह की दौड़, समय पर सोना: पहले कड़वे, फिर मीठे।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तो अगली बार पूछो: ये पहले मीठा है… या बाद में?",
+   "text": "So next time, ask: is this sweet first… or later?",
    "en": "So next time, ask: is this sweet first… or later?",
    "source": "narrator's plain reading of 18.37-18.38",
    "cap": [
     [
-     "So next time, ask:",
+     "So next time,",
      0
+    ],
+    [
+     "ask:",
+     3
     ],
     [
      "is this sweet first…",
@@ -216,40 +238,41 @@
      8
     ]
    ],
-   "tts": "[curious] तो अगली बार पूछो: ये पहले मीठा है… या बाद में?"
+   "tts": "[curious] So next time, ask: is this sweet first… or later?",
+   "hi": "तो अगली बार पूछो: ये पहले मीठा है… या बाद में?"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय अठारह, श्लोक अड़तीस। आज रात का अमृत… कल सुबह?",
-   "en": "Gita, chapter eighteen, verse thirty-eight. Tonight's nectar… what will it become by morning?",
+   "text": "Gita, chapter eighteen, verse thirty-eight. Friday night's nectar… and Saturday morning?",
+   "en": "Gita, chapter eighteen, verse thirty-eight. Friday night's nectar… and Saturday morning?",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Tonight's nectar…",
+     "Friday night's nectar…",
      5
     ],
     [
-     "what will it become",
-     9
-    ],
-    [
-     "by morning?",
-     10
+     "and Saturday morning?",
+     8
     ]
    ],
-   "tts": "[calm] गीता, अध्याय अठारह, श्लोक अड़तीस। [whispers] आज रात का अमृत… कल सुबह क्या बनेगा?",
+   "tts": "[calm] Gita, chapter eighteen, verse thirty-eight. [playful] Friday night's nectar… and Saturday morning?",
    "verse_card": {
     "ref_en": "Bhagavad Gita 18.38",
     "sa": "विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम् ।\nपरिणामे विषमिव तत्सुखं राजसं स्मृतम् ॥",
     "en": "That which from the union of the senses with their objects at first is as nectar, but in the end is like venom, that pleasure is accounted passionate."
-   }
+   },
+   "hi": "गीता, अध्याय अठारह, श्लोक अड़तीस। आज रात का अमृत… कल सुबह?"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

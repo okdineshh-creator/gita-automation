@@ -41,19 +41,19 @@ def opening(name, when, cam, **k):
 
 # ============ HOOK: nectar tonight, poison by morning ============
 opening("two nights", 0, [[0,545,GA-170,2.7,1000,"lin"],[1,545,GA-175,2.95,1000,"inout"]])
-shot("nectar", at("l01",4), "gold_army",
+shot("nectar", at("l01",7), "gold_army",
      [A(x=480, pose="stand", speech=False, adjust=dict(HAPPY, **REACH), actions=[["pose",0.2,0.6,{"smile":1.0,"nod":-6},"soft"],["pose",1.0,0.14,{"eye":0.0}],["pose",1.14,0.16,{"eye":1.0}]])],
      cam=[[0,520,GA-HEAD+4,5.4,820,"lin"],[1,522,GA-HEAD+4,6.0,820,"inout"]], size="medium",
      fx={"glints":[drop(560, GA-300, GOLD, 90)]})
-shot("by morning", at("l01",8), "bedchamber",
+shot("by morning", at("l01",9), "bedchamber",
      [A(x=520, face=-1, pose="stand", speech=False, adjust=dict(HEADIN), actions=[["pose",0.3,0.8,{"nod":24,"lean":7},"soft"],["pose",1.3,0.14,{"eye":0.0}]])],
      cam=[[0,512,BC-HEAD+4,5.8,840,"lin"],[1,510,BC-HEAD+4,6.4,840,"inout"]], size="medium",
      fx={"glints":[drop(440, BC-300, GREEN, 80, base=0.65)]})
-shot("krishna laid", at("l01",15), "forest_clearing",
+shot("krishna laid", at("l01",12), "forest_clearing",
      [K(x=520, pose="stand", adjust={"arm_near":[70,30],"hn":1}, speech=False, actions=[["open_palms",0.2,0.7,{},"soft"],["pose",0.8,0.5,{"smile":0.8,"nod":4}]])],
      cam=[[0,530,FC-170,2.6,960,"lin"],[0.3,530,FC-180,2.9,960,"whip_in"],[1,532,FC-185,3.1,960,"inout"]], size="medium",
      fx={"blur_q":1,"glints":flip(600, FC-215, 0.9, size=90) + [crown("krishna", color=COOL, at=[0.4])]})
-shot("backwards trick", at("l01",20), "forest_clearing",
+shot("backwards trick", at("l01",15), "forest_clearing",
      [K(x=640, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["open_palms",0.2,0.7,{},"soft"]]),
       A(x=380, pose="stand", speech=False, adjust=WORRY, actions=[["pose",0.6,0.6,{"nod":-6,"brow":2.0},"soft"]])],
      cam=[[0,520,FC,1.25,FEET+60,"lin"],[1,510,FC,1.4,FEET+60,"inout"]],
@@ -75,7 +75,7 @@ shot("saturday", at("l02",8), "bedchamber",
      [A(x=560, support="couch", pose="lie", speech=False, adjust={"eye":0.0,"brow":1.0}, actions=[["pose",0.9,0.2,{"eye":1.0,"brow":2.0}]])],
      cam=[[0,620,BC,1.5,FEET,"lin"],[1,590,BC-20,1.65,FEET-20,"out"]],
      fx={"glints":[drop(620, BC-260, GREEN, 150, base=0.6)]})
-shot("heavy head", at("l02",11), "bedchamber",
+shot("heavy head", at("l02",12), "bedchamber",
      [A(x=560, support="couch", y=1383, pose="lie", speech=False, adjust={"eye":1.0,"brow":2.0},
         actions=[["sit_up",0.1,0.7,{},"big"],["pose",0.7,0.6,dict(HEADIN),"soft"]])],
      cam=[[0,620,1360,2.4,1100,"lin"],[1,630,1340,2.6,1100,"inout"]], size="medium",
@@ -93,15 +93,15 @@ shot("objects", at("l04",5), "gold_army",
      [A(x=640, face=-1, pose="stand", speech=False, adjust=HAPPY, actions=[["walk",0.0,0.9,{"from":700,"to":620}],["pose",0.9,0.5,dict(REACH),"soft"]])],
      cam=[[0,560,GA,1.7,FEET,"lin"],[1,540,GA,1.85,FEET,"inout"]],
      fx={"glints":[drop(470, GA-340, GOLD, 150)]})
-shot("like nectar", at("l04",11), "gold_army",
+shot("like nectar", at("l04",10), "gold_army",
      [A(x=600, face=-1, pose="stand", speech=False, adjust=dict(HAPPY, **REACH), actions=[["pose",0.3,0.7,{"smile":1.0,"nod":-8,"brow":0.6},"soft"],["pose",1.4,0.14,{"eye":0.0}],["pose",1.54,0.16,{"eye":1.0}]])],
      cam=[[0,588,GA-HEAD+4,6.0,820,"lin"],[1,586,GA-HEAD+4,6.5,820,"inout"]], size="medium",
      fx={"glints":[drop(530, GA-290, GOLD, 80)]})
-shot("the flip", at("l04",17), "gold_army",
+shot("the flip", at("l04",15), "gold_army",
      [A(x=600, face=-1, pose="stand", speech=False, adjust=dict(HAPPY, arm_near=[100,20], hn=1), actions=[["pose",0.95,0.5,dict(SAD, arm_near=[60,30], hn=4),"soft"],["pose",1.8,0.8,dict(HEADIN),"soft"]])],
      cam=[[0,545,GA-230,3.2,940,"lin"],[0.4,545,GA-240,3.3,940,"lin"],[1,550,GA-220,2.9,940,"inout"]], size="medium",
      fx={"glints":flip(490, GA-150, 1.0, size=170)})
-shot("passion", at("l04",22), "cosmic",
+shot("passion", at("l04",21), "cosmic",
      [K(x=560, face=-1, pose="stand", actions=[["pose",0.1,0.5,{"nod":8,"smile":0.2},"soft"],["pose",0.8,0.14,{"eye":0.0}],["pose",0.94,0.16,{"eye":1.0}]])],
      cam=[[0,552,CO-HEAD+4,5.2,800,"lin"],[1,550,CO-HEAD+4,5.8,800,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, size=110, base=0.2), drop(450, CO-250, GREEN, 70, base=0.6)]})
@@ -110,11 +110,11 @@ shot("bitter first", at("l05",0), "forest_clearing",
      [A(x=420, pose="stand", speech=False, adjust=dict(TENSE, arm_near=[90,20], hn=1), actions=[["walk",0.0,0.6,{"from":360,"to":420}],["pose",0.7,0.6,{"lean":6,"brow":3.0},"soft"]])],
      cam=[[0,500,FC,1.7,FEET,"lin"],[1,490,FC,1.85,FEET,"inout"]],
      fx={"glints":[drop(560, FC-80, DULL, 180, base=0.9)]}, after=[["grass",1.5,3,1545,-300,1400,7,2.0]])
-shot("then nectar", at("l05",8), "forest_clearing",
+shot("then nectar", at("l05",9), "forest_clearing",
      [A(x=440, pose="stand", speech=False, adjust=dict(TENSE, arm_near=[110,20], hn=1, eye=1.0), actions=[["pose",0.8,0.6,dict(HAPPY, arm_near=[130,15], hn=1),"soft"]])],
      cam=[[0,490,FC-210,2.7,960,"lin"],[1,495,FC-215,3.0,960,"inout"]], size="medium",
      fx={"glints":flip(560, FC-300, 0.8, a=DULL, b=GOLD, size=120)}, after=[["bloom",0.8,1.2,560,1000,360,0.2]])
-shot("self", at("l05",14), "gold_army",
+shot("self", at("l05",15), "gold_army",
      [K(x=520, pose="stand", adjust=CALM, actions=[["pose",0.2,0.6,{"smile":0.9,"nod":-3},"soft"],["pose",1.6,0.14,{"eye":0.0}],["pose",1.74,0.16,{"eye":1.0}]])],
      cam=[[0,528,GA-HEAD+4,5.6,820,"lin"],[1,527,GA-HEAD+4,6.2,820,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, size=120, base=0.2), drop(610, GA-215, GOLD, 70)]})
@@ -142,7 +142,7 @@ shot("next time", at("l07",0), "gold_army",
      [A(x=430, pose="stand", speech=False, adjust=HAPPY, actions=[["pose",0.2,0.6,dict(REACH),"soft"],["pose",1.0,0.6,{"arm_near":[90,40],"hn":1,"brow":2.0,"smile":0.2},"soft"]])],
      cam=[[0,480,GA-180,2.4,980,"lin"],[1,490,GA-185,2.65,980,"inout"]], size="medium",
      fx={"glints":[drop(560, GA-330, GOLD, 120)]})
-shot("first or later", at("l07",4), "forest_clearing",
+shot("first or later", at("l07",5), "forest_clearing",
      [A(x=520, pose="stand", speech=False, adjust={"brow":1.5,"nod":-2}, actions=[["pose",0.2,0.5,{"nod":-4},"soft"],["pose",1.2,0.14,{"eye":0.0}],["pose",1.34,0.16,{"eye":1.0}]])],
      cam=[[0,520,FC-HEAD+20,4.4,860,"lin"],[1,520,FC-HEAD+20,4.8,860,"inout"]], size="medium",
      fx={"glints":[drop(430, FC-300, GOLD, 80), drop(615, FC-300, DULL, 80, base=0.55, at=[1.3])]})
