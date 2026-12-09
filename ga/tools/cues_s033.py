@@ -25,7 +25,7 @@ amb("that offering", "that offering", "amb_cosmic", 0.40)
 amb("water", "walk in", "amb_battlefield", 0.26)
 amb("card", "card", "amb_cosmic", 0.40); amb("loop", "loop", "amb_palace", 0.42)
 # hook: the leaf glints, the fingers close on "envelope"
-FC1 = rl("palm", "l01", 6) + 0.3
+FC1 = rl("palm", "l01", 3) + 0.3
 c("palm", 0.05, "glint", 0.32, 0.1); c("palm", FC1, "hand_clench", 0.36); c("palm", FC1 + 0.1, "breath_sigh", 0.26)
 c("skipped", 0.3, "heartbeat", 0.3)
 c("cousins", 0.0, "swish_soft", 0.24); c("cousins", 0.1, "footstep_stone", 0.28, 0.2, seed=1); c("cousins", 0.6, "footstep_stone", 0.26, 0.3, seed=2)

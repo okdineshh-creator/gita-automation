@@ -61,7 +61,7 @@
       ],
       [
        "pose",
-       2.17,
+       1.46,
        0.35,
        {
         "arm_near": [
@@ -111,7 +111,7 @@
    "name": "skipped",
    "at": {
     "line": "l01",
-    "word": 7,
+    "word": 4,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1495,7 +1495,7 @@
    "name": "walk in",
    "at": {
     "line": "l07",
-    "word": 22,
+    "word": 21,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1561,11 +1561,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l08",
-    "word": 0,
-    "lead": 0.3
-   },
+   "at": 40.03333333333333,
    "set": "cosmic",
    "camera": [
     [
@@ -1615,7 +1611,7 @@
   },
   {
    "name": "loop",
-   "at": 48.666666666666664,
+   "at": 47.63333333333333,
    "loop": true
   }
  ]

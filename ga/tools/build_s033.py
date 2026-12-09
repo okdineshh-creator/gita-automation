@@ -62,7 +62,7 @@ def army(xs, y, size=90, base=0.26, **k):
     return [dict({"world":[x, y + (i % 3)*18],"size":size,"base":base,"peak":0.14,"period":3.0,"phase":i*0.27,"color":GOLD}, **k) for i, x in enumerate(xs)]
 
 # ============ HOOK (dwaraka, the wedding hall): the leaf in his palm, gold gifts behind; fingers close ============
-FC1 = rel("l01",0,"l01",6) + 0.3                                       # fingers close on "envelope"
+FC1 = rel("l01",0,"l01",3) + 0.3                                       # fingers close on "rupees"
 OPEN_CAST = lambda: [A(x=470, pose="stand", speech=False, adjust=dict(WORRY, **PALM), actions=[["pose",0.4,0.5,{"nod":14,"brow":1.4},"soft"]] + BLINK(1.2)
                                                                                  + [["pose",FC1,0.35,FISTUP,"soft"]]),
                      G("dhrishtadyumna", x=700, face=-1, pose="stand", adjust=LAMP), G("drona", x=790, face=-1, pose="stand", adjust=LAMP)]
@@ -70,7 +70,7 @@ OPEN_CAM = [[0,512,DW-228,5.3,920,"lin"],[1,510,DW-228,5.6,920,"inout"]]
 GUESTS = lambda: [door(590, DW - 300, 150, base=0.26, peak=0.12), door(560, DW - 345, 110, base=0.22, peak=0.12, phase=0.4), door(700, DW - 330)]
 OPEN_FX = lambda: {"glints":leaf(92, on=[-1, FC1 + 0.2]) + leak(52, on=[FC1 + 0.1, 99]) + GUESTS()}
 shot("palm", 0, "dwaraka", OPEN_CAST(), cam=OPEN_CAM, fx=OPEN_FX(), size="medium")
-shot("skipped", at("l01",7), "dwaraka",
+shot("skipped", at("l01",4), "dwaraka",
      [A(x=470, pose="stand", speech=False, adjust=dict(SHAME, **FISTUP), actions=[["pose",0.3,0.6,{"nod":20,"brow":2.2},"soft"]] + BLINK(1.1))],
      cam=[[0,470,DW-HEAD+4,6.5,800,"lin"],[1,470,DW-HEAD+4,6.0,800,"out"]],
      fx={"glints":leak(46, 1.1) + [door(640, DW - 300, 260)]}, size="closeup")
@@ -183,7 +183,7 @@ shot("both hands", at("l07",13), "gold_army",
      [A(x=480, pose="stand", speech=False, adjust=dict(CALM, **OFFER), actions=[["pose",0.4,0.6,{"smile":0.9,"nod":-2},"soft"]])],
      cam=[[0,535,GA-205,4.6,1000,"lin"],[1,540,GA-205,5.0,1000,"inout"]],
      fx={"glints":leaf(58) + [door(660, GA - 260, 240)]}, size="insert")
-shot("walk in", at("l07",22), "gold_army",
+shot("walk in", at("l07",21), "gold_army",
      [A(x=380, pose="stand", speech=False, adjust=dict(HEADUP, **PALM), actions=[["walk",0.0,1.4,{"from":380,"to":500}]]),
       G("dhrishtadyumna", x=720, face=-1, pose="stand", adjust=dict(LAMP, smile=0.8))],
      cam=[[0,470,GA,1.7,FEET,"lin"],[1,520,GA-10,1.8,FEET,"inout"]],

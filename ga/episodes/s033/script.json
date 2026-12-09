@@ -38,28 +38,24 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "Only five hundred rupees for the envelope, so you skipped the wedding?",
-   "en": "Only five hundred rupees for the envelope, so you skipped the wedding?",
+   "text": "Only five hundred rupees? So you skipped the wedding?",
+   "en": "Only five hundred rupees? So you skipped the wedding?",
    "source": "modern illustration, not a Mahabharata event; hook from the plan row s033",
    "cap": [
     [
-     "Only ₹500",
+     "Only ₹500?",
      0
     ],
     [
-     "for the envelope,",
+     "So you skipped",
      4
     ],
     [
-     "so you skipped",
-     7
-    ],
-    [
      "the wedding?",
-     10
+     7
     ]
    ],
-   "tts": "[worried] Only five hundred rupees for the envelope, so you skipped the wedding?",
+   "tts": "[worried] Only five hundred rupees? So you skipped the wedding?",
    "gap": 0.2
   },
   {
@@ -204,8 +200,8 @@
   {
    "id": "l07",
    "who": "N",
-   "text": "That verse is about offerings to God. I carry it to weddings too: hold your small gift out with both hands, and walk in, head up.",
-   "en": "That verse is about offerings to God. I carry it to weddings too: hold your small gift out with both hands, and walk in, head up.",
+   "text": "That verse is about offerings to God. I carry it to weddings too. Hold your small gift out with both hands. Walk in, head up.",
+   "en": "That verse is about offerings to God. I carry it to weddings too. Hold your small gift out with both hands. Walk in, head up.",
    "source": "narrator's own application of Gita 9.26 to weddings, stated as his reading",
    "cap": [
     [
@@ -225,58 +221,58 @@
      7
     ],
     [
-     "to weddings too:",
+     "to weddings too.",
      10
     ],
     [
-     "hold your small gift out",
+     "Hold your small gift out",
      13
     ],
     [
-     "with both hands,",
+     "with both hands.",
      18
     ],
     [
-     "and walk in,",
+     "Walk in,",
      21
     ],
     [
      "head up.",
-     24
+     23
     ]
    ],
-   "tts": "[warmly] That verse is about offerings to God. I carry it to weddings too… hold your small gift out with both hands, and walk in, head up.",
+   "tts": "[warmly] That verse is about offerings to God. I carry it to weddings too. [reassuring] Hold your small gift out with both hands. Walk in, head up.",
    "gap": 0.2
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "Gita, chapter nine, verse twenty-six. Next invite, don't count the envelope. Just show up.",
-   "en": "Gita, chapter nine, verse twenty-six. Next invite, don't count the envelope. Just show up.",
-   "source": "verse card + loop line back to frame 1 (the envelope)",
+   "text": "Gita, chapter nine, verse twenty-six. At the next wedding, don't count the envelope. Just show up.",
+   "en": "Gita, chapter nine, verse twenty-six. At the next wedding, don't count the envelope. Just show up.",
+   "source": "verse card + loop line back to frame 1 (the wedding)",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Next invite,",
+     "At the next wedding,",
      5
     ],
     [
      "don't count",
-     7
-    ],
-    [
-     "the envelope.",
      9
     ],
     [
-     "Just show up.",
+     "the envelope.",
      11
+    ],
+    [
+     "Just show up.",
+     13
     ]
    ],
-   "tts": "[calm] Gita, chapter nine, verse twenty-six. Next invite… don't count the envelope. Just show up.",
+   "tts": "[calm] Gita, chapter nine, verse twenty-six. [warmly] At the next wedding, don't count the envelope. Just show up.",
    "gap": 0.2,
    "verse_card": {
     "ref_en": "Bhagavad Gita 9.26",

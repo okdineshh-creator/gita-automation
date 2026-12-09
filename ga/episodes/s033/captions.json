@@ -1,20 +1,16 @@
 {
  "l01": [
   [
-   "Only ₹500",
+   "Only ₹500?",
    0
   ],
   [
-   "for the envelope,",
+   "So you skipped",
    4
   ],
   [
-   "so you skipped",
-   7
-  ],
-  [
    "the wedding?",
-   10
+   7
   ]
  ],
  "l02": [
@@ -129,24 +125,24 @@
    7
   ],
   [
-   "to weddings too:",
+   "to weddings too.",
    10
   ],
   [
-   "hold your small gift out",
+   "Hold your small gift out",
    13
   ],
   [
-   "with both hands,",
+   "with both hands.",
    18
   ],
   [
-   "and walk in,",
+   "Walk in,",
    21
   ],
   [
    "head up.",
-   24
+   23
   ]
  ],
  "l08": [
@@ -155,20 +151,20 @@
    0
   ],
   [
-   "Next invite,",
+   "At the next wedding,",
    5
   ],
   [
    "don't count",
-   7
-  ],
-  [
-   "the envelope.",
    9
   ],
   [
-   "Just show up.",
+   "the envelope.",
    11
+  ],
+  [
+   "Just show up.",
+   13
   ]
  ]
 }
