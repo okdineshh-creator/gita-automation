@@ -1,637 +1,577 @@
 {
- "duration": 50.13333333333333,
+ "duration": 45.8,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "एक दिन छुट्टी ले लो तो लगता है सब बिखर जाएगा? कृष्ण ने वो एक वाक्य बताया था जो इंसान ख़ुद से कहता रहता है।",
+   "text": "Can't take one Monday off without your office collapsing? Krishna quoted the one line you keep telling yourself.",
    "start": 0.08,
-   "end": 8.52,
+   "end": 6.789,
    "words": [
     {
-     "text": "एक",
+     "text": "Cant",
      "start": 0.08,
-     "end": 0.229
+     "end": 0.389
     },
     {
-     "text": "दिन",
-     "start": 0.309,
-     "end": 0.469
+     "text": "take",
+     "start": 0.509,
+     "end": 0.629
     },
     {
-     "text": "छुट्टी",
+     "text": "one",
      "start": 0.709,
-     "end": 1.029
+     "end": 0.869
     },
     {
-     "text": "ले",
-     "start": 1.109,
-     "end": 1.189
+     "text": "Monday",
+     "start": 0.949,
+     "end": 1.269
     },
     {
-     "text": "लो",
-     "start": 1.269,
+     "text": "off",
+     "start": 1.349,
      "end": 1.509
     },
     {
-     "text": "तो",
-     "start": 1.749,
+     "text": "without",
+     "start": 1.669,
      "end": 1.829
     },
     {
-     "text": "लगता",
+     "text": "your",
      "start": 1.909,
-     "end": 2.189
+     "end": 2.069
     },
     {
-     "text": "है",
-     "start": 2.229,
-     "end": 2.629
+     "text": "office",
+     "start": 2.149,
+     "end": 2.389
     },
     {
-     "text": "सब",
-     "start": 2.669,
-     "end": 2.869
-    },
-    {
-     "text": "बिखर",
-     "start": 2.909,
+     "text": "collapsing",
+     "start": 2.469,
      "end": 3.189
     },
     {
-     "text": "जाएगा",
-     "start": 3.229,
-     "end": 3.869
+     "text": "Krishna",
+     "start": 3.509,
+     "end": 3.909
     },
     {
-     "text": "कृष्ण",
-     "start": 4.216,
-     "end": 4.469
+     "text": "quoted",
+     "start": 3.989,
+     "end": 4.309
     },
     {
-     "text": "ने",
-     "start": 4.549,
-     "end": 4.629
+     "text": "the",
+     "start": 4.429,
+     "end": 4.549
     },
     {
-     "text": "वो",
-     "start": 4.709,
-     "end": 4.949
+     "text": "one",
+     "start": 4.629,
+     "end": 4.789
     },
     {
-     "text": "एक",
-     "start": 5.029,
+     "text": "line",
+     "start": 4.869,
      "end": 5.189
     },
     {
-     "text": "वाक्य",
-     "start": 5.269,
-     "end": 5.509
+     "text": "you",
+     "start": 5.309,
+     "end": 5.429
     },
     {
-     "text": "बताया",
-     "start": 5.589,
-     "end": 5.909
+     "text": "keep",
+     "start": 5.509,
+     "end": 5.749
     },
     {
-     "text": "था",
-     "start": 5.989,
-     "end": 6.469
+     "text": "telling",
+     "start": 5.789,
+     "end": 6.069
     },
     {
-     "text": "जो",
-     "start": 6.549,
-     "end": 6.629
-    },
-    {
-     "text": "इंसान",
-     "start": 6.669,
-     "end": 7.189
-    },
-    {
-     "text": "ख़ुद",
-     "start": 7.229,
-     "end": 7.429
-    },
-    {
-     "text": "से",
-     "start": 7.469,
-     "end": 7.589
-    },
-    {
-     "text": "कहता",
-     "start": 7.629,
-     "end": 7.869
-    },
-    {
-     "text": "रहता",
-     "start": 7.909,
-     "end": 8.189
-    },
-    {
-     "text": "है",
-     "start": 8.229,
-     "end": 8.52
+     "text": "yourself",
+     "start": 6.149,
+     "end": 6.789
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "दो साल से एक भी छुट्टी नहीं… क्योंकि मेरे बिना यहाँ कुछ नहीं चलेगा।",
-   "start": 8.76,
-   "end": 14.725,
+   "text": "Two years without a single day off. Because nothing here moves without me.",
+   "start": 7.029,
+   "end": 13.331,
    "words": [
     {
-     "text": "दो",
-     "start": 9.631,
-     "end": 9.791
+     "text": "Two",
+     "start": 8.06,
+     "end": 8.3
     },
     {
-     "text": "साल",
-     "start": 9.951,
-     "end": 10.191
+     "text": "years",
+     "start": 8.54,
+     "end": 8.94
     },
     {
-     "text": "से",
-     "start": 10.271,
-     "end": 10.431
+     "text": "without",
+     "start": 9.02,
+     "end": 9.34
     },
     {
-     "text": "एक",
-     "start": 10.671,
-     "end": 10.911
+     "text": "a",
+     "start": 9.38,
+     "end": 9.42
     },
     {
-     "text": "भी",
-     "start": 10.991,
-     "end": 11.151
+     "text": "single",
+     "start": 9.66,
+     "end": 9.98
     },
     {
-     "text": "छुट्टी",
-     "start": 11.191,
-     "end": 11.431
+     "text": "day",
+     "start": 10.06,
+     "end": 10.22
     },
     {
-     "text": "नहीं",
-     "start": 11.471,
-     "end": 11.871
+     "text": "off",
+     "start": 10.3,
+     "end": 10.98
     },
     {
-     "text": "क्योंकि",
-     "start": 12.484,
-     "end": 12.751
+     "text": "Because",
+     "start": 11.26,
+     "end": 11.5
     },
     {
-     "text": "मेरे",
-     "start": 12.791,
-     "end": 12.991
+     "text": "nothing",
+     "start": 11.66,
+     "end": 11.98
     },
     {
-     "text": "बिना",
-     "start": 13.071,
-     "end": 13.311
+     "text": "here",
+     "start": 12.1,
+     "end": 12.22
     },
     {
-     "text": "यहाँ",
-     "start": 13.391,
-     "end": 13.711
+     "text": "moves",
+     "start": 12.3,
+     "end": 12.62
     },
     {
-     "text": "कुछ",
-     "start": 13.751,
-     "end": 13.951
+     "text": "without",
+     "start": 12.78,
+     "end": 12.94
     },
     {
-     "text": "नहीं",
-     "start": 13.991,
-     "end": 14.111
-    },
-    {
-     "text": "चलेगा",
-     "start": 14.191,
-     "end": 14.725
+     "text": "me",
+     "start": 13.02,
+     "end": 13.331
     }
    ]
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "सारे कर्म हर तरह से प्रकृति के गुणों से ही होते हैं। पर अहंकार से भ्रमित इंसान मान बैठता है: करने वाला मैं हूँ।",
-   "start": 15.045,
-   "end": 24.852,
+   "text": "All actions are done in every way by the qualities of nature. But a person deluded by ego believes: I am the doer.",
+   "start": 13.651,
+   "end": 21.868,
    "words": [
     {
-     "text": "सारे",
-     "start": 15.187,
-     "end": 15.507
+     "text": "All",
+     "start": 13.651,
+     "end": 13.868
     },
     {
-     "text": "कर्म",
-     "start": 15.587,
-     "end": 15.907
+     "text": "actions",
+     "start": 13.948,
+     "end": 14.428
     },
     {
-     "text": "हर",
-     "start": 16.307,
-     "end": 16.467
+     "text": "are",
+     "start": 14.508,
+     "end": 14.588
     },
     {
-     "text": "तरह",
-     "start": 16.547,
-     "end": 16.787
+     "text": "done",
+     "start": 14.708,
+     "end": 14.828
     },
     {
-     "text": "से",
-     "start": 16.867,
-     "end": 17.027
+     "text": "in",
+     "start": 14.908,
+     "end": 15.148
     },
     {
-     "text": "प्रकृति",
-     "start": 17.187,
-     "end": 17.587
+     "text": "every",
+     "start": 15.228,
+     "end": 15.468
     },
     {
-     "text": "के",
-     "start": 17.667,
-     "end": 17.747
+     "text": "way",
+     "start": 15.548,
+     "end": 16.028
     },
     {
-     "text": "गुणों",
-     "start": 17.827,
-     "end": 18.067
+     "text": "by",
+     "start": 16.108,
+     "end": 16.188
     },
     {
-     "text": "से",
-     "start": 18.107,
-     "end": 18.227
+     "text": "the",
+     "start": 16.268,
+     "end": 16.348
     },
     {
-     "text": "ही",
-     "start": 18.267,
-     "end": 18.387
+     "text": "qualities",
+     "start": 16.628,
+     "end": 16.908
     },
     {
-     "text": "होते",
-     "start": 18.427,
-     "end": 18.707
+     "text": "of",
+     "start": 16.988,
+     "end": 17.068
     },
     {
-     "text": "हैं",
-     "start": 18.747,
-     "end": 19.267
+     "text": "nature",
+     "start": 17.148,
+     "end": 17.828
     },
     {
-     "text": "पर",
-     "start": 20.387,
-     "end": 20.547
+     "text": "But",
+     "start": 18.172,
+     "end": 18.188
     },
     {
-     "text": "अहंकार",
-     "start": 20.627,
-     "end": 21.107
+     "text": "a",
+     "start": 18.268,
+     "end": 18.348
     },
     {
-     "text": "से",
-     "start": 21.187,
-     "end": 21.307
+     "text": "person",
+     "start": 18.428,
+     "end": 18.748
     },
     {
-     "text": "भ्रमित",
-     "start": 21.347,
-     "end": 21.667
+     "text": "deluded",
+     "start": 18.828,
+     "end": 19.308
     },
     {
-     "text": "इंसान",
-     "start": 21.707,
-     "end": 22.067
+     "text": "by",
+     "start": 19.388,
+     "end": 19.548
     },
     {
-     "text": "मान",
-     "start": 22.147,
-     "end": 22.387
+     "text": "ego",
+     "start": 19.628,
+     "end": 19.948
     },
     {
-     "text": "बैठता",
-     "start": 22.427,
-     "end": 22.787
+     "text": "believes",
+     "start": 20.068,
+     "end": 20.668
     },
     {
-     "text": "है",
-     "start": 22.827,
-     "end": 23.427
+     "text": "I",
+     "start": 20.908,
+     "end": 20.988
     },
     {
-     "text": "करने",
-     "start": 23.467,
-     "end": 23.747
+     "text": "am",
+     "start": 21.068,
+     "end": 21.228
     },
     {
-     "text": "वाला",
-     "start": 23.827,
-     "end": 24.067
+     "text": "the",
+     "start": 21.308,
+     "end": 21.388
     },
     {
-     "text": "मैं",
-     "start": 24.307,
-     "end": 24.467
-    },
-    {
-     "text": "हूँ",
-     "start": 24.547,
-     "end": 24.852
+     "text": "doer",
+     "start": 21.468,
+     "end": 21.868
     }
    ]
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "यही है वो वाक्य: करने वाला मैं हूँ। और कृष्ण ने इसे तारीफ़ नहीं, भ्रम कहा।",
-   "start": 25.172,
-   "end": 32.068,
+   "text": "That's the sentence: I am the doer. And Krishna didn't call it praise. He called it delusion.",
+   "start": 22.188,
+   "end": 29.289,
    "words": [
     {
-     "text": "यही",
-     "start": 25.244,
-     "end": 25.564
+     "text": "Thats",
+     "start": 22.263,
+     "end": 22.503
     },
     {
-     "text": "है",
-     "start": 25.644,
-     "end": 25.804
+     "text": "the",
+     "start": 22.583,
+     "end": 22.663
     },
     {
-     "text": "वो",
-     "start": 25.844,
-     "end": 25.964
+     "text": "sentence",
+     "start": 22.983,
+     "end": 23.543
     },
     {
-     "text": "वाक्य",
-     "start": 26.004,
-     "end": 26.844
+     "text": "I",
+     "start": 23.783,
+     "end": 23.943
     },
     {
-     "text": "करने",
-     "start": 26.924,
-     "end": 27.244
+     "text": "am",
+     "start": 24.103,
+     "end": 24.263
     },
     {
-     "text": "वाला",
-     "start": 27.324,
-     "end": 27.684
+     "text": "the",
+     "start": 24.303,
+     "end": 24.343
     },
     {
-     "text": "मैं",
-     "start": 27.804,
-     "end": 27.964
+     "text": "doer",
+     "start": 24.423,
+     "end": 25.063
     },
     {
-     "text": "हूँ",
-     "start": 28.044,
-     "end": 28.364
+     "text": "And",
+     "start": 25.436,
+     "end": 25.463
     },
     {
-     "text": "और",
-     "start": 28.844,
-     "end": 28.924
+     "text": "Krishna",
+     "start": 25.543,
+     "end": 25.943
     },
     {
-     "text": "कृष्ण",
-     "start": 29.004,
-     "end": 29.404
+     "text": "didnt",
+     "start": 26.023,
+     "end": 26.343
     },
     {
-     "text": "ने",
-     "start": 29.444,
-     "end": 29.644
+     "text": "call",
+     "start": 26.423,
+     "end": 26.503
     },
     {
-     "text": "इसे",
-     "start": 29.724,
-     "end": 30.044
+     "text": "it",
+     "start": 26.583,
+     "end": 26.663
     },
     {
-     "text": "तारीफ़",
-     "start": 30.084,
-     "end": 30.497
+     "text": "praise",
+     "start": 26.743,
+     "end": 27.503
     },
     {
-     "text": "नहीं",
-     "start": 30.524,
-     "end": 31.244
+     "text": "He",
+     "start": 27.703,
+     "end": 27.863
     },
     {
-     "text": "भ्रम",
-     "start": 31.324,
-     "end": 31.564
+     "text": "called",
+     "start": 27.983,
+     "end": 28.103
     },
     {
-     "text": "कहा",
-     "start": 31.644,
-     "end": 32.068
+     "text": "it",
+     "start": 28.183,
+     "end": 28.263
+    },
+    {
+     "text": "delusion",
+     "start": 28.503,
+     "end": 29.289
     }
    ]
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "मतलब ये नहीं कि काम छोड़ दो। काम पूरे मन से करो… बस ये मत मानो कि सारा पहिया तुम्हीं घुमा रहे हो।",
-   "start": 32.308,
-   "end": 40.394,
+   "text": "That doesn't mean quit working. Work with your whole heart. Just don't believe you alone turn the whole wheel.",
+   "start": 29.529,
+   "end": 36.468,
    "words": [
     {
-     "text": "मतलब",
-     "start": 32.308,
-     "end": 32.704
+     "text": "That",
+     "start": 29.561,
+     "end": 29.721
     },
     {
-     "text": "ये",
-     "start": 32.864,
-     "end": 32.944
+     "text": "doesnt",
+     "start": 29.801,
+     "end": 30.041
     },
     {
-     "text": "नहीं",
-     "start": 33.024,
-     "end": 33.304
+     "text": "mean",
+     "start": 30.121,
+     "end": 30.281
     },
     {
-     "text": "कि",
-     "start": 33.344,
-     "end": 33.504
+     "text": "quit",
+     "start": 30.361,
+     "end": 30.601
     },
     {
-     "text": "काम",
-     "start": 33.544,
-     "end": 33.744
+     "text": "working",
+     "start": 30.681,
+     "end": 31.401
     },
     {
-     "text": "छोड़",
-     "start": 33.824,
-     "end": 34.117
+     "text": "Work",
+     "start": 31.641,
+     "end": 31.881
     },
     {
-     "text": "दो",
-     "start": 34.144,
-     "end": 34.584
+     "text": "with",
+     "start": 31.961,
+     "end": 32.041
     },
     {
-     "text": "काम",
-     "start": 34.997,
-     "end": 35.264
+     "text": "your",
+     "start": 32.121,
+     "end": 32.361
     },
     {
-     "text": "पूरे",
-     "start": 35.344,
-     "end": 35.744
+     "text": "whole",
+     "start": 32.441,
+     "end": 32.681
     },
     {
-     "text": "मन",
-     "start": 35.824,
-     "end": 35.984
+     "text": "heart",
+     "start": 32.761,
+     "end": 33.321
     },
     {
-     "text": "से",
-     "start": 36.064,
-     "end": 36.224
+     "text": "Just",
+     "start": 33.641,
+     "end": 33.881
     },
     {
-     "text": "करो",
-     "start": 36.264,
-     "end": 36.704
+     "text": "dont",
+     "start": 33.921,
+     "end": 34.121
     },
     {
-     "text": "बस",
-     "start": 36.944,
-     "end": 37.264
+     "text": "believe",
+     "start": 34.201,
+     "end": 34.521
     },
     {
-     "text": "ये",
-     "start": 37.344,
-     "end": 37.424
+     "text": "you",
+     "start": 34.601,
+     "end": 34.841
     },
     {
-     "text": "मत",
-     "start": 37.504,
-     "end": 37.664
+     "text": "alone",
+     "start": 35.121,
+     "end": 35.401
     },
     {
-     "text": "मानो",
-     "start": 37.744,
-     "end": 38.144
+     "text": "turn",
+     "start": 35.521,
+     "end": 35.641
     },
     {
-     "text": "कि",
-     "start": 38.224,
-     "end": 38.384
+     "text": "the",
+     "start": 35.681,
+     "end": 35.721
     },
     {
-     "text": "सारा",
-     "start": 38.464,
-     "end": 38.704
+     "text": "whole",
+     "start": 35.801,
+     "end": 35.961
     },
     {
-     "text": "पहिया",
-     "start": 38.784,
-     "end": 39.264
-    },
-    {
-     "text": "तुम्हीं",
-     "start": 39.291,
-     "end": 39.544
-    },
-    {
-     "text": "घुमा",
-     "start": 39.584,
-     "end": 39.784
-    },
-    {
-     "text": "रहे",
-     "start": 39.824,
-     "end": 40.064
-    },
-    {
-     "text": "हो",
-     "start": 40.104,
-     "end": 40.394
+     "text": "wheel",
+     "start": 36.041,
+     "end": 36.468
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक सत्ताईस। एक दिन की छुट्टी ले लो… पहिया चलता रहेगा।",
-   "start": 41.394,
-   "end": 48.561,
+   "text": "Gita, chapter three, verse twenty-seven. Take one Monday off… the wheel will keep turning.",
+   "start": 37.468,
+   "end": 44.226,
    "words": [
     {
-     "text": "गीता",
-     "start": 41.501,
-     "end": 42.221
+     "text": "Gita",
+     "start": 37.518,
+     "end": 38.118
     },
     {
-     "text": "अध्याय",
-     "start": 42.301,
-     "end": 42.701
+     "text": "chapter",
+     "start": 38.318,
+     "end": 38.638
     },
     {
-     "text": "तीन",
-     "start": 42.861,
-     "end": 43.501
+     "text": "three",
+     "start": 38.718,
+     "end": 39.198
     },
     {
-     "text": "श्लोक",
-     "start": 43.541,
-     "end": 43.821
+     "text": "verse",
+     "start": 39.358,
+     "end": 39.518
     },
     {
-     "text": "सत्ताईस",
-     "start": 43.901,
-     "end": 44.621
+     "text": "twentyseven",
+     "start": 39.598,
+     "end": 40.518
     },
     {
-     "text": "एक",
-     "start": 45.181,
-     "end": 45.341
+     "text": "Take",
+     "start": 40.798,
+     "end": 41.038
     },
     {
-     "text": "दिन",
-     "start": 45.421,
-     "end": 45.541
+     "text": "one",
+     "start": 41.118,
+     "end": 41.278
     },
     {
-     "text": "की",
-     "start": 45.581,
-     "end": 45.741
+     "text": "Monday",
+     "start": 41.438,
+     "end": 41.598
     },
     {
-     "text": "छुट्टी",
-     "start": 45.821,
-     "end": 46.141
+     "text": "off",
+     "start": 41.678,
+     "end": 42.198
     },
     {
-     "text": "ले",
-     "start": 46.221,
-     "end": 46.341
+     "text": "the",
+     "start": 42.398,
+     "end": 42.478
     },
     {
-     "text": "लो",
-     "start": 46.381,
-     "end": 47.021
+     "text": "wheel",
+     "start": 42.558,
+     "end": 42.878
     },
     {
-     "text": "पहिया",
-     "start": 47.061,
-     "end": 47.421
+     "text": "will",
+     "start": 42.958,
+     "end": 43.198
     },
     {
-     "text": "चलता",
-     "start": 47.581,
-     "end": 47.901
+     "text": "keep",
+     "start": 43.278,
+     "end": 43.518
     },
     {
-     "text": "रहेगा",
-     "start": 47.941,
-     "end": 48.561
+     "text": "turning",
+     "start": 43.598,
+     "end": 44.226
     }
    ]
   }

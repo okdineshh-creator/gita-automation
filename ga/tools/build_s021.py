@@ -54,17 +54,17 @@ shot("holding", 0, "palace_night",
      [A(x=AX, pose="stand", speech=False, adjust=STRAIN, actions=shake(0.0, 8.0))],
      cam=[[0,AX+10,PAL-330,2.7,1080,"lin"],[1,AX+10,PAL-330,3.0,1080,"inout"]], size="medium",
      fx=wheel(*W1, 130, size=80, mark=60), after=[["chamber_fg",-60]])
-shot("falls apart", at("l01",8), "palace_night",
+shot("falls apart", at("l01",7), "palace_night",
      [A(x=AX, pose="stand", speech=False, adjust=dict(STRAIN, eye=1.0), actions=shake(0.0, 3.0, 0.11) + BLINK(1.0))],
      cam=[[0,AX+8,PAL-HEAD-40,4.6,1080,"lin"],[1,AX+8,PAL-HEAD-40,5.2,1080,"inout"]], size="medium",
      fx=wheel(AX+10, PAL-HEAD-130, 95, size=50, mark=52, t0=1.0))
-shot("krishna quoted", at("l01",11), "gold_army",
+shot("krishna quoted", at("l01",9), "gold_army",
      [K(x=620, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.3,0.6,{"smile":0.9,"nod":4},"soft"],["pose",1.0,0.6,{"arm_near":[62,112],"hn":1},"soft"]]),
       A(x=330, pose="stand", speech=False, adjust=STRAIN, actions=shake(0.0, 4.0))],
      cam=[[0,520,GLD,1.3,FEET,"lin"],[1,470,GLD,1.4,FEET,"inout"]],
      fx=plus(wheel(340, GLD-480, 130, size=70, mark=56, t0=2.0), [{"who":"krishna","joint":"crown","size":110,"base":0.18,"peak":0.7,"period":2.6,"color":COOL}]),
      after=[["dust",1.3,7,30]])
-shot("tells himself", at("l01",18), "seaside_army",
+shot("tells himself", at("l01",14), "seaside_army",
      [A(x=600, face=-1, pose="stand", speech=False, adjust=dict(WORRY, **UP), actions=shake(0.0, 3.5, 0.14) + [["pose",1.2,0.4,{"nod":-12,"brow":2.0}]])],
      cam=[[0,560,SEA-420,2.6,900,"lin"],[1,580,SEA-420,2.9,900,"inout"]], size="medium",
      fx=wheel(590, SEA-480, 130, size=74, mark=56, t0=0.5))
@@ -86,12 +86,12 @@ shot("all actions", at("l03",0,0.5), "cosmic",
      [K(x=540, pose="stand", adjust=CALM, actions=[["open_palms",0.3,0.8,{},"soft"],["pose",1.4,0.6,{"smile":0.9,"nod":-3},"soft"]])],
      cam=[[0,540,COS,1.2,FEET+120,"lin"],[1,540,COS,1.35,FEET+120,"inout"]],
      fx=wheel(540, COS-600, 220, size=90, mark=70, t0=0.8), after=[["bloom",0.0,1.6,540,860,480,0.16]])
-shot("qualities", at("l03",5), "gold_army",
+shot("qualities", at("l03",7), "gold_army",
      [A(x=300, pose="stand", speech=False, adjust=dict(CALM, **DOWN), actions=[["walk",0.0,1.8,{"from":300,"to":420}]]),
       K(x=640, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.6,0.6,{"nod":6},"soft"]])],
      cam=[[0,440,GLD-400,1.9,900,"lin"],[1,460,GLD-400,1.8,900,"inout"]], size="medium",
      fx=wheel(470, GLD-620, 200, n=26, size=90, mark=72, t0=2.3, base=0.5))
-shot("are done", at("l03",9), "seaside_army",
+shot("are done", at("l03",11), "seaside_army",
      [K(x=640, face=-1, pose="stand", adjust=CALM, actions=[["open_palms",0.2,0.7,{},"soft"]])],
      cam=[[0,560,SEA,1.2,FEET,"lin"],[1,600,SEA,1.28,FEET,"inout"]],
      fx=wheel(480, SEA-640, 250, n=28, size=88, mark=70, t0=1.3, base=0.5))
@@ -99,11 +99,11 @@ shot("deluded", at("l03",12), "palace_night",
      [A(x=640, face=-1, pose="stand", speech=False, adjust=STRAIN, actions=shake(0.0, 4.0, 0.12))],
      cam=[[0,630,PAL-330,2.6,1000,"lin"],[1,630,PAL-335,2.9,1000,"inout"]], size="medium",
      fx=wheel(630, PAL-470, 130, size=78, mark=58, t0=0.2), after=[["chamber_fg",-60]])
-shot("believes", at("l03",17), "gold_army",
+shot("believes", at("l03",18), "gold_army",
      [K(x=560, pose="stand", actions=[["pose",0.1,0.8,{"smile":1.0,"nod":-4},"soft"]] + BLINK(1.0))],
      cam=[[0,566,GLD-HEAD+4,5.4,1050,"lin"],[1,564,GLD-HEAD+4,6.0,1050,"out"]], size="medium",
      fx=wheel(566, GLD-HEAD-95, 62, size=40, mark=44, t0=1.1))
-shot("i am the doer", at("l03",20), "seaside_army",
+shot("i am the doer", at("l03",19), "seaside_army",
      [A(x=440, pose="stand", speech=False, adjust=dict(STRAIN, smile=0.4, brow=1.6), actions=shake(0.0, 3.0, 0.13) + [["pose",0.4,0.5,{"nod":-14},"soft"]])],
      cam=[[0,450,SEA-300,2.3,1000,"lin"],[0.3,450,SEA-300,2.7,1000,"whip_in"],[1,450,SEA-305,2.8,1000,"inout"]], size="medium",
      fx=wheel(450, SEA-470, 130, size=74, mark=56, t0=2.6))
@@ -113,16 +113,16 @@ shot("the sentence", at("l04",0), "seaside_army",
       K(x=720, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["pose",0.5,0.6,{"nod":6,"smile":0.6},"soft"]])],
      cam=[[0,470,SEA,1.3,FEET,"lin"],[1,540,SEA,1.38,FEET,"inout"]],
      fx=wheel(385, SEA-480, 130, size=74, mark=56, t0=0.7))
-shot("hands insert", at("l04",4), "palace_night",
+shot("hands insert", at("l04",3), "palace_night",
      [A(x=AX, pose="stand", speech=False, adjust=STRAIN, actions=shake(0.0, 3.0, 0.1))],
      cam=[[0,AX+10,PAL-430,3.2,900,"lin"],[1,AX+10,PAL-440,3.6,900,"inout"]], size="medium",
      fx=wheel(*W1, 130, size=80, mark=62, t0=1.9))
-shot("not praise", at("l04",8), "gold_army",
+shot("not praise", at("l04",7), "gold_army",
      [K(x=640, face=-1, pose="stand", speech=False, adjust=CALM, actions=[["right_hand",0.3,0.6,{},"big"],["pose",1.2,0.5,{"nod":8,"smile":0.4},"soft"]]),
       A(x=420, pose="stand", speech=False, adjust=dict(WORRY, **UP), actions=shake(0.0, 3.5, 0.15))],
      cam=[[0,530,GLD-260,2.0,1020,"lin"],[1,520,GLD-270,2.2,1020,"inout"]], size="medium",
      fx=wheel(425, GLD-480, 125, size=70, mark=54, t0=0.4))
-shot("delusion", at("l04",14), "gold_army",
+shot("delusion", at("l04",16), "gold_army",
      [A(x=440, pose="stand", speech=False, adjust=dict(WORRY, eye=1.0), actions=[["pose",0.2,0.5,{"brow":-0.5,"nod":2,"smile":0.2},"soft"]] + BLINK(0.9))],
      cam=[[0,448,GLD-HEAD+4,5.2,1050,"lin"],[1,446,GLD-HEAD+4,5.9,1050,"inout"]], size="medium",
      fx=wheel(448, GLD-HEAD-95, 62, size=40, mark=44, t0=2.2))
@@ -131,11 +131,11 @@ shot("dont quit", at("l05",0), "gold_army",
      [A(x=520, pose="stand", speech=False, adjust=dict(CALM, **DOWN), actions=[["walk",0.0,2.0,{"from":300,"to":620}],["pose",0.8,0.5,{"smile":0.8},"soft"]])],
      cam=[[0,420,GLD,1.25,FEET,"lin"],[1,600,GLD,1.3,FEET,"inout"]],
      fx=wheel(560, GLD-660, 220, n=28, size=84, mark=66, t0=0.9), after=[["dust",0.4,7,30]])
-shot("whole heart", at("l05",7), "seaside_army",
+shot("whole heart", at("l05",5), "seaside_army",
      [A(x=500, pose="stand", speech=False, adjust=dict(HAPPY, **DOWN), actions=[["open_palms",0.2,0.7,{},"soft"],["pose",1.2,0.5,{"nod":-4,"smile":1.0},"soft"]])],
      cam=[[0,510,SEA-170,2.3,960,"lin"],[1,510,SEA-175,2.55,960,"inout"]], size="medium",
      fx=wheel(505, SEA-500, 130, size=70, mark=54, t0=1.6))
-shot("lowers arms", at("l05",12), "palace_night",
+shot("lowers arms", at("l05",10), "palace_night",
      [A(x=AX, pose="stand", speech=False, adjust=STRAIN, actions=shake(0.0, 0.3, 0.1) + [["pose",0.35,0.8,dict(DOWN, brow=0.0, nod=6, lean=0, smile=0.4),"soft"],["pose",1.2,0.5,{"nod":-8,"smile":0.8},"soft"]])],
      cam=[[0,AX+10,PAL-380,1.9,980,"lin"],[1,AX+10,PAL-390,1.75,980,"inout"]], size="medium",
      fx=wheel(*W1, 130, size=80, mark=60, t0=0.0), after=[["chamber_fg",-60]])

@@ -1,0 +1,7 @@
+clean mix LUFS -17.0
+bed under speech vs between lines: -14.6 dB
+main mix LUFS -14.03526502150089
+final: /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s021/out/s021.mp4 
+clean: /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s021/out/s021_clean.mp4
+
+-> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s021/out/s021_FINAL.mp4 105.7 MB

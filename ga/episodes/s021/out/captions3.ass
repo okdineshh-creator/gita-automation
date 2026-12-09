@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.08,0:00:01.35,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Can't take one Monday
+Dialogue: 2,0:00:01.35,0:00:02.47,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}off without your office
+Dialogue: 2,0:00:02.47,0:00:03.51,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}collapsing?
+Dialogue: 2,0:00:03.51,0:00:04.87,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna quoted the one
+Dialogue: 2,0:00:04.87,0:00:06.98,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}line you keep telling yourself.
+Dialogue: 2,0:00:08.06,0:00:09.38,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Two years{\c&H00FFFFFF} without
+Dialogue: 2,0:00:09.38,0:00:11.26,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}a single {\c&H006AD3FF}day off.{\c&H00FFFFFF}
+Dialogue: 2,0:00:11.26,0:00:12.78,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Because nothing here moves
+Dialogue: 2,0:00:12.78,0:00:13.60,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}without me.
+Dialogue: 2,0:00:13.65,0:00:14.91,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}All actions are done
+Dialogue: 2,0:00:14.91,0:00:16.11,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}in every way
+Dialogue: 2,0:00:16.11,0:00:16.99,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}by the qualities
+Dialogue: 2,0:00:16.99,0:00:18.17,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}of {\c&H006AD3FF}nature.{\c&H00BEE7FF}
+Dialogue: 2,0:00:18.17,0:00:19.39,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}But a person deluded
+Dialogue: 2,0:00:19.39,0:00:20.91,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}by {\c&H006AD3FF}ego{\c&H00BEE7FF} believes:
+Dialogue: 2,0:00:20.91,0:00:22.14,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}I am the {\c&H006AD3FF}doer.{\c&H00BEE7FF}
+Dialogue: 2,0:00:22.26,0:00:23.78,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}That's the {\c&H006AD3FF}sentence:{\c&H00FFFFFF}
+Dialogue: 2,0:00:23.78,0:00:25.44,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}I am the {\c&H006AD3FF}doer.{\c&H00FFFFFF}
+Dialogue: 2,0:00:25.44,0:00:26.58,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}And Krishna didn't call
+Dialogue: 2,0:00:26.58,0:00:27.70,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}it {\c&H006AD3FF}praise.{\c&H00FFFFFF}
+Dialogue: 2,0:00:27.70,0:00:29.48,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}He called it {\c&H006AD3FF}delusion.{\c&H00FFFFFF}
+Dialogue: 2,0:00:29.56,0:00:30.68,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}That doesn't mean quit
+Dialogue: 2,0:00:30.68,0:00:31.64,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}working.
+Dialogue: 2,0:00:31.64,0:00:32.76,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Work with your whole
+Dialogue: 2,0:00:32.76,0:00:33.64,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}heart.
+Dialogue: 2,0:00:33.64,0:00:35.12,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Just don't believe you
+Dialogue: 2,0:00:35.12,0:00:36.82,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}alone turn the whole {\c&H006AD3FF}wheel.{\c&H00FFFFFF}
+Dialogue: 0,0:00:36.50,0:00:44.40,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 3.27
+Dialogue: 1,0:00:36.50,0:00:44.40,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 3.27
+Dialogue: 1,0:00:36.50,0:00:44.40,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:36.65,0:00:44.40,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।
+Dialogue: 1,0:00:36.65,0:00:44.40,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}अहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥
+Dialogue: 1,0:00:36.95,0:00:44.40,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: "I am the doer."

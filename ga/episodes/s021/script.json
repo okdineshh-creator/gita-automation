@@ -19,112 +19,107 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "एक दिन छुट्टी ले लो तो लगता है सब बिखर जाएगा? कृष्ण ने वो एक वाक्य बताया था जो इंसान ख़ुद से कहता रहता है।",
-   "en": "Take one day off and it feels like everything will fall apart? Krishna quoted the one sentence a person keeps telling himself.",
+   "text": "Can't take one Monday off without your office collapsing? Krishna quoted the one line you keep telling yourself.",
+   "en": "Can't take one Monday off without your office collapsing? Krishna quoted the one line you keep telling yourself.",
    "source": "modern illustration, not a Mahabharata event (the viewer who never takes a day off); the sentence itself is from Gita 3.27",
-   "tts": "[curious] एक दिन छुट्टी ले लो तो लगता है सब बिखर जाएगा? [warmly] कृष्ण ने वो एक वाक्य बताया था जो इंसान ख़ुद से कहता रहता है।",
+   "tts": "[curious] Can't take one Monday off without your office collapsing? [calm] Krishna quoted the one line you keep telling yourself.",
    "cap": [
     [
-     "Take one day off",
+     "Can't take one Monday",
      0
     ],
     [
-     "and it feels like",
-     5
+     "off without your office",
+     4
     ],
     [
-     "it all falls apart?",
+     "collapsing?",
      8
     ],
     [
-     "Krishna quoted",
-     11
+     "Krishna quoted the one",
+     9
     ],
     [
-     "the one sentence",
+     "line you keep telling yourself.",
      13
-    ],
-    [
-     "a person keeps",
-     18
-    ],
-    [
-     "telling himself.",
-     20
     ]
-   ]
+   ],
+   "hi": "एक दिन छुट्टी ले लो तो लगता है सब बिखर जाएगा? कृष्ण ने वो एक वाक्य बताया था जो इंसान ख़ुद से कहता रहता है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "दो साल से एक भी छुट्टी नहीं… क्योंकि मेरे बिना यहाँ कुछ नहीं चलेगा।",
-   "en": "Not a single day off in two years… because nothing here will move without me.",
+   "text": "Two years without a single day off. Because nothing here moves without me.",
+   "en": "Two years without a single day off. Because nothing here moves without me.",
    "source": "modern illustration, not a Mahabharata event (the viewer who never takes a day off)",
-   "tts": "[sighs] दो साल से एक भी छुट्टी नहीं… [frustrated] क्योंकि मेरे बिना यहाँ कुछ नहीं चलेगा।",
+   "tts": "[sighs] Two years without a single day off. Because nothing here moves without me.",
    "cap": [
     [
-     "Two years,",
+     "Two years without",
      0
     ],
     [
-     "not one day off…",
+     "a single day off.",
      3
     ],
     [
-     "because without me",
+     "Because nothing here moves",
      7
     ],
     [
-     "nothing here will move.",
-     10
+     "without me.",
+     11
     ]
-   ]
+   ],
+   "hi": "दो साल से एक भी छुट्टी नहीं… क्योंकि मेरे बिना यहाँ कुछ नहीं चलेगा।"
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "सारे कर्म हर तरह से प्रकृति के गुणों से ही होते हैं। पर अहंकार से भ्रमित इंसान मान बैठता है: करने वाला मैं हूँ।",
+   "text": "All actions are done in every way by the qualities of nature. But a person deluded by ego believes: I am the doer.",
    "en": "All actions are done in every way by the qualities of nature. But a person deluded by ego believes: I am the doer.",
    "source": "Gita 3.27 (paraphrase)",
-   "tts": "[calm] सारे कर्म हर तरह से प्रकृति के गुणों से ही होते हैं। [gentle laugh] पर अहंकार से भ्रमित इंसान मान बैठता है: करने वाला मैं हूँ।",
+   "tts": "[calm] All actions are done in every way by the qualities of nature. [determined] But a person deluded by ego believes: I am the doer.",
    "cap": [
     [
-     "All actions,",
+     "All actions are done",
      0
     ],
     [
-     "in every way,",
-     2
+     "in every way",
+     4
     ],
     [
-     "by nature's qualities",
-     5
+     "by the qualities",
+     7
     ],
     [
-     "alone are done.",
-     9
+     "of nature.",
+     10
     ],
     [
-     "But one deluded by ego",
+     "But a person deluded",
      12
     ],
     [
-     "believes:",
-     17
+     "by ego believes:",
+     16
     ],
     [
      "I am the doer.",
-     20
+     19
     ]
-   ]
+   ],
+   "hi": "सारे कर्म हर तरह से प्रकृति के गुणों से ही होते हैं। पर अहंकार से भ्रमित इंसान मान बैठता है: करने वाला मैं हूँ।"
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "यही है वो वाक्य: करने वाला मैं हूँ। और कृष्ण ने इसे तारीफ़ नहीं, भ्रम कहा।",
-   "en": "That is the sentence: I am the doer. And Krishna did not call it praise. He called it delusion.",
+   "text": "That's the sentence: I am the doer. And Krishna didn't call it praise. He called it delusion.",
+   "en": "That's the sentence: I am the doer. And Krishna didn't call it praise. He called it delusion.",
    "source": "narrator naming the sentence from Gita 3.27 (vimudhatma = deluded)",
-   "tts": "[playful] यही है वो वाक्य: करने वाला मैं हूँ। [calm] और कृष्ण ने इसे तारीफ़ नहीं, भ्रम कहा।",
+   "tts": "[curious] That's the sentence: I am the doer. [calm] And Krishna didn't call it praise. He called it delusion.",
    "cap": [
     [
      "That's the sentence:",
@@ -132,85 +127,91 @@
     ],
     [
      "I am the doer.",
-     4
+     3
     ],
     [
-     "And Krishna",
-     8
+     "And Krishna didn't call",
+     7
     ],
     [
-     "did not call it praise.",
-     10
+     "it praise.",
+     11
     ],
     [
      "He called it delusion.",
-     14
+     13
     ]
-   ]
+   ],
+   "hi": "यही है वो वाक्य: करने वाला मैं हूँ। और कृष्ण ने इसे तारीफ़ नहीं, भ्रम कहा।"
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "मतलब ये नहीं कि काम छोड़ दो। काम पूरे मन से करो… बस ये मत मानो कि सारा पहिया तुम्हीं घुमा रहे हो।",
-   "en": "That doesn't mean quit working. Work with your whole heart… just don't believe you alone are turning the whole wheel.",
+   "text": "That doesn't mean quit working. Work with your whole heart. Just don't believe you alone turn the whole wheel.",
+   "en": "That doesn't mean quit working. Work with your whole heart. Just don't believe you alone turn the whole wheel.",
    "source": "narrator's honesty line: 3.27 is not a call to stop working (Krishna urges action elsewhere, e.g. 3.8)",
-   "tts": "[reassuring] मतलब ये नहीं कि काम छोड़ दो। [warmly] काम पूरे मन से करो… बस ये मत मानो कि सारा पहिया तुम्हीं घुमा रहे हो।",
+   "tts": "[reassuring] That doesn't mean quit working. Work with your whole heart. [warmly] Just don't believe you alone turn the whole wheel.",
    "cap": [
     [
-     "That doesn't mean",
+     "That doesn't mean quit",
      0
     ],
     [
-     "quit working.",
+     "working.",
      4
     ],
     [
-     "Work with your whole heart…",
-     7
+     "Work with your whole",
+     5
     ],
     [
-     "just don't believe",
-     12
+     "heart.",
+     9
     ],
     [
-     "that the whole wheel",
-     17
+     "Just don't believe you",
+     10
     ],
     [
-     "is turned by you alone.",
-     19
+     "alone turn the whole wheel.",
+     14
     ]
    ],
-   "gap": 1.0
+   "gap": 1.0,
+   "hi": "मतलब ये नहीं कि काम छोड़ दो। काम पूरे मन से करो… बस ये मत मानो कि सारा पहिया तुम्हीं घुमा रहे हो।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक सत्ताईस। एक दिन की छुट्टी ले लो… पहिया चलता रहेगा।",
-   "en": "Gita, chapter three, verse twenty-seven. Take one day off… the wheel will keep turning.",
-   "tts": "[calm] गीता, अध्याय तीन, श्लोक सत्ताईस। [warmly] एक दिन की छुट्टी ले लो… पहिया चलता रहेगा।",
+   "text": "Gita, chapter three, verse twenty-seven. Take one Monday off… the wheel will keep turning.",
+   "en": "Gita, chapter three, verse twenty-seven. Take one Monday off… the wheel will keep turning.",
+   "tts": "[calm] Gita, chapter three, verse twenty-seven. [warmly] Take one Monday off… the wheel will keep turning.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Take one day off…",
+     "Take one Monday off…",
      5
     ],
     [
-     "the wheel keeps turning.",
-     11
+     "the wheel will keep turning.",
+     9
     ]
    ],
    "verse_card": {
     "ref_en": "Bhagavad Gita 3.27",
     "sa": "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः ।\nअहङ्कारविमूढात्मा कर्ताहमिति मन्यते ॥",
     "en": "All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: \"I am the doer.\""
-   }
+   },
+   "hi": "गीता, अध्याय तीन, श्लोक सत्ताईस। एक दिन की छुट्टी ले लो… पहिया चलता रहेगा।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

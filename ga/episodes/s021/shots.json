@@ -1047,7 +1047,7 @@
    "name": "falls apart",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1561,7 +1561,7 @@
    "name": "krishna quoted",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 9,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -2149,7 +2149,7 @@
    "name": "tells himself",
    "at": {
     "line": "l01",
-    "word": 18,
+    "word": 14,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -3258,7 +3258,7 @@
    "name": "qualities",
    "at": {
     "line": "l03",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -3335,7 +3335,7 @@
    "name": "are done",
    "at": {
     "line": "l03",
-    "word": 9,
+    "word": 11,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -3977,7 +3977,7 @@
    "name": "believes",
    "at": {
     "line": "l03",
-    "word": 17,
+    "word": 18,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -4035,7 +4035,7 @@
    "name": "i am the doer",
    "at": {
     "line": "l03",
-    "word": 20,
+    "word": 19,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -4978,7 +4978,7 @@
    "name": "hands insert",
    "at": {
     "line": "l04",
-    "word": 4,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -5507,7 +5507,7 @@
    "name": "not praise",
    "at": {
     "line": "l04",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -5968,7 +5968,7 @@
    "name": "delusion",
    "at": {
     "line": "l04",
-    "word": 14,
+    "word": 16,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -6104,7 +6104,7 @@
    "name": "whole heart",
    "at": {
     "line": "l05",
-    "word": 7,
+    "word": 5,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -6169,7 +6169,7 @@
    "name": "lowers arms",
    "at": {
     "line": "l05",
-    "word": 12,
+    "word": 10,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -6381,7 +6381,7 @@
   },
   {
    "name": "card",
-   "at": 40.416666666666664,
+   "at": 36.5,
    "set": "cosmic",
    "camera": [
     [
@@ -6428,7 +6428,7 @@
   },
   {
    "name": "loop",
-   "at": 48.733333333333334,
+   "at": 44.4,
    "loop": true
   }
  ]
