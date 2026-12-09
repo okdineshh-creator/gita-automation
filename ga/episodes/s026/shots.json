@@ -205,7 +205,7 @@
    "name": "chest",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -268,7 +268,7 @@
    "name": "krishna took",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 9,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -317,7 +317,7 @@
    "name": "full security",
    "at": {
     "line": "l01",
-    "word": 16,
+    "word": 12,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -383,7 +383,7 @@
    "name": "which people",
    "at": {
     "line": "l01",
-    "word": 23,
+    "word": 18,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -446,7 +446,7 @@
    "name": "fifth",
    "at": {
     "line": "l02",
-    "word": 0,
+    "word": 1,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -493,7 +493,7 @@
    "name": "first",
    "at": {
     "line": "l02",
-    "word": 4,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -542,7 +542,7 @@
    "name": "shoulders",
    "at": {
     "line": "l02",
-    "word": 8,
+    "word": 10,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -685,7 +685,7 @@
    "name": "emi paid",
    "at": {
     "line": "l03",
-    "word": 6,
+    "word": 3,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -741,7 +741,7 @@
    "name": "promise",
    "at": {
     "line": "l03",
-    "word": 11,
+    "word": 9,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -803,7 +803,7 @@
    "name": "condition",
    "at": {
     "line": "l03",
-    "word": 13,
+    "word": 12,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -918,7 +918,7 @@
    "name": "me alone",
    "at": {
     "line": "l04",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -954,7 +954,7 @@
    "name": "ever joined",
    "at": {
     "line": "l04",
-    "word": 14,
+    "word": 13,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1033,7 +1033,7 @@
    "name": "lifts off",
    "at": {
     "line": "l04",
-    "word": 20,
+    "word": 19,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1090,7 +1090,7 @@
    "name": "i carry",
    "at": {
     "line": "l04",
-    "word": 25,
+    "word": 24,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1199,7 +1199,7 @@
    "name": "the work",
    "at": {
     "line": "l05",
-    "word": 4,
+    "word": 5,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1274,7 +1274,7 @@
    "name": "mind rests",
    "at": {
     "line": "l05",
-    "word": 8,
+    "word": 10,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1322,7 +1322,7 @@
    "name": "he carries",
    "at": {
     "line": "l05",
-    "word": 15,
+    "word": 16,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1390,7 +1390,7 @@
   },
   {
    "name": "card",
-   "at": 49.61666666666667,
+   "at": 48.63333333333333,
    "set": "forest_clearing",
    "camera": [
     [
@@ -1431,7 +1431,7 @@
   },
   {
    "name": "loop",
-   "at": 58.266666666666666,
+   "at": 57.13333333333333,
    "loop": true
   }
  ]
