@@ -25,3 +25,7 @@ shot 23 all three                   113 fr 0.9s/fr black=0 pops=0 still=0
 shot 20 the chair                   218 fr 0.667s/fr black=0 pops=0 still=0
 shot 24 card                        468 fr 0.332s/fr black=0 pops=0 still=0
 joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s029/picture3.mp4 | shots needing a look: none
+25 shots, 2 to render, 23 reused
+shot 12 only told                    48 fr 0.252s/fr black=0 pops=0 still=0
+shot 13 how the wise see             81 fr 0.392s/fr black=0 pops=0 still=0
+joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s029/picture3.mp4 | shots needing a look: none

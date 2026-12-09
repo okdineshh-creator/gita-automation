@@ -98,14 +98,14 @@
  "13": {
   "i": 12,
   "name": "how the wise see",
-  "t0": 21.616666666666667,
+  "t0": 20.666666666666668,
   "t1": 22.016666666666666,
-  "frames": 24,
-  "sec_per_frame": 1.483,
+  "frames": 81,
+  "sec_per_frame": 0.392,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 1.9543
+  "motion_med": 1.7869
  },
  "14": {
   "i": 13,
@@ -171,13 +171,13 @@
   "i": 11,
   "name": "only told",
   "t0": 19.866666666666667,
-  "t1": 21.616666666666667,
-  "frames": 105,
-  "sec_per_frame": 0.864,
+  "t1": 20.666666666666668,
+  "frames": 48,
+  "sec_per_frame": 0.252,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 1.8986
+  "motion_med": 2.2564
  },
  "19": {
   "i": 18,

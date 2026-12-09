@@ -108,7 +108,7 @@ shot("only told", at("l03",6), "dwaraka",
      [A(x=560, face=-1, pose="stand", speech=False, adjust=dict(WORRY, eye=1.0), actions=[["pose",0.3,0.5,{"brow":0.4,"nod":2},"soft"]] + BLINK(1.2))],
      cam=[[0,552,DW-HEAD+4,5.6,1050,"lin"],[1,552,DW-HEAD+4,6.2,1050,"inout"]], size="medium",
      fx={"spark":{"size":36,"flutter":1.0,"trail":0.5,"color":WHITE,"path":[[0,640,DW-HEAD-90],[1.2,598,DW-HEAD-60,{"ease":"inout","arc":14}],[3,594,DW-HEAD-60]]}})
-shot("how the wise see", at("l03",12), "forest_ashram",
+shot("how the wise see", at("l03",9), "forest_ashram",
      [K(x=640, face=-1, pose="stand", actions=[["right_hand",0.2,0.6,{},"soft"],["pose",0.8,0.5,{"smile":0.9,"nod":5},"soft"]] + BLINK(1.3))],
      cam=[[0,600,FA-330,2.5,1080,"lin"],[0.3,600,FA-330,2.9,1080,"whip_in"],[1,600,FA-335,3.0,1080,"inout"]], size="medium",
      fx={"glints":[crown("krishna", size=90)]})

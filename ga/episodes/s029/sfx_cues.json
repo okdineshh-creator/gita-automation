@@ -214,7 +214,7 @@
   "t": 16.48,
   "sound": "amb_night",
   "gain": 0.36,
-  "dur": 5.317,
+  "dur": 4.367,
   "fade": 0.25
  },
  {
@@ -265,22 +265,28 @@
   "pan_to": 0.0
  },
  {
+  "t": 20.547,
+  "sound": "amb_forest",
+  "gain": 0.36,
+  "dur": 1.65,
+  "fade": 0.25
+ },
+ {
+  "t": 20.667,
+  "sound": "whoosh_deep",
+  "gain": 0.3,
+  "pan": 0.0
+ },
+ {
   "t": 20.867,
   "sound": "glint",
   "gain": 0.28,
   "pan": 0.2
  },
  {
-  "t": 21.497,
-  "sound": "amb_forest",
-  "gain": 0.36,
-  "dur": 0.7,
-  "fade": 0.25
- },
- {
-  "t": 21.617,
-  "sound": "whoosh_deep",
-  "gain": 0.3,
+  "t": 21.067,
+  "sound": "bell_soft",
+  "gain": 0.28,
   "pan": 0.0
  },
  {
@@ -289,12 +295,6 @@
   "gain": 0.42,
   "dur": 3.85,
   "fade": 0.25
- },
- {
-  "t": 22.017,
-  "sound": "bell_soft",
-  "gain": 0.28,
-  "pan": 0.0
  },
  {
   "t": 22.017,
