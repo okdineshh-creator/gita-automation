@@ -165,5 +165,291 @@
     "notes": [
       "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on 3 attempts; no video created. Instagram posted."
     ]
+  },
+  {
+    "id": "s011",
+    "slot_ist": "2026-12-09T17:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s012",
+    "slot_ist": "2026-12-09T20:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s013",
+    "slot_ist": "2026-12-09T22:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s014",
+    "slot_ist": "2026-12-10T07:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s015",
+    "slot_ist": "2026-12-10T10:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s016",
+    "slot_ist": "2026-12-10T13:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s017",
+    "slot_ist": "2026-12-10T17:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s018",
+    "slot_ist": "2026-12-10T20:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s019",
+    "slot_ist": "2026-12-10T22:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s020",
+    "slot_ist": "2026-12-11T07:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s021",
+    "slot_ist": "2026-12-11T10:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s022",
+    "slot_ist": "2026-12-11T13:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s023",
+    "slot_ist": "2026-12-11T17:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s024",
+    "slot_ist": "2026-12-11T20:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s025",
+    "slot_ist": "2026-12-11T22:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s026",
+    "slot_ist": "2026-12-12T07:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s027",
+    "slot_ist": "2026-12-12T10:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s028",
+    "slot_ist": "2026-12-12T13:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s029",
+    "slot_ist": "2026-12-12T17:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s030",
+    "slot_ist": "2026-12-12T20:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s031",
+    "slot_ist": "2026-12-12T22:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
+  },
+  {
+    "id": "s032",
+    "slot_ist": "2026-12-13T07:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "YT_PENDING_OWN_PROJECT",
+      "url": null,
+      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+    },
+    "notes": [
+      "Instagram only via slot poster"
+    ]
   }
 ]
