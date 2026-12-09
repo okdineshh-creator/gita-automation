@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.16,0:00:01.52,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Back from {\c&H006AD3FF}Goa,{\c&H00FFFFFF}
+Dialogue: 2,0:00:01.52,0:00:02.48,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}but {\c&H006AD3FF}sadder{\c&H00FFFFFF}
+Dialogue: 2,0:00:02.48,0:00:03.74,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}than before you left?
+Dialogue: 2,0:00:04.75,0:00:05.31,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Three days
+Dialogue: 2,0:00:05.31,0:00:07.95,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}of {\c&H006AD3FF}beaches{\c&H00FFFFFF} and laughing.
+Dialogue: 2,0:00:07.95,0:00:08.99,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Then the room
+Dialogue: 2,0:00:08.99,0:00:10.06,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}goes {\c&H006AD3FF}quiet.{\c&H00FFFFFF}
+Dialogue: 2,0:00:10.19,0:00:11.07,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}So you book
+Dialogue: 2,0:00:11.07,0:00:12.27,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the next {\c&H006AD3FF}trip.{\c&H00FFFFFF}
+Dialogue: 2,0:00:12.27,0:00:12.67,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}That one
+Dialogue: 2,0:00:12.67,0:00:13.59,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}ends{\c&H00FFFFFF} too.
+Dialogue: 2,0:00:13.64,0:00:14.49,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Krishna{\c&H00FFFFFF} named
+Dialogue: 2,0:00:14.49,0:00:15.37,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}two things
+Dialogue: 2,0:00:15.37,0:00:16.49,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}built into pleasures
+Dialogue: 2,0:00:16.49,0:00:17.68,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}of the {\c&H006AD3FF}senses.{\c&H00FFFFFF}
+Dialogue: 2,0:00:17.81,0:00:19.33,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Son of {\c&H006AD3FF}Kunti,{\c&H00BEE7FF}
+Dialogue: 2,0:00:19.33,0:00:19.97,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the {\c&H006AD3FF}delights{\c&H00BEE7FF}
+Dialogue: 2,0:00:19.97,0:00:21.57,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}born of {\c&H006AD3FF}contact{\c&H00BEE7FF}
+Dialogue: 2,0:00:21.57,0:00:22.29,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}are the very
+Dialogue: 2,0:00:22.29,0:00:23.80,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}birthplace of {\c&H006AD3FF}pain.{\c&H00BEE7FF}
+Dialogue: 2,0:00:23.86,0:00:24.22,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}They have
+Dialogue: 2,0:00:24.22,0:00:25.30,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}a {\c&H006AD3FF}beginning…{\c&H00BEE7FF}
+Dialogue: 2,0:00:25.30,0:00:26.58,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and an {\c&H006AD3FF}end.{\c&H00BEE7FF}
+Dialogue: 2,0:00:26.58,0:00:27.22,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The {\c&H006AD3FF}wise{\c&H00BEE7FF}
+Dialogue: 2,0:00:27.22,0:00:28.14,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}do not {\c&H006AD3FF}rejoice{\c&H00BEE7FF}
+Dialogue: 2,0:00:28.14,0:00:28.78,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}in them.
+Dialogue: 2,0:00:28.83,0:00:29.76,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}A {\c&H006AD3FF}beginning{\c&H00FFFFFF}
+Dialogue: 2,0:00:29.76,0:00:30.88,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and an {\c&H006AD3FF}end.{\c&H00FFFFFF}
+Dialogue: 2,0:00:30.88,0:00:31.56,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Every {\c&H006AD3FF}trip{\c&H00FFFFFF}
+Dialogue: 2,0:00:31.56,0:00:32.41,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}has {\c&H006AD3FF}both.{\c&H00FFFFFF}
+Dialogue: 2,0:00:32.53,0:00:33.89,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}That's my reading,
+Dialogue: 2,0:00:33.89,0:00:34.37,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}not a rule
+Dialogue: 2,0:00:34.37,0:00:35.49,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}against trips.
+Dialogue: 2,0:00:35.49,0:00:36.69,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Enjoy them.
+Dialogue: 2,0:00:36.69,0:00:37.65,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Just don't rest
+Dialogue: 2,0:00:37.65,0:00:38.73,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your {\c&H006AD3FF}joy{\c&H00FFFFFF} there.
+Dialogue: 0,0:00:38.53,0:00:46.27,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 5.22
+Dialogue: 1,0:00:38.53,0:00:46.27,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 5.22
+Dialogue: 1,0:00:38.53,0:00:46.27,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:38.68,0:00:46.27,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।
+Dialogue: 1,0:00:38.68,0:00:46.27,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥
+Dialogue: 1,0:00:38.98,0:00:46.27,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}The delights that are contact-born, they are verily wombs of pain, for they have beginning and ending, O Kaunteya; not in them may rejoice the wise.
