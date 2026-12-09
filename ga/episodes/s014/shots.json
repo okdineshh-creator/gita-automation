@@ -57,7 +57,7 @@
    "name": "right",
    "at": {
     "line": "l01",
-    "word": 2,
+    "word": 1,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -116,7 +116,7 @@
    "name": "or study",
    "at": {
     "line": "l01",
-    "word": 4,
+    "word": 2,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -185,7 +185,7 @@
    "name": "year gone",
    "at": {
     "line": "l01",
-    "word": 6,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -236,7 +236,7 @@
    "name": "arjuna told",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 9,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -329,7 +329,7 @@
    "name": "one way",
    "at": {
     "line": "l01",
-    "word": 17,
+    "word": 13,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -514,7 +514,7 @@
    "name": "choose nothing",
    "at": {
     "line": "l02",
-    "word": 11,
+    "word": 9,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -641,7 +641,7 @@
    "name": "my mind",
    "at": {
     "line": "l03",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -704,7 +704,7 @@
    "name": "for certain",
    "at": {
     "line": "l03",
-    "word": 11,
+    "word": 7,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -783,7 +783,7 @@
    "name": "do me good",
    "at": {
     "line": "l03",
-    "word": 17,
+    "word": 14,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -965,7 +965,7 @@
    "name": "better",
    "at": {
     "line": "l04",
-    "word": 7,
+    "word": 8,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1103,7 +1103,7 @@
    "name": "your body",
    "at": {
     "line": "l05",
-    "word": 5,
+    "word": 3,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1418,7 +1418,7 @@
    "name": "path clear",
    "at": {
     "line": "l07",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1523,11 +1523,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l08",
-    "word": 0,
-    "lead": 0.06
-   },
+   "at": 43.78333333333333,
    "set": "cosmic",
    "camera": [
     [
@@ -1630,7 +1626,7 @@
   },
   {
    "name": "loop",
-   "at": 55.233333333333334,
+   "at": 51.4,
    "loop": true
   }
  ]

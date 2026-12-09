@@ -1,155 +1,139 @@
 {
  "l01": [
   [
-   "Switch jobs,",
+   "Job,",
    0
   ],
   [
-   "start a business,",
-   2
+   "business,",
+   1
   ],
   [
    "or study?",
+   2
+  ],
+  [
+   "You wasted twelve months",
    4
   ],
   [
-   "A year gone",
-   6
-  ],
-  [
-   "just thinking.",
+   "deciding?",
    8
   ],
   [
-   "Arjuna too",
-   10
+   "Arjuna too asked Krishna:",
+   9
   ],
   [
-   "told Krishna:",
+   "just tell me one way.",
    13
-  ],
-  [
-   "just tell me",
-   17
-  ],
-  [
-   "one way.",
-   18
   ]
  ],
  "l02": [
   [
-   "Every path looks good,",
+   "Every path looks good.",
    0
   ],
   [
-   "every path",
-   5
+   "Every path has",
+   4
   ],
   [
-   "has a fear in it.",
-   8
+   "its fear.",
+   7
   ],
   [
    "So you…",
+   9
+  ],
+  [
+   "choose nothing.",
    11
-  ],
-  [
-   "choose nothing",
-   13
-  ],
-  [
-   "at all.",
-   16
   ]
  ],
  "l03": [
   [
-   "These tangled words",
+   "Your tangled words",
    0
   ],
   [
-   "of yours",
-   4
+   "are confusing my mind.",
+   3
   ],
   [
-   "are spinning my mind.",
-   6
+   "Decide,",
+   7
   ],
   [
-   "Tell me, for certain,",
+   "and tell me",
+   8
+  ],
+  [
+   "the one thing",
    11
   ],
   [
-   "just one thing",
-   13
-  ],
-  [
    "that will do me good.",
-   17
+   14
   ]
  ],
  "l04": [
   [
-   "Do your",
+   "You do your appointed",
    0
   ],
   [
-   "appointed work.",
-   2
+   "work.",
+   4
   ],
   [
-   "Doing",
-   3
+   "Action is better than",
+   5
   ],
   [
-   "is better",
-   7
-  ],
-  [
-   "than not doing.",
+   "doing nothing.",
    9
   ]
  ],
  "l05": [
   [
-   "Doing nothing,",
+   "Without action,",
    0
   ],
   [
-   "not even your body",
-   5
+   "even your body could",
+   2
   ],
   [
-   "could be kept going.",
-   8
+   "not be kept going.",
+   6
   ]
  ],
  "l06": [
   [
-   "Meaning:",
+   "Endless thinking is also",
    0
   ],
   [
-   "thinking forever",
-   1
-  ],
-  [
-   "is also a decision…",
-   3
+   "a decision…",
+   4
   ],
   [
    "just the most expensive one.",
-   7
+   6
   ]
  ],
  "l07": [
   [
-   "Pick one path today,",
+   "Today,",
    0
   ],
   [
-   "and take one step.",
+   "pick one path.",
+   1
+  ],
+  [
+   "And take one step.",
    4
   ],
   [
@@ -157,8 +141,8 @@
    8
   ],
   [
-   "by walking it,",
-   9
+   "by walking,",
+   12
   ],
   [
    "not by thinking.",
@@ -175,8 +159,12 @@
    5
   ],
   [
-   "job, business,",
+   "job,",
    6
+  ],
+  [
+   "business,",
+   7
   ],
   [
    "or study?",

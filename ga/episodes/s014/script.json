@@ -19,207 +19,197 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "नौकरी बदलूँ, बिज़नेस करूँ, या पढ़ाई? सोचते-सोचते साल निकल गया। अर्जुन ने भी कृष्ण से कहा था — बस एक रास्ता बताओ।",
-   "en": "Switch jobs, start a business, or study? A year gone just thinking. Arjuna too told Krishna: just tell me one way.",
+   "text": "Job, business, or study? You wasted twelve months deciding? Arjuna too asked Krishna: just tell me one way.",
+   "en": "Job, business, or study? You wasted twelve months deciding? Arjuna too asked Krishna: just tell me one way.",
    "source": "modern illustration (the viewer's career choice), request drawn from Gita 3.2",
    "cap": [
     [
-     "Switch jobs,",
+     "Job,",
      0
     ],
     [
-     "start a business,",
-     2
+     "business,",
+     1
     ],
     [
      "or study?",
+     2
+    ],
+    [
+     "You wasted twelve months",
      4
     ],
     [
-     "A year gone",
-     6
-    ],
-    [
-     "just thinking.",
+     "deciding?",
      8
     ],
     [
-     "Arjuna too",
-     10
+     "Arjuna too asked Krishna:",
+     9
     ],
     [
-     "told Krishna:",
+     "just tell me one way.",
      13
-    ],
-    [
-     "just tell me",
-     17
-    ],
-    [
-     "one way.",
-     18
     ]
    ],
-   "tts": "[anxious] नौकरी बदलूँ, बिज़नेस करूँ, या पढ़ाई? [sighs] सोचते-सोचते साल निकल गया। [curious] अर्जुन ने भी कृष्ण से कहा था — बस एक रास्ता बताओ।"
+   "tts": "[worried] Job, business, or study? You wasted twelve months deciding? [calm] Arjuna too asked Krishna: just tell me one way.",
+   "hi": "नौकरी बदलूँ, बिज़नेस करूँ, या पढ़ाई? सोचते-सोचते साल निकल गया। अर्जुन ने भी कृष्ण से कहा था — बस एक रास्ता बताओ।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "हर रास्ता अच्छा लगता है, हर रास्ते में डर भी है। तो तुम… कुछ भी नहीं चुनते।",
-   "en": "Every path looks good, every path has a fear in it. So you… choose nothing at all.",
+   "text": "Every path looks good. Every path has its fear. So you… choose nothing.",
+   "en": "Every path looks good. Every path has its fear. So you… choose nothing.",
    "cap": [
     [
-     "Every path looks good,",
+     "Every path looks good.",
      0
     ],
     [
-     "every path",
-     5
+     "Every path has",
+     4
     ],
     [
-     "has a fear in it.",
-     8
+     "its fear.",
+     7
     ],
     [
      "So you…",
+     9
+    ],
+    [
+     "choose nothing.",
      11
-    ],
-    [
-     "choose nothing",
-     13
-    ],
-    [
-     "at all.",
-     16
     ]
    ],
-   "tts": "[worried] हर रास्ता अच्छा लगता है, हर रास्ते में डर भी है। [frustrated] तो तुम… कुछ भी नहीं चुनते।"
+   "tts": "[sighs] Every path looks good. Every path has its fear. [worried] So you… choose nothing.",
+   "hi": "हर रास्ता अच्छा लगता है, हर रास्ते में डर भी है। तो तुम… कुछ भी नहीं चुनते।"
   },
   {
    "id": "l03",
    "who": "arjuna",
-   "text": "तुम्हारी इन उलझी हुई बातों से मेरी बुद्धि चकरा रही है। पक्का करके बस एक बात बताओ, जिससे मेरा भला हो।",
-   "en": "These tangled words of yours are spinning my mind. Tell me just one thing, for certain, that will do me good.",
+   "text": "Your tangled words are confusing my mind. Decide, and tell me the one thing that will do me good.",
+   "en": "Your tangled words are confusing my mind. Decide, and tell me the one thing that will do me good.",
    "source": "Gita 3.2 (paraphrase)",
    "cap": [
     [
-     "These tangled words",
+     "Your tangled words",
      0
     ],
     [
-     "of yours",
-     4
+     "are confusing my mind.",
+     3
     ],
     [
-     "are spinning my mind.",
-     6
+     "Decide,",
+     7
     ],
     [
-     "Tell me, for certain,",
+     "and tell me",
+     8
+    ],
+    [
+     "the one thing",
      11
     ],
     [
-     "just one thing",
-     13
-    ],
-    [
      "that will do me good.",
-     17
+     14
     ]
    ],
-   "tts": "[frustrated] तुम्हारी इन उलझी हुई बातों से मेरी बुद्धि चकरा रही है। [anxious] पक्का करके बस एक बात बताओ, जिससे मेरा भला हो।"
+   "tts": "[worried] Your tangled words are confusing my mind. [determined] Decide, and tell me the one thing that will do me good.",
+   "hi": "तुम्हारी इन उलझी हुई बातों से मेरी बुद्धि चकरा रही है। पक्का करके बस एक बात बताओ, जिससे मेरा भला हो।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "तुम अपना तय कर्म करो। कर्म करना, कुछ न करने से बेहतर है।",
-   "en": "Do your appointed work. Doing is better than not doing.",
+   "text": "You do your appointed work. Action is better than doing nothing.",
+   "en": "You do your appointed work. Action is better than doing nothing.",
    "source": "Gita 3.8a (paraphrase)",
    "cap": [
     [
-     "Do your",
+     "You do your appointed",
      0
     ],
     [
-     "appointed work.",
-     2
+     "work.",
+     4
     ],
     [
-     "Doing",
-     3
+     "Action is better than",
+     5
     ],
     [
-     "is better",
-     7
-    ],
-    [
-     "than not doing.",
+     "doing nothing.",
      9
     ]
    ],
-   "tts": "[calm] तुम अपना तय कर्म करो। [warmly] कर्म करना, कुछ न करने से बेहतर है।"
+   "tts": "[calm] You do your appointed work. Action is better than doing nothing.",
+   "hi": "तुम अपना तय कर्म करो। कर्म करना, कुछ न करने से बेहतर है।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "कुछ न करने से तो तुम्हारे शरीर का गुज़ारा भी नहीं चलेगा।",
-   "en": "Doing nothing, not even your body could be kept going.",
+   "text": "Without action, even your body could not be kept going.",
+   "en": "Without action, even your body could not be kept going.",
    "source": "Gita 3.8b (paraphrase)",
    "cap": [
     [
-     "Doing nothing,",
+     "Without action,",
      0
     ],
     [
-     "not even your body",
-     5
+     "even your body could",
+     2
     ],
     [
-     "could be kept going.",
-     8
+     "not be kept going.",
+     6
     ]
    ],
-   "tts": "[gentle laugh] कुछ न करने से तो तुम्हारे शरीर का गुज़ारा भी नहीं चलेगा।"
+   "tts": "[calm] Without action, even your body could not be kept going.",
+   "hi": "कुछ न करने से तो तुम्हारे शरीर का गुज़ारा भी नहीं चलेगा।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "मतलब — सोचते रहना भी एक फ़ैसला है… बस सबसे महँगा।",
-   "en": "Meaning: thinking forever is also a decision… just the most expensive one.",
+   "text": "Endless thinking is also a decision… just the most expensive one.",
+   "en": "Endless thinking is also a decision… just the most expensive one.",
    "source": "narrator's plain reading of 3.8 (inaction is worse than action)",
    "cap": [
     [
-     "Meaning:",
+     "Endless thinking is also",
      0
     ],
     [
-     "thinking forever",
-     1
-    ],
-    [
-     "is also a decision…",
-     3
+     "a decision…",
+     4
     ],
     [
      "just the most expensive one.",
-     7
+     6
     ]
    ],
-   "tts": "[playful] मतलब — सोचते रहना भी एक फ़ैसला है… [laughs] बस सबसे महँगा।"
+   "tts": "[calm] Endless thinking is also a decision… [playful] just the most expensive one.",
+   "hi": "मतलब — सोचते रहना भी एक फ़ैसला है… बस सबसे महँगा।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "आज एक रास्ता चुनो, और एक कदम चलो। रास्ता चलने से साफ़ होता है, सोचने से नहीं।",
-   "en": "Pick one path today, and take one step. A path gets clear by walking it, not by thinking.",
+   "text": "Today, pick one path. And take one step. A path gets clear by walking, not by thinking.",
+   "en": "Today, pick one path. And take one step. A path gets clear by walking, not by thinking.",
    "source": "narrator, applying 3.8 to the viewer's choice",
    "cap": [
     [
-     "Pick one path today,",
+     "Today,",
      0
     ],
     [
-     "and take one step.",
+     "pick one path.",
+     1
+    ],
+    [
+     "And take one step.",
      4
     ],
     [
@@ -227,20 +217,21 @@
      8
     ],
     [
-     "by walking it,",
-     9
+     "by walking,",
+     12
     ],
     [
      "not by thinking.",
      14
     ]
    ],
-   "tts": "[determined] आज एक रास्ता चुनो, और एक कदम चलो। [reassuring] रास्ता चलने से साफ़ होता है, सोचने से नहीं।"
+   "tts": "[determined] Today, pick one path. And take one step. [warmly] A path gets clear by walking, not by thinking.",
+   "hi": "आज एक रास्ता चुनो, और एक कदम चलो। रास्ता चलने से साफ़ होता है, सोचने से नहीं।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक आठ। तो… नौकरी, बिज़नेस, या पढ़ाई? एक चुनो।",
+   "text": "Gita, chapter three, verse eight. So… job, business, or study? Pick one.",
    "en": "Gita, chapter three, verse eight. So… job, business, or study? Pick one.",
    "cap": [
     [
@@ -252,8 +243,12 @@
      5
     ],
     [
-     "job, business,",
+     "job,",
      6
+    ],
+    [
+     "business,",
+     7
     ],
     [
      "or study?",
@@ -269,7 +264,14 @@
     "sa": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।\nशरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥",
     "en": "Perform thou right action, for action is superior to inaction, and, inactive, even the maintenance of thy body would not be possible."
    },
-   "tts": "[calm] गीता, अध्याय तीन, श्लोक आठ। [playful] तो… नौकरी, बिज़नेस, या पढ़ाई? एक चुनो।"
+   "tts": "[calm] Gita, chapter three, verse eight. [warmly] So… job, business, or study? Pick one.",
+   "hi": "गीता, अध्याय तीन, श्लोक आठ। तो… नौकरी, बिज़नेस, या पढ़ाई? एक चुनो।"
   }
- ]
+ ],
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ }
 }
