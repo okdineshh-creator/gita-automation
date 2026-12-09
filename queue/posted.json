@@ -113,5 +113,11 @@
       "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
       "Instagram posted by scheduled run 22:03 IST; YouTube left to Dinesh's manual upload (not confirmed here)"
     ]
+  },
+  {
+    "id": "s008",
+    "slot_ist": "2026-12-09T07:30",
+    "status": "in_progress",
+    "claimed_at": "2026-12-09T02:02:30Z"
   }
 ]
