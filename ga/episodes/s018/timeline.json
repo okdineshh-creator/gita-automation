@@ -1,684 +1,664 @@
 {
- "duration": 54.46666666666667,
+ "duration": 52.03333333333333,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "सबके काम आए, और जब तुम्हें ज़रूरत पड़ी, कोई नहीं आया? कृष्ण ने देने के दो ढंग बताए हैं। सिर्फ़ एक हिसाब रखता है।",
+   "text": "Ten years helping everyone, but your turn? Nobody came. Krishna described two ways of giving. Only one keeps count.",
    "start": 0.08,
-   "end": 9.227,
+   "end": 9.21,
    "words": [
     {
-     "text": "सबके",
-     "start": 0.221,
-     "end": 0.481
+     "text": "Ten",
+     "start": 0.09,
+     "end": 0.33
     },
     {
-     "text": "काम",
-     "start": 0.561,
-     "end": 0.721
+     "text": "years",
+     "start": 0.41,
+     "end": 0.73
     },
     {
-     "text": "आए",
-     "start": 0.801,
-     "end": 1.361
+     "text": "helping",
+     "start": 0.85,
+     "end": 1.21
     },
     {
-     "text": "और",
-     "start": 1.441,
-     "end": 1.601
+     "text": "everyone",
+     "start": 1.29,
+     "end": 2.25
     },
     {
-     "text": "जब",
-     "start": 1.841,
-     "end": 2.001
+     "text": "but",
+     "start": 2.33,
+     "end": 2.41
     },
     {
-     "text": "तुम्हें",
-     "start": 2.081,
-     "end": 2.361
+     "text": "your",
+     "start": 2.49,
+     "end": 2.73
     },
     {
-     "text": "ज़रूरत",
-     "start": 2.401,
-     "end": 2.721
+     "text": "turn",
+     "start": 2.89,
+     "end": 3.53
     },
     {
-     "text": "पड़ी",
-     "start": 2.801,
-     "end": 3.441
+     "text": "Nobody",
+     "start": 3.61,
+     "end": 4.01
     },
     {
-     "text": "कोई",
-     "start": 3.481,
-     "end": 3.601
+     "text": "came",
+     "start": 4.09,
+     "end": 4.89
     },
     {
-     "text": "नहीं",
-     "start": 3.681,
-     "end": 3.881
+     "text": "Krishna",
+     "start": 4.97,
+     "end": 5.29
     },
     {
-     "text": "आया",
-     "start": 3.921,
-     "end": 4.801
+     "text": "described",
+     "start": 5.37,
+     "end": 6.01
     },
     {
-     "text": "कृष्ण",
-     "start": 4.841,
-     "end": 5.201
+     "text": "two",
+     "start": 6.09,
+     "end": 6.25
     },
     {
-     "text": "ने",
-     "start": 5.241,
-     "end": 5.361
+     "text": "ways",
+     "start": 6.33,
+     "end": 6.57
     },
     {
-     "text": "देने",
-     "start": 5.441,
-     "end": 5.681
+     "text": "of",
+     "start": 6.61,
+     "end": 6.65
     },
     {
-     "text": "के",
-     "start": 5.761,
-     "end": 6.081
+     "text": "giving",
+     "start": 6.73,
+     "end": 7.61
     },
     {
-     "text": "दो",
-     "start": 6.121,
-     "end": 6.241
+     "text": "Only",
+     "start": 7.77,
+     "end": 7.93
     },
     {
-     "text": "ढंग",
-     "start": 6.321,
-     "end": 6.521
+     "text": "one",
+     "start": 8.01,
+     "end": 8.25
     },
     {
-     "text": "बताए",
-     "start": 6.561,
-     "end": 6.881
+     "text": "keeps",
+     "start": 8.33,
+     "end": 8.65
     },
     {
-     "text": "हैं",
-     "start": 6.961,
-     "end": 7.521
-    },
-    {
-     "text": "सिर्फ़",
-     "start": 7.561,
-     "end": 7.921
-    },
-    {
-     "text": "एक",
-     "start": 8.001,
-     "end": 8.161
-    },
-    {
-     "text": "हिसाब",
-     "start": 8.241,
-     "end": 8.561
-    },
-    {
-     "text": "रखता",
-     "start": 8.601,
-     "end": 8.908
-    },
-    {
-     "text": "है",
-     "start": 8.934,
-     "end": 9.227
+     "text": "count",
+     "start": 8.73,
+     "end": 9.21
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "हर मदद पर, मन में एक गिनती जुड़ती गई।",
-   "start": 9.427,
-   "end": 14.001,
+   "text": "Every time you helped, your mind kept a count.",
+   "start": 9.41,
+   "end": 12.831,
    "words": [
     {
-     "text": "हर",
-     "start": 10.454,
-     "end": 10.614
+     "text": "Every",
+     "start": 9.41,
+     "end": 9.631
     },
     {
-     "text": "मदद",
-     "start": 10.694,
-     "end": 10.934
+     "text": "time",
+     "start": 9.711,
+     "end": 9.951
     },
     {
-     "text": "पर",
-     "start": 11.014,
-     "end": 11.654
+     "text": "you",
+     "start": 10.031,
+     "end": 10.111
     },
     {
-     "text": "मन",
-     "start": 11.974,
-     "end": 12.134
+     "text": "helped",
+     "start": 10.191,
+     "end": 10.671
     },
     {
-     "text": "में",
-     "start": 12.214,
-     "end": 12.374
+     "text": "your",
+     "start": 11.151,
+     "end": 11.311
     },
     {
-     "text": "एक",
-     "start": 12.614,
-     "end": 12.854
+     "text": "mind",
+     "start": 11.391,
+     "end": 11.711
     },
     {
-     "text": "गिनती",
-     "start": 12.894,
-     "end": 13.174
+     "text": "kept",
+     "start": 11.791,
+     "end": 12.031
     },
     {
-     "text": "जुड़ती",
-     "start": 13.254,
-     "end": 13.574
+     "text": "a",
+     "start": 12.071,
+     "end": 12.111
     },
     {
-     "text": "गई",
-     "start": 13.654,
-     "end": 14.001
+     "text": "count",
+     "start": 12.351,
+     "end": 12.831
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "गीता यहाँ दान की बात करती है… पर मदद और वक़्त भी दान हैं।",
-   "start": 14.201,
-   "end": 19.909,
+   "text": "The Gita speaks of gifts here… but help and time are gifts too.",
+   "start": 13.031,
+   "end": 18.158,
    "words": [
     {
-     "text": "गीता",
-     "start": 14.322,
-     "end": 14.722
+     "text": "The",
+     "start": 13.082,
+     "end": 13.162
     },
     {
-     "text": "यहाँ",
-     "start": 14.962,
-     "end": 15.322
+     "text": "Gita",
+     "start": 13.202,
+     "end": 13.482
     },
     {
-     "text": "दान",
-     "start": 15.442,
-     "end": 15.682
+     "text": "speaks",
+     "start": 13.562,
+     "end": 13.962
     },
     {
-     "text": "की",
-     "start": 15.762,
-     "end": 15.842
+     "text": "of",
+     "start": 14.042,
+     "end": 14.122
     },
     {
-     "text": "बात",
-     "start": 15.922,
-     "end": 16.082
+     "text": "gifts",
+     "start": 14.202,
+     "end": 14.602
     },
     {
-     "text": "करती",
-     "start": 16.162,
-     "end": 16.402
+     "text": "here",
+     "start": 14.762,
+     "end": 15.202
     },
     {
-     "text": "है",
-     "start": 16.482,
-     "end": 17.202
+     "text": "but",
+     "start": 15.562,
+     "end": 15.722
     },
     {
-     "text": "पर",
-     "start": 17.282,
-     "end": 17.522
+     "text": "help",
+     "start": 15.882,
+     "end": 16.282
     },
     {
-     "text": "मदद",
-     "start": 17.922,
-     "end": 18.322
+     "text": "and",
+     "start": 16.362,
+     "end": 16.442
     },
     {
-     "text": "और",
-     "start": 18.562,
-     "end": 18.722
+     "text": "time",
+     "start": 16.522,
+     "end": 17.002
     },
     {
-     "text": "वक़्त",
-     "start": 18.802,
-     "end": 19.042
+     "text": "are",
+     "start": 17.082,
+     "end": 17.242
     },
     {
-     "text": "भी",
-     "start": 19.122,
-     "end": 19.282
+     "text": "gifts",
+     "start": 17.322,
+     "end": 17.642
     },
     {
-     "text": "दान",
-     "start": 19.322,
-     "end": 19.522
-    },
-    {
-     "text": "हैं",
-     "start": 19.602,
-     "end": 19.909
+     "text": "too",
+     "start": 17.722,
+     "end": 18.158
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जो दान 'देना ही चाहिए' मानकर, सही जगह, सही समय, सही इंसान को दिया जाए…",
-   "start": 20.109,
-   "end": 26.376,
+   "text": "A gift given because it should be given… at the right place and time, to a worthy person…",
+   "start": 18.358,
+   "end": 24.638,
    "words": [
     {
-     "text": "जो",
-     "start": 20.297,
-     "end": 20.393
+     "text": "A",
+     "start": 18.365,
+     "end": 18.445
     },
     {
-     "text": "दान",
-     "start": 20.473,
-     "end": 20.873
+     "text": "gift",
+     "start": 18.525,
+     "end": 18.765
     },
     {
-     "text": "देना",
-     "start": 20.953,
-     "end": 21.273
+     "text": "given",
+     "start": 18.845,
+     "end": 19.245
     },
     {
-     "text": "ही",
-     "start": 21.353,
-     "end": 21.433
+     "text": "because",
+     "start": 19.485,
+     "end": 19.805
     },
     {
-     "text": "चाहिए",
-     "start": 21.513,
-     "end": 21.873
+     "text": "it",
+     "start": 19.885,
+     "end": 19.965
     },
     {
-     "text": "मानकर",
-     "start": 21.913,
-     "end": 22.793
+     "text": "should",
+     "start": 20.045,
+     "end": 20.285
     },
     {
-     "text": "सही",
-     "start": 22.873,
-     "end": 23.113
+     "text": "be",
+     "start": 20.365,
+     "end": 20.405
     },
     {
-     "text": "जगह",
-     "start": 23.193,
-     "end": 23.753
+     "text": "given",
+     "start": 20.445,
+     "end": 21.325
     },
     {
-     "text": "सही",
-     "start": 23.833,
-     "end": 23.993
+     "text": "at",
+     "start": 21.405,
+     "end": 21.485
     },
     {
-     "text": "समय",
-     "start": 24.153,
-     "end": 24.793
+     "text": "the",
+     "start": 21.525,
+     "end": 21.565
     },
     {
-     "text": "सही",
-     "start": 24.873,
-     "end": 25.113
+     "text": "right",
+     "start": 21.645,
+     "end": 21.805
     },
     {
-     "text": "इंसान",
-     "start": 25.153,
-     "end": 25.593
+     "text": "place",
+     "start": 21.885,
+     "end": 22.285
     },
     {
-     "text": "को",
-     "start": 25.633,
-     "end": 25.753
+     "text": "and",
+     "start": 22.365,
+     "end": 22.445
     },
     {
-     "text": "दिया",
-     "start": 25.793,
-     "end": 25.953
+     "text": "time",
+     "start": 22.605,
+     "end": 23.325
     },
     {
-     "text": "जाए",
-     "start": 25.993,
-     "end": 26.376
+     "text": "to",
+     "start": 23.405,
+     "end": 23.485
+    },
+    {
+     "text": "a",
+     "start": 23.525,
+     "end": 23.565
+    },
+    {
+     "text": "worthy",
+     "start": 23.645,
+     "end": 23.965
+    },
+    {
+     "text": "person",
+     "start": 24.045,
+     "end": 24.638
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "उसे, जो बदले में कुछ नहीं करता… वो दान सात्त्विक है।",
-   "start": 26.576,
-   "end": 31.469,
+   "text": "to one who does nothing in return… that gift is pure.",
+   "start": 24.838,
+   "end": 29.003,
    "words": [
     {
-     "text": "उसे",
-     "start": 26.576,
-     "end": 27.284
+     "text": "to",
+     "start": 24.863,
+     "end": 24.943
     },
     {
-     "text": "जो",
-     "start": 27.524,
-     "end": 27.644
+     "text": "one",
+     "start": 25.103,
+     "end": 25.263
     },
     {
-     "text": "बदले",
-     "start": 27.684,
-     "end": 27.964
+     "text": "who",
+     "start": 25.343,
+     "end": 25.503
     },
     {
-     "text": "में",
-     "start": 28.004,
-     "end": 28.244
+     "text": "does",
+     "start": 25.663,
+     "end": 25.823
     },
     {
-     "text": "कुछ",
-     "start": 28.284,
-     "end": 28.484
+     "text": "nothing",
+     "start": 25.903,
+     "end": 26.223
     },
     {
-     "text": "नहीं",
-     "start": 28.524,
-     "end": 28.724
+     "text": "in",
+     "start": 26.303,
+     "end": 26.383
     },
     {
-     "text": "करता",
-     "start": 28.764,
-     "end": 29.764
+     "text": "return",
+     "start": 26.623,
+     "end": 27.143
     },
     {
-     "text": "वो",
-     "start": 29.924,
-     "end": 30.084
+     "text": "that",
+     "start": 27.423,
+     "end": 27.663
     },
     {
-     "text": "दान",
-     "start": 30.164,
-     "end": 30.484
+     "text": "gift",
+     "start": 27.743,
+     "end": 28.143
     },
     {
-     "text": "सात्त्विक",
-     "start": 30.644,
-     "end": 31.124
+     "text": "is",
+     "start": 28.263,
+     "end": 28.383
     },
     {
-     "text": "है",
-     "start": 31.164,
-     "end": 31.469
+     "text": "pure",
+     "start": 28.463,
+     "end": 29.003
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "और जो बदले की उम्मीद से, फल पर नज़र रखकर, या मन मारकर दिया जाए… वो राजसी है।",
-   "start": 31.669,
-   "end": 38.236,
+   "text": "And a gift given for something back, eyeing the fruit, or grudgingly… that gift is born of passion.",
+   "start": 29.203,
+   "end": 36.624,
    "words": [
     {
-     "text": "और",
-     "start": 31.708,
-     "end": 31.788
+     "text": "And",
+     "start": 29.203,
+     "end": 29.305
     },
     {
-     "text": "जो",
-     "start": 31.828,
-     "end": 31.948
+     "text": "a",
+     "start": 29.345,
+     "end": 29.385
     },
     {
-     "text": "बदले",
-     "start": 32.028,
-     "end": 32.348
+     "text": "gift",
+     "start": 29.465,
+     "end": 29.705
     },
     {
-     "text": "की",
-     "start": 32.428,
-     "end": 32.508
+     "text": "given",
+     "start": 29.865,
+     "end": 30.105
     },
     {
-     "text": "उम्मीद",
-     "start": 32.588,
-     "end": 32.908
+     "text": "for",
+     "start": 30.185,
+     "end": 30.265
     },
     {
-     "text": "से",
-     "start": 32.948,
-     "end": 33.548
+     "text": "something",
+     "start": 30.345,
+     "end": 30.665
     },
     {
-     "text": "फल",
-     "start": 33.628,
-     "end": 33.788
+     "text": "back",
+     "start": 30.745,
+     "end": 31.305
     },
     {
-     "text": "पर",
-     "start": 33.868,
-     "end": 33.948
+     "text": "eyeing",
+     "start": 31.545,
+     "end": 31.865
     },
     {
-     "text": "नज़र",
-     "start": 34.028,
-     "end": 34.268
+     "text": "the",
+     "start": 31.905,
+     "end": 31.945
     },
     {
-     "text": "रखकर",
-     "start": 34.348,
-     "end": 34.988
+     "text": "fruit",
+     "start": 32.105,
+     "end": 32.625
     },
     {
-     "text": "या",
-     "start": 35.068,
-     "end": 35.148
+     "text": "or",
+     "start": 32.825,
+     "end": 32.985
     },
     {
-     "text": "मन",
-     "start": 35.308,
-     "end": 35.468
+     "text": "grudgingly",
+     "start": 33.145,
+     "end": 34.025
     },
     {
-     "text": "मारकर",
-     "start": 35.548,
-     "end": 35.868
+     "text": "that",
+     "start": 34.345,
+     "end": 34.585
     },
     {
-     "text": "दिया",
-     "start": 35.948,
-     "end": 36.148
+     "text": "gift",
+     "start": 34.665,
+     "end": 34.985
     },
     {
-     "text": "जाए",
-     "start": 36.188,
-     "end": 36.908
+     "text": "is",
+     "start": 35.225,
+     "end": 35.385
     },
     {
-     "text": "वो",
-     "start": 36.988,
-     "end": 37.228
+     "text": "born",
+     "start": 35.465,
+     "end": 35.705
     },
     {
-     "text": "राजसी",
-     "start": 37.388,
-     "end": 37.868
+     "text": "of",
+     "start": 35.785,
+     "end": 35.865
     },
     {
-     "text": "है",
-     "start": 37.908,
-     "end": 38.236
+     "text": "passion",
+     "start": 35.945,
+     "end": 36.624
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "हिसाब वाला दान, हर मदद को उधार बना देता है।",
-   "start": 38.436,
-   "end": 42.319,
+   "text": "When you keep count, every kindness becomes a loan.",
+   "start": 36.824,
+   "end": 40.14,
    "words": [
     {
-     "text": "हिसाब",
-     "start": 38.452,
-     "end": 38.852
+     "text": "When",
+     "start": 36.838,
+     "end": 36.918
     },
     {
-     "text": "वाला",
-     "start": 38.932,
-     "end": 39.172
+     "text": "you",
+     "start": 36.998,
+     "end": 37.158
     },
     {
-     "text": "दान",
-     "start": 39.252,
-     "end": 39.652
+     "text": "keep",
+     "start": 37.278,
+     "end": 37.398
     },
     {
-     "text": "हर",
-     "start": 40.132,
-     "end": 40.292
+     "text": "count",
+     "start": 37.478,
+     "end": 38.078
     },
     {
-     "text": "मदद",
-     "start": 40.372,
-     "end": 40.612
+     "text": "every",
+     "start": 38.278,
+     "end": 38.598
     },
     {
-     "text": "को",
-     "start": 40.692,
-     "end": 40.932
+     "text": "kindness",
+     "start": 38.678,
+     "end": 39.158
     },
     {
-     "text": "उधार",
-     "start": 41.012,
-     "end": 41.332
+     "text": "becomes",
+     "start": 39.238,
+     "end": 39.478
     },
     {
-     "text": "बना",
-     "start": 41.412,
-     "end": 41.612
+     "text": "a",
+     "start": 39.558,
+     "end": 39.638
     },
     {
-     "text": "देता",
-     "start": 41.652,
-     "end": 41.972
-    },
-    {
-     "text": "है",
-     "start": 42.012,
-     "end": 42.319
+     "text": "loan",
+     "start": 39.718,
+     "end": 40.14
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "देना मत छोड़ो। बस, गिनती छोड़ दो।",
-   "start": 42.519,
-   "end": 45.7,
+   "text": "Don't stop giving. Just stop counting.",
+   "start": 40.34,
+   "end": 43.331,
    "words": [
     {
-     "text": "देना",
-     "start": 42.671,
-     "end": 42.927
+     "text": "Dont",
+     "start": 40.396,
+     "end": 40.716
     },
     {
-     "text": "मत",
-     "start": 43.007,
-     "end": 43.167
+     "text": "stop",
+     "start": 40.796,
+     "end": 41.036
     },
     {
-     "text": "छोड़ो",
-     "start": 43.247,
-     "end": 43.967
+     "text": "giving",
+     "start": 41.196,
+     "end": 41.836
     },
     {
-     "text": "बस",
-     "start": 44.047,
-     "end": 44.687
+     "text": "Just",
+     "start": 42.076,
+     "end": 42.236
     },
     {
-     "text": "गिनती",
-     "start": 44.767,
-     "end": 45.087
+     "text": "stop",
+     "start": 42.316,
+     "end": 42.556
     },
     {
-     "text": "छोड़",
-     "start": 45.167,
-     "end": 45.38
-    },
-    {
-     "text": "दो",
-     "start": 45.407,
-     "end": 45.7
+     "text": "counting",
+     "start": 42.636,
+     "end": 43.331
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय सत्रह, श्लोक बीस। सबके काम आओ… बस हिसाब मत रखो।",
-   "start": 45.9,
-   "end": 52.913,
+   "text": "Gita, chapter seventeen, verse twenty. Show up for everyone… just don't keep count.",
+   "start": 43.531,
+   "end": 50.218,
    "words": [
     {
-     "text": "गीता",
-     "start": 45.991,
-     "end": 46.791
+     "text": "Gita",
+     "start": 43.578,
+     "end": 44.178
     },
     {
-     "text": "अध्याय",
-     "start": 46.871,
-     "end": 47.271
+     "text": "chapter",
+     "start": 44.378,
+     "end": 44.698
     },
     {
-     "text": "सत्रह",
-     "start": 47.351,
-     "end": 48.151
+     "text": "seventeen",
+     "start": 44.778,
+     "end": 45.498
     },
     {
-     "text": "श्लोक",
-     "start": 48.191,
-     "end": 48.551
+     "text": "verse",
+     "start": 45.658,
+     "end": 45.898
     },
     {
-     "text": "बीस",
-     "start": 48.631,
-     "end": 49.431
+     "text": "twenty",
+     "start": 45.978,
+     "end": 46.378
     },
     {
-     "text": "सबके",
-     "start": 49.751,
-     "end": 50.151
+     "text": "Show",
+     "start": 47.098,
+     "end": 47.258
     },
     {
-     "text": "काम",
-     "start": 50.231,
-     "end": 50.471
+     "text": "up",
+     "start": 47.338,
+     "end": 47.418
     },
     {
-     "text": "आओ",
-     "start": 50.551,
-     "end": 51.191
+     "text": "for",
+     "start": 47.498,
+     "end": 47.738
     },
     {
-     "text": "बस",
-     "start": 51.271,
-     "end": 51.591
+     "text": "everyone",
+     "start": 47.818,
+     "end": 48.858
     },
     {
-     "text": "हिसाब",
-     "start": 51.831,
-     "end": 52.231
+     "text": "just",
+     "start": 48.938,
+     "end": 49.098
     },
     {
-     "text": "मत",
-     "start": 52.311,
-     "end": 52.431
+     "text": "dont",
+     "start": 49.178,
+     "end": 49.338
     },
     {
-     "text": "रखो",
-     "start": 52.471,
-     "end": 52.913
+     "text": "keep",
+     "start": 49.418,
+     "end": 49.578
+    },
+    {
+     "text": "count",
+     "start": 49.658,
+     "end": 50.218
     }
    ]
   }

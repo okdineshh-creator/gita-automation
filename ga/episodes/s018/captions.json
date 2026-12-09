@@ -1,86 +1,78 @@
 {
  "l01": [
   [
-   "You showed up for everyone,",
+   "Ten years helping everyone,",
    0
   ],
   [
-   "and when you needed someone,",
-   3
+   "but your turn?",
+   4
   ],
   [
-   "nobody came?",
-   8
+   "Nobody came.",
+   7
   ],
   [
-   "Krishna described",
-   11
+   "Krishna described two ways",
+   9
   ],
   [
-   "two ways of giving.",
+   "of giving.",
    13
   ],
   [
-   "Only one of them",
-   19
-  ],
-  [
-   "keeps count.",
-   21
+   "Only one keeps count.",
+   15
   ]
  ],
  "l02": [
   [
-   "With every favour,",
+   "Every time you helped,",
    0
   ],
   [
-   "in your mind",
-   3
-  ],
-  [
-   "one more tally added.",
-   5
+   "your mind kept a count.",
+   4
   ]
  ],
  "l03": [
   [
-   "The Gita speaks here",
+   "The Gita speaks",
    0
   ],
   [
-   "of alms, of charity…",
-   2
+   "of gifts here…",
+   3
   ],
   [
    "but help and time",
-   7
+   6
   ],
   [
    "are gifts too.",
-   11
+   10
   ]
  ],
  "l04": [
   [
-   "A gift given",
+   "A gift given because",
    0
   ],
   [
-   "because it ought to be given,",
-   2
+   "it should be given…",
+   4
   ],
   [
-   "in the right place,",
-   6
-  ],
-  [
-   "at the right time,",
+   "at the right place",
    8
   ],
   [
+   "and time,",
+   12
+  ],
+  [
    "to a worthy person…",
-   10
+   14
   ]
  ],
  "l05": [
@@ -103,34 +95,34 @@
    0
   ],
   [
-   "hoping for a return,",
-   2
+   "for something back,",
+   4
   ],
   [
    "eyeing the fruit,",
-   6
+   7
   ],
   [
    "or grudgingly…",
    10
   ],
   [
-   "that one is of passion.",
-   15
+   "that gift is born",
+   12
+  ],
+  [
+   "of passion.",
+   16
   ]
  ],
  "l07": [
   [
-   "Giving that keeps count",
+   "When you keep count,",
    0
   ],
   [
-   "turns every favour",
-   3
-  ],
-  [
-   "into a loan.",
-   6
+   "every kindness becomes a loan.",
+   4
   ]
  ],
  "l08": [
@@ -154,7 +146,7 @@
   ],
   [
    "just don't keep count.",
-   8
+   9
   ]
  ]
 }

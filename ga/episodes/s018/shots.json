@@ -82,7 +82,7 @@
    "name": "needed",
    "at": {
     "line": "l01",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -180,7 +180,7 @@
    "name": "nobody came",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -249,7 +249,7 @@
    "name": "two ways",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 9,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -325,7 +325,7 @@
    "name": "keeps count",
    "at": {
     "line": "l01",
-    "word": 19,
+    "word": 15,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -473,7 +473,7 @@
    "name": "tally added",
    "at": {
     "line": "l02",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -593,7 +593,7 @@
    "name": "help and time",
    "at": {
     "line": "l03",
-    "word": 7,
+    "word": 6,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -720,7 +720,7 @@
    "name": "right place",
    "at": {
     "line": "l04",
-    "word": 6,
+    "word": 8,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -783,7 +783,7 @@
    "name": "worthy",
    "at": {
     "line": "l04",
-    "word": 10,
+    "word": 14,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1046,7 +1046,7 @@
    "name": "eyeing",
    "at": {
     "line": "l06",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1197,7 +1197,7 @@
    "name": "of passion",
    "at": {
     "line": "l06",
-    "word": 15,
+    "word": 12,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1308,7 +1308,7 @@
    "name": "into a loan",
    "at": {
     "line": "l07",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1484,11 +1484,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l09",
-    "word": 0,
-    "lead": 0.66
-   },
+   "at": 43.016666666666666,
    "set": "cosmic",
    "camera": [
     [
@@ -1538,7 +1534,7 @@
   },
   {
    "name": "loop",
-   "at": 53.06666666666667,
+   "at": 50.63333333333333,
    "loop": true
   }
  ]

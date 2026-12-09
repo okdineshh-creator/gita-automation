@@ -61,22 +61,22 @@ shot("gives", 0, "forest_ashram", OPEN_CAST(),
      cam=[[0,490,FA-150,2.1,1000,"lin"],[1,500,FA-150,2.25,1000,"inout"]], size="medium",
      fx={"spark":flyer([[0,AH()],[0.5,HEART("dhrishtadyumna",-10,0),{"ease":"inout","arc":40,"flutter":3}],[1.5,HEART("dhrishtadyumna",-10,0)]], size=44, gkeys=[[0,1.3]]),
          "glints":tally(3, new=0.5, big=1.2)})
-shot("needed", at("l01",3), "forest_ashram",
+shot("needed", at("l01",4), "forest_ashram",
      [A(x=430, pose="stand", speech=False, adjust=dict(SAD, **DOWN), actions=[["pose",0.3,0.5,dict(WORRY, arm_near=[70,22], hn=1),"soft"],["pose",1.4,0.5,dict(SAD, **DOWN),"soft"]]),
       M1(x=760, pose="stand", adjust=HAPPY, actions=[["walk",0.0,1.6,{"from":760,"to":960}]])],
      cam=[[0,480,FA,1.42,FEET,"lin"],[1,490,FA,1.3,FEET,"out"]],
      fx={"glints":tally(4, big=1.7), "spark":hold(HEART("dhrishtadyumna",-10,0), size=40)})
-shot("nobody came", at("l01",8), "forest_ashram",
+shot("nobody came", at("l01",7), "forest_ashram",
      [A(x=430, pose="stand", speech=False, adjust=dict(SAD, **DOWN), actions=[["pose",0.2,0.5,{"brow":2.2,"nod":6}],["pose",0.7,0.14,{"eye":0.0}],["pose",0.86,0.16,{"eye":1.0}]])],
      cam=[[0,425,FA-HEAD+4,5.4,800,"lin"],[1,425,FA-HEAD+4,6.0,800,"inout"]], size="medium",
      fx={"glints":tally(4, size=18)})
 # ============ Krishna named two ways ============
-shot("two ways", at("l01",11), "dwaraka",
+shot("two ways", at("l01",9), "dwaraka",
      [K(x=560, pose="stand", speech=False, actions=[["right_hand",0.2,0.6,{},"big"],["pose",1.0,0.5,{"smile":0.8,"nod":4}],["pose",1.8,0.14,{"eye":0.0}],["pose",1.96,0.16,{"eye":1.0}]])],
      cam=[[0,575,DW-200,2.4,900,"lin"],[1,580,DW-215,2.85,900,"inout"]], size="medium",
      fx={"spark":flyer([[0,760,1100],[0.6,KH(),{"ease":"out","arc":30,"flutter":2}],[2.8,KH(30,-46),{"flutter":1.0}]], gkeys=[[0,0.7],[0.6,1.2]]),
          "glints":[crown("krishna", color=COOL, at=[0.7])]}, after=[["bloom",0.6,1.2,580,1050,420,0.2]])
-shot("keeps count", at("l01",19), "forest_ashram",
+shot("keeps count", at("l01",15), "forest_ashram",
      [A(x=500, pose="stand", speech=False, adjust=dict(TENSE, eye=1.0, **DOWN), actions=[["pose",0.4,0.6,{"nod":-6,"brow":2.0},"soft"],["pose",1.8,0.14,{"eye":0.0}],["pose",1.96,0.16,{"eye":1.0}]])],
      cam=[[0,360,FA-250,2.9,900,"lin"],[1,425,FA-255,3.1,900,"inout"]], size="medium",
      fx={"glints":[dict(g, at=[0.35 + 0.35*(k//2)], flash=0.5) for k, g in enumerate(tally(5))]})
@@ -87,17 +87,17 @@ shot("every favour", at("l02",0), "dwaraka",
      cam=[[0,470,DW,1.55,FEET,"lin"],[1,490,DW,1.45,FEET,"out"]],
      fx={"spark":flyer([[0,AH()],[0.45,HEART("sanjaya",-10,0),{"ease":"inout","arc":40}],[2,HEART("sanjaya",-10,0)]], size=36),
          "glints":tally(5, new=0.45, big=1.5)})
-shot("tally added", at("l02",3), "dwaraka",
-     [A(x=450, pose="stand", speech=False, adjust=dict(WORRY, **DOWN), actions=[["pose",rel("l02",3,"l02",6)-0.1,0.5,{"nod":-8,"brow":1.6},"soft"],["pose",1.8,0.6,{"nod":10},"soft"]])],
+shot("tally added", at("l02",4), "dwaraka",
+     [A(x=450, pose="stand", speech=False, adjust=dict(WORRY, **DOWN), actions=[["pose",rel("l02",4,"l02",7)-0.1,0.5,{"nod":-8,"brow":1.6},"soft"],["pose",1.8,0.6,{"nod":10},"soft"]])],
      cam=[[0,400,DW-235,3.1,940,"lin"],[1,395,DW-240,3.45,940,"inout"]], size="medium",
-     fx={"glints":tally(6, new=rel("l02",3,"l02",6))})
+     fx={"glints":tally(6, new=rel("l02",4,"l02",7))})
 # ============ honesty line: the verse is about alms ============
 shot("alms", at("l03",0), "cosmic",
      [K(x=540, pose="stand", speech=False, actions=[["open_palms",0.2,0.8,{},"soft"],["pose",1.2,0.5,{"nod":-4,"smile":0.6}]])],
      cam=[[0,540,CO,1.5,FEET+60,"lin"],[1,540,CO,1.7,FEET+60,"inout"]],
      fx={"spark":flyer([[0,540,1300],[1.0,540,1240,{"ease":"out"}],[3.0,540,1120,{"ease":"inout"}]], size=34, flutter=2, trail=0.1, gkeys=[[0,0.6],[1.0,1.3]]),
          "glints":[crown("krishna", color=COOL, at=[0.5])]}, after=[["bloom",0.0,1.4,540,1000,520,0.18]])
-shot("help and time", at("l03",7), "seaside_army",
+shot("help and time", at("l03",6), "seaside_army",
      [A(x=360, pose="stand", speech=False, adjust=dict(CALM, **GIVE), actions=[["pose",1.1,0.5,dict(WORRY, **DOWN),"soft"]]),
       M1(x=540, pose="stand", adjust=HAPPY, actions=[["walk",0.9,1.8,{"from":540,"to":760}]])],
      cam=[[0,410,SE,1.5,FEET,"lin"],[1,520,SE,1.42,FEET,"inout"]],
@@ -109,12 +109,12 @@ shot("a gift given", at("l04",0), "seaside_army",
      cam=[[0,520,SE-200,2.5,900,"lin"],[1,515,SE-212,2.9,900,"inout"]], size="medium",
      fx={"spark":flyer([[0,KH(-30,-44)],[2.6,KH(-30,-48)]], size=32, flutter=1.2, trail=0.1, gkeys=[[0,0.8],[0.8,1.3]]),
          "glints":[crown("krishna", color=COOL, at=[0.6])]})
-shot("right place", at("l04",6), "dwaraka",
+shot("right place", at("l04",8), "dwaraka",
      [A(x=540, pose="stand", speech=False, adjust=CALM, actions=[["open_palms",0.2,0.8,{},"soft"],["pose",1.2,0.5,{"smile":0.9,"nod":-4},"soft"]])],
      cam=[[0,540,DW,1.8,FEET,"lin"],[1,540,DW,1.6,FEET,"out"]],
      fx={"spark":flyer([[0,HEART("arjuna",0,-10)],[1.0,HEART("arjuna",0,-60),{"ease":"out"}],[2.0,HEART("arjuna",0,-70)]], size=40, flutter=2, trail=0.1, gkeys=[[0,0.9],[1.0,1.4]])},
      after=[["bloom",0.6,1.2,540,1150,420,0.18]])
-shot("worthy", at("l04",10), "forest_ashram",
+shot("worthy", at("l04",14), "forest_ashram",
      [K(x=560, pose="stand", actions=[["pose",0.1,0.6,{"smile":0.9,"nod":4},"soft"],["pose",1.0,0.14,{"eye":0.0}],["pose",1.16,0.16,{"eye":1.0}]])],
      cam=[[0,566,FA-HEAD+4,5.2,800,"lin"],[1,566,FA-HEAD+4,5.9,800,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, size=120, base=0.22, at=[0.4])]})
@@ -135,7 +135,7 @@ shot("hoping", at("l06",0), "dwaraka",
      cam=[[0,540,DW-170,2.0,1000,"lin"],[0.25,530,DW-170,2.4,1000,"whip_in"],[1,525,DW-170,2.5,1000,"inout"]], size="medium",
      fx={"blur_q":1,"spark":flyer([[0,AH()],[0.8,HEART("sanjaya",-10,0),{"ease":"inout","arc":40}],[2.5,HEART("sanjaya",-10,0)]], size=34),
          "glints":tally(7, new=0.8)})
-shot("eyeing", at("l06",6), "seaside_army",
+shot("eyeing", at("l06",7), "seaside_army",
      [A(x=440, pose="stand", speech=False, adjust=dict(WORRY, **DOWN), actions=[["pose",0.2,0.4,{"nod":-8,"brow":2.4}],["pose",0.9,0.14,{"eye":0.0}],["pose",1.06,0.16,{"eye":1.0}],["pose",1.2,0.3,{"nod":4}]])],
      cam=[[0,432,SE-HEAD+4,6.2,820,"lin"],[1,432,SE-HEAD+4,5.6,820,"out"]], size="medium",
      fx={"glints":tally(8, size=18)})
@@ -145,7 +145,7 @@ shot("grudgingly", at("l06",10), "forest_ashram",
      cam=[[0,560,FA,1.55,FEET,"lin"],[1,500,FA,1.5,FEET,"inout"]],
      fx={"spark":flyer([[0,AH(-18,-16)],[0.7,HEART("dhrishtadyumna",10,0),{"ease":"inout","arc":20}],[2.2,HEART("dhrishtadyumna",10,0)]], size=26, gkeys=[[0,0.5]]),
          "glints":tally(8, new=0.7, side=1, big=1.5)})
-shot("of passion", at("l06",15), "dwaraka",
+shot("of passion", at("l06",12), "dwaraka",
      [K(x=600, face=-1, pose="stand", actions=[["pose",0.1,0.5,{"nod":6,"smile":0.4}],["pose",0.9,0.14,{"eye":0.0}],["pose",1.06,0.16,{"eye":1.0}]])],
      cam=[[0,590,DW-190,3.0,940,"lin"],[1,588,DW-196,3.35,940,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, at=[0.3])], "spark":hold(KH(-20,-30), size=24, color=GOLD)})
@@ -154,7 +154,7 @@ shot("loan wide", at("l07",0), "forest_ashram",
      [A(x=540, pose="stand", speech=False, adjust=dict(SAD, **DOWN), actions=[["pose",0.3,1.2,{"lean":7,"nod":18},"soft"]])],
      cam=[[0,540,FA,1.5,FEET,"lin"],[1,540,FA,1.38,FEET,"out"]],
      fx={"glints":tally(9, big=1.9, base=0.45)})
-shot("into a loan", at("l07",3), "seaside_army",
+shot("into a loan", at("l07",4), "seaside_army",
      [A(x=470, pose="stand", speech=False, adjust=dict(SAD, lean=6, **DOWN), actions=[["pose",0.4,1.0,{"nod":20,"lean":8,"brow":2.0},"soft"]])],
      cam=[[0,420,SE-220,2.6,960,"lin"],[1,425,SE-230,3.0,960,"inout"]], size="medium",
      fx={"glints":tally(9, base=0.4)})
