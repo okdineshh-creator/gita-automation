@@ -1,749 +1,659 @@
 {
- "duration": 59.0,
+ "duration": 55.733333333333334,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "तीन साल हो गए। वो भूल गया, और तुम आज भी वही बात ढो रहे हो? कृष्ण के प्रिय इंसान की पहली निशानी यही है।",
+   "text": "Three years later, he forgot, but you still can't? For Krishna's dear ones, this is the first mark.",
    "start": 0.08,
-   "end": 8.217,
+   "end": 7.533,
    "words": [
     {
-     "text": "तीन",
-     "start": 0.08,
-     "end": 0.304
+     "text": "Three",
+     "start": 0.093,
+     "end": 0.333
     },
     {
-     "text": "साल",
-     "start": 0.384,
-     "end": 0.624
+     "text": "years",
+     "start": 0.413,
+     "end": 0.653
     },
     {
-     "text": "हो",
-     "start": 0.651,
-     "end": 0.704
+     "text": "later",
+     "start": 0.733,
+     "end": 1.293
     },
     {
-     "text": "गए",
-     "start": 0.784,
-     "end": 1.264
+     "text": "he",
+     "start": 1.453,
+     "end": 1.613
     },
     {
-     "text": "वो",
-     "start": 1.504,
-     "end": 1.664
+     "text": "forgot",
+     "start": 1.853,
+     "end": 2.293
     },
     {
-     "text": "भूल",
-     "start": 1.744,
-     "end": 1.984
+     "text": "but",
+     "start": 2.493,
+     "end": 2.813
     },
     {
-     "text": "गया",
-     "start": 2.064,
-     "end": 2.704
+     "text": "you",
+     "start": 2.893,
+     "end": 3.053
     },
     {
-     "text": "और",
-     "start": 2.744,
-     "end": 2.824
+     "text": "still",
+     "start": 3.173,
+     "end": 3.293
     },
     {
-     "text": "तुम",
-     "start": 2.864,
-     "end": 3.184
+     "text": "cant",
+     "start": 3.373,
+     "end": 3.933
     },
     {
-     "text": "आज",
-     "start": 3.264,
-     "end": 3.424
+     "text": "For",
+     "start": 4.306,
+     "end": 4.333
     },
     {
-     "text": "भी",
-     "start": 3.504,
-     "end": 3.584
+     "text": "Krishnas",
+     "start": 4.413,
+     "end": 4.893
     },
     {
-     "text": "वही",
-     "start": 3.664,
-     "end": 3.824
+     "text": "dear",
+     "start": 4.933,
+     "end": 5.133
     },
     {
-     "text": "बात",
-     "start": 3.864,
-     "end": 3.984
+     "text": "ones",
+     "start": 5.213,
+     "end": 5.813
     },
     {
-     "text": "ढो",
-     "start": 4.064,
-     "end": 4.144
+     "text": "this",
+     "start": 6.013,
+     "end": 6.333
     },
     {
-     "text": "रहे",
-     "start": 4.224,
-     "end": 4.384
+     "text": "is",
+     "start": 6.413,
+     "end": 6.493
     },
     {
-     "text": "हो",
-     "start": 4.424,
-     "end": 5.104
+     "text": "the",
+     "start": 6.573,
+     "end": 6.653
     },
     {
-     "text": "कृष्ण",
-     "start": 5.144,
-     "end": 5.424
+     "text": "first",
+     "start": 6.733,
+     "end": 6.973
     },
     {
-     "text": "के",
-     "start": 5.504,
-     "end": 5.744
-    },
-    {
-     "text": "प्रिय",
-     "start": 5.797,
-     "end": 5.984
-    },
-    {
-     "text": "इंसान",
-     "start": 6.064,
-     "end": 6.464
-    },
-    {
-     "text": "की",
-     "start": 6.544,
-     "end": 6.784
-    },
-    {
-     "text": "पहली",
-     "start": 6.824,
-     "end": 7.104
-    },
-    {
-     "text": "निशानी",
-     "start": 7.144,
-     "end": 7.584
-    },
-    {
-     "text": "यही",
-     "start": 7.664,
-     "end": 7.904
-    },
-    {
-     "text": "है",
-     "start": 7.984,
-     "end": 8.217
+     "text": "mark",
+     "start": 7.053,
+     "end": 7.533
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "उसकी एक बात आज भी सीने में जलती है… पर ये अंगारा सिर्फ़ तुम्हें जलाता है।",
-   "start": 8.417,
-   "end": 14.683,
+   "text": "That one remark still burns in your chest. But this ember only burns you.",
+   "start": 7.733,
+   "end": 14.889,
    "words": [
     {
-     "text": "उसकी",
-     "start": 8.417,
-     "end": 8.736
+     "text": "That",
+     "start": 8.684,
+     "end": 8.844
     },
     {
-     "text": "एक",
-     "start": 8.816,
-     "end": 8.976
+     "text": "one",
+     "start": 9.084,
+     "end": 9.244
     },
     {
-     "text": "बात",
-     "start": 9.056,
-     "end": 9.376
+     "text": "remark",
+     "start": 9.324,
+     "end": 9.804
     },
     {
-     "text": "आज",
-     "start": 9.776,
-     "end": 10.016
+     "text": "still",
+     "start": 9.964,
+     "end": 10.364
     },
     {
-     "text": "भी",
-     "start": 10.096,
-     "end": 10.176
+     "text": "burns",
+     "start": 10.604,
+     "end": 11.004
     },
     {
-     "text": "सीने",
-     "start": 10.256,
-     "end": 10.496
+     "text": "in",
+     "start": 11.044,
+     "end": 11.084
     },
     {
-     "text": "में",
-     "start": 10.576,
-     "end": 10.656
+     "text": "your",
+     "start": 11.164,
+     "end": 11.324
     },
     {
-     "text": "जलती",
-     "start": 10.696,
-     "end": 11.056
+     "text": "chest",
+     "start": 11.564,
+     "end": 12.084
     },
     {
-     "text": "है",
-     "start": 11.096,
-     "end": 11.656
+     "text": "But",
+     "start": 12.444,
+     "end": 12.524
     },
     {
-     "text": "पर",
-     "start": 12.096,
-     "end": 12.256
+     "text": "this",
+     "start": 12.604,
+     "end": 12.844
     },
     {
-     "text": "ये",
-     "start": 12.283,
-     "end": 12.336
+     "text": "ember",
+     "start": 12.924,
+     "end": 13.404
     },
     {
-     "text": "अंगारा",
-     "start": 12.376,
-     "end": 12.896
+     "text": "only",
+     "start": 13.804,
+     "end": 14.044
     },
     {
-     "text": "सिर्फ़",
-     "start": 13.296,
-     "end": 13.536
+     "text": "burns",
+     "start": 14.124,
+     "end": 14.444
     },
     {
-     "text": "तुम्हें",
-     "start": 13.616,
-     "end": 13.909
-    },
-    {
-     "text": "जलाता",
-     "start": 13.936,
-     "end": 14.376
-    },
-    {
-     "text": "है",
-     "start": 14.416,
-     "end": 14.683
+     "text": "you",
+     "start": 14.524,
+     "end": 14.889
     }
    ]
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "जो किसी भी प्राणी से द्वेष नहीं रखता… सबका मित्र है, दयालु है।",
-   "start": 14.883,
-   "end": 20.199,
+   "text": "One who hates no being… friendly to all, and kind.",
+   "start": 15.088,
+   "end": 19.569,
    "words": [
     {
-     "text": "जो",
-     "start": 15.106,
-     "end": 15.159
+     "text": "One",
+     "start": 15.183,
+     "end": 15.343
     },
     {
-     "text": "किसी",
-     "start": 15.199,
-     "end": 15.479
+     "text": "who",
+     "start": 15.423,
+     "end": 15.583
     },
     {
-     "text": "भी",
-     "start": 15.559,
-     "end": 15.719
+     "text": "hates",
+     "start": 15.663,
+     "end": 15.983
     },
     {
-     "text": "प्राणी",
-     "start": 15.746,
-     "end": 16.039
+     "text": "no",
+     "start": 16.143,
+     "end": 16.303
     },
     {
-     "text": "से",
-     "start": 16.119,
-     "end": 16.359
+     "text": "being",
+     "start": 16.383,
+     "end": 17.063
     },
     {
-     "text": "द्वेष",
-     "start": 16.399,
-     "end": 16.759
+     "text": "friendly",
+     "start": 17.343,
+     "end": 17.663
     },
     {
-     "text": "नहीं",
-     "start": 16.799,
-     "end": 16.959
+     "text": "to",
+     "start": 17.743,
+     "end": 17.903
     },
     {
-     "text": "रखता",
-     "start": 16.999,
-     "end": 17.879
+     "text": "all",
+     "start": 17.983,
+     "end": 18.503
     },
     {
-     "text": "सबका",
-     "start": 17.959,
-     "end": 18.279
+     "text": "and",
+     "start": 18.703,
+     "end": 18.863
     },
     {
-     "text": "मित्र",
-     "start": 18.359,
-     "end": 18.679
-    },
-    {
-     "text": "है",
-     "start": 18.719,
-     "end": 19.319
-    },
-    {
-     "text": "दयालु",
-     "start": 19.399,
-     "end": 19.799
-    },
-    {
-     "text": "है",
-     "start": 19.879,
-     "end": 20.199
+     "text": "kind",
+     "start": 18.943,
+     "end": 19.569
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "ममता और अहंकार से ख़ाली, सुख-दुख में एक जैसा… और क्षमा करने वाला।",
-   "start": 20.399,
-   "end": 26.72,
+   "text": "Free of possessiveness and ego, the same in joy and sorrow… and forgiving.",
+   "start": 19.769,
+   "end": 25.81,
    "words": [
     {
-     "text": "ममता",
-     "start": 20.455,
-     "end": 20.935
+     "text": "Free",
+     "start": 19.881,
+     "end": 20.041
     },
     {
-     "text": "और",
-     "start": 21.095,
-     "end": 21.215
+     "text": "of",
+     "start": 20.121,
+     "end": 20.201
     },
     {
-     "text": "अहंकार",
-     "start": 21.255,
-     "end": 21.735
+     "text": "possessiveness",
+     "start": 20.281,
+     "end": 21.081
     },
     {
-     "text": "से",
-     "start": 21.815,
-     "end": 21.975
+     "text": "and",
+     "start": 21.161,
+     "end": 21.321
     },
     {
-     "text": "ख़ाली",
-     "start": 22.015,
-     "end": 22.855
+     "text": "ego",
+     "start": 21.401,
+     "end": 22.361
     },
     {
-     "text": "सुखदुख",
-     "start": 22.935,
-     "end": 23.415
+     "text": "the",
+     "start": 22.441,
+     "end": 22.521
     },
     {
-     "text": "में",
-     "start": 23.455,
-     "end": 23.735
+     "text": "same",
+     "start": 22.601,
+     "end": 22.921
     },
     {
-     "text": "एक",
-     "start": 23.815,
-     "end": 23.975
+     "text": "in",
+     "start": 23.001,
+     "end": 23.241
     },
     {
-     "text": "जैसा",
-     "start": 24.055,
-     "end": 25.015
+     "text": "joy",
+     "start": 23.441,
+     "end": 23.641
     },
     {
-     "text": "और",
-     "start": 25.095,
-     "end": 25.335
+     "text": "and",
+     "start": 23.761,
+     "end": 23.881
     },
     {
-     "text": "क्षमा",
-     "start": 25.655,
-     "end": 25.935
+     "text": "sorrow",
+     "start": 23.921,
+     "end": 24.841
     },
     {
-     "text": "करने",
-     "start": 25.975,
-     "end": 26.255
+     "text": "and",
+     "start": 24.961,
+     "end": 25.081
     },
     {
-     "text": "वाला",
-     "start": 26.295,
-     "end": 26.72
+     "text": "forgiving",
+     "start": 25.201,
+     "end": 25.81
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जो हमेशा संतुष्ट है, संयमी, पक्के इरादे वाला… जिसने मन-बुद्धि मुझे सौंप दी — वो भक्त मुझे प्रिय है।",
-   "start": 26.92,
-   "end": 35.542,
+   "text": "Ever content, self-controlled, resolute… who gave Me his mind and intellect, that devotee is dear to Me.",
+   "start": 26.01,
+   "end": 33.957,
    "words": [
     {
-     "text": "जो",
-     "start": 27.021,
-     "end": 27.117
+     "text": "Ever",
+     "start": 26.01,
+     "end": 26.23
     },
     {
-     "text": "हमेशा",
-     "start": 27.197,
-     "end": 27.677
+     "text": "content",
+     "start": 26.31,
+     "end": 27.15
     },
     {
-     "text": "संतुष्ट",
-     "start": 27.757,
-     "end": 28.237
+     "text": "selfcontrolled",
+     "start": 27.35,
+     "end": 28.47
     },
     {
-     "text": "है",
-     "start": 28.317,
-     "end": 28.957
+     "text": "resolute",
+     "start": 28.63,
+     "end": 29.51
     },
     {
-     "text": "संयमी",
-     "start": 29.037,
-     "end": 29.917
+     "text": "who",
+     "start": 29.83,
+     "end": 29.99
     },
     {
-     "text": "पक्के",
-     "start": 29.957,
-     "end": 30.277
+     "text": "gave",
+     "start": 30.03,
+     "end": 30.23
     },
     {
-     "text": "इरादे",
-     "start": 30.317,
-     "end": 30.637
+     "text": "Me",
+     "start": 30.27,
+     "end": 30.31
     },
     {
-     "text": "वाला",
-     "start": 30.717,
-     "end": 31.517
+     "text": "his",
+     "start": 30.39,
+     "end": 30.63
     },
     {
-     "text": "जिसने",
-     "start": 31.557,
-     "end": 31.837
+     "text": "mind",
+     "start": 30.71,
+     "end": 31.03
     },
     {
-     "text": "मनबुद्धि",
-     "start": 31.917,
-     "end": 32.477
+     "text": "and",
+     "start": 31.11,
+     "end": 31.19
     },
     {
-     "text": "मुझे",
-     "start": 32.557,
-     "end": 32.837
+     "text": "intellect",
+     "start": 31.27,
+     "end": 32.15
     },
     {
-     "text": "सौंप",
-     "start": 32.877,
-     "end": 33.117
+     "text": "that",
+     "start": 32.27,
+     "end": 32.39
     },
     {
-     "text": "दी",
-     "start": 33.197,
-     "end": 33.517
+     "text": "devotee",
+     "start": 32.47,
+     "end": 32.95
     },
     {
-     "text": "वो",
-     "start": 33.877,
-     "end": 34.077
+     "text": "is",
+     "start": 33.03,
+     "end": 33.19
     },
     {
-     "text": "भक्त",
-     "start": 34.157,
-     "end": 34.397
+     "text": "dear",
+     "start": 33.27,
+     "end": 33.43
     },
     {
-     "text": "मुझे",
-     "start": 34.557,
-     "end": 34.797
+     "text": "to",
+     "start": 33.51,
+     "end": 33.59
     },
     {
-     "text": "प्रिय",
-     "start": 34.877,
-     "end": 35.117
-    },
-    {
-     "text": "है",
-     "start": 35.197,
-     "end": 35.542
+     "text": "Me",
+     "start": 33.67,
+     "end": 33.957
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "ग़ौर करो — सबसे पहली निशानी: किसी से द्वेष नहीं।",
-   "start": 35.742,
-   "end": 40.034,
+   "text": "Notice the very first mark: hating no one.",
+   "start": 34.157,
+   "end": 38.037,
    "words": [
     {
-     "text": "ग़ौर",
-     "start": 35.873,
-     "end": 36.073
+     "text": "Notice",
+     "start": 34.197,
+     "end": 34.517
     },
     {
-     "text": "करो",
-     "start": 36.113,
-     "end": 36.353
+     "text": "the",
+     "start": 34.597,
+     "end": 34.757
     },
     {
-     "text": "सबसे",
-     "start": 36.913,
-     "end": 37.313
+     "text": "very",
+     "start": 34.837,
+     "end": 35.077
     },
     {
-     "text": "पहली",
-     "start": 37.393,
-     "end": 37.633
+     "text": "first",
+     "start": 35.237,
+     "end": 35.557
     },
     {
-     "text": "निशानी",
-     "start": 37.713,
-     "end": 38.593
+     "text": "mark",
+     "start": 35.637,
+     "end": 36.597
     },
     {
-     "text": "किसी",
-     "start": 38.633,
-     "end": 38.913
+     "text": "hating",
+     "start": 36.677,
+     "end": 37.157
     },
     {
-     "text": "से",
-     "start": 38.993,
-     "end": 39.153
+     "text": "no",
+     "start": 37.317,
+     "end": 37.477
     },
     {
-     "text": "द्वेष",
-     "start": 39.233,
-     "end": 39.553
-    },
-    {
-     "text": "नहीं",
-     "start": 39.633,
-     "end": 40.034
+     "text": "one",
+     "start": 37.557,
+     "end": 38.037
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "माफ़ी का मतलब ये नहीं कि जो हुआ ठीक था। बस, अंगारा अब तुम नहीं पकड़ोगे।",
-   "start": 40.234,
-   "end": 46.261,
+   "text": "Forgiving doesn't mean it was okay. It just means you stop holding the ember.",
+   "start": 38.237,
+   "end": 43.227,
    "words": [
     {
-     "text": "माफ़ी",
-     "start": 40.286,
-     "end": 40.606
+     "text": "Forgiving",
+     "start": 38.267,
+     "end": 38.747
     },
     {
-     "text": "का",
-     "start": 40.646,
-     "end": 40.726
+     "text": "doesnt",
+     "start": 38.867,
+     "end": 39.147
     },
     {
-     "text": "मतलब",
-     "start": 40.766,
-     "end": 41.166
+     "text": "mean",
+     "start": 39.267,
+     "end": 39.387
     },
     {
-     "text": "ये",
-     "start": 41.246,
-     "end": 41.406
+     "text": "it",
+     "start": 39.427,
+     "end": 39.467
     },
     {
-     "text": "नहीं",
-     "start": 41.486,
-     "end": 41.806
+     "text": "was",
+     "start": 39.547,
+     "end": 39.707
     },
     {
-     "text": "कि",
-     "start": 41.886,
-     "end": 42.046
+     "text": "okay",
+     "start": 39.947,
+     "end": 40.427
     },
     {
-     "text": "जो",
-     "start": 42.086,
-     "end": 42.206
+     "text": "It",
+     "start": 40.747,
+     "end": 40.907
     },
     {
-     "text": "हुआ",
-     "start": 42.246,
-     "end": 42.446
+     "text": "just",
+     "start": 40.987,
+     "end": 41.227
     },
     {
-     "text": "ठीक",
-     "start": 42.526,
-     "end": 42.766
+     "text": "means",
+     "start": 41.307,
+     "end": 41.547
     },
     {
-     "text": "था",
-     "start": 42.846,
-     "end": 43.566
+     "text": "you",
+     "start": 41.627,
+     "end": 41.787
     },
     {
-     "text": "बस",
-     "start": 43.646,
-     "end": 44.286
+     "text": "stop",
+     "start": 41.867,
+     "end": 42.107
     },
     {
-     "text": "अंगारा",
-     "start": 44.326,
-     "end": 44.766
+     "text": "holding",
+     "start": 42.187,
+     "end": 42.507
     },
     {
-     "text": "अब",
-     "start": 45.006,
-     "end": 45.166
+     "text": "the",
+     "start": 42.587,
+     "end": 42.667
     },
     {
-     "text": "तुम",
-     "start": 45.326,
-     "end": 45.486
-    },
-    {
-     "text": "नहीं",
-     "start": 45.526,
-     "end": 45.686
-    },
-    {
-     "text": "पकड़ोगे",
-     "start": 45.726,
-     "end": 46.261
+     "text": "ember",
+     "start": 42.747,
+     "end": 43.227
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "वो कब का आगे बढ़ चुका है… अब तुम्हारी बारी है।",
-   "start": 46.461,
-   "end": 50.372,
+   "text": "He moved on long ago… now it's your turn.",
+   "start": 43.427,
+   "end": 47.056,
    "words": [
     {
-     "text": "वो",
-     "start": 46.543,
-     "end": 46.783
+     "text": "He",
+     "start": 43.427,
+     "end": 43.558
     },
     {
-     "text": "कब",
-     "start": 46.943,
-     "end": 47.183
+     "text": "moved",
+     "start": 43.718,
+     "end": 43.878
     },
     {
-     "text": "का",
-     "start": 47.223,
-     "end": 47.343
+     "text": "on",
+     "start": 43.958,
+     "end": 44.118
     },
     {
-     "text": "आगे",
-     "start": 47.423,
-     "end": 47.623
+     "text": "long",
+     "start": 44.278,
+     "end": 44.518
     },
     {
-     "text": "बढ़",
-     "start": 47.663,
-     "end": 47.876
+     "text": "ago",
+     "start": 44.598,
+     "end": 45.198
     },
     {
-     "text": "चुका",
-     "start": 47.903,
-     "end": 48.143
+     "text": "now",
+     "start": 45.798,
+     "end": 46.038
     },
     {
-     "text": "है",
-     "start": 48.223,
-     "end": 48.863
+     "text": "its",
+     "start": 46.118,
+     "end": 46.278
     },
     {
-     "text": "अब",
-     "start": 48.943,
-     "end": 49.183
+     "text": "your",
+     "start": 46.398,
+     "end": 46.518
     },
     {
-     "text": "तुम्हारी",
-     "start": 49.343,
-     "end": 49.663
-    },
-    {
-     "text": "बारी",
-     "start": 49.743,
-     "end": 49.983
-    },
-    {
-     "text": "है",
-     "start": 50.063,
-     "end": 50.372
+     "text": "turn",
+     "start": 46.678,
+     "end": 47.056
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय बारह, श्लोक तेरह। तीन साल बहुत हुए… मुट्ठी खोल दो।",
-   "start": 50.572,
-   "end": 57.434,
+   "text": "Gita, chapter twelve, verse thirteen. Three years is enough… open your fist.",
+   "start": 47.256,
+   "end": 53.359,
    "words": [
     {
-     "text": "गीता",
-     "start": 50.677,
-     "end": 51.477
+     "text": "Gita",
+     "start": 47.311,
+     "end": 47.911
     },
     {
-     "text": "अध्याय",
-     "start": 51.557,
-     "end": 51.957
+     "text": "chapter",
+     "start": 48.111,
+     "end": 48.431
     },
     {
-     "text": "बारह",
-     "start": 52.037,
-     "end": 52.757
+     "text": "twelve",
+     "start": 48.511,
+     "end": 49.071
     },
     {
-     "text": "श्लोक",
-     "start": 52.797,
-     "end": 53.157
+     "text": "verse",
+     "start": 49.231,
+     "end": 49.471
     },
     {
-     "text": "तेरह",
-     "start": 53.237,
-     "end": 54.357
+     "text": "thirteen",
+     "start": 49.511,
+     "end": 50.271
     },
     {
-     "text": "तीन",
-     "start": 54.397,
-     "end": 54.597
+     "text": "Three",
+     "start": 50.591,
+     "end": 50.831
     },
     {
-     "text": "साल",
-     "start": 54.757,
-     "end": 55.077
+     "text": "years",
+     "start": 50.911,
+     "end": 51.151
     },
     {
-     "text": "बहुत",
-     "start": 55.237,
-     "end": 55.557
+     "text": "is",
+     "start": 51.231,
+     "end": 51.311
     },
     {
-     "text": "हुए",
-     "start": 55.61,
-     "end": 56.437
+     "text": "enough",
+     "start": 51.391,
+     "end": 52.271
     },
     {
-     "text": "मुट्ठी",
-     "start": 56.517,
-     "end": 56.837
+     "text": "open",
+     "start": 52.351,
+     "end": 52.591
     },
     {
-     "text": "खोल",
-     "start": 56.917,
-     "end": 57.077
+     "text": "your",
+     "start": 52.671,
+     "end": 52.751
     },
     {
-     "text": "दो",
-     "start": 57.157,
-     "end": 57.434
+     "text": "fist",
+     "start": 52.791,
+     "end": 53.359
     }
    ]
   }

@@ -94,7 +94,7 @@
    "name": "he forgot",
    "at": {
     "line": "l01",
-    "word": 4,
+    "word": 3,
     "lead": 0.06
    },
    "set": "split",
@@ -169,7 +169,7 @@
    "name": "still you",
    "at": {
     "line": "l01",
-    "word": 7,
+    "word": 5,
     "lead": 0.06
    },
    "set": "split",
@@ -239,7 +239,7 @@
    "name": "carrying",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 8,
     "lead": 0.06
    },
    "set": "split",
@@ -302,7 +302,7 @@
    "name": "dear to krishna",
    "at": {
     "line": "l01",
-    "word": 16,
+    "word": 10,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -379,7 +379,7 @@
    "name": "first mark",
    "at": {
     "line": "l01",
-    "word": 21,
+    "word": 16,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -592,7 +592,7 @@
    "name": "not him",
    "at": {
     "line": "l02",
-    "word": 9,
+    "word": 8,
     "lead": 0.06
    },
    "set": "split",
@@ -670,7 +670,7 @@
    "name": "only you",
    "at": {
     "line": "l02",
-    "word": 12,
+    "word": 11,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -780,7 +780,7 @@
    "name": "no ill-will",
    "at": {
     "line": "l03",
-    "word": 5,
+    "word": 2,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -844,7 +844,7 @@
    "name": "friend to all",
    "at": {
     "line": "l03",
-    "word": 8,
+    "word": 5,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1042,7 +1042,7 @@
    "name": "forgiving",
    "at": {
     "line": "l04",
-    "word": 9,
+    "word": 11,
     "lead": 0.06
    },
    "set": "split",
@@ -1168,7 +1168,7 @@
    "name": "resolute",
    "at": {
     "line": "l05",
-    "word": 4,
+    "word": 2,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1230,7 +1230,7 @@
    "name": "mind given",
    "at": {
     "line": "l05",
-    "word": 8,
+    "word": 4,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1320,7 +1320,7 @@
    "name": "dear to me",
    "at": {
     "line": "l05",
-    "word": 13,
+    "word": 11,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1589,7 +1589,7 @@
    "name": "stop holding",
    "at": {
     "line": "l07",
-    "word": 10,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1727,7 +1727,7 @@
    "name": "your turn",
    "at": {
     "line": "l08",
-    "word": 7,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1800,11 +1800,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l09",
-    "word": 0,
-    "lead": 0.66
-   },
+   "at": 46.733333333333334,
    "set": "cosmic",
    "camera": [
     [
@@ -1854,7 +1850,7 @@
   },
   {
    "name": "loop",
-   "at": 57.6,
+   "at": 54.333333333333336,
    "loop": true
   }
  ]

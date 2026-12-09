@@ -19,124 +19,128 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "तीन साल हो गए। वो भूल गया, और तुम आज भी वही बात ढो रहे हो? कृष्ण के प्रिय इंसान की पहली निशानी यही है।",
-   "en": "Three years. He has forgotten, and you are still carrying it? This is the first mark of the one dear to Krishna.",
+   "text": "Three years later, he forgot, but you still can't? For Krishna's dear ones, this is the first mark.",
+   "en": "Three years later, he forgot, but you still can't? For Krishna's dear ones, this is the first mark.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old grudge; the man who walked off is unnamed); promise drawn from Gita 12.13",
    "cap": [
     [
-     "Three years.",
+     "Three years later,",
      0
     ],
     [
-     "He has forgotten,",
-     4
+     "he forgot,",
+     3
     ],
     [
-     "and you are still",
-     7
+     "but you still can't?",
+     5
     ],
     [
-     "carrying the same thing?",
-     11
+     "For Krishna's dear ones,",
+     9
     ],
     [
-     "The one dear to Krishna",
-     16
-    ],
-    [
-     "has this first mark.",
-     21
+     "this is the first mark.",
+     13
     ]
    ],
-   "tts": "[curious] तीन साल हो गए। वो भूल गया, और तुम आज भी वही बात ढो रहे हो? कृष्ण के प्रिय इंसान की पहली निशानी यही है।",
-   "gap": 0.2
+   "tts": "[curious] Three years later, he forgot, but you still can't? [calm] For Krishna's dear ones, this is the first mark.",
+   "gap": 0.2,
+   "hi": "तीन साल हो गए। वो भूल गया, और तुम आज भी वही बात ढो रहे हो? कृष्ण के प्रिय इंसान की पहली निशानी यही है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "उसकी एक बात आज भी सीने में जलती है… पर ये अंगारा सिर्फ़ तुम्हें जलाता है।",
-   "en": "One thing he said still burns in your chest… but this ember burns only you.",
+   "text": "That one remark still burns in your chest. But this ember only burns you.",
+   "en": "That one remark still burns in your chest. But this ember only burns you.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old grudge; the man who walked off is unnamed)",
    "cap": [
     [
-     "One thing he said",
+     "That one remark still",
      0
     ],
     [
-     "still burns in your chest…",
-     3
+     "burns in your chest.",
+     4
     ],
     [
-     "but this ember",
-     9
+     "But this ember only",
+     8
     ],
     [
-     "burns only you.",
+     "burns you.",
      12
     ]
    ],
-   "tts": "[softly] उसकी एक बात आज भी सीने में जलती है… पर ये अंगारा सिर्फ़ तुम्हें जलाता है।",
-   "gap": 0.2
+   "tts": "[sighs] That one remark still burns in your chest. [calm] But this ember only burns you.",
+   "gap": 0.2,
+   "hi": "उसकी एक बात आज भी सीने में जलती है… पर ये अंगारा सिर्फ़ तुम्हें जलाता है।"
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "जो किसी भी प्राणी से द्वेष नहीं रखता… सबका मित्र है, दयालु है।",
-   "en": "One who bears no ill-will to any being… a friend to all, and kind.",
+   "text": "One who hates no being… friendly to all, and kind.",
+   "en": "One who hates no being… friendly to all, and kind.",
    "source": "Gita 12.13a (paraphrase)",
    "cap": [
     [
-     "One who, toward any being,",
+     "One who hates no",
      0
     ],
     [
-     "bears no ill-will…",
+     "being…",
+     4
+    ],
+    [
+     "friendly to all,",
      5
     ],
     [
-     "a friend to all,",
-     8
-    ],
-    [
      "and kind.",
-     11
+     8
     ]
    ],
-   "tts": "[warmly] जो किसी भी प्राणी से द्वेष नहीं रखता… सबका मित्र है, दयालु है।",
-   "gap": 0.2
+   "tts": "[calm] One who hates no being… friendly to all, and kind.",
+   "gap": 0.2,
+   "hi": "जो किसी भी प्राणी से द्वेष नहीं रखता… सबका मित्र है, दयालु है।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "ममता और अहंकार से ख़ाली, सुख-दुख में एक जैसा… और क्षमा करने वाला।",
-   "en": "Free of 'mine' and of ego, the same in joy and sorrow… and forgiving.",
+   "text": "Free of possessiveness and ego, the same in joy and sorrow… and forgiving.",
+   "en": "Free of possessiveness and ego, the same in joy and sorrow… and forgiving.",
    "source": "Gita 12.13b (paraphrase)",
    "cap": [
     [
-     "Free of 'mine'",
+     "Free of possessiveness",
      0
     ],
     [
-     "and of ego,",
-     2
+     "and ego,",
+     3
     ],
     [
-     "the same in joy and sorrow…",
+     "the same in joy",
      5
     ],
     [
+     "and sorrow…",
+     9
+    ],
+    [
      "and forgiving.",
-     10
+     11
     ]
    ],
-   "tts": "[calm] ममता और अहंकार से ख़ाली, सुख-दुख में एक जैसा… और क्षमा करने वाला।",
-   "gap": 0.2
+   "tts": "[calm] Free of possessiveness and ego, the same in joy and sorrow… and forgiving.",
+   "gap": 0.2,
+   "hi": "ममता और अहंकार से ख़ाली, सुख-दुख में एक जैसा… और क्षमा करने वाला।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जो हमेशा संतुष्ट है, संयमी, पक्के इरादे वाला… जिसने मन-बुद्धि मुझे सौंप दी — वो भक्त मुझे प्रिय है।",
-   "en": "Ever content, self-controlled, resolute… who gave Me his mind and reason: that devotee is dear to Me.",
+   "text": "Ever content, self-controlled, resolute… who gave Me his mind and intellect, that devotee is dear to Me.",
+   "en": "Ever content, self-controlled, resolute… who gave Me his mind and intellect, that devotee is dear to Me.",
    "source": "Gita 12.14 (paraphrase)",
    "cap": [
     [
@@ -144,98 +148,114 @@
      0
     ],
     [
-     "self-controlled, resolute…",
+     "self-controlled,",
+     2
+    ],
+    [
+     "resolute…",
+     3
+    ],
+    [
+     "who gave Me",
      4
     ],
     [
-     "who gave his mind",
-     8
+     "his mind and intellect,",
+     7
     ],
     [
-     "and reason to Me…",
-     10
+     "that devotee is dear",
+     11
     ],
     [
-     "that devotee",
-     13
-    ],
-    [
-     "is dear to Me.",
+     "to Me.",
      15
     ]
    ],
-   "tts": "[warmly] जो हमेशा संतुष्ट है, संयमी, पक्के इरादे वाला… जिसने मन-बुद्धि मुझे सौंप दी — वो भक्त मुझे प्रिय है।",
-   "gap": 0.2
+   "tts": "[warmly] Ever content, self-controlled, resolute… who gave Me his mind and intellect, that devotee is dear to Me.",
+   "gap": 0.2,
+   "hi": "जो हमेशा संतुष्ट है, संयमी, पक्के इरादे वाला… जिसने मन-बुद्धि मुझे सौंप दी — वो भक्त मुझे प्रिय है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "ग़ौर करो — सबसे पहली निशानी: किसी से द्वेष नहीं।",
-   "en": "Notice: the very first mark is no ill-will toward anyone.",
+   "text": "Notice the very first mark: hating no one.",
+   "en": "Notice the very first mark: hating no one.",
    "source": "narrator: the list in 12.13 opens with advesta (bearing no ill-will)",
    "cap": [
     [
-     "Notice the first mark:",
+     "Notice the very first",
      0
     ],
     [
-     "no ill-will toward anyone.",
+     "mark:",
+     4
+    ],
+    [
+     "hating no one.",
      5
     ]
    ],
-   "tts": "[curious] ग़ौर करो — सबसे पहली निशानी: किसी से द्वेष नहीं।",
-   "gap": 0.2
+   "tts": "[calm] Notice the very first mark: hating no one.",
+   "gap": 0.2,
+   "hi": "ग़ौर करो — सबसे पहली निशानी: किसी से द्वेष नहीं।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "माफ़ी का मतलब ये नहीं कि जो हुआ ठीक था। बस, अंगारा अब तुम नहीं पकड़ोगे।",
-   "en": "Forgiving doesn't mean what happened was okay. It just means you stop holding the ember.",
+   "text": "Forgiving doesn't mean it was okay. It just means you stop holding the ember.",
+   "en": "Forgiving doesn't mean it was okay. It just means you stop holding the ember.",
    "source": "narrator's honest reading of 'forgiving' (ksami, 12.13); modern illustration, not a Mahabharata event (the viewer's old grudge; the man who walked off is unnamed)",
    "cap": [
     [
-     "Forgiving doesn't mean",
+     "Forgiving doesn't mean it",
      0
     ],
     [
-     "what happened was okay.",
+     "was okay.",
+     4
+    ],
+    [
+     "It just means you",
      6
     ],
     [
-     "It just means",
+     "stop holding the ember.",
      10
-    ],
-    [
-     "you stop holding the ember.",
-     11
     ]
    ],
-   "tts": "[reassuring] माफ़ी का मतलब ये नहीं कि जो हुआ ठीक था। बस, अंगारा अब तुम नहीं पकड़ोगे।",
-   "gap": 0.2
+   "tts": "[reassuring] Forgiving doesn't mean it was okay. [warmly] It just means you stop holding the ember.",
+   "gap": 0.2,
+   "hi": "माफ़ी का मतलब ये नहीं कि जो हुआ ठीक था। बस, अंगारा अब तुम नहीं पकड़ोगे।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "वो कब का आगे बढ़ चुका है… अब तुम्हारी बारी है।",
+   "text": "He moved on long ago… now it's your turn.",
    "en": "He moved on long ago… now it's your turn.",
    "source": "modern illustration, not a Mahabharata event (the viewer's old grudge; the man who walked off is unnamed)",
    "cap": [
     [
-     "He moved on long ago…",
+     "He moved on long",
      0
     ],
     [
+     "ago…",
+     4
+    ],
+    [
      "now it's your turn.",
-     7
+     5
     ]
    ],
-   "tts": "[warmly] वो कब का आगे बढ़ चुका है… अब तुम्हारी बारी है।",
-   "gap": 0.2
+   "tts": "[calm] He moved on long ago… [warmly] now it's your turn.",
+   "gap": 0.2,
+   "hi": "वो कब का आगे बढ़ चुका है… अब तुम्हारी बारी है।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय बारह, श्लोक तेरह। तीन साल बहुत हुए… मुट्ठी खोल दो।",
+   "text": "Gita, chapter twelve, verse thirteen. Three years is enough… open your fist.",
    "en": "Gita, chapter twelve, verse thirteen. Three years is enough… open your fist.",
    "cap": [
     [
@@ -247,7 +267,7 @@
      5
     ],
     [
-     "open your fist now.",
+     "open your fist.",
      9
     ]
    ],
@@ -256,11 +276,15 @@
     "sa": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥",
     "en": "He who beareth no ill-will to any being, friendly and compassionate, without attachment and egoism, balanced in pleasure and pain, and forgiving,"
    },
-   "tts": "[calm] गीता, अध्याय बारह, श्लोक तेरह। तीन साल बहुत हुए… मुट्ठी खोल दो।",
-   "gap": 0.2
+   "tts": "[calm] Gita, chapter twelve, verse thirteen. [warmly] Three years is enough… open your fist.",
+   "gap": 0.2,
+   "hi": "गीता, अध्याय बारह, श्लोक तेरह। तीन साल बहुत हुए… मुट्ठी खोल दो।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }
