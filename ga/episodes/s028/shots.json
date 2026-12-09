@@ -78,7 +78,7 @@
    "name": "five thousand",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 3,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -155,7 +155,7 @@
    "name": "krishna compared",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 9,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -225,7 +225,7 @@
    "name": "gale",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 13,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -459,7 +459,7 @@
    "name": "mind runs",
    "at": {
     "line": "l02",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -629,7 +629,7 @@
    "name": "mind follows",
    "at": {
     "line": "l04",
-    "word": 4,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -688,7 +688,7 @@
    "name": "carries away",
    "at": {
     "line": "l04",
-    "word": 12,
+    "word": 9,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -863,7 +863,7 @@
    "name": "boat water",
    "at": {
     "line": "l05",
-    "word": 3,
+    "word": 9,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -975,7 +975,7 @@
    "name": "senses",
    "at": {
     "line": "l06",
-    "word": 4,
+    "word": 5,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1039,7 +1039,7 @@
    "name": "my example",
    "at": {
     "line": "l06",
-    "word": 9,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1101,7 +1101,7 @@
    "name": "wind same",
    "at": {
     "line": "l06",
-    "word": 14,
+    "word": 11,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1197,7 +1197,7 @@
    "name": "stop breath",
    "at": {
     "line": "l07",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1255,7 +1255,7 @@
    "name": "leave cart",
    "at": {
     "line": "l07",
-    "word": 9,
+    "word": 11,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1344,7 +1344,7 @@
    "name": "straight",
    "at": {
     "line": "l08",
-    "word": 2,
+    "word": 4,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1460,7 +1460,7 @@
   },
   {
    "name": "loop",
-   "at": 56.56666666666667,
+   "at": 51.666666666666664,
    "loop": true
   }
  ]

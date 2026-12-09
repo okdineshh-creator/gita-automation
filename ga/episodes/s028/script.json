@@ -19,51 +19,52 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "बस एक नोटिफ़िकेशन देखा था… और पाँच हज़ार की शॉपिंग हो गई? कृष्ण ने इसे तेज़ हवा में फँसी नाव जैसा बताया था।",
-   "en": "You only looked at one notification… and five thousand rupees of shopping happened? Krishna compared this to a boat caught in a gale.",
+   "text": "Only one notification, and you already spent five thousand? Krishna compared this to a boat caught in a gale.",
+   "en": "Only one notification, and you already spent five thousand? Krishna compared this to a boat caught in a gale.",
    "source": "modern illustration (the viewer's phone and shopping), image from Gita 2.67",
    "cap": [
     [
-     "You only looked at",
+     "Only one notification,",
      0
     ],
     [
-     "one notification…",
-     1
+     "and you already spent",
+     3
     ],
     [
-     "and five thousand rupees",
-     5
+     "five thousand?",
+     7
     ],
     [
-     "of shopping happened?",
-     8
+     "Krishna compared",
+     9
     ],
     [
-     "Krishna compared this",
-     12
-    ],
-    [
-     "to a boat",
-     15
+     "this to a boat",
+     11
     ],
     [
      "caught in a gale.",
-     17
+     15
     ]
    ],
-   "tts": "[curious] बस एक नोटिफ़िकेशन देखा था… और पाँच हज़ार की शॉपिंग हो गई? [warmly] कृष्ण ने इसे तेज़ हवा में फँसी नाव जैसा बताया था।"
+   "tts": "[worried] Only one notification, and you already spent five thousand? [calm] Krishna compared this to a boat caught in a gale.",
+   "hi": "बस एक नोटिफ़िकेशन देखा था… और पाँच हज़ार की शॉपिंग हो गई? कृष्ण ने इसे तेज़ हवा में फँसी नाव जैसा बताया था।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "सेल, आख़िरी मौका, सिर्फ़ आज — एक झलक, और मन उसके पीछे चल पड़ता है।",
+   "text": "Sale, last chance, today only. One glimpse, and the mind runs after it.",
    "en": "Sale, last chance, today only. One glimpse, and the mind runs after it.",
    "source": "narrator, modern example",
    "cap": [
     [
-     "Sale, last chance,",
+     "Sale,",
      0
+    ],
+    [
+     "last chance,",
+     1
     ],
     [
      "today only.",
@@ -74,68 +75,67 @@
      5
     ],
     [
-     "and the mind",
+     "and the mind runs",
      7
     ],
     [
-     "runs after it.",
-     9
+     "after it.",
+     11
     ]
    ],
-   "tts": "[playful] सेल, आख़िरी मौका, सिर्फ़ आज — [sighs] एक झलक, और मन उसके पीछे चल पड़ता है।"
+   "tts": "[playful] Sale, last chance, today only. [calm] One glimpse, and the mind runs after it.",
+   "hi": "सेल, आख़िरी मौका, सिर्फ़ आज — एक झलक, और मन उसके पीछे चल पड़ता है।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "अर्जुन से कृष्ण ने यही कहा था।",
-   "en": "This is what Krishna told Arjuna.",
+   "text": "Arjuna heard this from Krishna.",
+   "en": "Arjuna heard this from Krishna.",
    "source": "narrator",
    "cap": [
     [
-     "This is what Krishna",
+     "Arjuna heard this from Krishna.",
      0
-    ],
-    [
-     "told Arjuna.",
-     4
     ]
    ],
-   "tts": "[calm] अर्जुन से कृष्ण ने यही कहा था।"
+   "tts": "[calm] Arjuna heard this from Krishna.",
+   "hi": "अर्जुन से कृष्ण ने यही कहा था।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "भटकती इंद्रियों में से मन जिस एक के पीछे चल पड़ता है, वही इंसान की समझ को बहा ले जाती है…",
-   "en": "Of the roving senses, the one the mind follows carries away a person's understanding…",
+   "text": "Among the roving senses, whichever one the mind follows, that one carries away a person's understanding…",
+   "en": "Among the roving senses, whichever one the mind follows, that one carries away a person's understanding…",
    "source": "Gita 2.67a (paraphrase)",
    "cap": [
     [
-     "Of the roving senses,",
+     "Among the roving senses,",
      0
     ],
     [
-     "the one the mind",
+     "whichever one the mind",
      4
     ],
     [
-     "goes chasing after,",
-     7
+     "follows,",
+     8
     ],
     [
      "that one carries away",
-     12
+     9
     ],
     [
      "a person's understanding…",
      13
     ]
    ],
-   "tts": "[calm] भटकती इंद्रियों में से मन जिस एक के पीछे चल पड़ता है, [warmly] वही इंसान की समझ को बहा ले जाती है…"
+   "tts": "[calm] Among the roving senses, whichever one the mind follows, that one carries away a person's understanding…",
+   "hi": "भटकती इंद्रियों में से मन जिस एक के पीछे चल पड़ता है, वही इंसान की समझ को बहा ले जाती है…"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जैसे तेज़ हवा पानी पर नाव को।",
+   "text": "just as a gale carries a boat on the water.",
    "en": "just as a gale carries a boat on the water.",
    "source": "Gita 2.67b (paraphrase)",
    "cap": [
@@ -145,58 +145,56 @@
     ],
     [
      "carries a boat",
-     3
+     4
     ],
     [
      "on the water.",
-     5
+     7
     ]
    ],
-   "tts": "[gentle] जैसे तेज़ हवा पानी पर नाव को।"
+   "tts": "[calm] just as a gale carries a boat on the water.",
+   "hi": "जैसे तेज़ हवा पानी पर नाव को।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "सच कहूँ, यह श्लोक इंद्रियों की बात करता है; शॉपिंग तो मेरी मिसाल है। पर हवा वही है।",
-   "en": "To be honest, the verse speaks of the senses; shopping is my example. But the wind is the same.",
+   "text": "Honestly, Krishna speaks of the senses here. Shopping is my example. But the wind is the same.",
+   "en": "Honestly, Krishna speaks of the senses here. Shopping is my example. But the wind is the same.",
    "source": "narrator's honesty line (rule 15.1)",
    "cap": [
     [
-     "To be honest,",
+     "Honestly,",
      0
     ],
     [
-     "the verse speaks",
-     2
+     "Krishna speaks",
+     1
     ],
     [
-     "of the senses;",
-     4
+     "of the senses here.",
+     3
     ],
     [
-     "shopping is",
-     9
-    ],
-    [
-     "just my example.",
-     11
+     "Shopping is my example.",
+     7
     ],
     [
      "But the wind",
-     14
+     11
     ],
     [
      "is the same.",
-     16
+     14
     ]
    ],
-   "tts": "[warmly] सच कहूँ, यह श्लोक इंद्रियों की बात करता है; शॉपिंग तो मेरी मिसाल है। [gentle laugh] पर हवा वही है।"
+   "tts": "[warmly] Honestly, Krishna speaks of the senses here. Shopping is my example. But the wind is the same.",
+   "hi": "सच कहूँ, यह श्लोक इंद्रियों की बात करता है; शॉपिंग तो मेरी मिसाल है। पर हवा वही है।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तो अगली बार दिल ललचाए — रुको, एक साँस लो, और कार्ट को कल तक छोड़ दो।",
-   "en": "So next time your heart is tempted: stop, take one breath, and leave the cart till tomorrow.",
+   "text": "So next time your heart is tempted… stop. Take one breath. And leave the cart until tomorrow.",
+   "en": "So next time your heart is tempted… stop. Take one breath. And leave the cart until tomorrow.",
    "source": "narrator's practical reading",
    "cap": [
     [
@@ -208,28 +206,29 @@
      3
     ],
     [
-     "stop,",
-     5
+     "stop.",
+     7
     ],
     [
-     "take one breath,",
-     6
+     "Take one breath.",
+     8
     ],
     [
-     "and leave the cart",
-     9
+     "And leave the cart",
+     11
     ],
     [
-     "till tomorrow.",
-     12
+     "until tomorrow.",
+     15
     ]
    ],
-   "tts": "[reassuring] तो अगली बार दिल ललचाए — रुको, एक साँस लो, और कार्ट को कल तक छोड़ दो।"
+   "tts": "[calm] So next time your heart is tempted… stop. Take one breath. [reassuring] And leave the cart until tomorrow.",
+   "hi": "तो अगली बार दिल ललचाए — रुको, एक साँस लो, और कार्ट को कल तक छोड़ दो।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "हवा आएगी। सीधा चलना तुम्हारे हाथ में है।",
+   "text": "The wind will come. Walking straight is in your hands.",
    "en": "The wind will come. Walking straight is in your hands.",
    "source": "narrator",
    "cap": [
@@ -239,47 +238,52 @@
     ],
     [
      "Walking straight",
-     2
+     4
     ],
     [
      "is in your hands.",
-     4
+     6
     ]
    ],
-   "tts": "[determined] हवा आएगी। सीधा चलना तुम्हारे हाथ में है।"
+   "tts": "[determined] The wind will come. Walking straight is in your hands.",
+   "hi": "हवा आएगी। सीधा चलना तुम्हारे हाथ में है।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक सड़सठ। अगला नोटिफ़िकेशन आए… तो देखो, पर बहो मत।",
-   "en": "Gita, chapter two, verse sixty-seven. When the next notification comes… look, but don't get carried away.",
+   "text": "Gita, chapter two, verse sixty-seven. Next notification? Look… but don't get carried away.",
+   "en": "Gita, chapter two, verse sixty-seven. Next notification? Look… but don't get carried away.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "When the next notification comes…",
+     "Next notification?",
      5
     ],
     [
-     "look, but",
-     8
+     "Look…",
+     7
     ],
     [
-     "don't get carried away.",
-     10
+     "but don't get carried away.",
+     8
     ]
    ],
-   "tts": "[calm] गीता, अध्याय दो, श्लोक सड़सठ। [playful] अगला नोटिफ़िकेशन आए… तो देखो, पर बहो मत।",
+   "tts": "[calm] Gita, chapter two, verse sixty-seven. [warmly] Next notification? Look… but don't get carried away.",
    "verse_card": {
     "ref_en": "Bhagavad Gita 2.67",
     "sa": "इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते ।\nतदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि ॥",
     "en": "Such of the roving senses as the mind yieldeth to, that hurries away the understanding, just as the gale hurries away a ship upon the waters."
-   }
+   },
+   "hi": "गीता, अध्याय दो, श्लोक सड़सठ। अगला नोटिफ़िकेशन आए… तो देखो, पर बहो मत।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

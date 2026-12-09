@@ -1,719 +1,684 @@
 {
- "duration": 57.96666666666667,
+ "duration": 53.06666666666667,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "बस एक नोटिफ़िकेशन देखा था… और पाँच हज़ार की शॉपिंग हो गई? कृष्ण ने इसे तेज़ हवा में फँसी नाव जैसा बताया था।",
+   "text": "Only one notification, and you already spent five thousand? Krishna compared this to a boat caught in a gale.",
    "start": 0.08,
-   "end": 8.886,
+   "end": 7.196,
    "words": [
     {
-     "text": "बस",
-     "start": 0.218,
-     "end": 0.538
+     "text": "Only",
+     "start": 0.08,
+     "end": 0.396
     },
     {
-     "text": "एक",
-     "start": 0.778,
-     "end": 1.018
+     "text": "one",
+     "start": 0.636,
+     "end": 0.796
     },
     {
-     "text": "नोटिफ़िकेशन",
-     "start": 1.178,
-     "end": 1.818
+     "text": "notification",
+     "start": 0.876,
+     "end": 1.796
     },
     {
-     "text": "देखा",
-     "start": 1.898,
-     "end": 2.138
+     "text": "and",
+     "start": 1.996,
+     "end": 2.076
     },
     {
-     "text": "था",
-     "start": 2.218,
-     "end": 2.938
+     "text": "you",
+     "start": 2.156,
+     "end": 2.316
     },
     {
-     "text": "और",
-     "start": 3.018,
-     "end": 3.258
+     "text": "already",
+     "start": 2.396,
+     "end": 2.716
     },
     {
-     "text": "पाँच",
-     "start": 3.338,
-     "end": 3.578
+     "text": "spent",
+     "start": 2.876,
+     "end": 3.036
     },
     {
-     "text": "हज़ार",
-     "start": 3.658,
-     "end": 3.898
+     "text": "five",
+     "start": 3.116,
+     "end": 3.276
     },
     {
-     "text": "की",
-     "start": 3.938,
-     "end": 4.058
+     "text": "thousand",
+     "start": 3.436,
+     "end": 3.983
     },
     {
-     "text": "शॉपिंग",
-     "start": 4.138,
-     "end": 4.458
+     "text": "Krishna",
+     "start": 4.356,
+     "end": 4.716
     },
     {
-     "text": "हो",
-     "start": 4.498,
-     "end": 4.578
+     "text": "compared",
+     "start": 4.796,
+     "end": 5.196
     },
     {
-     "text": "गई",
-     "start": 4.618,
-     "end": 4.858
+     "text": "this",
+     "start": 5.276,
+     "end": 5.516
     },
     {
-     "text": "कृष्ण",
-     "start": 5.311,
-     "end": 5.578
+     "text": "to",
+     "start": 5.596,
+     "end": 5.676
     },
     {
-     "text": "ने",
-     "start": 5.658,
-     "end": 5.898
+     "text": "a",
+     "start": 5.756,
+     "end": 5.836
     },
     {
-     "text": "इसे",
-     "start": 5.938,
-     "end": 6.138
+     "text": "boat",
+     "start": 5.996,
+     "end": 6.156
     },
     {
-     "text": "तेज़",
-     "start": 6.378,
-     "end": 6.671
+     "text": "caught",
+     "start": 6.236,
+     "end": 6.396
     },
     {
-     "text": "हवा",
-     "start": 6.698,
-     "end": 6.898
+     "text": "in",
+     "start": 6.436,
+     "end": 6.476
     },
     {
-     "text": "में",
-     "start": 6.938,
-     "end": 7.098
+     "text": "a",
+     "start": 6.556,
+     "end": 6.636
     },
     {
-     "text": "फँसी",
-     "start": 7.138,
-     "end": 7.418
-    },
-    {
-     "text": "नाव",
-     "start": 7.578,
-     "end": 7.818
-    },
-    {
-     "text": "जैसा",
-     "start": 7.898,
-     "end": 8.138
-    },
-    {
-     "text": "बताया",
-     "start": 8.218,
-     "end": 8.498
-    },
-    {
-     "text": "था",
-     "start": 8.538,
-     "end": 8.886
+     "text": "gale",
+     "start": 6.676,
+     "end": 7.196
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "सेल, आख़िरी मौका, सिर्फ़ आज — एक झलक, और मन उसके पीछे चल पड़ता है।",
-   "start": 9.126,
-   "end": 17.131,
+   "text": "Sale, last chance, today only. One glimpse, and the mind runs after it.",
+   "start": 7.436,
+   "end": 13.784,
    "words": [
     {
-     "text": "सेल",
-     "start": 9.322,
-     "end": 10.082
+     "text": "Sale",
+     "start": 7.856,
+     "end": 8.112
     },
     {
-     "text": "आख़िरी",
-     "start": 10.282,
-     "end": 10.682
+     "text": "last",
+     "start": 8.272,
+     "end": 8.592
     },
     {
-     "text": "मौका",
-     "start": 10.722,
-     "end": 11.402
+     "text": "chance",
+     "start": 8.672,
+     "end": 9.192
     },
     {
-     "text": "सिर्फ़",
-     "start": 11.482,
-     "end": 11.829
+     "text": "today",
+     "start": 9.312,
+     "end": 9.632
     },
     {
-     "text": "आज",
-     "start": 11.882,
-     "end": 12.282
+     "text": "only",
+     "start": 9.712,
+     "end": 10.312
     },
     {
-     "text": "एक",
-     "start": 13.642,
-     "end": 13.802
+     "text": "One",
+     "start": 10.752,
+     "end": 10.912
     },
     {
-     "text": "झलक",
-     "start": 13.882,
-     "end": 14.362
+     "text": "glimpse",
+     "start": 10.992,
+     "end": 11.752
     },
     {
-     "text": "और",
-     "start": 14.762,
-     "end": 14.962
+     "text": "and",
+     "start": 11.952,
+     "end": 12.112
     },
     {
-     "text": "मन",
-     "start": 15.002,
-     "end": 15.322
+     "text": "the",
+     "start": 12.152,
+     "end": 12.192
     },
     {
-     "text": "उसके",
-     "start": 15.562,
-     "end": 15.802
+     "text": "mind",
+     "start": 12.272,
+     "end": 12.592
     },
     {
-     "text": "पीछे",
-     "start": 15.962,
-     "end": 16.242
+     "text": "runs",
+     "start": 12.752,
+     "end": 12.992
     },
     {
-     "text": "चल",
-     "start": 16.282,
-     "end": 16.442
+     "text": "after",
+     "start": 13.072,
+     "end": 13.312
     },
     {
-     "text": "पड़ता",
-     "start": 16.522,
-     "end": 16.762
-    },
-    {
-     "text": "है",
-     "start": 16.842,
-     "end": 17.131
+     "text": "it",
+     "start": 13.392,
+     "end": 13.784
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "अर्जुन से कृष्ण ने यही कहा था।",
-   "start": 17.371,
-   "end": 19.776,
+   "text": "Arjuna heard this from Krishna.",
+   "start": 14.024,
+   "end": 16.06,
    "words": [
     {
-     "text": "अर्जुन",
-     "start": 17.371,
-     "end": 17.689
+     "text": "Arjuna",
+     "start": 14.024,
+     "end": 14.452
     },
     {
-     "text": "से",
-     "start": 17.769,
-     "end": 17.929
+     "text": "heard",
+     "start": 14.532,
+     "end": 14.772
     },
     {
-     "text": "कृष्ण",
-     "start": 18.089,
-     "end": 18.409
+     "text": "this",
+     "start": 14.852,
+     "end": 15.092
     },
     {
-     "text": "ने",
-     "start": 18.489,
-     "end": 18.649
+     "text": "from",
+     "start": 15.172,
+     "end": 15.332
     },
     {
-     "text": "यही",
-     "start": 18.809,
-     "end": 19.049
-    },
-    {
-     "text": "कहा",
-     "start": 19.129,
-     "end": 19.289
-    },
-    {
-     "text": "था",
-     "start": 19.369,
-     "end": 19.776
+     "text": "Krishna",
+     "start": 15.412,
+     "end": 16.06
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "भटकती इंद्रियों में से मन जिस एक के पीछे चल पड़ता है, वही इंसान की समझ को बहा ले जाती है…",
-   "start": 20.096,
-   "end": 27.224,
+   "text": "Among the roving senses, whichever one the mind follows, that one carries away a person's understanding…",
+   "start": 16.38,
+   "end": 22.916,
    "words": [
     {
-     "text": "भटकती",
-     "start": 20.184,
-     "end": 20.584
+     "text": "Among",
+     "start": 16.38,
+     "end": 16.646
     },
     {
-     "text": "इंद्रियों",
-     "start": 20.744,
-     "end": 21.104
+     "text": "the",
+     "start": 16.726,
+     "end": 16.766
     },
     {
-     "text": "में",
-     "start": 21.144,
-     "end": 21.304
+     "text": "roving",
+     "start": 16.806,
+     "end": 17.206
     },
     {
-     "text": "से",
-     "start": 21.344,
-     "end": 21.544
+     "text": "senses",
+     "start": 17.286,
+     "end": 18.246
     },
     {
-     "text": "मन",
-     "start": 21.864,
-     "end": 22.024
+     "text": "whichever",
+     "start": 18.326,
+     "end": 18.726
     },
     {
-     "text": "जिस",
-     "start": 22.104,
-     "end": 22.424
+     "text": "one",
+     "start": 18.806,
+     "end": 18.966
     },
     {
-     "text": "एक",
-     "start": 22.504,
-     "end": 22.744
+     "text": "the",
+     "start": 19.006,
+     "end": 19.046
     },
     {
-     "text": "के",
-     "start": 22.797,
-     "end": 22.904
+     "text": "mind",
+     "start": 19.126,
+     "end": 19.366
     },
     {
-     "text": "पीछे",
-     "start": 22.957,
-     "end": 23.224
+     "text": "follows",
+     "start": 19.446,
+     "end": 20.326
     },
     {
-     "text": "चल",
-     "start": 23.264,
-     "end": 23.384
+     "text": "that",
+     "start": 20.446,
+     "end": 20.566
     },
     {
-     "text": "पड़ता",
-     "start": 23.464,
-     "end": 23.744
+     "text": "one",
+     "start": 20.646,
+     "end": 20.886
     },
     {
-     "text": "है",
-     "start": 23.784,
-     "end": 24.224
+     "text": "carries",
+     "start": 20.966,
+     "end": 21.206
     },
     {
-     "text": "वही",
-     "start": 24.648,
-     "end": 24.824
+     "text": "away",
+     "start": 21.286,
+     "end": 21.526
     },
     {
-     "text": "इंसान",
-     "start": 24.904,
-     "end": 25.304
+     "text": "a",
+     "start": 21.606,
+     "end": 21.686
     },
     {
-     "text": "की",
-     "start": 25.344,
-     "end": 25.464
+     "text": "persons",
+     "start": 21.846,
+     "end": 22.086
     },
     {
-     "text": "समझ",
-     "start": 25.544,
-     "end": 25.784
-    },
-    {
-     "text": "को",
-     "start": 25.864,
-     "end": 26.104
-    },
-    {
-     "text": "बहा",
-     "start": 26.144,
-     "end": 26.344
-    },
-    {
-     "text": "ले",
-     "start": 26.424,
-     "end": 26.504
-    },
-    {
-     "text": "जाती",
-     "start": 26.584,
-     "end": 26.864
-    },
-    {
-     "text": "है",
-     "start": 26.904,
-     "end": 27.224
+     "text": "understanding",
+     "start": 22.206,
+     "end": 22.916
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जैसे तेज़ हवा पानी पर नाव को।",
-   "start": 27.464,
-   "end": 30.073,
+   "text": "just as a gale carries a boat on the water.",
+   "start": 23.156,
+   "end": 25.997,
    "words": [
     {
-     "text": "जैसे",
-     "start": 27.495,
-     "end": 27.855
+     "text": "just",
+     "start": 23.288,
+     "end": 23.448
     },
     {
-     "text": "तेज़",
-     "start": 27.975,
-     "end": 28.268
+     "text": "as",
+     "start": 23.528,
+     "end": 23.608
     },
     {
-     "text": "हवा",
-     "start": 28.295,
-     "end": 28.615
+     "text": "a",
+     "start": 23.688,
+     "end": 23.768
     },
     {
-     "text": "पानी",
-     "start": 28.855,
-     "end": 29.095
+     "text": "gale",
+     "start": 23.848,
+     "end": 24.168
     },
     {
-     "text": "पर",
-     "start": 29.175,
-     "end": 29.255
+     "text": "carries",
+     "start": 24.328,
+     "end": 24.648
     },
     {
-     "text": "नाव",
-     "start": 29.335,
-     "end": 29.575
+     "text": "a",
+     "start": 24.728,
+     "end": 24.808
     },
     {
-     "text": "को",
-     "start": 29.655,
-     "end": 30.073
+     "text": "boat",
+     "start": 24.968,
+     "end": 25.128
+    },
+    {
+     "text": "on",
+     "start": 25.208,
+     "end": 25.288
+    },
+    {
+     "text": "the",
+     "start": 25.328,
+     "end": 25.368
+    },
+    {
+     "text": "water",
+     "start": 25.448,
+     "end": 25.997
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "सच कहूँ, यह श्लोक इंद्रियों की बात करता है; शॉपिंग तो मेरी मिसाल है। पर हवा वही है।",
-   "start": 30.393,
-   "end": 38.62,
+   "text": "Honestly, Krishna speaks of the senses here. Shopping is my example. But the wind is the same.",
+   "start": 26.317,
+   "end": 32.948,
    "words": [
     {
-     "text": "सच",
-     "start": 30.558,
-     "end": 30.798
+     "text": "Honestly",
+     "start": 26.317,
+     "end": 26.922
     },
     {
-     "text": "कहूँ",
-     "start": 30.878,
-     "end": 31.598
+     "text": "Krishna",
+     "start": 27.402,
+     "end": 27.722
     },
     {
-     "text": "यह",
-     "start": 31.678,
-     "end": 31.838
+     "text": "speaks",
+     "start": 27.802,
+     "end": 28.122
     },
     {
-     "text": "श्लोक",
-     "start": 31.918,
-     "end": 32.398
+     "text": "of",
+     "start": 28.202,
+     "end": 28.282
     },
     {
-     "text": "इंद्रियों",
-     "start": 32.438,
-     "end": 32.838
+     "text": "the",
+     "start": 28.322,
+     "end": 28.362
     },
     {
-     "text": "की",
-     "start": 32.878,
-     "end": 32.958
+     "text": "senses",
+     "start": 28.442,
+     "end": 28.922
     },
     {
-     "text": "बात",
-     "start": 32.998,
-     "end": 33.198
+     "text": "here",
+     "start": 29.082,
+     "end": 29.482
     },
     {
-     "text": "करता",
-     "start": 33.278,
-     "end": 33.518
+     "text": "Shopping",
+     "start": 29.722,
+     "end": 30.122
     },
     {
-     "text": "है",
-     "start": 33.598,
-     "end": 34.158
+     "text": "is",
+     "start": 30.202,
+     "end": 30.282
     },
     {
-     "text": "शॉपिंग",
-     "start": 34.238,
-     "end": 34.638
+     "text": "my",
+     "start": 30.362,
+     "end": 30.522
     },
     {
-     "text": "तो",
-     "start": 34.718,
-     "end": 34.798
+     "text": "example",
+     "start": 30.802,
+     "end": 31.322
     },
     {
-     "text": "मेरी",
-     "start": 34.838,
-     "end": 35.038
+     "text": "But",
+     "start": 31.562,
+     "end": 31.642
     },
     {
-     "text": "मिसाल",
-     "start": 35.118,
-     "end": 35.518
+     "text": "the",
+     "start": 31.722,
+     "end": 31.802
     },
     {
-     "text": "है",
-     "start": 35.558,
-     "end": 35.998
+     "text": "wind",
+     "start": 31.882,
+     "end": 32.122
     },
     {
-     "text": "पर",
-     "start": 37.038,
-     "end": 37.358
+     "text": "is",
+     "start": 32.162,
+     "end": 32.202
     },
     {
-     "text": "हवा",
-     "start": 37.678,
-     "end": 37.918
+     "text": "the",
+     "start": 32.282,
+     "end": 32.362
     },
     {
-     "text": "वही",
-     "start": 37.998,
-     "end": 38.238
-    },
-    {
-     "text": "है",
-     "start": 38.318,
-     "end": 38.62
+     "text": "same",
+     "start": 32.442,
+     "end": 32.948
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तो अगली बार दिल ललचाए — रुको, एक साँस लो, और कार्ट को कल तक छोड़ दो।",
-   "start": 38.86,
-   "end": 44.851,
+   "text": "So next time your heart is tempted… stop. Take one breath. And leave the cart until tomorrow.",
+   "start": 33.188,
+   "end": 39.99,
    "words": [
     {
-     "text": "तो",
-     "start": 38.86,
-     "end": 38.919
+     "text": "So",
+     "start": 33.269,
+     "end": 33.349
     },
     {
-     "text": "अगली",
-     "start": 39.079,
-     "end": 39.399
+     "text": "next",
+     "start": 33.429,
+     "end": 33.669
     },
     {
-     "text": "बार",
-     "start": 39.479,
-     "end": 39.799
+     "text": "time",
+     "start": 33.789,
+     "end": 33.909
     },
     {
-     "text": "दिल",
-     "start": 39.959,
-     "end": 40.119
+     "text": "your",
+     "start": 33.989,
+     "end": 34.069
     },
     {
-     "text": "ललचाए",
-     "start": 40.199,
-     "end": 40.679
+     "text": "heart",
+     "start": 34.189,
+     "end": 34.309
     },
     {
-     "text": "रुको",
-     "start": 41.159,
-     "end": 41.879
+     "text": "is",
+     "start": 34.389,
+     "end": 34.469
     },
     {
-     "text": "एक",
-     "start": 41.919,
-     "end": 42.039
+     "text": "tempted",
+     "start": 34.549,
+     "end": 35.589
     },
     {
-     "text": "साँस",
-     "start": 42.119,
-     "end": 42.359
+     "text": "stop",
+     "start": 35.749,
+     "end": 36.509
     },
     {
-     "text": "लो",
-     "start": 42.439,
-     "end": 42.999
+     "text": "Take",
+     "start": 36.789,
+     "end": 37.029
     },
     {
-     "text": "और",
-     "start": 43.039,
-     "end": 43.159
+     "text": "one",
+     "start": 37.189,
+     "end": 37.349
     },
     {
-     "text": "कार्ट",
-     "start": 43.239,
-     "end": 43.559
+     "text": "breath",
+     "start": 37.429,
+     "end": 38.029
     },
     {
-     "text": "को",
-     "start": 43.599,
-     "end": 43.719
+     "text": "And",
+     "start": 38.366,
+     "end": 38.389
     },
     {
-     "text": "कल",
-     "start": 43.959,
-     "end": 44.079
+     "text": "leave",
+     "start": 38.469,
+     "end": 38.629
     },
     {
-     "text": "तक",
-     "start": 44.119,
-     "end": 44.279
+     "text": "the",
+     "start": 38.709,
+     "end": 38.789
     },
     {
-     "text": "छोड़",
-     "start": 44.359,
-     "end": 44.572
+     "text": "cart",
+     "start": 38.909,
+     "end": 39.029
     },
     {
-     "text": "दो",
-     "start": 44.599,
-     "end": 44.851
+     "text": "until",
+     "start": 39.189,
+     "end": 39.349
+    },
+    {
+     "text": "tomorrow",
+     "start": 39.429,
+     "end": 39.99
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "हवा आएगी। सीधा चलना तुम्हारे हाथ में है।",
-   "start": 45.091,
-   "end": 48.591,
+   "text": "The wind will come. Walking straight is in your hands.",
+   "start": 40.23,
+   "end": 44.191,
    "words": [
     {
-     "text": "हवा",
-     "start": 45.179,
-     "end": 45.419
+     "text": "The",
+     "start": 40.271,
+     "end": 40.351
     },
     {
-     "text": "आएगी",
-     "start": 45.579,
-     "end": 46.339
+     "text": "wind",
+     "start": 40.431,
+     "end": 40.671
     },
     {
-     "text": "सीधा",
-     "start": 46.619,
-     "end": 46.939
+     "text": "will",
+     "start": 40.831,
+     "end": 41.071
     },
     {
-     "text": "चलना",
-     "start": 47.019,
-     "end": 47.339
+     "text": "come",
+     "start": 41.151,
+     "end": 41.671
     },
     {
-     "text": "तुम्हारे",
-     "start": 47.499,
-     "end": 47.899
+     "text": "Walking",
+     "start": 41.871,
+     "end": 42.271
     },
     {
-     "text": "हाथ",
-     "start": 47.939,
-     "end": 48.139
+     "text": "straight",
+     "start": 42.351,
+     "end": 42.751
     },
     {
-     "text": "में",
-     "start": 48.179,
-     "end": 48.272
+     "text": "is",
+     "start": 42.831,
+     "end": 42.991
     },
     {
-     "text": "है",
-     "start": 48.299,
-     "end": 48.591
+     "text": "in",
+     "start": 43.071,
+     "end": 43.151
+    },
+    {
+     "text": "your",
+     "start": 43.311,
+     "end": 43.471
+    },
+    {
+     "text": "hands",
+     "start": 43.551,
+     "end": 44.191
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक सड़सठ। अगला नोटिफ़िकेशन आए… तो देखो, पर बहो मत।",
-   "start": 48.831,
-   "end": 56.398,
+   "text": "Gita, chapter two, verse sixty-seven. Next notification? Look… but don't get carried away.",
+   "start": 44.431,
+   "end": 51.492,
    "words": [
     {
-     "text": "गीता",
-     "start": 48.938,
-     "end": 49.738
+     "text": "Gita",
+     "start": 44.483,
+     "end": 45.083
     },
     {
-     "text": "अध्याय",
-     "start": 49.818,
-     "end": 50.218
+     "text": "chapter",
+     "start": 45.283,
+     "end": 45.603
     },
     {
-     "text": "दो",
-     "start": 50.298,
-     "end": 50.858
+     "text": "two",
+     "start": 45.763,
+     "end": 46.123
     },
     {
-     "text": "श्लोक",
-     "start": 50.938,
-     "end": 51.258
+     "text": "verse",
+     "start": 46.323,
+     "end": 46.563
     },
     {
-     "text": "सड़सठ",
-     "start": 51.418,
-     "end": 52.378
+     "text": "sixtyseven",
+     "start": 46.683,
+     "end": 47.523
     },
     {
-     "text": "अगला",
-     "start": 52.515,
-     "end": 52.698
+     "text": "Next",
+     "start": 47.843,
+     "end": 48.083
     },
     {
-     "text": "नोटिफ़िकेशन",
-     "start": 52.778,
-     "end": 53.498
+     "text": "notification",
+     "start": 48.443,
+     "end": 49.083
     },
     {
-     "text": "आए",
-     "start": 53.578,
-     "end": 54.378
+     "text": "Look",
+     "start": 49.363,
+     "end": 49.883
     },
     {
-     "text": "तो",
-     "start": 54.418,
-     "end": 54.538
+     "text": "but",
+     "start": 50.083,
+     "end": 50.243
     },
     {
-     "text": "देखो",
-     "start": 54.618,
-     "end": 55.418
+     "text": "dont",
+     "start": 50.323,
+     "end": 50.563
     },
     {
-     "text": "पर",
-     "start": 55.458,
-     "end": 55.578
+     "text": "get",
+     "start": 50.643,
+     "end": 50.723
     },
     {
-     "text": "बहो",
-     "start": 55.658,
-     "end": 55.898
+     "text": "carried",
+     "start": 50.803,
+     "end": 51.043
     },
     {
-     "text": "मत",
-     "start": 55.978,
-     "end": 56.398
+     "text": "away",
+     "start": 51.203,
+     "end": 51.492
     }
    ]
   }
