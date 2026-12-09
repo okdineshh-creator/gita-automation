@@ -1,715 +1,675 @@
 {
- "duration": 56.4,
+ "duration": 54.666666666666664,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "सौ लोगों ने तारीफ़ की, एक ने बुराई… और पूरा दिन उसी एक के नाम? सुनो, कृष्ण को कैसा इंसान प्यारा है।",
+   "text": "A hundred compliments, but one insult ruins your day? And all day, you replay that one. Listen: this is the kind of person Krishna loves.",
    "start": 0.08,
-   "end": 8.689,
+   "end": 10.272,
    "words": [
     {
-     "text": "सौ",
-     "start": 0.291,
-     "end": 0.391
+     "text": "A",
+     "start": 0.08,
+     "end": 0.192
     },
     {
-     "text": "लोगों",
-     "start": 0.471,
-     "end": 0.751
+     "text": "hundred",
+     "start": 0.272,
+     "end": 0.672
     },
     {
-     "text": "ने",
-     "start": 0.791,
-     "end": 0.871
+     "text": "compliments",
+     "start": 0.752,
+     "end": 1.592
     },
     {
-     "text": "तारीफ़",
-     "start": 0.951,
-     "end": 1.404
+     "text": "but",
+     "start": 1.712,
+     "end": 1.952
     },
     {
-     "text": "की",
-     "start": 1.431,
-     "end": 2.071
+     "text": "one",
+     "start": 2.032,
+     "end": 2.192
     },
     {
-     "text": "एक",
-     "start": 2.151,
-     "end": 2.311
+     "text": "insult",
+     "start": 2.272,
+     "end": 2.672
     },
     {
-     "text": "ने",
-     "start": 2.391,
-     "end": 2.511
+     "text": "ruins",
+     "start": 2.752,
+     "end": 2.992
     },
     {
-     "text": "बुराई",
-     "start": 2.551,
-     "end": 3.351
+     "text": "your",
+     "start": 3.072,
+     "end": 3.232
     },
     {
-     "text": "और",
-     "start": 3.431,
-     "end": 3.591
+     "text": "day",
+     "start": 3.352,
+     "end": 4.032
     },
     {
-     "text": "पूरा",
-     "start": 3.671,
-     "end": 3.911
+     "text": "And",
+     "start": 4.152,
+     "end": 4.272
     },
     {
-     "text": "दिन",
-     "start": 3.991,
-     "end": 4.151
+     "text": "all",
+     "start": 4.352,
+     "end": 4.592
     },
     {
-     "text": "उसी",
-     "start": 4.311,
-     "end": 4.551
+     "text": "day",
+     "start": 4.672,
+     "end": 5.072
     },
     {
-     "text": "एक",
-     "start": 4.711,
-     "end": 4.871
+     "text": "you",
+     "start": 5.192,
+     "end": 5.312
     },
     {
-     "text": "के",
-     "start": 4.911,
-     "end": 4.991
+     "text": "replay",
+     "start": 5.392,
+     "end": 5.712
     },
     {
-     "text": "नाम",
-     "start": 5.031,
-     "end": 5.351
+     "text": "that",
+     "start": 5.832,
+     "end": 5.952
     },
     {
-     "text": "सुनो",
-     "start": 5.831,
-     "end": 6.551
+     "text": "one",
+     "start": 6.072,
+     "end": 6.472
     },
     {
-     "text": "कृष्ण",
-     "start": 6.591,
-     "end": 6.871
+     "text": "Listen",
+     "start": 6.832,
+     "end": 7.632
     },
     {
-     "text": "को",
-     "start": 6.951,
-     "end": 7.191
+     "text": "this",
+     "start": 7.712,
+     "end": 8.032
     },
     {
-     "text": "कैसा",
-     "start": 7.271,
-     "end": 7.591
+     "text": "is",
+     "start": 8.112,
+     "end": 8.192
     },
     {
-     "text": "इंसान",
-     "start": 7.671,
-     "end": 7.991
+     "text": "the",
+     "start": 8.272,
+     "end": 8.352
     },
     {
-     "text": "प्यारा",
-     "start": 8.071,
-     "end": 8.391
+     "text": "kind",
+     "start": 8.472,
+     "end": 8.592
     },
     {
-     "text": "है",
-     "start": 8.431,
-     "end": 8.689
+     "text": "of",
+     "start": 8.672,
+     "end": 8.752
+    },
+    {
+     "text": "person",
+     "start": 8.952,
+     "end": 9.152
+    },
+    {
+     "text": "Krishna",
+     "start": 9.232,
+     "end": 9.552
+    },
+    {
+     "text": "loves",
+     "start": 9.712,
+     "end": 10.272
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "सब वाह-वाह कर रहे थे। बस एक ने ताना मारा… और रात तक वही बात याद रही।",
-   "start": 8.929,
-   "end": 16.337,
+   "text": "Everyone was cheering. Just one mocked you… and that one line stayed till night.",
+   "start": 10.512,
+   "end": 17.73,
    "words": [
     {
-     "text": "सब",
-     "start": 8.929,
-     "end": 9.301
+     "text": "Everyone",
+     "start": 11.468,
+     "end": 11.948
     },
     {
-     "text": "वाहवाह",
-     "start": 9.461,
-     "end": 9.941
+     "text": "was",
+     "start": 12.068,
+     "end": 12.188
     },
     {
-     "text": "कर",
-     "start": 10.021,
-     "end": 10.181
+     "text": "cheering",
+     "start": 12.268,
+     "end": 13.068
     },
     {
-     "text": "रहे",
-     "start": 10.221,
-     "end": 10.421
+     "text": "Just",
+     "start": 13.308,
+     "end": 13.548
     },
     {
-     "text": "थे",
-     "start": 10.501,
-     "end": 10.901
+     "text": "one",
+     "start": 13.788,
+     "end": 14.028
     },
     {
-     "text": "बस",
-     "start": 11.941,
-     "end": 12.261
+     "text": "mocked",
+     "start": 14.108,
+     "end": 14.428
     },
     {
-     "text": "एक",
-     "start": 12.581,
-     "end": 12.741
+     "text": "you",
+     "start": 14.548,
+     "end": 15.148
     },
     {
-     "text": "ने",
-     "start": 12.821,
-     "end": 12.901
+     "text": "and",
+     "start": 15.228,
+     "end": 15.308
     },
     {
-     "text": "ताना",
-     "start": 12.981,
-     "end": 13.221
+     "text": "that",
+     "start": 15.428,
+     "end": 15.548
     },
     {
-     "text": "मारा",
-     "start": 13.301,
-     "end": 14.021
+     "text": "one",
+     "start": 15.708,
+     "end": 15.948
     },
     {
-     "text": "और",
-     "start": 14.101,
-     "end": 14.261
+     "text": "line",
+     "start": 16.028,
+     "end": 16.348
     },
     {
-     "text": "रात",
-     "start": 14.341,
-     "end": 14.661
+     "text": "stayed",
+     "start": 16.508,
+     "end": 16.828
     },
     {
-     "text": "तक",
-     "start": 14.741,
-     "end": 14.981
+     "text": "till",
+     "start": 16.868,
+     "end": 16.988
     },
     {
-     "text": "वही",
-     "start": 15.141,
-     "end": 15.381
-    },
-    {
-     "text": "बात",
-     "start": 15.461,
-     "end": 15.621
-    },
-    {
-     "text": "याद",
-     "start": 15.701,
-     "end": 15.861
-    },
-    {
-     "text": "रही",
-     "start": 15.941,
-     "end": 16.337
+     "text": "night",
+     "start": 17.148,
+     "end": 17.73
     }
    ]
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "जो दुश्मन और दोस्त के लिए एक जैसा है, मान और अपमान में एक जैसा…",
-   "start": 16.657,
-   "end": 22.229,
+   "text": "One who is the same to enemy and friend, the same in honour and insult…",
+   "start": 18.05,
+   "end": 23.251,
    "words": [
     {
-     "text": "जो",
-     "start": 16.775,
-     "end": 16.855
+     "text": "One",
+     "start": 18.145,
+     "end": 18.305
     },
     {
-     "text": "दुश्मन",
-     "start": 16.935,
-     "end": 17.495
+     "text": "who",
+     "start": 18.385,
+     "end": 18.465
     },
     {
-     "text": "और",
-     "start": 17.575,
-     "end": 17.655
+     "text": "is",
+     "start": 18.545,
+     "end": 18.625
     },
     {
-     "text": "दोस्त",
-     "start": 17.735,
-     "end": 18.055
+     "text": "the",
+     "start": 18.705,
+     "end": 18.785
     },
     {
-     "text": "के",
-     "start": 18.135,
-     "end": 18.215
+     "text": "same",
+     "start": 18.865,
+     "end": 19.105
     },
     {
-     "text": "लिए",
-     "start": 18.255,
-     "end": 18.615
+     "text": "to",
+     "start": 19.185,
+     "end": 19.345
     },
     {
-     "text": "एक",
-     "start": 18.655,
-     "end": 18.855
+     "text": "enemy",
+     "start": 19.425,
+     "end": 19.825
     },
     {
-     "text": "जैसा",
-     "start": 18.895,
-     "end": 19.175
+     "text": "and",
+     "start": 19.905,
+     "end": 20.065
     },
     {
-     "text": "है",
-     "start": 19.255,
-     "end": 19.975
+     "text": "friend",
+     "start": 20.145,
+     "end": 21.025
     },
     {
-     "text": "मान",
-     "start": 20.055,
-     "end": 20.455
+     "text": "the",
+     "start": 21.105,
+     "end": 21.185
     },
     {
-     "text": "और",
-     "start": 20.495,
-     "end": 20.615
+     "text": "same",
+     "start": 21.265,
+     "end": 21.505
     },
     {
-     "text": "अपमान",
-     "start": 20.695,
-     "end": 21.095
+     "text": "in",
+     "start": 21.585,
+     "end": 21.745
     },
     {
-     "text": "में",
-     "start": 21.175,
-     "end": 21.415
+     "text": "honour",
+     "start": 21.825,
+     "end": 22.305
     },
     {
-     "text": "एक",
-     "start": 21.455,
-     "end": 21.655
+     "text": "and",
+     "start": 22.385,
+     "end": 22.465
     },
     {
-     "text": "जैसा",
-     "start": 21.695,
-     "end": 22.229
+     "text": "insult",
+     "start": 22.545,
+     "end": 23.251
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जो निंदा और तारीफ़ को बराबर लेता है, जो मिल जाए उसी में संतुष्ट है…",
-   "start": 22.469,
-   "end": 28.173,
+   "text": "who takes blame and praise as equal, and who is content with whatever comes…",
+   "start": 23.491,
+   "end": 28.654,
    "words": [
     {
-     "text": "जो",
-     "start": 22.469,
-     "end": 22.681
+     "text": "who",
+     "start": 23.608,
+     "end": 23.688
     },
     {
-     "text": "निंदा",
-     "start": 22.761,
-     "end": 23.241
+     "text": "takes",
+     "start": 23.848,
+     "end": 24.008
     },
     {
-     "text": "और",
-     "start": 23.321,
-     "end": 23.481
+     "text": "blame",
+     "start": 24.088,
+     "end": 24.408
     },
     {
-     "text": "तारीफ़",
-     "start": 23.561,
-     "end": 24.014
+     "text": "and",
+     "start": 24.488,
+     "end": 24.648
     },
     {
-     "text": "को",
-     "start": 24.041,
-     "end": 24.281
+     "text": "praise",
+     "start": 24.728,
+     "end": 25.128
     },
     {
-     "text": "बराबर",
-     "start": 24.321,
-     "end": 24.681
+     "text": "as",
+     "start": 25.208,
+     "end": 25.368
     },
     {
-     "text": "लेता",
-     "start": 24.721,
-     "end": 25.001
+     "text": "equal",
+     "start": 25.448,
+     "end": 26.328
     },
     {
-     "text": "है",
-     "start": 25.041,
-     "end": 25.721
+     "text": "and",
+     "start": 26.408,
+     "end": 26.488
     },
     {
-     "text": "जो",
-     "start": 25.881,
-     "end": 26.041
+     "text": "who",
+     "start": 26.528,
+     "end": 26.568
     },
     {
-     "text": "मिल",
-     "start": 26.121,
-     "end": 26.281
+     "text": "is",
+     "start": 26.648,
+     "end": 26.728
     },
     {
-     "text": "जाए",
-     "start": 26.361,
-     "end": 26.841
+     "text": "content",
+     "start": 26.808,
+     "end": 27.368
     },
     {
-     "text": "उसी",
-     "start": 26.921,
-     "end": 27.081
+     "text": "with",
+     "start": 27.448,
+     "end": 27.608
     },
     {
-     "text": "में",
-     "start": 27.161,
-     "end": 27.321
+     "text": "whatever",
+     "start": 27.808,
+     "end": 28.008
     },
     {
-     "text": "संतुष्ट",
-     "start": 27.361,
-     "end": 27.801
-    },
-    {
-     "text": "है",
-     "start": 27.841,
-     "end": 28.173
+     "text": "comes",
+     "start": 28.248,
+     "end": 28.648
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जिसका मन स्थिर है… ऐसा भक्त मुझे प्रिय है।",
-   "start": 28.413,
-   "end": 32.598,
+   "text": "whose mind is steady… that devotee is dear to Me.",
+   "start": 28.894,
+   "end": 32.803,
    "words": [
     {
-     "text": "जिसका",
-     "start": 28.578,
-     "end": 28.845
+     "text": "whose",
+     "start": 28.913,
+     "end": 29.153
     },
     {
-     "text": "मन",
-     "start": 29.005,
-     "end": 29.165
+     "text": "mind",
+     "start": 29.233,
+     "end": 29.553
     },
     {
-     "text": "स्थिर",
-     "start": 29.325,
-     "end": 29.645
+     "text": "is",
+     "start": 29.633,
+     "end": 29.793
     },
     {
-     "text": "है",
-     "start": 29.725,
-     "end": 30.525
+     "text": "steady",
+     "start": 30.033,
+     "end": 30.593
     },
     {
-     "text": "ऐसा",
-     "start": 30.605,
-     "end": 30.925
+     "text": "that",
+     "start": 30.913,
+     "end": 31.153
     },
     {
-     "text": "भक्त",
-     "start": 31.005,
-     "end": 31.405
+     "text": "devotee",
+     "start": 31.233,
+     "end": 31.713
     },
     {
-     "text": "मुझे",
-     "start": 31.565,
-     "end": 31.885
+     "text": "is",
+     "start": 31.793,
+     "end": 32.033
     },
     {
-     "text": "प्रिय",
-     "start": 31.925,
-     "end": 32.205
+     "text": "dear",
+     "start": 32.073,
+     "end": 32.273
     },
     {
-     "text": "है",
-     "start": 32.245,
-     "end": 32.598
+     "text": "to",
+     "start": 32.353,
+     "end": 32.433
+    },
+    {
+     "text": "Me",
+     "start": 32.553,
+     "end": 32.803
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "कृष्ण ने ये नहीं कहा कि कुछ महसूस मत करो। कहा — दोनों को एक ही तराज़ू पर तौलो।",
-   "start": 32.918,
-   "end": 39.149,
+   "text": "Krishna didn't say: feel nothing. He said: weigh both on the same scale.",
+   "start": 33.123,
+   "end": 38.575,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 32.918,
-     "end": 33.232
+     "text": "Krishna",
+     "start": 33.123,
+     "end": 33.424
     },
     {
-     "text": "ने",
-     "start": 33.312,
-     "end": 33.472
+     "text": "didnt",
+     "start": 33.504,
+     "end": 33.744
     },
     {
-     "text": "ये",
-     "start": 33.552,
-     "end": 33.632
+     "text": "say",
+     "start": 33.824,
+     "end": 34.224
     },
     {
-     "text": "नहीं",
-     "start": 33.712,
-     "end": 33.952
+     "text": "feel",
+     "start": 34.384,
+     "end": 34.624
     },
     {
-     "text": "कहा",
-     "start": 33.992,
-     "end": 34.272
+     "text": "nothing",
+     "start": 34.704,
+     "end": 35.384
     },
     {
-     "text": "कि",
-     "start": 34.352,
-     "end": 34.512
+     "text": "He",
+     "start": 35.584,
+     "end": 35.744
     },
     {
-     "text": "कुछ",
-     "start": 34.539,
-     "end": 34.752
+     "text": "said",
+     "start": 35.904,
+     "end": 36.264
     },
     {
-     "text": "महसूस",
-     "start": 34.832,
-     "end": 35.312
+     "text": "weigh",
+     "start": 36.464,
+     "end": 36.704
     },
     {
-     "text": "मत",
-     "start": 35.352,
-     "end": 35.472
+     "text": "both",
+     "start": 36.864,
+     "end": 37.264
     },
     {
-     "text": "करो",
-     "start": 35.552,
-     "end": 36.192
+     "text": "on",
+     "start": 37.344,
+     "end": 37.424
     },
     {
-     "text": "कहा",
-     "start": 36.232,
-     "end": 36.512
+     "text": "the",
+     "start": 37.504,
+     "end": 37.584
     },
     {
-     "text": "दोनों",
-     "start": 37.045,
-     "end": 37.392
+     "text": "same",
+     "start": 37.664,
+     "end": 37.904
     },
     {
-     "text": "को",
-     "start": 37.432,
-     "end": 37.712
-    },
-    {
-     "text": "एक",
-     "start": 37.792,
-     "end": 37.952
-    },
-    {
-     "text": "ही",
-     "start": 37.992,
-     "end": 38.112
-    },
-    {
-     "text": "तराज़ू",
-     "start": 38.152,
-     "end": 38.512
-    },
-    {
-     "text": "पर",
-     "start": 38.552,
-     "end": 38.672
-    },
-    {
-     "text": "तौलो",
-     "start": 38.752,
-     "end": 39.149
+     "text": "scale",
+     "start": 37.984,
+     "end": 38.575
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तारीफ़ आई, ठीक। बुराई आई, वो भी ठीक। दोनों आती हैं, दोनों जाती हैं।",
-   "start": 39.389,
-   "end": 46.069,
+   "text": "Praise came, fine. Criticism came, fine too. Both arrive, and both leave.",
+   "start": 38.815,
+   "end": 45.326,
    "words": [
     {
-     "text": "तारीफ़",
-     "start": 39.389,
-     "end": 39.779
+     "text": "Praise",
+     "start": 38.815,
+     "end": 39.078
     },
     {
-     "text": "आई",
-     "start": 39.859,
-     "end": 40.379
+     "text": "came",
+     "start": 39.158,
+     "end": 39.758
     },
     {
-     "text": "ठीक",
-     "start": 40.579,
-     "end": 41.219
+     "text": "fine",
+     "start": 39.958,
+     "end": 40.598
     },
     {
-     "text": "बुराई",
-     "start": 41.459,
-     "end": 41.779
+     "text": "Criticism",
+     "start": 40.838,
+     "end": 41.398
     },
     {
-     "text": "आई",
-     "start": 41.859,
-     "end": 42.299
+     "text": "came",
+     "start": 41.558,
+     "end": 41.918
     },
     {
-     "text": "वो",
-     "start": 42.499,
-     "end": 42.659
+     "text": "fine",
+     "start": 42.118,
+     "end": 42.358
     },
     {
-     "text": "भी",
-     "start": 42.699,
-     "end": 42.819
+     "text": "too",
+     "start": 42.438,
+     "end": 42.918
     },
     {
-     "text": "ठीक",
-     "start": 42.859,
-     "end": 43.379
+     "text": "Both",
+     "start": 43.238,
+     "end": 43.478
     },
     {
-     "text": "दोनों",
-     "start": 43.763,
-     "end": 44.059
+     "text": "arrive",
+     "start": 43.598,
+     "end": 44.198
     },
     {
-     "text": "आती",
-     "start": 44.099,
-     "end": 44.419
+     "text": "and",
+     "start": 44.358,
+     "end": 44.518
     },
     {
-     "text": "हैं",
-     "start": 44.459,
-     "end": 45.086
+     "text": "both",
+     "start": 44.598,
+     "end": 44.838
     },
     {
-     "text": "दोनों",
-     "start": 45.112,
-     "end": 45.379
-    },
-    {
-     "text": "जाती",
-     "start": 45.419,
-     "end": 45.739
-    },
-    {
-     "text": "हैं",
-     "start": 45.779,
-     "end": 46.069
+     "text": "leave",
+     "start": 44.918,
+     "end": 45.326
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय बारह, श्लोक उन्नीस। अगली बार वो एक बात चुभे… तो उसे भी उसी तराज़ू पर रखना।",
-   "start": 46.309,
-   "end": 54.836,
+   "text": "Geeta, chapter twelve, verse nineteen. Next time that one insult stings… put it on the same scale.",
+   "start": 45.566,
+   "end": 53.096,
    "words": [
     {
-     "text": "गीता",
-     "start": 46.435,
-     "end": 47.235
+     "text": "Geeta",
+     "start": 45.566,
+     "end": 45.586
     },
     {
-     "text": "अध्याय",
-     "start": 47.315,
-     "end": 47.635
+     "text": "chapter",
+     "start": 46.482,
+     "end": 46.802
     },
     {
-     "text": "बारह",
-     "start": 47.715,
-     "end": 48.435
+     "text": "twelve",
+     "start": 46.882,
+     "end": 47.522
     },
     {
-     "text": "श्लोक",
-     "start": 48.515,
-     "end": 48.835
+     "text": "verse",
+     "start": 47.602,
+     "end": 47.842
     },
     {
-     "text": "उन्नीस",
-     "start": 48.915,
-     "end": 49.555
+     "text": "nineteen",
+     "start": 47.922,
+     "end": 48.682
     },
     {
-     "text": "अगली",
-     "start": 50.035,
-     "end": 50.355
+     "text": "Next",
+     "start": 49.042,
+     "end": 49.282
     },
     {
-     "text": "बार",
-     "start": 50.435,
-     "end": 50.675
+     "text": "time",
+     "start": 49.402,
+     "end": 49.522
     },
     {
-     "text": "वो",
-     "start": 50.755,
-     "end": 50.835
+     "text": "that",
+     "start": 49.602,
+     "end": 49.762
     },
     {
-     "text": "एक",
-     "start": 51.075,
-     "end": 51.315
+     "text": "one",
+     "start": 49.882,
+     "end": 50.002
     },
     {
-     "text": "बात",
-     "start": 51.395,
-     "end": 51.635
+     "text": "insult",
+     "start": 50.122,
+     "end": 50.482
     },
     {
-     "text": "चुभे",
-     "start": 51.715,
-     "end": 52.515
+     "text": "stings",
+     "start": 50.562,
+     "end": 51.682
     },
     {
-     "text": "तो",
-     "start": 52.555,
-     "end": 52.755
+     "text": "put",
+     "start": 51.762,
+     "end": 51.842
     },
     {
-     "text": "उसे",
-     "start": 52.795,
-     "end": 53.075
+     "text": "it",
+     "start": 51.882,
+     "end": 51.922
     },
     {
-     "text": "भी",
-     "start": 53.155,
-     "end": 53.475
+     "text": "on",
+     "start": 52.002,
+     "end": 52.082
     },
     {
-     "text": "उसी",
-     "start": 53.515,
-     "end": 53.715
+     "text": "the",
+     "start": 52.162,
+     "end": 52.242
     },
     {
-     "text": "तराज़ू",
-     "start": 53.795,
-     "end": 54.115
+     "text": "same",
+     "start": 52.362,
+     "end": 52.482
     },
     {
-     "text": "पर",
-     "start": 54.195,
-     "end": 54.275
-    },
-    {
-     "text": "रखना",
-     "start": 54.355,
-     "end": 54.836
+     "text": "scale",
+     "start": 52.562,
+     "end": 53.096
     }
    ]
   }

@@ -1,32 +1,36 @@
 {
  "l01": [
   [
-   "A hundred people praised you,",
+   "A hundred compliments,",
    0
   ],
   [
-   "one put you down…",
-   5
+   "but one insult ruins",
+   3
   ],
   [
-   "and the whole day",
-   8
+   "your day?",
+   7
   ],
   [
-   "went to that one?",
-   11
+   "And all day,",
+   9
+  ],
+  [
+   "you replay that one.",
+   12
   ],
   [
    "Listen:",
-   15
-  ],
-  [
-   "this is the person",
    16
   ],
   [
-   "Krishna loves.",
-   20
+   "this is the kind",
+   17
+  ],
+  [
+   "of person Krishna loves.",
+   21
   ]
  ],
  "l02": [
@@ -35,52 +39,56 @@
    0
   ],
   [
-   "Just one sneered…",
-   5
+   "Just one mocked you…",
+   3
   ],
   [
-   "and till night,",
-   10
+   "and that one line",
+   7
   ],
   [
-   "that one line stayed.",
-   13
+   "stayed till night.",
+   11
   ]
  ],
  "l03": [
   [
-   "One who is the same",
+   "One",
    0
   ],
   [
-   "to enemy and friend,",
+   "who is the same",
    1
   ],
   [
-   "the same",
-   6
+   "to enemy and friend,",
+   5
   ],
   [
-   "in honour and insult…",
+   "the same in honour",
    9
+  ],
+  [
+   "and insult…",
+   13
   ]
  ],
  "l04": [
   [
-   "who takes blame and praise",
+   "who takes blame",
    0
   ],
   [
-   "as equal,",
-   5
+   "and praise as equal,",
+   3
   ],
   [
-   "content with",
-   8
+   "and who is content",
+   7
   ],
   [
-   "whatever comes…",
-   9
+   "with whatever comes…",
+   11
   ]
  ],
  "l05": [
@@ -89,12 +97,12 @@
    0
   ],
   [
-   "that devotee",
+   "that devotee is dear",
    4
   ],
   [
-   "is dear to Me.",
-   6
+   "to Me.",
+   8
   ]
  ],
  "l06": [
@@ -104,24 +112,24 @@
   ],
   [
    "feel nothing.",
-   6
+   3
   ],
   [
    "He said:",
-   10
+   5
   ],
   [
    "weigh both",
-   11
+   7
   ],
   [
    "on the same scale.",
-   13
+   9
   ]
  ],
  "l07": [
   [
-   "Praise came:",
+   "Praise came,",
    0
   ],
   [
@@ -129,7 +137,7 @@
    2
   ],
   [
-   "Criticism came:",
+   "Criticism came,",
    3
   ],
   [
@@ -138,11 +146,11 @@
   ],
   [
    "Both arrive,",
-   8
+   7
   ],
   [
-   "both leave.",
-   11
+   "and both leave.",
+   9
   ]
  ],
  "l08": [
@@ -151,12 +159,20 @@
    0
   ],
   [
-   "Next time that one line stings…",
+   "Next time that one",
    5
   ],
   [
-   "put it on the same scale.",
+   "insult stings…",
+   9
+  ],
+  [
+   "put it",
    11
+  ],
+  [
+   "on the same scale.",
+   13
   ]
  ]
 }

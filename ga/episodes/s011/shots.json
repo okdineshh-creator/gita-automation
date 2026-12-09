@@ -140,7 +140,7 @@
    "name": "sneer",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -204,7 +204,7 @@
    "name": "head drops",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 9,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -269,7 +269,7 @@
    "name": "red insert",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 14,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -380,7 +380,7 @@
    "name": "listen",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 16,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -428,7 +428,7 @@
    "name": "loves",
    "at": {
     "line": "l01",
-    "word": 18,
+    "word": 20,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -669,7 +669,7 @@
    "name": "one sneered",
    "at": {
     "line": "l02",
-    "word": 5,
+    "word": 3,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -735,7 +735,7 @@
    "name": "till night",
    "at": {
     "line": "l02",
-    "word": 10,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -862,7 +862,7 @@
    "name": "enemy friend",
    "at": {
     "line": "l03",
-    "word": 6,
+    "word": 4,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -924,7 +924,7 @@
    "name": "honour insult",
    "at": {
     "line": "l03",
-    "word": 9,
+    "word": 12,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1031,7 +1031,7 @@
    "name": "as equal",
    "at": {
     "line": "l04",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1133,7 +1133,7 @@
    "name": "whatever comes",
    "at": {
     "line": "l04",
-    "word": 11,
+    "word": 12,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1359,7 +1359,7 @@
    "name": "feel nothing",
    "at": {
     "line": "l06",
-    "word": 6,
+    "word": 4,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1416,7 +1416,7 @@
    "name": "weigh both",
    "at": {
     "line": "l06",
-    "word": 11,
+    "word": 8,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1652,7 +1652,7 @@
    "name": "both arrive",
    "at": {
     "line": "l07",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1850,7 +1850,7 @@
   },
   {
    "name": "loop",
-   "at": 55.0,
+   "at": 53.266666666666666,
    "loop": true
   }
  ]

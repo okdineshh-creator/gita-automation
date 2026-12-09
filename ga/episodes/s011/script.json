@@ -23,46 +23,51 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "सौ लोगों ने तारीफ़ की, एक ने बुराई… और पूरा दिन उसी एक के नाम? सुनो, कृष्ण को कैसा इंसान प्यारा है।",
-   "en": "A hundred people praised you, one put you down… and the whole day went to that one? Listen: this is the person Krishna loves.",
+   "text": "A hundred compliments, but one insult ruins your day? And all day, you replay that one. Listen: this is the kind of person Krishna loves.",
+   "en": "A hundred compliments, but one insult ruins your day? And all day, you replay that one. Listen: this is the kind of person Krishna loves.",
    "source": "modern illustration (praise and one sneer), not a Mahabharata event; promise drawn from Gita 12.18-12.19",
    "cap": [
     [
-     "A hundred people praised you,",
+     "A hundred compliments,",
      0
     ],
     [
-     "one put you down…",
-     5
+     "but one insult ruins",
+     3
     ],
     [
-     "and the whole day",
-     8
+     "your day?",
+     7
     ],
     [
-     "went to that one?",
-     11
+     "And all day,",
+     9
+    ],
+    [
+     "you replay that one.",
+     12
     ],
     [
      "Listen:",
-     15
-    ],
-    [
-     "this is the person",
      16
     ],
     [
-     "Krishna loves.",
-     20
+     "this is the kind",
+     17
+    ],
+    [
+     "of person Krishna loves.",
+     21
     ]
    ],
-   "tts": "[curious] सौ लोगों ने तारीफ़ की, एक ने बुराई… और पूरा दिन उसी एक के नाम? [warmly] सुनो, कृष्ण को कैसा इंसान प्यारा है।"
+   "tts": "[worried] A hundred compliments, but one insult ruins your day? And all day, you replay that one. [calm] Listen: this is the kind of person Krishna loves.",
+   "hi": "सौ लोगों ने तारीफ़ की, एक ने बुराई… और पूरा दिन उसी एक के नाम? सुनो, कृष्ण को कैसा इंसान प्यारा है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "सब वाह-वाह कर रहे थे। बस एक ने ताना मारा… और रात तक वही बात याद रही।",
-   "en": "Everyone was cheering. Just one sneered… and till night, that one line stayed.",
+   "text": "Everyone was cheering. Just one mocked you… and that one line stayed till night.",
+   "en": "Everyone was cheering. Just one mocked you… and that one line stayed till night.",
    "source": "modern illustration (the sneering figure is unnamed), not a Mahabharata event",
    "cap": [
     [
@@ -70,76 +75,83 @@
      0
     ],
     [
-     "Just one sneered…",
-     5
+     "Just one mocked you…",
+     3
     ],
     [
-     "and till night,",
-     10
+     "and that one line",
+     7
     ],
     [
-     "that one line stayed.",
-     13
+     "stayed till night.",
+     11
     ]
    ],
-   "tts": "सब वाह-वाह कर रहे थे। [sighs] बस एक ने ताना मारा… और रात तक वही बात याद रही।"
+   "tts": "[sighs] Everyone was cheering. Just one mocked you… and that one line stayed till night.",
+   "hi": "सब वाह-वाह कर रहे थे। बस एक ने ताना मारा… और रात तक वही बात याद रही।"
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "जो दुश्मन और दोस्त के लिए एक जैसा है, मान और अपमान में एक जैसा…",
+   "text": "One who is the same to enemy and friend, the same in honour and insult…",
    "en": "One who is the same to enemy and friend, the same in honour and insult…",
    "source": "Gita 12.18 (paraphrase)",
    "cap": [
     [
-     "One who is the same",
+     "One",
      0
     ],
     [
-     "to enemy and friend,",
+     "who is the same",
      1
     ],
     [
-     "the same",
-     6
+     "to enemy and friend,",
+     5
     ],
     [
-     "in honour and insult…",
+     "the same in honour",
      9
+    ],
+    [
+     "and insult…",
+     13
     ]
    ],
-   "tts": "[calm] जो दुश्मन और दोस्त के लिए एक जैसा है, मान और अपमान में एक जैसा…"
+   "tts": "[calm] One who is the same to enemy and friend, the same in honour and insult…",
+   "hi": "जो दुश्मन और दोस्त के लिए एक जैसा है, मान और अपमान में एक जैसा…"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जो निंदा और तारीफ़ को बराबर लेता है, जो मिल जाए उसी में संतुष्ट है…",
-   "en": "who takes blame and praise as equal, content with whatever comes…",
+   "text": "who takes blame and praise as equal, and who is content with whatever comes…",
+   "en": "who takes blame and praise as equal, and who is content with whatever comes…",
    "source": "Gita 12.19 (paraphrase)",
    "cap": [
     [
-     "who takes blame and praise",
+     "who takes blame",
      0
     ],
     [
-     "as equal,",
-     5
+     "and praise as equal,",
+     3
     ],
     [
-     "content with",
-     8
+     "and who is content",
+     7
     ],
     [
-     "whatever comes…",
-     9
+     "with whatever comes…",
+     11
     ]
    ],
-   "tts": "जो निंदा और तारीफ़ को बराबर लेता है, [warmly] जो मिल जाए उसी में संतुष्ट है…"
+   "tts": "[calm] who takes blame and praise as equal, and who is content with whatever comes…",
+   "hi": "जो निंदा और तारीफ़ को बराबर लेता है, जो मिल जाए उसी में संतुष्ट है…"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जिसका मन स्थिर है… ऐसा भक्त मुझे प्रिय है।",
+   "text": "whose mind is steady… that devotee is dear to Me.",
    "en": "whose mind is steady… that devotee is dear to Me.",
    "source": "Gita 12.19 (paraphrase)",
    "cap": [
@@ -148,20 +160,21 @@
      0
     ],
     [
-     "that devotee",
+     "that devotee is dear",
      4
     ],
     [
-     "is dear to Me.",
-     6
+     "to Me.",
+     8
     ]
    ],
-   "tts": "[warmly] जिसका मन स्थिर है… ऐसा भक्त मुझे प्रिय है।"
+   "tts": "[warmly] whose mind is steady… that devotee is dear to Me.",
+   "hi": "जिसका मन स्थिर है… ऐसा भक्त मुझे प्रिय है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "कृष्ण ने ये नहीं कहा कि कुछ महसूस मत करो। कहा — दोनों को एक ही तराज़ू पर तौलो।",
+   "text": "Krishna didn't say: feel nothing. He said: weigh both on the same scale.",
    "en": "Krishna didn't say: feel nothing. He said: weigh both on the same scale.",
    "source": "narrator's plain reading of 12.19 (tulya: blame and praise weighed alike)",
    "cap": [
@@ -171,32 +184,33 @@
     ],
     [
      "feel nothing.",
-     6
+     3
     ],
     [
      "He said:",
-     10
+     5
     ],
     [
      "weigh both",
-     11
+     7
     ],
     [
      "on the same scale.",
-     13
+     9
     ]
    ],
-   "tts": "[reassuring] कृष्ण ने ये नहीं कहा कि कुछ महसूस मत करो। कहा — दोनों को एक ही तराज़ू पर तौलो।"
+   "tts": "[reassuring] Krishna didn't say: feel nothing. He said: weigh both on the same scale.",
+   "hi": "कृष्ण ने ये नहीं कहा कि कुछ महसूस मत करो। कहा — दोनों को एक ही तराज़ू पर तौलो।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "तारीफ़ आई, ठीक। बुराई आई, वो भी ठीक। दोनों आती हैं, दोनों जाती हैं।",
-   "en": "Praise came: fine. Criticism came: fine too. Both arrive, both leave.",
+   "text": "Praise came, fine. Criticism came, fine too. Both arrive, and both leave.",
+   "en": "Praise came, fine. Criticism came, fine too. Both arrive, and both leave.",
    "source": "narrator, modern illustration",
    "cap": [
     [
-     "Praise came:",
+     "Praise came,",
      0
     ],
     [
@@ -204,7 +218,7 @@
      2
     ],
     [
-     "Criticism came:",
+     "Criticism came,",
      3
     ],
     [
@@ -213,43 +227,56 @@
     ],
     [
      "Both arrive,",
-     8
+     7
     ],
     [
-     "both leave.",
-     11
+     "and both leave.",
+     9
     ]
    ],
-   "tts": "[calm] तारीफ़ आई, ठीक। बुराई आई, वो भी ठीक। [warmly] दोनों आती हैं, दोनों जाती हैं।"
+   "tts": "[calm] Praise came, fine. Criticism came, fine too. [warmly] Both arrive, and both leave.",
+   "hi": "तारीफ़ आई, ठीक। बुराई आई, वो भी ठीक। दोनों आती हैं, दोनों जाती हैं।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय बारह, श्लोक उन्नीस। अगली बार वो एक बात चुभे… तो उसे भी उसी तराज़ू पर रखना।",
-   "en": "Gita, chapter twelve, verse nineteen. Next time that one line stings… put it on the same scale.",
+   "text": "Geeta, chapter twelve, verse nineteen. Next time that one insult stings… put it on the same scale.",
+   "en": "Geeta, chapter twelve, verse nineteen. Next time that one insult stings… put it on the same scale.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Next time that one line stings…",
+     "Next time that one",
      5
     ],
     [
-     "put it on the same scale.",
+     "insult stings…",
+     9
+    ],
+    [
+     "put it",
      11
+    ],
+    [
+     "on the same scale.",
+     13
     ]
    ],
-   "tts": "[calm] गीता, अध्याय बारह, श्लोक उन्नीस। [whispers] अगली बार वो एक बात चुभे… तो उसे भी उसी तराज़ू पर रखना।",
+   "tts": "[calm] Gita, chapter twelve, verse nineteen. [warmly] Next time that one insult stings… put it on the same scale.",
    "verse_card": {
     "ref_en": "Bhagavad Gita 12.19",
     "sa": "तुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो येन केनचित् ।\nअनिकेतः स्थिरमतिर्भक्तिमान्मे प्रियो नरः ॥",
     "en": "Taking equally praise and reproach, silent, wholly content with what cometh, homeless, firm in mind, full of devotion, that man is dear to Me."
-   }
+   },
+   "hi": "गीता, अध्याय बारह, श्लोक उन्नीस। अगली बार वो एक बात चुभे… तो उसे भी उसी तराज़ू पर रखना।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }
