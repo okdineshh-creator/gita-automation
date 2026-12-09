@@ -140,6 +140,7 @@ English re-edits (hook score from hookscore.py, 9 Dec ~18:40 IST):
 | YouTube | NOTHING uploaded yet | — | blocked, see section 12 |
 | poster/yt_upload.py | written, untested, not committed | repo working dir | needs ~/.gita_yt/client_secret.json; uploads public, stops if not public; quota ~6 uploads/day per Google app |
 | s003 small copy | s003_yt.mp4 (HEVC, under 10 MB) | session folder youtube_upload/ | for the Chrome 10 MB upload limit |
+| YouTube watcher | running (nohup + caffeinate), started ~18:50 IST 9 Dec | ~/GitaFolder/yt_watch.sh, log ~/GitaFolder/yt_watch.log | Dinesh chose Umar's key. Waits for ~/Downloads/client_secret*.json, copies it to ~/.gita_yt/, opens Google sign-in, then uploads s003→s010 public, 3 h apart; stops if one isn't public |
 | Local file server | running, port 8799 | scratchpad/srv | serves youtube_upload/ |
 | Working copy | TEMPORARY folder | /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation | wiped on reboot; shipped Shorts are committed, unshipped ones only in the backup |
 
@@ -151,7 +152,7 @@ English re-edits (hook score from hookscore.py, 9 Dec ~18:40 IST):
 5. Check tonight's 20:13 IST producer run followed the English override (handoff/RUNLOG.md).
 
 ## 12. Open questions ⚠️
-- Which YouTube route? (a) Umar sends the "Sunset Surahs Poster" client_secret JSON to Dinesh's Downloads → Python uploader, full quality, automatic; (b) Dinesh signs studio.dineshsalunke into the Chrome that has the Claude extension → Chrome uploads under-10 MB copies; (c) OK to install Cloudflare's `cloudflared` (Homebrew) so the in-app browser can take the full file.
+- DECIDED 9 Dec: route (a). Was: (a) Umar sends the "Sunset Surahs Poster" client_secret JSON to Dinesh's Downloads → Python uploader, full quality, automatic; (b) Dinesh signs studio.dineshsalunke into the Chrome that has the Claude extension → Chrome uploads under-10 MB copies; (c) OK to install Cloudflare's `cloudflared` (Homebrew) so the in-app browser can take the full file.
 - YouTube "altered or synthetic content" answer for these Shorts: not decided by Dinesh.
 
 ## 13. Re-attach checklist
