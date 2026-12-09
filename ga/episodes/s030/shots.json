@@ -118,7 +118,7 @@
    "name": "same as ever",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 4,
     "lead": 0.06
    },
    "set": "split",
@@ -181,7 +181,7 @@
    "name": "krishna asked",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 9,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -268,7 +268,7 @@
    "name": "blunt question",
    "at": {
     "line": "l01",
-    "word": 19,
+    "word": 12,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -333,7 +333,7 @@
    "name": "force",
    "at": {
     "line": "l01",
-    "word": 24,
+    "word": 15,
     "lead": 0.06
    },
    "set": "split",
@@ -507,7 +507,7 @@
    "name": "they nod",
    "at": {
     "line": "l02",
-    "word": 3,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -577,7 +577,7 @@
    "name": "vahi ka vahi",
    "at": {
     "line": "l02",
-    "word": 7,
+    "word": 8,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -714,7 +714,7 @@
    "name": "own nature",
    "at": {
     "line": "l03",
-    "word": 3,
+    "word": 5,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -834,7 +834,7 @@
    "name": "follow nature",
    "at": {
     "line": "l03",
-    "word": 15,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -880,7 +880,7 @@
    "name": "what will force",
    "at": {
     "line": "l03",
-    "word": 18,
+    "word": 15,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1008,7 +1008,7 @@
    "name": "never change",
    "at": {
     "line": "l04",
-    "word": 7,
+    "word": 4,
     "lead": 0.06
    },
    "set": "split",
@@ -1054,7 +1054,7 @@
    "name": "taking hurt",
    "at": {
     "line": "l04",
-    "word": 11,
+    "word": 7,
     "lead": 0.06
    },
    "set": "split",
@@ -1112,7 +1112,7 @@
    "name": "krishna says",
    "at": {
     "line": "l04",
-    "word": 15,
+    "word": 14,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1160,7 +1160,7 @@
    "name": "everyone",
    "at": {
     "line": "l04",
-    "word": 18,
+    "word": 16,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1215,7 +1215,7 @@
    "name": "you first",
    "at": {
     "line": "l04",
-    "word": 25,
+    "word": 21,
     "lead": 0.06
    },
    "set": "split",
@@ -1360,7 +1360,7 @@
    "name": "one like it",
    "at": {
     "line": "l05",
-    "word": 9,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1406,7 +1406,7 @@
    "name": "in you too",
    "at": {
     "line": "l05",
-    "word": 13,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1464,7 +1464,7 @@
    "name": "look first",
    "at": {
     "line": "l05",
-    "word": 17,
+    "word": 15,
     "lead": 0.06
    },
    "set": "split",
@@ -1579,7 +1579,7 @@
   },
   {
    "name": "loop",
-   "at": 55.36666666666667,
+   "at": 52.63333333333333,
    "loop": true
   }
  ]

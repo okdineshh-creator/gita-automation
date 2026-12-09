@@ -1,697 +1,617 @@
 {
- "duration": 56.766666666666666,
+ "duration": 54.03333333333333,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "पाँच साल से उसे बदलने में लगे हो… और वो आज भी वैसा ही है? कृष्ण ने अर्जुन से एक सीधा सवाल पूछा था: ज़बरदस्ती से क्या होगा?",
+   "text": "Five years you've tried, and they still won't change? Krishna asked Arjuna one blunt question: what will force achieve?",
    "start": 0.08,
-   "end": 9.837,
+   "end": 9.826,
    "words": [
     {
-     "text": "पाँच",
-     "start": 0.08,
-     "end": 0.377
+     "text": "Five",
+     "start": 1.032,
+     "end": 1.352
     },
     {
-     "text": "साल",
-     "start": 0.537,
-     "end": 0.777
+     "text": "years",
+     "start": 1.592,
+     "end": 1.912
     },
     {
-     "text": "से",
-     "start": 0.857,
-     "end": 0.977
+     "text": "youve",
+     "start": 1.952,
+     "end": 2.152
     },
     {
-     "text": "उसे",
-     "start": 1.017,
-     "end": 1.177
+     "text": "tried",
+     "start": 2.232,
+     "end": 2.872
     },
     {
-     "text": "बदलने",
-     "start": 1.257,
-     "end": 1.577
+     "text": "and",
+     "start": 2.952,
+     "end": 3.032
     },
     {
-     "text": "में",
-     "start": 1.617,
-     "end": 1.737
+     "text": "they",
+     "start": 3.112,
+     "end": 3.192
     },
     {
-     "text": "लगे",
-     "start": 1.777,
-     "end": 1.977
+     "text": "still",
+     "start": 3.272,
+     "end": 3.512
     },
     {
-     "text": "हो",
-     "start": 2.017,
-     "end": 2.617
+     "text": "wont",
+     "start": 3.592,
+     "end": 3.752
     },
     {
-     "text": "और",
-     "start": 2.657,
-     "end": 2.737
+     "text": "change",
+     "start": 3.832,
+     "end": 4.432
     },
     {
-     "text": "वो",
-     "start": 2.777,
-     "end": 3.017
+     "text": "Krishna",
+     "start": 4.712,
+     "end": 5.112
     },
     {
-     "text": "आज",
-     "start": 3.097,
-     "end": 3.257
+     "text": "asked",
+     "start": 5.192,
+     "end": 5.512
     },
     {
-     "text": "भी",
-     "start": 3.337,
-     "end": 3.417
+     "text": "Arjuna",
+     "start": 5.592,
+     "end": 6.072
     },
     {
-     "text": "वैसा",
-     "start": 3.457,
-     "end": 3.737
+     "text": "one",
+     "start": 6.232,
+     "end": 6.472
     },
     {
-     "text": "ही",
-     "start": 3.764,
-     "end": 3.817
+     "text": "blunt",
+     "start": 6.632,
+     "end": 6.952
     },
     {
-     "text": "है",
-     "start": 3.897,
-     "end": 4.057
+     "text": "question",
+     "start": 7.032,
+     "end": 8.152
     },
     {
-     "text": "कृष्ण",
-     "start": 4.684,
-     "end": 4.937
+     "text": "what",
+     "start": 8.312,
+     "end": 8.472
     },
     {
-     "text": "ने",
-     "start": 5.017,
-     "end": 5.257
+     "text": "will",
+     "start": 8.552,
+     "end": 8.792
     },
     {
-     "text": "अर्जुन",
-     "start": 5.297,
-     "end": 5.577
+     "text": "force",
+     "start": 8.992,
+     "end": 9.192
     },
     {
-     "text": "से",
-     "start": 5.657,
-     "end": 5.977
-    },
-    {
-     "text": "एक",
-     "start": 6.017,
-     "end": 6.217
-    },
-    {
-     "text": "सीधा",
-     "start": 6.297,
-     "end": 6.617
-    },
-    {
-     "text": "सवाल",
-     "start": 6.657,
-     "end": 6.937
-    },
-    {
-     "text": "पूछा",
-     "start": 7.017,
-     "end": 7.257
-    },
-    {
-     "text": "था",
-     "start": 7.337,
-     "end": 8.057
-    },
-    {
-     "text": "ज़बरदस्ती",
-     "start": 8.217,
-     "end": 8.777
-    },
-    {
-     "text": "से",
-     "start": 8.857,
-     "end": 9.097
-    },
-    {
-     "text": "क्या",
-     "start": 9.177,
-     "end": 9.297
-    },
-    {
-     "text": "होगा",
-     "start": 9.337,
-     "end": 9.837
+     "text": "achieve",
+     "start": 9.272,
+     "end": 9.826
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "सौ बार समझाया। वो सिर हिलाता है… और फिर वही का वही।",
-   "start": 10.077,
-   "end": 15.91,
+   "text": "A hundred times you've explained it. They nod… and then, same as ever.",
+   "start": 10.066,
+   "end": 16.776,
    "words": [
     {
-     "text": "सौ",
-     "start": 10.965,
-     "end": 11.205
+     "text": "A",
+     "start": 10.856,
+     "end": 10.936
     },
     {
-     "text": "बार",
-     "start": 11.365,
-     "end": 11.605
+     "text": "hundred",
+     "start": 11.176,
+     "end": 11.576
     },
     {
-     "text": "समझाया",
-     "start": 11.685,
-     "end": 12.325
+     "text": "times",
+     "start": 11.736,
+     "end": 12.136
     },
     {
-     "text": "वो",
-     "start": 12.885,
-     "end": 13.045
+     "text": "youve",
+     "start": 12.216,
+     "end": 12.296
     },
     {
-     "text": "सिर",
-     "start": 13.125,
-     "end": 13.365
+     "text": "explained",
+     "start": 12.376,
+     "end": 12.856
     },
     {
-     "text": "हिलाता",
-     "start": 13.405,
-     "end": 13.805
+     "text": "it",
+     "start": 12.976,
+     "end": 13.416
     },
     {
-     "text": "है",
-     "start": 13.845,
-     "end": 14.085
+     "text": "They",
+     "start": 13.736,
+     "end": 13.896
     },
     {
-     "text": "और",
-     "start": 14.542,
-     "end": 14.685
+     "text": "nod",
+     "start": 13.976,
+     "end": 14.656
     },
     {
-     "text": "फिर",
-     "start": 14.805,
-     "end": 15.045
+     "text": "and",
+     "start": 14.936,
+     "end": 15.016
     },
     {
-     "text": "वही",
-     "start": 15.125,
-     "end": 15.285
+     "text": "then",
+     "start": 15.096,
+     "end": 15.616
     },
     {
-     "text": "का",
-     "start": 15.365,
-     "end": 15.445
+     "text": "same",
+     "start": 15.896,
+     "end": 16.136
     },
     {
-     "text": "वही",
-     "start": 15.525,
-     "end": 15.91
+     "text": "as",
+     "start": 16.176,
+     "end": 16.216
+    },
+    {
+     "text": "ever",
+     "start": 16.296,
+     "end": 16.776
     }
    ]
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "ज्ञानी इंसान भी अपने स्वभाव के मुताबिक़ ही चलता है। सारे प्राणी अपने स्वभाव के पीछे चलते हैं… ज़बरदस्ती क्या कर लेगी?",
-   "start": 16.23,
-   "end": 25.149,
+   "text": "Even a wise person acts according to their own nature. All beings follow their nature… what will force achieve?",
+   "start": 17.096,
+   "end": 24.504,
    "words": [
     {
-     "text": "ज्ञानी",
-     "start": 16.352,
-     "end": 16.592
+     "text": "Even",
+     "start": 17.096,
+     "end": 17.332
     },
     {
-     "text": "इंसान",
-     "start": 16.672,
-     "end": 17.072
+     "text": "a",
+     "start": 17.372,
+     "end": 17.412
     },
     {
-     "text": "भी",
-     "start": 17.152,
-     "end": 17.472
+     "text": "wise",
+     "start": 17.492,
+     "end": 17.812
     },
     {
-     "text": "अपने",
-     "start": 17.525,
-     "end": 17.792
+     "text": "person",
+     "start": 17.892,
+     "end": 18.292
     },
     {
-     "text": "स्वभाव",
-     "start": 17.819,
-     "end": 18.192
+     "text": "acts",
+     "start": 18.452,
+     "end": 18.772
     },
     {
-     "text": "के",
-     "start": 18.272,
-     "end": 18.352
+     "text": "according",
+     "start": 18.972,
+     "end": 19.172
     },
     {
-     "text": "मुताबिक़",
-     "start": 18.392,
-     "end": 18.832
+     "text": "to",
+     "start": 19.212,
+     "end": 19.252
     },
     {
-     "text": "ही",
-     "start": 18.872,
-     "end": 18.992
+     "text": "their",
+     "start": 19.332,
+     "end": 19.492
     },
     {
-     "text": "चलता",
-     "start": 19.032,
-     "end": 19.339
+     "text": "own",
+     "start": 19.572,
+     "end": 19.732
     },
     {
-     "text": "है",
-     "start": 19.365,
-     "end": 20.112
+     "text": "nature",
+     "start": 19.812,
+     "end": 20.532
     },
     {
-     "text": "सारे",
-     "start": 20.152,
-     "end": 20.432
+     "text": "All",
+     "start": 20.852,
+     "end": 21.092
     },
     {
-     "text": "प्राणी",
-     "start": 20.512,
-     "end": 20.832
+     "text": "beings",
+     "start": 21.172,
+     "end": 21.572
     },
     {
-     "text": "अपने",
-     "start": 20.872,
-     "end": 21.152
+     "text": "follow",
+     "start": 21.652,
+     "end": 21.892
     },
     {
-     "text": "स्वभाव",
-     "start": 21.179,
-     "end": 21.552
+     "text": "their",
+     "start": 21.972,
+     "end": 22.052
     },
     {
-     "text": "के",
-     "start": 21.592,
-     "end": 21.712
+     "text": "nature",
+     "start": 22.132,
+     "end": 23.092
     },
     {
-     "text": "पीछे",
-     "start": 21.739,
-     "end": 21.952
+     "text": "what",
+     "start": 23.172,
+     "end": 23.252
     },
     {
-     "text": "चलते",
-     "start": 21.992,
-     "end": 22.272
+     "text": "will",
+     "start": 23.332,
+     "end": 23.492
     },
     {
-     "text": "हैं",
-     "start": 22.312,
-     "end": 22.832
+     "text": "force",
+     "start": 23.572,
+     "end": 23.812
     },
     {
-     "text": "ज़बरदस्ती",
-     "start": 23.792,
-     "end": 24.352
-    },
-    {
-     "text": "क्या",
-     "start": 24.379,
-     "end": 24.512
-    },
-    {
-     "text": "कर",
-     "start": 24.592,
-     "end": 24.672
-    },
-    {
-     "text": "लेगी",
-     "start": 24.752,
-     "end": 25.149
+     "text": "achieve",
+     "start": 23.892,
+     "end": 24.504
     }
    ]
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "ध्यान दो, कृष्ण ये नहीं कहते कि लोग कभी नहीं बदलते, या चोट सहते रहो। वो कहते हैं, हर कोई अपने स्वभाव से चलता है… सबसे पहले तुम ख़ुद।",
-   "start": 25.469,
-   "end": 37.265,
+   "text": "Notice: Krishna doesn't say people never change. Or that you should keep getting hurt. He says everyone follows their own nature… starting with you.",
+   "start": 24.824,
+   "end": 35.389,
    "words": [
     {
-     "text": "ध्यान",
-     "start": 25.629,
-     "end": 25.869
+     "text": "Notice",
+     "start": 24.863,
+     "end": 25.503
     },
     {
-     "text": "दो",
-     "start": 25.949,
-     "end": 26.349
+     "text": "Krishna",
+     "start": 25.903,
+     "end": 26.303
     },
     {
-     "text": "कृष्ण",
-     "start": 26.589,
-     "end": 26.909
+     "text": "doesnt",
+     "start": 26.383,
+     "end": 26.703
     },
     {
-     "text": "ये",
-     "start": 27.069,
-     "end": 27.229
+     "text": "say",
+     "start": 26.783,
+     "end": 26.943
     },
     {
-     "text": "नहीं",
-     "start": 27.269,
-     "end": 27.469
+     "text": "people",
+     "start": 27.023,
+     "end": 27.343
     },
     {
-     "text": "कहते",
-     "start": 27.549,
-     "end": 27.949
+     "text": "never",
+     "start": 27.503,
+     "end": 27.743
     },
     {
-     "text": "कि",
-     "start": 28.029,
-     "end": 28.109
+     "text": "change",
+     "start": 27.903,
+     "end": 28.583
     },
     {
-     "text": "लोग",
-     "start": 28.189,
-     "end": 28.429
+     "text": "Or",
+     "start": 28.783,
+     "end": 29.023
     },
     {
-     "text": "कभी",
-     "start": 28.509,
-     "end": 28.749
+     "text": "that",
+     "start": 29.103,
+     "end": 29.183
     },
     {
-     "text": "नहीं",
-     "start": 28.789,
-     "end": 28.989
+     "text": "you",
+     "start": 29.263,
+     "end": 29.343
     },
     {
-     "text": "बदलते",
-     "start": 29.029,
-     "end": 29.709
+     "text": "should",
+     "start": 29.463,
+     "end": 29.583
     },
     {
-     "text": "या",
-     "start": 29.789,
-     "end": 30.029
+     "text": "keep",
+     "start": 29.703,
+     "end": 29.823
     },
     {
-     "text": "चोट",
-     "start": 30.349,
-     "end": 30.589
+     "text": "getting",
+     "start": 29.983,
+     "end": 30.143
     },
     {
-     "text": "सहते",
-     "start": 30.669,
-     "end": 30.989
+     "text": "hurt",
+     "start": 30.223,
+     "end": 30.783
     },
     {
-     "text": "रहो",
-     "start": 31.029,
-     "end": 31.309
+     "text": "He",
+     "start": 31.223,
+     "end": 31.263
     },
     {
-     "text": "वो",
-     "start": 31.776,
-     "end": 31.869
+     "text": "says",
+     "start": 31.463,
+     "end": 31.663
     },
     {
-     "text": "कहते",
-     "start": 31.949,
-     "end": 32.229
+     "text": "everyone",
+     "start": 31.903,
+     "end": 32.303
     },
     {
-     "text": "हैं",
-     "start": 32.269,
-     "end": 32.789
+     "text": "follows",
+     "start": 32.463,
+     "end": 32.783
     },
     {
-     "text": "हर",
-     "start": 33.069,
-     "end": 33.229
+     "text": "their",
+     "start": 32.943,
+     "end": 33.103
     },
     {
-     "text": "कोई",
-     "start": 33.309,
-     "end": 33.549
+     "text": "own",
+     "start": 33.183,
+     "end": 33.343
     },
     {
-     "text": "अपने",
-     "start": 33.629,
-     "end": 33.909
+     "text": "nature",
+     "start": 33.583,
+     "end": 34.303
     },
     {
-     "text": "स्वभाव",
-     "start": 33.949,
-     "end": 34.349
+     "text": "starting",
+     "start": 34.383,
+     "end": 34.783
     },
     {
-     "text": "से",
-     "start": 34.429,
-     "end": 34.509
+     "text": "with",
+     "start": 34.863,
+     "end": 34.943
     },
     {
-     "text": "चलता",
-     "start": 34.589,
-     "end": 34.869
-    },
-    {
-     "text": "है",
-     "start": 34.909,
-     "end": 35.549
-    },
-    {
-     "text": "सबसे",
-     "start": 35.629,
-     "end": 35.909
-    },
-    {
-     "text": "पहले",
-     "start": 35.949,
-     "end": 36.429
-    },
-    {
-     "text": "तुम",
-     "start": 36.589,
-     "end": 36.829
-    },
-    {
-     "text": "ख़ुद",
-     "start": 36.869,
-     "end": 37.265
+     "text": "you",
+     "start": 35.023,
+     "end": 35.389
     }
    ]
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "जिस सुई को तुम उसके अंदर धकेल रहे हो… वैसी ही एक सुई तुम्हारे अंदर भी है। पहले उसे देखो।",
-   "start": 37.505,
-   "end": 44.648,
+   "text": "The needle you keep pushing into them? There's one just like it… inside you too. First, look at that one.",
+   "start": 35.629,
+   "end": 43.078,
    "words": [
     {
-     "text": "जिस",
-     "start": 37.634,
-     "end": 37.834
+     "text": "The",
+     "start": 35.686,
+     "end": 35.766
     },
     {
-     "text": "सुई",
-     "start": 37.874,
-     "end": 38.114
+     "text": "needle",
+     "start": 35.927,
+     "end": 36.086
     },
     {
-     "text": "को",
-     "start": 38.194,
-     "end": 38.314
+     "text": "you",
+     "start": 36.166,
+     "end": 36.246
     },
     {
-     "text": "तुम",
-     "start": 38.354,
-     "end": 38.514
+     "text": "keep",
+     "start": 36.326,
+     "end": 36.486
     },
     {
-     "text": "उसके",
-     "start": 38.594,
-     "end": 38.834
+     "text": "pushing",
+     "start": 36.607,
+     "end": 36.806
     },
     {
-     "text": "अंदर",
-     "start": 38.887,
-     "end": 39.154
+     "text": "into",
+     "start": 36.886,
+     "end": 37.046
     },
     {
-     "text": "धकेल",
-     "start": 39.234,
-     "end": 39.634
+     "text": "them",
+     "start": 37.126,
+     "end": 37.686
     },
     {
-     "text": "रहे",
-     "start": 39.714,
-     "end": 39.954
+     "text": "Theres",
+     "start": 38.006,
+     "end": 38.246
     },
     {
-     "text": "हो",
-     "start": 39.994,
-     "end": 40.434
+     "text": "one",
+     "start": 38.366,
+     "end": 38.486
     },
     {
-     "text": "वैसी",
-     "start": 40.754,
-     "end": 41.114
+     "text": "just",
+     "start": 38.566,
+     "end": 38.806
     },
     {
-     "text": "ही",
-     "start": 41.154,
-     "end": 41.274
+     "text": "like",
+     "start": 38.927,
+     "end": 39.046
     },
     {
-     "text": "एक",
-     "start": 41.314,
-     "end": 41.474
+     "text": "it",
+     "start": 39.126,
+     "end": 39.766
     },
     {
-     "text": "सुई",
-     "start": 41.554,
-     "end": 42.034
+     "text": "inside",
+     "start": 40.006,
+     "end": 40.246
     },
     {
-     "text": "तुम्हारे",
-     "start": 42.061,
-     "end": 42.461
+     "text": "you",
+     "start": 40.326,
+     "end": 40.406
     },
     {
-     "text": "अंदर",
-     "start": 42.487,
-     "end": 42.754
+     "text": "too",
+     "start": 40.486,
+     "end": 40.806
     },
     {
-     "text": "भी",
-     "start": 42.834,
-     "end": 42.954
+     "text": "First",
+     "start": 41.366,
+     "end": 42.086
     },
     {
-     "text": "है",
-     "start": 42.994,
-     "end": 43.661
+     "text": "look",
+     "start": 42.166,
+     "end": 42.246
     },
     {
-     "text": "पहले",
-     "start": 43.687,
-     "end": 43.914
+     "text": "at",
+     "start": 42.326,
+     "end": 42.406
     },
     {
-     "text": "उसे",
-     "start": 43.954,
-     "end": 44.194
+     "text": "that",
+     "start": 42.486,
+     "end": 42.646
     },
     {
-     "text": "देखो",
-     "start": 44.234,
-     "end": 44.648
+     "text": "one",
+     "start": 42.726,
+     "end": 43.078
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक तैंतीस। अगली बार समझाने से पहले… बस इतना पूछना: ज़बरदस्ती से क्या होगा?",
-   "start": 45.648,
-   "end": 55.214,
+   "text": "Gita, chapter three, verse thirty-three. Before you try to change them again… ask: what will force achieve?",
+   "start": 44.078,
+   "end": 52.482,
    "words": [
     {
-     "text": "गीता",
-     "start": 45.777,
-     "end": 46.497
+     "text": "Gita",
+     "start": 44.142,
+     "end": 44.782
     },
     {
-     "text": "अध्याय",
-     "start": 46.577,
-     "end": 46.977
+     "text": "chapter",
+     "start": 45.022,
+     "end": 45.342
     },
     {
-     "text": "तीन",
-     "start": 47.137,
-     "end": 47.777
+     "text": "three",
+     "start": 45.422,
+     "end": 45.942
     },
     {
-     "text": "श्लोक",
-     "start": 47.817,
-     "end": 48.177
+     "text": "verse",
+     "start": 46.142,
+     "end": 46.382
     },
     {
-     "text": "तैंतीस",
-     "start": 48.337,
-     "end": 49.097
+     "text": "thirtythree",
+     "start": 46.462,
+     "end": 47.262
     },
     {
-     "text": "अगली",
-     "start": 49.43,
-     "end": 49.617
+     "text": "Before",
+     "start": 47.835,
+     "end": 47.902
     },
     {
-     "text": "बार",
-     "start": 49.697,
-     "end": 50.017
+     "text": "you",
+     "start": 47.982,
+     "end": 48.062
     },
     {
-     "text": "समझाने",
-     "start": 50.257,
-     "end": 50.737
+     "text": "try",
+     "start": 48.182,
+     "end": 48.302
     },
     {
-     "text": "से",
-     "start": 50.817,
-     "end": 50.897
+     "text": "to",
+     "start": 48.382,
+     "end": 48.462
     },
     {
-     "text": "पहले",
-     "start": 50.977,
-     "end": 51.577
+     "text": "change",
+     "start": 48.622,
+     "end": 48.782
     },
     {
-     "text": "बस",
-     "start": 51.777,
-     "end": 52.177
+     "text": "them",
+     "start": 48.862,
+     "end": 48.942
     },
     {
-     "text": "इतना",
-     "start": 52.217,
-     "end": 52.457
+     "text": "again",
+     "start": 49.022,
+     "end": 49.742
     },
     {
-     "text": "पूछना",
-     "start": 52.497,
-     "end": 53.457
+     "text": "ask",
+     "start": 49.982,
+     "end": 50.862
     },
     {
-     "text": "ज़बरदस्ती",
-     "start": 53.537,
-     "end": 54.097
+     "text": "what",
+     "start": 50.982,
+     "end": 51.102
     },
     {
-     "text": "से",
-     "start": 54.137,
-     "end": 54.337
+     "text": "will",
+     "start": 51.222,
+     "end": 51.342
     },
     {
-     "text": "क्या",
-     "start": 54.577,
-     "end": 54.697
+     "text": "force",
+     "start": 51.422,
+     "end": 51.742
     },
     {
-     "text": "होगा",
-     "start": 54.737,
-     "end": 55.214
+     "text": "achieve",
+     "start": 51.862,
+     "end": 52.482
     }
    ]
   }

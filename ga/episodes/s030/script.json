@@ -17,188 +17,209 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "पाँच साल से उसे बदलने में लगे हो… और वो आज भी वैसा ही है? कृष्ण ने अर्जुन से एक सीधा सवाल पूछा था: ज़बरदस्ती से क्या होगा?",
-   "en": "Five years trying to change them… and they are exactly the same? Krishna asked Arjuna one blunt question: what will force achieve?",
+   "text": "Five years you've tried, and they still won't change? Krishna asked Arjuna one blunt question: what will force achieve?",
+   "en": "Five years you've tried, and they still won't change? Krishna asked Arjuna one blunt question: what will force achieve?",
    "source": "modern illustration, not a Mahabharata event (the viewer trying to change someone; the person being lectured is unnamed); Krishna's question from Gita 3.33",
-   "tts": "[frustrated] पाँच साल से उसे बदलने में लगे हो… और वो आज भी वैसा ही है? [calm] कृष्ण ने अर्जुन से एक सीधा सवाल पूछा था: ज़बरदस्ती से क्या होगा?",
+   "tts": "[sighs] Five years you've tried, and they still won't change? [calm] Krishna asked Arjuna one blunt question: what will force achieve?",
    "cap": [
     [
-     "Five years",
+     "Five years you've tried,",
      0
     ],
     [
-     "trying to change them…",
-     3
+     "and they still won't",
+     4
     ],
     [
-     "and they're still",
+     "change?",
      8
     ],
     [
-     "exactly the same?",
-     11
+     "Krishna asked Arjuna one",
+     9
     ],
     [
-     "Krishna asked Arjuna",
-     15
-    ],
-    [
-     "one blunt question:",
-     19
+     "blunt question:",
+     13
     ],
     [
      "what will force achieve?",
-     24
+     15
     ]
-   ]
+   ],
+   "hi": "पाँच साल से उसे बदलने में लगे हो… और वो आज भी वैसा ही है? कृष्ण ने अर्जुन से एक सीधा सवाल पूछा था: ज़बरदस्ती से क्या होगा?"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "सौ बार समझाया। वो सिर हिलाता है… और फिर वही का वही।",
-   "en": "Explained it a hundred times. They nod… and then, the same as ever.",
+   "text": "A hundred times you've explained it. They nod… and then, same as ever.",
+   "en": "A hundred times you've explained it. They nod… and then, same as ever.",
    "source": "modern illustration, not a Mahabharata event (lecturing someone who nods and does not change)",
-   "tts": "[sighs] सौ बार समझाया। वो सिर हिलाता है… [frustrated] और फिर वही का वही।",
+   "tts": "[sighs] A hundred times you've explained it. They nod… and then, same as ever.",
    "cap": [
     [
-     "Explained a hundred times.",
+     "A hundred times you've",
      0
     ],
     [
+     "explained it.",
+     4
+    ],
+    [
      "They nod…",
-     3
+     6
     ],
     [
-     "and then, the same",
-     7
+     "and then,",
+     8
     ],
     [
-     "as ever.",
+     "same as ever.",
      10
     ]
-   ]
+   ],
+   "hi": "सौ बार समझाया। वो सिर हिलाता है… और फिर वही का वही।"
   },
   {
    "id": "l03",
    "who": "krishna",
-   "text": "ज्ञानी इंसान भी अपने स्वभाव के मुताबिक़ ही चलता है। सारे प्राणी अपने स्वभाव के पीछे चलते हैं… ज़बरदस्ती क्या कर लेगी?",
-   "en": "Even the wise man acts according to his own nature. All beings follow their nature… what will force achieve?",
+   "text": "Even a wise person acts according to their own nature. All beings follow their nature… what will force achieve?",
+   "en": "Even a wise person acts according to their own nature. All beings follow their nature… what will force achieve?",
    "source": "Gita 3.33 (paraphrase)",
-   "tts": "[calm] ज्ञानी इंसान भी अपने स्वभाव के मुताबिक़ ही चलता है। सारे प्राणी अपने स्वभाव के पीछे चलते हैं… [gentle laugh] ज़बरदस्ती क्या कर लेगी?",
+   "tts": "[calm] Even a wise person acts according to their own nature. All beings follow their nature… what will force achieve?",
    "cap": [
     [
-     "Even the wise man",
+     "Even a wise person",
      0
     ],
     [
-     "acts by his own nature.",
-     3
+     "acts according",
+     4
     ],
     [
-     "All beings",
+     "to their own nature.",
+     6
+    ],
+    [
+     "All beings follow",
      10
     ],
     [
-     "follow their nature…",
-     12
+     "their nature…",
+     13
     ],
     [
      "what will force achieve?",
-     18
+     15
     ]
-   ]
+   ],
+   "hi": "ज्ञानी इंसान भी अपने स्वभाव के मुताबिक़ ही चलता है। सारे प्राणी अपने स्वभाव के पीछे चलते हैं… ज़बरदस्ती क्या कर लेगी?"
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "ध्यान दो, कृष्ण ये नहीं कहते कि लोग कभी नहीं बदलते, या चोट सहते रहो। वो कहते हैं, हर कोई अपने स्वभाव से चलता है… सबसे पहले तुम ख़ुद।",
-   "en": "Notice: Krishna does not say people never change, or that you should keep taking hurt. He says everyone moves by their own nature… you first of all.",
+   "text": "Notice: Krishna doesn't say people never change. Or that you should keep getting hurt. He says everyone follows their own nature… starting with you.",
+   "en": "Notice: Krishna doesn't say people never change. Or that you should keep getting hurt. He says everyone follows their own nature… starting with you.",
    "source": "narrator's honesty line (3.33 speaks of everyone's own nature, the viewer's first; not 'people never change', not 'put up with hurt')",
-   "tts": "[reassuring] ध्यान दो, कृष्ण ये नहीं कहते कि लोग कभी नहीं बदलते, या चोट सहते रहो। [calm] वो कहते हैं, हर कोई अपने स्वभाव से चलता है… सबसे पहले तुम ख़ुद।",
+   "tts": "[calm] Notice: Krishna doesn't say people never change. Or that you should keep getting hurt. [warmly] He says everyone follows their own nature… starting with you.",
    "cap": [
     [
-     "Notice: Krishna doesn't say",
+     "Notice:",
      0
     ],
     [
-     "people never change,",
+     "Krishna doesn't say people",
+     1
+    ],
+    [
+     "never change.",
+     5
+    ],
+    [
+     "Or that you should",
      7
     ],
     [
-     "or keep taking hurt.",
+     "keep getting hurt.",
      11
     ],
     [
-     "He says everyone moves",
-     15
+     "He says everyone follows",
+     14
     ],
     [
-     "by their own nature…",
-     20
+     "their own nature…",
+     18
     ],
     [
-     "you, first of all.",
-     25
+     "starting with you.",
+     21
     ]
-   ]
+   ],
+   "hi": "ध्यान दो, कृष्ण ये नहीं कहते कि लोग कभी नहीं बदलते, या चोट सहते रहो। वो कहते हैं, हर कोई अपने स्वभाव से चलता है… सबसे पहले तुम ख़ुद।"
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "जिस सुई को तुम उसके अंदर धकेल रहे हो… वैसी ही एक सुई तुम्हारे अंदर भी है। पहले उसे देखो।",
-   "en": "The needle you keep pushing in them… there is one just like it in you. Look at that one first.",
+   "text": "The needle you keep pushing into them? There's one just like it… inside you too. First, look at that one.",
+   "en": "The needle you keep pushing into them? There's one just like it… inside you too. First, look at that one.",
    "source": "narrator's reading of 3.33 (everyone's nature, the viewer's own first)",
-   "tts": "[calm] जिस सुई को तुम उसके अंदर धकेल रहे हो… [warmly] वैसी ही एक सुई तुम्हारे अंदर भी है। पहले उसे देखो।",
+   "tts": "[calm] The needle you keep pushing into them? There's one just like it… inside you too. [reassuring] First, look at that one.",
    "cap": [
     [
      "The needle you keep",
      0
     ],
     [
-     "pushing in them…",
+     "pushing into them?",
      4
     ],
     [
-     "there's one just like it",
-     9
+     "There's one just like",
+     7
+    ],
+    [
+     "it…",
+     11
     ],
     [
      "inside you too.",
-     13
+     12
     ],
     [
-     "Look at that one first.",
-     17
+     "First,",
+     15
+    ],
+    [
+     "look at that one.",
+     16
     ]
    ],
-   "gap": 1.0
+   "gap": 1.0,
+   "hi": "जिस सुई को तुम उसके अंदर धकेल रहे हो… वैसी ही एक सुई तुम्हारे अंदर भी है। पहले उसे देखो।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक तैंतीस। अगली बार समझाने से पहले… बस इतना पूछना: ज़बरदस्ती से क्या होगा?",
-   "en": "Gita, chapter three, verse thirty-three. Next time, before you explain again… just ask: what will force achieve?",
-   "tts": "[calm] गीता, अध्याय तीन, श्लोक तैंतीस। [warmly] अगली बार समझाने से पहले… बस इतना पूछना: ज़बरदस्ती से क्या होगा?",
+   "text": "Gita, chapter three, verse thirty-three. Before you try to change them again… ask: what will force achieve?",
+   "en": "Gita, chapter three, verse thirty-three. Before you try to change them again… ask: what will force achieve?",
+   "tts": "[calm] Gita, chapter three, verse thirty-three. [warmly] Before you try to change them again… ask: what will force achieve?",
    "cap": [
     [
-     "Gita, chapter three,",
+     "​",
      0
     ],
     [
-     "verse thirty-three.",
-     3
-    ],
-    [
-     "Next time, before",
+     "Before you try",
      5
     ],
     [
-     "you explain again…",
-     7
+     "to change them again…",
+     8
     ],
     [
-     "just ask:",
-     10
+     "ask:",
+     12
     ],
     [
      "what will force achieve?",
@@ -209,10 +230,14 @@
     "ref_en": "Bhagavad Gita 3.33",
     "sa": "सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि ।\nप्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति ॥",
     "en": "Even the man of knowledge behaves in conformity with his own nature; beings follow nature; what shall restraint avail?"
-   }
+   },
+   "hi": "गीता, अध्याय तीन, श्लोक तैंतीस। अगली बार समझाने से पहले… बस इतना पूछना: ज़बरदस्ती से क्या होगा?"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }
