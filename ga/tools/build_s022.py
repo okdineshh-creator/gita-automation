@@ -129,7 +129,7 @@ shot("by the self", at("l05",10), "forest_clearing",
      cam=[[0,540,FC,1.5,FEET,"lin"],[1,540,FC,1.62,FEET,"inout"]],
      fx={"spark":hold(HEART(), size=46, gkeys=[[0,1.2]]), "glints":[halo(HEART(), base=0.4)]},
      after=[["grass",1.5,3,1545,-300,1400,7,2.0]])
-shot("content", at("l05",12), "forest_clearing",
+shot("content", at("l05",16), "forest_clearing",
      [A(x=460, pose="stand", speech=False, adjust=dict(CALM, **DOWN), actions=[["pose",0.3,0.8,{"smile":1.0,"nod":-3},"soft"]]+BLINK(1.6))],
      cam=[[0,466,FC-HEAD+30,4.6,820,"lin"],[1,466,FC-HEAD+30,5.2,820,"inout"]], size="medium",
      fx={"spark":hold(HEART(), size=30, flutter=0.8, gkeys=[[0,1.2]])})

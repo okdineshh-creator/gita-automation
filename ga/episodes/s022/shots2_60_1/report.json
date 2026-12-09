@@ -111,13 +111,13 @@
   "i": 17,
   "name": "by the self",
   "t0": 34.03333333333333,
-  "t1": 34.35,
-  "frames": 19,
-  "sec_per_frame": 2.298,
+  "t1": 35.95,
+  "frames": 115,
+  "sec_per_frame": 0.507,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.4828
+  "motion_med": 1.8829
  },
  "12": {
   "i": 11,
@@ -278,14 +278,14 @@
  "19": {
   "i": 18,
   "name": "content",
-  "t0": 34.35,
+  "t0": 35.95,
   "t1": 37.78333333333333,
-  "frames": 206,
-  "sec_per_frame": 1.85,
+  "frames": 110,
+  "sec_per_frame": 0.462,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 1.6501
+  "motion_med": 1.7174
  },
  "24": {
   "i": 23,
@@ -293,7 +293,7 @@
   "t0": 46.233333333333334,
   "t1": 53.833333333333336,
   "frames": 456,
-  "sec_per_frame": 0.885,
+  "sec_per_frame": 0.227,
   "black": 0,
   "pops": [],
   "still_frames": 0,

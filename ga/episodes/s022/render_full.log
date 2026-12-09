@@ -25,3 +25,8 @@ shot 11 ask medium                  221 fr 1.946s/fr black=0 pops=0 still=0
 shot 19 content                     206 fr 1.85s/fr black=0 pops=0 still=0
 shot 24 card                        456 fr 0.885s/fr black=0 pops=0 still=0
 joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s022/picture3.mp4 | shots needing a look: none
+25 shots, 3 to render, 22 reused
+shot 19 content                     110 fr 0.462s/fr black=0 pops=0 still=0
+shot 18 by the self                 115 fr 0.507s/fr black=0 pops=0 still=0
+shot 24 card                        456 fr 0.227s/fr black=0 pops=0 still=0
+joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s022/picture3.mp4 | shots needing a look: none
