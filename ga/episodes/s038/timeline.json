@@ -1,0 +1,680 @@
+{
+ "duration": 49.43333333333333,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Seven a.m. Monday, and you want to quit everything?",
+   "start": 0.08,
+   "end": 3.575,
+   "words": [
+    {
+     "text": "Seven",
+     "start": 0.222,
+     "end": 0.542
+    },
+    {
+     "text": "am",
+     "start": 0.622,
+     "end": 0.942
+    },
+    {
+     "text": "Monday",
+     "start": 1.182,
+     "end": 1.822
+    },
+    {
+     "text": "and",
+     "start": 1.902,
+     "end": 1.982
+    },
+    {
+     "text": "you",
+     "start": 2.062,
+     "end": 2.142
+    },
+    {
+     "text": "want",
+     "start": 2.222,
+     "end": 2.302
+    },
+    {
+     "text": "to",
+     "start": 2.382,
+     "end": 2.462
+    },
+    {
+     "text": "quit",
+     "start": 2.542,
+     "end": 2.782
+    },
+    {
+     "text": "everything",
+     "start": 2.862,
+     "end": 3.575
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Resign. Move to the hills. Open a cafe.",
+   "start": 3.775,
+   "end": 6.991,
+   "words": [
+    {
+     "text": "Resign",
+     "start": 3.775,
+     "end": 4.629
+    },
+    {
+     "text": "Move",
+     "start": 4.789,
+     "end": 4.949
+    },
+    {
+     "text": "to",
+     "start": 5.029,
+     "end": 5.109
+    },
+    {
+     "text": "the",
+     "start": 5.149,
+     "end": 5.189
+    },
+    {
+     "text": "hills",
+     "start": 5.269,
+     "end": 5.869
+    },
+    {
+     "text": "Open",
+     "start": 5.989,
+     "end": 6.229
+    },
+    {
+     "text": "a",
+     "start": 6.269,
+     "end": 6.309
+    },
+    {
+     "text": "cafe",
+     "start": 6.429,
+     "end": 6.991
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Arjuna wanted out too. He asked Krishna.",
+   "start": 7.191,
+   "end": 10.266,
+   "words": [
+    {
+     "text": "Arjuna",
+     "start": 7.35,
+     "end": 7.63
+    },
+    {
+     "text": "wanted",
+     "start": 7.71,
+     "end": 8.03
+    },
+    {
+     "text": "out",
+     "start": 8.15,
+     "end": 8.27
+    },
+    {
+     "text": "too",
+     "start": 8.43,
+     "end": 8.67
+    },
+    {
+     "text": "He",
+     "start": 9.07,
+     "end": 9.23
+    },
+    {
+     "text": "asked",
+     "start": 9.35,
+     "end": 9.55
+    },
+    {
+     "text": "Krishna",
+     "start": 9.63,
+     "end": 10.266
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "arjuna",
+   "text": "Krishna, you praise renouncing action, and then also the yoga of action.",
+   "start": 10.466,
+   "end": 15.76,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 10.466,
+     "end": 11.221
+    },
+    {
+     "text": "you",
+     "start": 11.501,
+     "end": 11.741
+    },
+    {
+     "text": "praise",
+     "start": 11.821,
+     "end": 12.141
+    },
+    {
+     "text": "renouncing",
+     "start": 12.261,
+     "end": 12.781
+    },
+    {
+     "text": "action",
+     "start": 12.861,
+     "end": 13.741
+    },
+    {
+     "text": "and",
+     "start": 13.821,
+     "end": 13.901
+    },
+    {
+     "text": "then",
+     "start": 13.981,
+     "end": 14.061
+    },
+    {
+     "text": "also",
+     "start": 14.141,
+     "end": 14.381
+    },
+    {
+     "text": "the",
+     "start": 14.421,
+     "end": 14.461
+    },
+    {
+     "text": "yoga",
+     "start": 14.621,
+     "end": 14.941
+    },
+    {
+     "text": "of",
+     "start": 15.021,
+     "end": 15.101
+    },
+    {
+     "text": "action",
+     "start": 15.181,
+     "end": 15.76
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "arjuna",
+   "text": "Of the two, which one is better? Tell me for certain.",
+   "start": 15.96,
+   "end": 19.482,
+   "words": [
+    {
+     "text": "Of",
+     "start": 15.985,
+     "end": 16.065
+    },
+    {
+     "text": "the",
+     "start": 16.145,
+     "end": 16.305
+    },
+    {
+     "text": "two",
+     "start": 16.425,
+     "end": 16.745
+    },
+    {
+     "text": "which",
+     "start": 16.945,
+     "end": 17.105
+    },
+    {
+     "text": "one",
+     "start": 17.185,
+     "end": 17.265
+    },
+    {
+     "text": "is",
+     "start": 17.345,
+     "end": 17.505
+    },
+    {
+     "text": "better",
+     "start": 17.665,
+     "end": 18.225
+    },
+    {
+     "text": "Tell",
+     "start": 18.345,
+     "end": 18.465
+    },
+    {
+     "text": "me",
+     "start": 18.545,
+     "end": 18.625
+    },
+    {
+     "text": "for",
+     "start": 18.745,
+     "end": 18.865
+    },
+    {
+     "text": "certain",
+     "start": 18.905,
+     "end": 19.482
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "Renouncing action and the yoga of action both lead to the highest bliss.",
+   "start": 19.682,
+   "end": 25.279,
+   "words": [
+    {
+     "text": "Renouncing",
+     "start": 19.713,
+     "end": 20.273
+    },
+    {
+     "text": "action",
+     "start": 20.353,
+     "end": 20.913
+    },
+    {
+     "text": "and",
+     "start": 21.153,
+     "end": 21.313
+    },
+    {
+     "text": "the",
+     "start": 21.353,
+     "end": 21.393
+    },
+    {
+     "text": "yoga",
+     "start": 21.553,
+     "end": 21.873
+    },
+    {
+     "text": "of",
+     "start": 21.953,
+     "end": 22.033
+    },
+    {
+     "text": "action",
+     "start": 22.113,
+     "end": 22.513
+    },
+    {
+     "text": "both",
+     "start": 23.313,
+     "end": 23.473
+    },
+    {
+     "text": "lead",
+     "start": 23.553,
+     "end": 23.793
+    },
+    {
+     "text": "to",
+     "start": 23.873,
+     "end": 23.953
+    },
+    {
+     "text": "the",
+     "start": 24.033,
+     "end": 24.113
+    },
+    {
+     "text": "highest",
+     "start": 24.353,
+     "end": 24.593
+    },
+    {
+     "text": "bliss",
+     "start": 24.673,
+     "end": 25.279
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "But of the two, the yoga of action is better than renouncing action.",
+   "start": 25.479,
+   "end": 30.206,
+   "words": [
+    {
+     "text": "But",
+     "start": 25.514,
+     "end": 25.594
+    },
+    {
+     "text": "of",
+     "start": 25.674,
+     "end": 25.754
+    },
+    {
+     "text": "the",
+     "start": 25.834,
+     "end": 25.994
+    },
+    {
+     "text": "two",
+     "start": 26.154,
+     "end": 26.594
+    },
+    {
+     "text": "the",
+     "start": 26.874,
+     "end": 26.954
+    },
+    {
+     "text": "yoga",
+     "start": 27.034,
+     "end": 27.354
+    },
+    {
+     "text": "of",
+     "start": 27.434,
+     "end": 27.594
+    },
+    {
+     "text": "action",
+     "start": 27.754,
+     "end": 28.314
+    },
+    {
+     "text": "is",
+     "start": 28.394,
+     "end": 28.634
+    },
+    {
+     "text": "better",
+     "start": 28.754,
+     "end": 28.874
+    },
+    {
+     "text": "than",
+     "start": 28.954,
+     "end": 29.114
+    },
+    {
+     "text": "renouncing",
+     "start": 29.234,
+     "end": 29.674
+    },
+    {
+     "text": "action",
+     "start": 29.754,
+     "end": 30.206
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He meant renunciation as a path, not a resignation letter.",
+   "start": 30.406,
+   "end": 34.563,
+   "words": [
+    {
+     "text": "He",
+     "start": 30.412,
+     "end": 30.572
+    },
+    {
+     "text": "meant",
+     "start": 30.612,
+     "end": 30.812
+    },
+    {
+     "text": "renunciation",
+     "start": 30.892,
+     "end": 31.692
+    },
+    {
+     "text": "as",
+     "start": 31.772,
+     "end": 31.852
+    },
+    {
+     "text": "a",
+     "start": 31.932,
+     "end": 32.012
+    },
+    {
+     "text": "path",
+     "start": 32.092,
+     "end": 32.812
+    },
+    {
+     "text": "not",
+     "start": 33.052,
+     "end": 33.212
+    },
+    {
+     "text": "a",
+     "start": 33.252,
+     "end": 33.292
+    },
+    {
+     "text": "resignation",
+     "start": 33.372,
+     "end": 33.932
+    },
+    {
+     "text": "letter",
+     "start": 34.012,
+     "end": 34.563
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "He never said a word about jobs.",
+   "start": 34.763,
+   "end": 37.133,
+   "words": [
+    {
+     "text": "He",
+     "start": 34.763,
+     "end": 34.864
+    },
+    {
+     "text": "never",
+     "start": 35.024,
+     "end": 35.264
+    },
+    {
+     "text": "said",
+     "start": 35.344,
+     "end": 35.504
+    },
+    {
+     "text": "a",
+     "start": 35.544,
+     "end": 35.584
+    },
+    {
+     "text": "word",
+     "start": 35.744,
+     "end": 36.064
+    },
+    {
+     "text": "about",
+     "start": 36.184,
+     "end": 36.304
+    },
+    {
+     "text": "jobs",
+     "start": 36.464,
+     "end": 37.133
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "My reading? That calm can start right here, in the work.",
+   "start": 37.333,
+   "end": 41.308,
+   "words": [
+    {
+     "text": "My",
+     "start": 37.373,
+     "end": 37.533
+    },
+    {
+     "text": "reading",
+     "start": 37.773,
+     "end": 38.253
+    },
+    {
+     "text": "That",
+     "start": 38.493,
+     "end": 38.653
+    },
+    {
+     "text": "calm",
+     "start": 38.733,
+     "end": 38.973
+    },
+    {
+     "text": "can",
+     "start": 39.053,
+     "end": 39.133
+    },
+    {
+     "text": "start",
+     "start": 39.213,
+     "end": 39.533
+    },
+    {
+     "text": "right",
+     "start": 39.613,
+     "end": 39.853
+    },
+    {
+     "text": "here",
+     "start": 39.933,
+     "end": 40.333
+    },
+    {
+     "text": "in",
+     "start": 40.493,
+     "end": 40.653
+    },
+    {
+     "text": "the",
+     "start": 40.693,
+     "end": 40.733
+    },
+    {
+     "text": "work",
+     "start": 40.813,
+     "end": 41.308
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Gita, chapter five, verse two. Now go to work. See you next Monday, at…",
+   "start": 41.508,
+   "end": 47.661,
+   "words": [
+    {
+     "text": "Gita",
+     "start": 41.56,
+     "end": 41.96
+    },
+    {
+     "text": "chapter",
+     "start": 42.36,
+     "end": 42.68
+    },
+    {
+     "text": "five",
+     "start": 42.84,
+     "end": 43.4
+    },
+    {
+     "text": "verse",
+     "start": 43.48,
+     "end": 43.72
+    },
+    {
+     "text": "two",
+     "start": 43.8,
+     "end": 44.24
+    },
+    {
+     "text": "Now",
+     "start": 44.52,
+     "end": 44.68
+    },
+    {
+     "text": "go",
+     "start": 44.76,
+     "end": 44.92
+    },
+    {
+     "text": "to",
+     "start": 45.0,
+     "end": 45.08
+    },
+    {
+     "text": "work",
+     "start": 45.16,
+     "end": 45.68
+    },
+    {
+     "text": "See",
+     "start": 45.88,
+     "end": 45.96
+    },
+    {
+     "text": "you",
+     "start": 46.04,
+     "end": 46.12
+    },
+    {
+     "text": "next",
+     "start": 46.24,
+     "end": 46.36
+    },
+    {
+     "text": "Monday",
+     "start": 46.44,
+     "end": 47.0
+    },
+    {
+     "text": "at",
+     "start": 47.24,
+     "end": 47.661
+    }
+   ]
+  }
+ ],
+ "note": "Real word times (ElevenLabs alignment), voice recorded first."
+}

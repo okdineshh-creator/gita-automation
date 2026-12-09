@@ -1,0 +1,306 @@
+{
+ "id": "s038",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Seven a.m. Monday, and you want to quit everything?",
+ "caption_keywords": [
+  "7",
+  "monday",
+  "quit",
+  "everything",
+  "resign",
+  "hills",
+  "cafe",
+  "arjuna",
+  "krishna",
+  "renouncing",
+  "yoga",
+  "action",
+  "better",
+  "certain",
+  "bliss",
+  "path",
+  "resignation",
+  "jobs",
+  "calm",
+  "work"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Seven a.m. Monday, and you want to quit everything?",
+   "en": "Seven a.m. Monday, and you want to quit everything?",
+   "source": "modern illustration, not a Mahabharata event; hook from the plan row s038",
+   "cap": [
+    [
+     "7 a.m. Monday,",
+     0
+    ],
+    [
+     "and you want",
+     3
+    ],
+    [
+     "to quit everything?",
+     6
+    ]
+   ],
+   "tts": "[worried] Seven a.m. Monday, and you want to quit everything?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Resign. Move to the hills. Open a cafe.",
+   "en": "Resign. Move to the hills. Open a cafe.",
+   "source": "modern illustration (the narrator's picture of the escape fantasy)",
+   "cap": [
+    [
+     "Resign.",
+     0
+    ],
+    [
+     "Move to the hills.",
+     1
+    ],
+    [
+     "Open a cafe.",
+     5
+    ]
+   ],
+   "tts": "[playful] Resign. Move to the hills. Open a cafe.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Arjuna wanted out too. He asked Krishna.",
+   "en": "Arjuna wanted out too. He asked Krishna.",
+   "source": "narrator's bridge to Gita 5.1 (Arjuna had wanted to put down his bow, 2.9)",
+   "cap": [
+    [
+     "Arjuna wanted out too.",
+     0
+    ],
+    [
+     "He asked Krishna.",
+     4
+    ]
+   ],
+   "tts": "[curious] Arjuna wanted out too. He asked Krishna.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "arjuna",
+   "text": "Krishna, you praise renouncing action, and then also the yoga of action.",
+   "en": "Krishna, you praise renouncing action, and then also the yoga of action.",
+   "source": "Gita 5.1a (paraphrase)",
+   "cap": [
+    [
+     "Krishna, you praise",
+     0
+    ],
+    [
+     "renouncing action,",
+     3
+    ],
+    [
+     "and then also",
+     5
+    ],
+    [
+     "the yoga of action.",
+     8
+    ]
+   ],
+   "tts": "[worried] Krishna, you praise renouncing action… and then also the yoga of action.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "arjuna",
+   "text": "Of the two, which one is better? Tell me for certain.",
+   "en": "Of the two, which one is better? Tell me for certain.",
+   "source": "Gita 5.1b (paraphrase)",
+   "cap": [
+    [
+     "Of the two,",
+     0
+    ],
+    [
+     "which one is better?",
+     3
+    ],
+    [
+     "Tell me for certain.",
+     7
+    ]
+   ],
+   "tts": "[determined] Of the two, which one is better? Tell me for certain.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "Renouncing action and the yoga of action both lead to the highest bliss.",
+   "en": "Renouncing action and the yoga of action both lead to the highest bliss.",
+   "source": "Gita 5.2a (paraphrase)",
+   "cap": [
+    [
+     "Renouncing action",
+     0
+    ],
+    [
+     "and the yoga of action",
+     2
+    ],
+    [
+     "both lead",
+     7
+    ],
+    [
+     "to the highest bliss.",
+     9
+    ]
+   ],
+   "tts": "[calm] Renouncing action and the yoga of action… both lead to the highest bliss.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "But of the two, the yoga of action is better than renouncing action.",
+   "en": "But of the two, the yoga of action is better than renouncing action.",
+   "source": "Gita 5.2b (paraphrase)",
+   "cap": [
+    [
+     "But of the two,",
+     0
+    ],
+    [
+     "the yoga of action",
+     4
+    ],
+    [
+     "is better",
+     8
+    ],
+    [
+     "than renouncing action.",
+     10
+    ]
+   ],
+   "tts": "[warmly] But of the two… the yoga of action is better than renouncing action.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He meant renunciation as a path, not a resignation letter.",
+   "en": "He meant renunciation as a path, not a resignation letter.",
+   "source": "narrator's honesty line: 5.1-5.2 speak of renunciation of action as a spiritual path",
+   "cap": [
+    [
+     "He meant renunciation",
+     0
+    ],
+    [
+     "as a path,",
+     3
+    ],
+    [
+     "not a resignation letter.",
+     6
+    ]
+   ],
+   "tts": "[calm] He meant renunciation as a path, not a resignation letter.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "He never said a word about jobs.",
+   "en": "He never said a word about jobs.",
+   "source": "narrator's honesty line: the verse says nothing about jobs",
+   "cap": [
+    [
+     "He never said",
+     0
+    ],
+    [
+     "a word about jobs.",
+     3
+    ]
+   ],
+   "tts": "He never said a word about jobs.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "My reading? That calm can start right here, in the work.",
+   "en": "My reading? That calm can start right here, in the work.",
+   "source": "narrator's own application of Gita 5.2 to work, stated as his reading",
+   "cap": [
+    [
+     "My reading?",
+     0
+    ],
+    [
+     "That calm can start",
+     2
+    ],
+    [
+     "right here,",
+     6
+    ],
+    [
+     "in the work.",
+     8
+    ]
+   ],
+   "tts": "[reassuring] My reading? That calm can start right here, in the work.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Gita, chapter five, verse two. Now go to work. See you next Monday, at…",
+   "en": "Gita, chapter five, verse two. Now go to work. See you next Monday, at…",
+   "source": "verse card + loop line back to frame 1 (seven a.m. Monday)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Now go to work.",
+     5
+    ],
+    [
+     "See you",
+     9
+    ],
+    [
+     "next Monday, at…",
+     11
+    ]
+   ],
+   "tts": "[calm] Gita, chapter five, verse two. [warmly] Now go to work. See you next Monday, at…",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 5.2",
+    "sa": "संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।\nतयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥",
+    "en": "Renunciation and yoga by action both lead to the highest bliss; of the two, yoga by action is verily better than renunciation of action."
+   }
+  }
+ ]
+}

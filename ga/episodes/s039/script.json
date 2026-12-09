@@ -1,0 +1,307 @@
+{
+ "id": "s039",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Lost 2%, so you can't smile all day?",
+ "caption_keywords": [
+  "2%",
+  "lost",
+  "smile",
+  "green",
+  "genius",
+  "red",
+  "snap",
+  "example",
+  "any",
+  "work",
+  "krishna",
+  "word",
+  "level",
+  "dhananjaya",
+  "yoga",
+  "attachment",
+  "even",
+  "success",
+  "failure",
+  "evenness",
+  "never",
+  "money",
+  "chart",
+  "mood",
+  "chin"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Lost two percent, so you can't smile all day?",
+   "en": "Lost two percent, so you can't smile all day?",
+   "source": "modern illustration, not a Mahabharata event; hook (hookscore 100)",
+   "cap": [
+    [
+     "Lost 2%,",
+     0
+    ],
+    [
+     "so you can't smile",
+     3
+    ],
+    [
+     "all day?",
+     7
+    ]
+   ],
+   "tts": "[worried] Lost two percent… so you can't smile all day?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Green by morning, and you feel like a genius.",
+   "en": "Green by morning, and you feel like a genius.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Green by morning,",
+     0
+    ],
+    [
+     "and you feel",
+     3
+    ],
+    [
+     "like a genius.",
+     6
+    ]
+   ],
+   "tts": "[playful] Green by morning, and you feel like a genius.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Red by lunch, and you snap at everyone at home.",
+   "en": "Red by lunch, and you snap at everyone at home.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Red by lunch,",
+     0
+    ],
+    [
+     "and you snap",
+     3
+    ],
+    [
+     "at everyone at home.",
+     6
+    ]
+   ],
+   "tts": "[sighs] Red by lunch… and you snap at everyone at home.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Trading is just my example. The verse is about any work.",
+   "en": "Trading is just my example. The verse is about any work.",
+   "source": "narrator's honesty line (Gita 2.48 is about acting without attachment)",
+   "cap": [
+    [
+     "Trading is just",
+     0
+    ],
+    [
+     "my example.",
+     3
+    ],
+    [
+     "The verse is about",
+     5
+    ],
+    [
+     "any work.",
+     9
+    ]
+   ],
+   "tts": "[calm] Trading is just my example. The verse is about any work.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Krishna gave one word for staying level, win or loss.",
+   "en": "Krishna gave one word for staying level, win or loss.",
+   "source": "narrator's bridge to Gita 2.48",
+   "cap": [
+    [
+     "Krishna gave one word",
+     0
+    ],
+    [
+     "for staying level,",
+     4
+    ],
+    [
+     "win or loss.",
+     7
+    ]
+   ],
+   "tts": "[curious] Krishna gave one word for staying level, win or loss.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "Dhananjaya, fixed in yoga, do your work.",
+   "en": "Dhananjaya, fixed in yoga, do your work.",
+   "source": "Gita 2.48a (paraphrase)",
+   "cap": [
+    [
+     "Dhananjaya,",
+     0
+    ],
+    [
+     "fixed in yoga,",
+     1
+    ],
+    [
+     "do your work.",
+     4
+    ]
+   ],
+   "tts": "[calm] Dhananjaya… fixed in yoga, do your work.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "Give up attachment. Stay even in success and in failure.",
+   "en": "Give up attachment. Stay even in success and in failure.",
+   "source": "Gita 2.48b (paraphrase)",
+   "cap": [
+    [
+     "Give up attachment.",
+     0
+    ],
+    [
+     "Stay even",
+     3
+    ],
+    [
+     "in success",
+     5
+    ],
+    [
+     "and in failure.",
+     7
+    ]
+   ],
+   "tts": "[warmly] Give up attachment. Stay even in success… and in failure.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "That evenness is called yoga.",
+   "en": "That evenness is called yoga.",
+   "source": "Gita 2.48c (paraphrase)",
+   "cap": [
+    [
+     "That evenness",
+     0
+    ],
+    [
+     "is called yoga.",
+     2
+    ]
+   ],
+   "tts": "[calm] That evenness… is called yoga.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Evenness. Krishna never said, don't care about money.",
+   "en": "Evenness. Krishna never said, don't care about money.",
+   "source": "narrator's honesty line: the verse is about attachment, not about money",
+   "cap": [
+    [
+     "Evenness.",
+     0
+    ],
+    [
+     "Krishna never said,",
+     1
+    ],
+    [
+     "don't care about money.",
+     4
+    ]
+   ],
+   "tts": "[reassuring] Evenness. Krishna never said, don't care about money.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Check the chart. Do your work. Then let your mood stay level.",
+   "en": "Check the chart. Do your work. Then let your mood stay level.",
+   "source": "narrator's own application of Gita 2.48 to trading, stated as his reading",
+   "cap": [
+    [
+     "Check the chart.",
+     0
+    ],
+    [
+     "Do your work.",
+     3
+    ],
+    [
+     "Then let your mood",
+     6
+    ],
+    [
+     "stay level.",
+     10
+    ]
+   ],
+   "tts": "[warmly] Check the chart. Do your work. Then let your mood stay level.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Gita, chapter two, verse forty-eight. Next red day, keep your chin up.",
+   "en": "Gita, chapter two, verse forty-eight. Next red day, keep your chin up.",
+   "source": "verse card + loop line back to frame 1 (the chart-line drops, chin drops)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Next red day,",
+     5
+    ],
+    [
+     "keep your chin up.",
+     8
+    ]
+   ],
+   "tts": "[calm] Gita, chapter two, verse forty-eight. [warmly] Next red day, keep your chin up.",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.48",
+    "sa": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+    "en": "Perform action, O Dhananjaya, dwelling in union with the divine, renouncing attachments, and balanced evenly in success and failure: equilibrium is called yoga."
+   }
+  }
+ ]
+}

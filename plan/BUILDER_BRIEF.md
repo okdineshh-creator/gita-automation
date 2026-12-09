@@ -93,3 +93,11 @@ Looked at the s002 and s003 contact sheets (14 frames each). Verdict: s003 match
   rajasic. Prefer plain words; verify_voice now understands "2.3" citations, "Geeta", "%", and checks with the large model
   before flagging, so a CHECK is real.
 - Krishna/Arjuna lines keep EVERY item the verse lists (s016 dropped two foods of 17.9 to save time: shorten narrator lines instead).
+
+## Fable notes (9 Dec night, s034-s039)
+1. **Repeat s038's peak and s037's chest flare: one BIG solid idea-object.** Solid shape or flare >= 1/6 frame width in mediums, >= 1/10 in wides. Stop thin dotted trails/lines (s034 sparkler, s039 chart zigzag): they vanish against the palace arch and the sun. A line-object needs 3x thicker dots plus a halo, and is never drawn over the crowd band.
+2. **Colour-contrast the object with the set** (why s035's knot read): blue-white object on gold_army/seaside/battlefield, warm gold object on bedchamber/palace_night/cosmic. Never put the object inside or touching the sun/moon disc or the lit doorway: stage it on the opposite side of the figure, over plain sky.
+3. **Wides: camera zoom never below 2.2** (standing figure 304 px x 2.2 = 35% of 1920) and floor line at 78-85% of frame. s034 shots 6/9/16 and s036 shots 3/8/15 had ~20% figures over a black bottom third: stop. A "wide" is 2 figures at zoom 2.2-2.6, not a far camera.
+4. **At most 2 sun-on-horizon sets per Short** (gold_army, seaside_army, battlefield, forest read as one orange look: s035 and s038 were ~80% orange). Always include one blue set (bedchamber/palace_night) in the first 10 s and again after 60%; s037's palace window cut-ins are the model.
+5. **Move the object: it changes at least 3 times** (size, position or brightness via gkeys) and peaks on the key verse word; s038's peak sat in the same top-left spot in 10 shots, s036's eyes worked because they multiplied then closed. The last story shot shows it resolved (dim, small or set down), and the loop shot restores frame 1.
+6. **Length: write 112-120 words** (the English voice runs ~2.3 words/s; 105-110 words gave 47.4-49 s). Add the extra words as one more short narrator line after the verse (the practical step), never by padding Krishna. After voice_first, under 48.5 s is acceptable only if adding a line would need a 3rd re-take.
