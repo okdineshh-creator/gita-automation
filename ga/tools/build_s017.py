@@ -82,11 +82,11 @@ shot("only you", at("l02",11), "forest_clearing",
      [A(x=520, pose="stand", speech=False, adjust=F(TENSE, eye=1.0), actions=[["pose",0.3,0.4,{"eye":0.0,"brow":3.0}],["pose",1.2,0.4,{"eye":1.0,"brow":1.5}]])],
      cam=[[0,528,FC-HEAD+4,5.4,800,"lin"],[1,527,FC-HEAD+4,6.0,800,"inout"]], size="medium", fx={"glints":ember(0.6)})
 # ============ Krishna: no ill-will, friend to all, kind ============
-shot("krishna says", at("l03",0), "battlefield",
+shot("krishna says", at("l03",0,0.5), "battlefield",
      [K(x=560, pose="stand", actions=[["right_hand",0.2,0.6,{},"big"],["pose",0.9,0.5,{"smile":0.6,"nod":4}]])],
      cam=[[0,575,BF-200,2.4,900,"lin"],[1,580,BF-215,2.85,900,"inout"]], size="medium",
      fx={"glints":[crown("krishna", color=COOL, at=[0.6])], "spark":star([[0,KH(20,-50)],[1.6,KH(20,-56)]], size=16, trail=0.1)})
-shot("no ill-will", at("l03",2), "battlefield",
+shot("no ill-will", at("l03",3), "battlefield",
      [A(x=420, pose="stand", speech=False, adjust=F(WORRY), actions=[["pose",0.5,0.7,{"nod":2,"brow":0.6},"soft"]]),
       K(x=660, support="chariot", face=-1, pose="listen")],
      cam=[[0,535,BF-190,2.5,900,"lin"],[1,540,BF-200,2.75,900,"inout"]], chariot=CH, size="medium", fx={"glints":ember(1.0)})

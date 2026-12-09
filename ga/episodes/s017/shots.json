@@ -733,7 +733,7 @@
    "at": {
     "line": "l03",
     "word": 0,
-    "lead": 0.06
+    "lead": 0.5
    },
    "set": "battlefield",
    "camera": [
@@ -780,7 +780,7 @@
    "name": "no ill-will",
    "at": {
     "line": "l03",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1800,7 +1800,11 @@
   },
   {
    "name": "card",
-   "at": 46.733333333333334,
+   "at": {
+    "line": "l09",
+    "word": 0,
+    "lead": 0.66
+   },
    "set": "cosmic",
    "camera": [
     [
