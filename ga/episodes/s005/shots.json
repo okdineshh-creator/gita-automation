@@ -82,7 +82,7 @@
    "name": "walks away",
    "at": {
     "line": "l01",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -163,7 +163,7 @@
    "name": "silence",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -275,7 +275,7 @@
    "name": "takes",
    "at": {
     "line": "l01",
-    "word": 14,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -407,7 +407,7 @@
    "name": "months",
    "at": {
     "line": "l02",
-    "word": 4,
+    "word": 5,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -526,7 +526,7 @@
    "name": "link by link",
    "at": {
     "line": "l03",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -656,7 +656,7 @@
    "name": "dwelling",
    "at": {
     "line": "l04",
-    "word": 6,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -735,7 +735,7 @@
    "name": "attachment",
    "at": {
     "line": "l04",
-    "word": 10,
+    "word": 9,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -788,7 +788,7 @@
    "name": "wanting",
    "at": {
     "line": "l04",
-    "word": 16,
+    "word": 12,
     "lead": 0.06
    },
    "set": "split",
@@ -836,7 +836,7 @@
    "name": "anger born",
    "at": {
     "line": "l04",
-    "word": 20,
+    "word": 15,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1041,7 +1041,7 @@
    "name": "reason destroyed",
    "at": {
     "line": "l05",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1167,7 +1167,7 @@
    "name": "falls",
    "at": {
     "line": "l05",
-    "word": 16,
+    "word": 18,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1287,7 +1287,7 @@
    "name": "your own",
    "at": {
     "line": "l06",
-    "word": 6,
+    "word": 5,
     "lead": 0.06
    },
    "set": "split",
@@ -1473,14 +1473,14 @@
      "actions": [
       [
        "right_hand",
-       1.23,
+       1.98,
        0.6,
        {},
        "big"
       ],
       [
        "pose",
-       1.93,
+       2.6799999999999997,
        0.6,
        {
         "smile": 0.6,
@@ -1497,7 +1497,7 @@
    "name": "let go",
    "at": {
     "line": "l07",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1543,7 +1543,7 @@
       ],
       [
        "pose",
-       2.22,
+       1.66,
        0.8,
        {
         "smile": 0.7,
@@ -1613,7 +1613,7 @@
      "actions": [
       [
        "pose",
-       2.02,
+       0.97,
        0.5,
        {
         "smile": 1.0,
@@ -1636,7 +1636,7 @@
   },
   {
    "name": "card a",
-   "at": 49.733333333333334,
+   "at": 50.56666666666667,
    "set": "cosmic",
    "camera": [
     [
@@ -1722,7 +1722,7 @@
      "actions": [
       [
        "pose",
-       1.46,
+       1.9400000000000002,
        0.8,
        {
         "smile": 0.7,
@@ -1757,7 +1757,7 @@
   },
   {
    "name": "loop",
-   "at": 57.333333333333336,
+   "at": 58.166666666666664,
    "loop": true
   }
  ]

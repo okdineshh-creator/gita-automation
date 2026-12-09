@@ -20,136 +20,128 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "ग़ुस्से में कही एक बात, और रिश्ता महीनों चुप। कृष्ण ने गिनकर बताया था, ग़ुस्सा तुमसे क्या-क्या छीनता है।",
-   "en": "One thing said in anger, and months of silence. Krishna counted out exactly what anger takes from you.",
+   "text": "Three seconds of anger, but you're still not talking? Krishna counted what anger takes from you.",
+   "en": "Three seconds of anger, but you're still not talking? Krishna counted what anger takes from you.",
    "source": "modern illustration (a fight with a friend), promise drawn from Gita 2.62-2.63",
    "cap": [
     [
-     "One thing said in anger,",
+     "Three seconds of anger,",
      0
     ],
     [
-     "and months",
-     5
+     "but you're still not",
+     4
     ],
     [
-     "of silence.",
+     "talking?",
      8
     ],
     [
-     "Krishna counted out",
+     "Krishna counted what anger",
      9
     ],
     [
-     "what anger",
-     14
-    ],
-    [
      "takes from you.",
-     15
+     13
     ]
    ],
-   "tts": "[frustrated] ग़ुस्से में कही एक बात, [sighs] और रिश्ता महीनों चुप। [curious] कृष्ण ने गिनकर बताया था, ग़ुस्सा तुमसे क्या-क्या छीनता है।"
+   "tts": "[worried] Three seconds of anger, but you're still not talking? [calm] Krishna counted what anger takes from you.",
+   "hi": "ग़ुस्से में कही एक बात, और रिश्ता महीनों चुप। कृष्ण ने गिनकर बताया था, ग़ुस्सा तुमसे क्या-क्या छीनता है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बोलने में तीन सेकंड… सुधारने में तीन महीने।",
-   "en": "Three seconds to say… three months to fix.",
+   "text": "Three seconds to say it… three months to fix it.",
+   "en": "Three seconds to say it… three months to fix it.",
    "source": "narrator, modern life",
    "cap": [
     [
-     "To say it:",
+     "Three seconds to say",
      0
     ],
     [
-     "three seconds…",
-     2
-    ],
-    [
-     "to fix it:",
+     "it…",
      4
     ],
     [
-     "three months.",
-     6
+     "three months to fix it.",
+     5
     ]
    ],
-   "tts": "[frustrated] बोलने में तीन सेकंड… सुधारने में तीन महीने।"
+   "tts": "[sighs] Three seconds to say it… three months to fix it.",
+   "hi": "बोलने में तीन सेकंड… सुधारने में तीन महीने।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "पर ग़ुस्सा अचानक नहीं आता… कड़ी-दर-कड़ी बनता है।",
-   "en": "But anger doesn't come out of nowhere… it builds link by link.",
+   "text": "But anger doesn't come from nowhere. Link by link, it builds.",
+   "en": "But anger doesn't come from nowhere. Link by link, it builds.",
    "source": "narrator, framing the list of 2.62-2.63",
    "cap": [
     [
-     "But anger",
+     "But anger doesn't come",
      0
     ],
     [
-     "doesn't come",
-     2
+     "from nowhere.",
+     4
     ],
     [
-     "out of nowhere…",
-     3
-    ],
-    [
-     "link by link",
-     5
+     "Link by link,",
+     6
     ],
     [
      "it builds.",
-     6
+     9
     ]
    ],
-   "tts": "[curious] पर ग़ुस्सा अचानक नहीं आता… [whispers] कड़ी-दर-कड़ी बनता है।"
+   "tts": "[calm] But anger doesn't come from nowhere. Link by link, it builds.",
+   "hi": "पर ग़ुस्सा अचानक नहीं आता… कड़ी-दर-कड़ी बनता है।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "इंसान जिस चीज़ के बारे में सोचता रहता है, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से क्रोध पैदा होता है।",
-   "en": "Whatever a person keeps thinking about, he grows attached to. From attachment, wanting; and from wanting, anger is born.",
+   "text": "When a person keeps thinking about something, he grows attached. From attachment, wanting. From wanting, anger is born.",
+   "en": "When a person keeps thinking about something, he grows attached. From attachment, wanting. From wanting, anger is born.",
    "source": "Gita 2.62 (paraphrase)",
    "cap": [
     [
-     "Whatever a person",
+     "When a person keeps",
      0
     ],
     [
-     "keeps thinking about,",
-     6
+     "thinking about something,",
+     4
     ],
     [
-     "he grows attached to.",
-     9
+     "he grows attached.",
+     7
     ],
     [
      "From attachment,",
-     14
+     10
     ],
     [
-     "wanting…",
-     16
+     "wanting.",
+     12
     ],
     [
-     "and from wanting,",
-     17
+     "From wanting,",
+     13
     ],
     [
      "anger is born.",
-     20
+     15
     ]
    ],
-   "tts": "[calm] इंसान जिस चीज़ के बारे में सोचता रहता है, उससे लगाव हो जाता है। [warmly] लगाव से चाहत, और चाहत से क्रोध पैदा होता है।"
+   "tts": "[calm] When a person keeps thinking about something, he grows attached. From attachment, wanting. From wanting, anger is born.",
+   "hi": "इंसान जिस चीज़ के बारे में सोचता रहता है, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से क्रोध पैदा होता है।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "क्रोध से भ्रम, भ्रम से याददाश्त का डगमगाना, उससे बुद्धि का नाश… और बुद्धि गई, तो इंसान गिर जाता है।",
-   "en": "From anger, delusion; from delusion, memory wavers; from that, reason is destroyed… and when reason is gone, a person falls.",
+   "text": "From anger, delusion. From delusion, memory wavers. From that, reason is destroyed… and when reason is gone, a person falls.",
+   "en": "From anger, delusion. From delusion, memory wavers. From that, reason is destroyed… and when reason is gone, a person falls.",
    "source": "Gita 2.63 (paraphrase)",
    "cap": [
     [
@@ -170,62 +162,64 @@
     ],
     [
      "From that,",
-     8
+     7
     ],
     [
      "reason is destroyed…",
      9
     ],
     [
-     "and when reason is gone,",
+     "and when reason",
      12
     ],
     [
-     "a person falls.",
+     "is gone,",
      15
+    ],
+    [
+     "a person falls.",
+     17
     ]
    ],
-   "tts": "[calm] क्रोध से भ्रम, भ्रम से याददाश्त का डगमगाना, उससे बुद्धि का नाश… [softly] और बुद्धि गई, तो इंसान गिर जाता है।"
+   "tts": "[calm] From anger, delusion. From delusion, memory wavers. From that, reason is destroyed… [determined] and when reason is gone, a person falls.",
+   "hi": "क्रोध से भ्रम, भ्रम से याददाश्त का डगमगाना, उससे बुद्धि का नाश… और बुद्धि गई, तो इंसान गिर जाता है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "उस पल तुम भूल गए कि वो तुम्हारा अपना है। समझ गई… और बात निकल गई।",
-   "en": "In that moment you forgot they are your own. Sense gone… and the words came out.",
+   "text": "In that moment, you forgot they were your own. Your sense went… and the words came out.",
+   "en": "In that moment, you forgot they were your own. Your sense went… and the words came out.",
    "source": "narrator's plain reading of 2.63",
    "cap": [
     [
-     "In that moment",
+     "In that moment,",
      0
     ],
     [
-     "you forgot",
+     "you forgot they were",
      3
     ],
     [
-     "they are your own.",
-     6
+     "your own.",
+     7
     ],
     [
-     "Sense gone…",
-     10
+     "Your sense went…",
+     9
     ],
     [
-     "and the words",
+     "and the words came out.",
      12
-    ],
-    [
-     "came out.",
-     14
     ]
    ],
-   "tts": "[worried] उस पल तुम भूल गए कि वो तुम्हारा अपना है। समझ गई… और बात निकल गई।"
+   "tts": "[sighs] In that moment, you forgot they were your own. Your sense went… and the words came out.",
+   "hi": "उस पल तुम भूल गए कि वो तुम्हारा अपना है। समझ गई… और बात निकल गई।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "अगली बार, पहली कड़ी पर रुको। जो बात बार-बार सोच रहे हो, उसे छोड़ो… और आज ही, वो एक मैसेज भेज दो।",
-   "en": "Next time, stop at the first link. The thing you keep replaying, let it go… and today, send that one message.",
+   "text": "Next time, at the first link… stop. The thought you keep replaying? Drop it. And today, send that one message.",
+   "en": "Next time, at the first link… stop. The thought you keep replaying? Drop it. And today, send that one message.",
    "source": "narrator, practical reading of 2.62 (dwelling is the first step)",
    "cap": [
     [
@@ -233,64 +227,69 @@
      0
     ],
     [
-     "stop at",
+     "at the first link…",
      2
     ],
     [
-     "the first link.",
-     3
-    ],
-    [
-     "The thing",
+     "stop.",
      6
     ],
     [
-     "you keep replaying,",
-     8
+     "The thought you keep",
+     7
     ],
     [
-     "let it go…",
+     "replaying?",
+     11
+    ],
+    [
+     "Drop it.",
      12
     ],
     [
-     "and today,",
+     "And today,",
      14
     ],
     [
      "send that one message.",
-     17
+     16
     ]
    ],
-   "tts": "[determined] अगली बार, पहली कड़ी पर रुको। जो बात बार-बार सोच रहे हो, उसे छोड़ो… [warmly] और आज ही, वो एक मैसेज भेज दो।"
+   "tts": "[determined] Next time, at the first link… stop. The thought you keep replaying? Drop it. [warmly] And today, send that one message.",
+   "hi": "अगली बार, पहली कड़ी पर रुको। जो बात बार-बार सोच रहे हो, उसे छोड़ो… और आज ही, वो एक मैसेज भेज दो।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक तिरसठ। बोलने से पहले… रुकना।",
-   "en": "Gita, chapter two, verse sixty-three. Before you say it… stop.",
+   "text": "Gita, chapter two, verse sixty-three. Before those three seconds… stop.",
+   "en": "Gita, chapter two, verse sixty-three. Before those three seconds… stop.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "Before you say it…",
+     "Before those three seconds…",
      5
     ],
     [
      "stop.",
-     8
+     9
     ]
    ],
-   "tts": "[calm] गीता, अध्याय दो, श्लोक तिरसठ। [whispers] बोलने से पहले… रुकना।",
+   "tts": "[calm] Gita, chapter two, verse sixty-three. [warmly] Before those three seconds… stop.",
    "verse_card": {
     "ref_en": "Bhagavad Gita 2.63",
     "sa": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥",
     "en": "From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes."
-   }
+   },
+   "hi": "गीता, अध्याय दो, श्लोक तिरसठ। बोलने से पहले… रुकना।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

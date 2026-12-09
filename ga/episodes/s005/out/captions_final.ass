@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.08,0:00:01.83,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Three seconds of {\c&H006AD3FF}anger,{\c&H00FFFFFF}
+Dialogue: 2,0:00:01.83,0:00:02.79,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}but you're still not
+Dialogue: 2,0:00:02.79,0:00:03.88,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}talking?
+Dialogue: 2,0:00:03.88,0:00:05.43,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna counted what {\c&H006AD3FF}anger{\c&H00FFFFFF}
+Dialogue: 2,0:00:05.43,0:00:06.47,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}takes from you.
+Dialogue: 2,0:00:07.39,0:00:08.59,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Three seconds to say
+Dialogue: 2,0:00:08.59,0:00:09.51,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}it…
+Dialogue: 2,0:00:09.51,0:00:11.40,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}three {\c&H006AD3FF}months{\c&H00FFFFFF} to fix it.
+Dialogue: 2,0:00:11.45,0:00:12.72,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}But {\c&H006AD3FF}anger{\c&H00FFFFFF} doesn't come
+Dialogue: 2,0:00:12.72,0:00:14.08,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}from nowhere.
+Dialogue: 2,0:00:14.08,0:00:15.44,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Link{\c&H00FFFFFF} by link,
+Dialogue: 2,0:00:15.44,0:00:16.56,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}it builds.
+Dialogue: 2,0:00:16.61,0:00:17.68,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}When a person keeps
+Dialogue: 2,0:00:17.68,0:00:19.20,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}thinking about something,
+Dialogue: 2,0:00:19.20,0:00:20.88,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}he grows {\c&H006AD3FF}attached.{\c&H00BEE7FF}
+Dialogue: 2,0:00:20.88,0:00:22.08,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}From attachment,
+Dialogue: 2,0:00:22.08,0:00:23.04,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}wanting.
+Dialogue: 2,0:00:23.04,0:00:24.16,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}From wanting,
+Dialogue: 2,0:00:24.16,0:00:25.21,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}anger{\c&H00BEE7FF} is born.
+Dialogue: 2,0:00:25.27,0:00:26.39,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}From {\c&H006AD3FF}anger,{\c&H00BEE7FF}
+Dialogue: 2,0:00:26.39,0:00:27.51,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}delusion.{\c&H00BEE7FF}
+Dialogue: 2,0:00:27.51,0:00:28.63,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}From {\c&H006AD3FF}delusion,{\c&H00BEE7FF}
+Dialogue: 2,0:00:28.63,0:00:29.99,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}memory{\c&H00BEE7FF} wavers.
+Dialogue: 2,0:00:29.99,0:00:30.87,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}From that,
+Dialogue: 2,0:00:30.87,0:00:32.60,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}reason{\c&H00BEE7FF} is destroyed…
+Dialogue: 2,0:00:32.60,0:00:33.27,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and when {\c&H006AD3FF}reason{\c&H00BEE7FF}
+Dialogue: 2,0:00:33.27,0:00:33.99,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is gone,
+Dialogue: 2,0:00:33.99,0:00:35.54,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}a person {\c&H006AD3FF}falls.{\c&H00BEE7FF}
+Dialogue: 2,0:00:36.53,0:00:37.89,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}In that moment,
+Dialogue: 2,0:00:37.89,0:00:38.85,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}you forgot they were
+Dialogue: 2,0:00:38.85,0:00:39.89,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your own.
+Dialogue: 2,0:00:39.89,0:00:41.41,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Your sense went…
+Dialogue: 2,0:00:41.41,0:00:42.92,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and the words came out.
+Dialogue: 2,0:00:43.08,0:00:43.88,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Next time,
+Dialogue: 2,0:00:43.88,0:00:45.40,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}at the first {\c&H006AD3FF}link…{\c&H00FFFFFF}
+Dialogue: 2,0:00:45.40,0:00:46.20,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}stop.{\c&H00FFFFFF}
+Dialogue: 2,0:00:46.20,0:00:47.00,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The thought you keep
+Dialogue: 2,0:00:47.00,0:00:47.80,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}replaying?
+Dialogue: 2,0:00:47.80,0:00:48.89,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Drop it.
+Dialogue: 2,0:00:48.89,0:00:49.80,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}And today,
+Dialogue: 2,0:00:49.80,0:00:51.59,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}send that one {\c&H006AD3FF}message.{\c&H00FFFFFF}
+Dialogue: 0,0:00:50.57,0:00:58.17,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 2.63
+Dialogue: 1,0:00:50.57,0:00:58.17,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 2.63
+Dialogue: 1,0:00:50.57,0:00:58.17,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:50.72,0:00:58.17,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।
+Dialogue: 1,0:00:50.72,0:00:58.17,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥
+Dialogue: 1,0:00:51.02,0:00:58.17,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}From anger proceedeth delusion; from delusion confused memory; from confused memory the destruction of Reason; from destruction of Reason he perishes.

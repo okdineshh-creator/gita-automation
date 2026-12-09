@@ -1,705 +1,685 @@
 {
- "duration": 58.733333333333334,
+ "duration": 59.56666666666667,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "ग़ुस्से में कही एक बात, और रिश्ता महीनों चुप। कृष्ण ने गिनकर बताया था, ग़ुस्सा तुमसे क्या-क्या छीनता है।",
+   "text": "Three seconds of anger, but you're still not talking? Krishna counted what anger takes from you.",
    "start": 0.08,
-   "end": 8.324,
+   "end": 6.278,
    "words": [
     {
-     "text": "ग़ुस्से",
-     "start": 0.19,
-     "end": 0.51
+     "text": "Three",
+     "start": 0.08,
+     "end": 0.309
     },
     {
-     "text": "में",
-     "start": 0.55,
-     "end": 0.67
+     "text": "seconds",
+     "start": 0.389,
+     "end": 0.709
     },
     {
-     "text": "कही",
-     "start": 0.71,
-     "end": 0.91
+     "text": "of",
+     "start": 0.789,
+     "end": 0.869
     },
     {
-     "text": "एक",
-     "start": 0.99,
-     "end": 1.15
+     "text": "anger",
+     "start": 1.029,
+     "end": 1.629
     },
     {
-     "text": "बात",
-     "start": 1.23,
-     "end": 1.75
+     "text": "but",
+     "start": 1.829,
+     "end": 1.989
     },
     {
-     "text": "और",
-     "start": 2.43,
-     "end": 2.55
+     "text": "youre",
+     "start": 2.029,
+     "end": 2.229
     },
     {
-     "text": "रिश्ता",
-     "start": 2.59,
-     "end": 3.07
+     "text": "still",
+     "start": 2.309,
+     "end": 2.469
     },
     {
-     "text": "महीनों",
-     "start": 3.15,
-     "end": 3.59
+     "text": "not",
+     "start": 2.549,
+     "end": 2.709
     },
     {
-     "text": "चुप",
-     "start": 3.63,
-     "end": 3.95
+     "text": "talking",
+     "start": 2.789,
+     "end": 3.469
     },
     {
-     "text": "कृष्ण",
-     "start": 4.574,
-     "end": 4.83
+     "text": "Krishna",
+     "start": 3.882,
+     "end": 4.229
     },
     {
-     "text": "ने",
-     "start": 4.87,
-     "end": 5.07
+     "text": "counted",
+     "start": 4.309,
+     "end": 4.709
     },
     {
-     "text": "गिनकर",
-     "start": 5.11,
-     "end": 5.47
+     "text": "what",
+     "start": 4.789,
+     "end": 4.949
     },
     {
-     "text": "बताया",
-     "start": 5.51,
-     "end": 5.79
+     "text": "anger",
+     "start": 5.029,
+     "end": 5.269
     },
     {
-     "text": "था",
-     "start": 5.87,
-     "end": 6.43
+     "text": "takes",
+     "start": 5.429,
+     "end": 5.669
     },
     {
-     "text": "ग़ुस्सा",
-     "start": 6.51,
-     "end": 6.83
+     "text": "from",
+     "start": 5.749,
+     "end": 5.909
     },
     {
-     "text": "तुमसे",
-     "start": 6.87,
-     "end": 7.23
-    },
-    {
-     "text": "क्याक्या",
-     "start": 7.31,
-     "end": 7.603
-    },
-    {
-     "text": "छीनता",
-     "start": 7.63,
-     "end": 8.03
-    },
-    {
-     "text": "है",
-     "start": 8.07,
-     "end": 8.324
+     "text": "you",
+     "start": 5.989,
+     "end": 6.278
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "बोलने में तीन सेकंड… सुधारने में तीन महीने।",
-   "start": 8.564,
-   "end": 12.567,
+   "text": "Three seconds to say it… three months to fix it.",
+   "start": 6.518,
+   "end": 11.211,
    "words": [
     {
-     "text": "बोलने",
-     "start": 8.692,
-     "end": 9.092
+     "text": "Three",
+     "start": 7.39,
+     "end": 7.55
     },
     {
-     "text": "में",
-     "start": 9.132,
-     "end": 9.332
+     "text": "seconds",
+     "start": 7.63,
+     "end": 7.95
     },
     {
-     "text": "तीन",
-     "start": 9.412,
-     "end": 9.692
+     "text": "to",
+     "start": 8.03,
+     "end": 8.11
     },
     {
-     "text": "सेकंड",
-     "start": 9.812,
-     "end": 10.492
+     "text": "say",
+     "start": 8.19,
+     "end": 8.43
     },
     {
-     "text": "सुधारने",
-     "start": 10.772,
-     "end": 11.292
+     "text": "it",
+     "start": 8.59,
+     "end": 9.39
     },
     {
-     "text": "में",
-     "start": 11.332,
-     "end": 11.492
+     "text": "three",
+     "start": 9.51,
+     "end": 9.63
     },
     {
-     "text": "तीन",
-     "start": 11.652,
-     "end": 11.812
+     "text": "months",
+     "start": 9.87,
+     "end": 10.27
     },
     {
-     "text": "महीने",
-     "start": 11.972,
-     "end": 12.567
+     "text": "to",
+     "start": 10.35,
+     "end": 10.43
+    },
+    {
+     "text": "fix",
+     "start": 10.51,
+     "end": 10.75
+    },
+    {
+     "text": "it",
+     "start": 10.83,
+     "end": 11.211
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "पर ग़ुस्सा अचानक नहीं आता… कड़ी-दर-कड़ी बनता है।",
-   "start": 12.807,
-   "end": 17.115,
+   "text": "But anger doesn't come from nowhere. Link by link, it builds.",
+   "start": 11.451,
+   "end": 16.293,
    "words": [
     {
-     "text": "पर",
-     "start": 12.807,
-     "end": 12.992
+     "text": "But",
+     "start": 11.451,
+     "end": 11.595
     },
     {
-     "text": "ग़ुस्सा",
-     "start": 13.392,
-     "end": 13.792
+     "text": "anger",
+     "start": 11.755,
+     "end": 12.075
     },
     {
-     "text": "अचानक",
-     "start": 13.872,
-     "end": 14.272
+     "text": "doesnt",
+     "start": 12.155,
+     "end": 12.475
     },
     {
-     "text": "नहीं",
-     "start": 14.312,
-     "end": 14.472
+     "text": "come",
+     "start": 12.555,
+     "end": 12.635
     },
     {
-     "text": "आता",
-     "start": 14.512,
-     "end": 15.112
+     "text": "from",
+     "start": 12.715,
+     "end": 12.875
     },
     {
-     "text": "कड़ीदरकड़ी",
-     "start": 15.472,
-     "end": 16.352
+     "text": "nowhere",
+     "start": 12.955,
+     "end": 13.755
     },
     {
-     "text": "बनता",
-     "start": 16.392,
-     "end": 16.752
+     "text": "Link",
+     "start": 14.075,
+     "end": 14.395
     },
     {
-     "text": "है",
-     "start": 16.792,
-     "end": 17.115
+     "text": "by",
+     "start": 14.475,
+     "end": 14.635
+    },
+    {
+     "text": "link",
+     "start": 14.795,
+     "end": 15.275
+    },
+    {
+     "text": "it",
+     "start": 15.435,
+     "end": 15.595
+    },
+    {
+     "text": "builds",
+     "start": 15.795,
+     "end": 16.293
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "इंसान जिस चीज़ के बारे में सोचता रहता है, उससे लगाव हो जाता है। लगाव से चाहत, और चाहत से क्रोध पैदा होता है।",
-   "start": 17.435,
-   "end": 26.404,
+   "text": "When a person keeps thinking about something, he grows attached. From attachment, wanting. From wanting, anger is born.",
+   "start": 16.613,
+   "end": 25.023,
    "words": [
     {
-     "text": "इंसान",
-     "start": 17.435,
-     "end": 17.969
+     "text": "When",
+     "start": 16.613,
+     "end": 16.725
     },
     {
-     "text": "जिस",
-     "start": 18.289,
-     "end": 18.449
+     "text": "a",
+     "start": 16.765,
+     "end": 16.805
     },
     {
-     "text": "चीज़",
-     "start": 18.529,
-     "end": 18.742
+     "text": "person",
+     "start": 16.885,
+     "end": 17.205
     },
     {
-     "text": "के",
-     "start": 18.769,
-     "end": 18.889
+     "text": "keeps",
+     "start": 17.285,
+     "end": 17.605
     },
     {
-     "text": "बारे",
-     "start": 18.929,
-     "end": 19.089
+     "text": "thinking",
+     "start": 17.685,
+     "end": 18.005
     },
     {
-     "text": "में",
-     "start": 19.169,
-     "end": 19.329
+     "text": "about",
+     "start": 18.085,
+     "end": 18.325
     },
     {
-     "text": "सोचता",
-     "start": 19.369,
-     "end": 19.729
+     "text": "something",
+     "start": 18.565,
+     "end": 19.125
     },
     {
-     "text": "रहता",
-     "start": 19.769,
-     "end": 20.089
+     "text": "he",
+     "start": 19.205,
+     "end": 19.365
     },
     {
-     "text": "है",
-     "start": 20.129,
-     "end": 20.689
+     "text": "grows",
+     "start": 19.445,
+     "end": 19.605
     },
     {
-     "text": "उससे",
-     "start": 20.729,
-     "end": 21.009
+     "text": "attached",
+     "start": 19.925,
+     "end": 20.805
     },
     {
-     "text": "लगाव",
-     "start": 21.089,
-     "end": 21.409
+     "text": "From",
+     "start": 20.885,
+     "end": 20.965
     },
     {
-     "text": "हो",
-     "start": 21.449,
-     "end": 21.529
+     "text": "attachment",
+     "start": 21.285,
+     "end": 21.925
     },
     {
-     "text": "जाता",
-     "start": 21.569,
-     "end": 21.889
+     "text": "wanting",
+     "start": 22.085,
+     "end": 22.965
     },
     {
-     "text": "है",
-     "start": 21.929,
-     "end": 22.129
+     "text": "From",
+     "start": 23.045,
+     "end": 23.125
     },
     {
-     "text": "लगाव",
-     "start": 22.753,
-     "end": 23.049
+     "text": "wanting",
+     "start": 23.205,
+     "end": 24.005
     },
     {
-     "text": "से",
-     "start": 23.089,
-     "end": 23.249
+     "text": "anger",
+     "start": 24.165,
+     "end": 24.325
     },
     {
-     "text": "चाहत",
-     "start": 23.329,
-     "end": 24.129
+     "text": "is",
+     "start": 24.405,
+     "end": 24.565
     },
     {
-     "text": "और",
-     "start": 24.169,
-     "end": 24.289
-    },
-    {
-     "text": "चाहत",
-     "start": 24.369,
-     "end": 24.769
-    },
-    {
-     "text": "से",
-     "start": 24.849,
-     "end": 25.009
-    },
-    {
-     "text": "क्रोध",
-     "start": 25.169,
-     "end": 25.489
-    },
-    {
-     "text": "पैदा",
-     "start": 25.529,
-     "end": 25.729
-    },
-    {
-     "text": "होता",
-     "start": 25.809,
-     "end": 26.076
-    },
-    {
-     "text": "है",
-     "start": 26.102,
-     "end": 26.404
+     "text": "born",
+     "start": 24.725,
+     "end": 25.023
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "क्रोध से भ्रम, भ्रम से याददाश्त का डगमगाना, उससे बुद्धि का नाश… और बुद्धि गई, तो इंसान गिर जाता है।",
-   "start": 26.644,
-   "end": 35.572,
+   "text": "From anger, delusion. From delusion, memory wavers. From that, reason is destroyed… and when reason is gone, a person falls.",
+   "start": 25.263,
+   "end": 35.273,
    "words": [
     {
-     "text": "क्रोध",
-     "start": 26.644,
-     "end": 26.918
+     "text": "From",
+     "start": 25.273,
+     "end": 25.433
     },
     {
-     "text": "से",
-     "start": 26.998,
-     "end": 27.158
+     "text": "anger",
+     "start": 25.593,
+     "end": 26.193
     },
     {
-     "text": "भ्रम",
-     "start": 27.238,
-     "end": 28.118
+     "text": "delusion",
+     "start": 26.393,
+     "end": 27.233
     },
     {
-     "text": "भ्रम",
-     "start": 28.198,
-     "end": 28.438
+     "text": "From",
+     "start": 27.513,
+     "end": 27.673
     },
     {
-     "text": "से",
-     "start": 28.518,
-     "end": 28.638
+     "text": "delusion",
+     "start": 27.793,
+     "end": 28.433
     },
     {
-     "text": "याददाश्त",
-     "start": 28.678,
-     "end": 29.238
+     "text": "memory",
+     "start": 28.633,
+     "end": 28.953
     },
     {
-     "text": "का",
-     "start": 29.318,
-     "end": 29.398
+     "text": "wavers",
+     "start": 29.033,
+     "end": 29.753
     },
     {
-     "text": "डगमगाना",
-     "start": 29.478,
-     "end": 30.598
+     "text": "From",
+     "start": 29.993,
+     "end": 30.153
     },
     {
-     "text": "उससे",
-     "start": 30.638,
-     "end": 30.998
+     "text": "that",
+     "start": 30.233,
+     "end": 30.673
     },
     {
-     "text": "बुद्धि",
-     "start": 31.078,
-     "end": 31.398
+     "text": "reason",
+     "start": 30.873,
+     "end": 31.273
     },
     {
-     "text": "का",
-     "start": 31.478,
-     "end": 31.558
+     "text": "is",
+     "start": 31.433,
+     "end": 31.513
     },
     {
-     "text": "नाश",
-     "start": 31.638,
-     "end": 32.118
+     "text": "destroyed",
+     "start": 31.593,
+     "end": 32.313
     },
     {
-     "text": "और",
-     "start": 32.758,
-     "end": 32.838
+     "text": "and",
+     "start": 32.601,
+     "end": 32.633
     },
     {
-     "text": "बुद्धि",
-     "start": 32.918,
-     "end": 33.238
+     "text": "when",
+     "start": 32.713,
+     "end": 32.793
     },
     {
-     "text": "गई",
-     "start": 33.318,
-     "end": 34.038
+     "text": "reason",
+     "start": 32.873,
+     "end": 33.193
     },
     {
-     "text": "तो",
-     "start": 34.078,
-     "end": 34.158
+     "text": "is",
+     "start": 33.273,
+     "end": 33.353
     },
     {
-     "text": "इंसान",
-     "start": 34.198,
-     "end": 34.678
+     "text": "gone",
+     "start": 33.433,
+     "end": 33.833
     },
     {
-     "text": "गिर",
-     "start": 34.758,
-     "end": 34.878
+     "text": "a",
+     "start": 33.993,
+     "end": 34.073
     },
     {
-     "text": "जाता",
-     "start": 34.918,
-     "end": 35.238
+     "text": "person",
+     "start": 34.153,
+     "end": 34.553
     },
     {
-     "text": "है",
-     "start": 35.278,
-     "end": 35.572
+     "text": "falls",
+     "start": 34.633,
+     "end": 35.273
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "उस पल तुम भूल गए कि वो तुम्हारा अपना है। समझ गई… और बात निकल गई।",
-   "start": 35.892,
-   "end": 42.436,
+   "text": "In that moment, you forgot they were your own. Your sense went… and the words came out.",
+   "start": 35.593,
+   "end": 42.725,
    "words": [
     {
-     "text": "उस",
-     "start": 36.158,
-     "end": 36.398
+     "text": "In",
+     "start": 36.532,
+     "end": 36.612
     },
     {
-     "text": "पल",
-     "start": 36.478,
-     "end": 36.638
+     "text": "that",
+     "start": 36.692,
+     "end": 36.932
     },
     {
-     "text": "तुम",
-     "start": 36.718,
-     "end": 36.958
+     "text": "moment",
+     "start": 37.012,
+     "end": 37.812
     },
     {
-     "text": "भूल",
-     "start": 37.038,
-     "end": 37.278
+     "text": "you",
+     "start": 37.892,
+     "end": 37.972
     },
     {
-     "text": "गए",
-     "start": 37.358,
-     "end": 37.598
+     "text": "forgot",
+     "start": 38.052,
+     "end": 38.452
     },
     {
-     "text": "कि",
-     "start": 37.838,
-     "end": 37.918
+     "text": "they",
+     "start": 38.532,
+     "end": 38.612
     },
     {
-     "text": "वो",
-     "start": 37.958,
-     "end": 38.078
+     "text": "were",
+     "start": 38.692,
+     "end": 38.772
     },
     {
-     "text": "तुम्हारा",
-     "start": 38.105,
-     "end": 38.398
+     "text": "your",
+     "start": 38.852,
+     "end": 38.932
     },
     {
-     "text": "अपना",
-     "start": 38.478,
-     "end": 38.798
+     "text": "own",
+     "start": 39.012,
+     "end": 39.332
     },
     {
-     "text": "है",
-     "start": 38.838,
-     "end": 39.038
+     "text": "Your",
+     "start": 39.892,
+     "end": 40.052
     },
     {
-     "text": "समझ",
-     "start": 39.918,
-     "end": 40.238
+     "text": "sense",
+     "start": 40.132,
+     "end": 40.452
     },
     {
-     "text": "गई",
-     "start": 40.318,
-     "end": 40.718
+     "text": "went",
+     "start": 40.612,
+     "end": 41.332
     },
     {
-     "text": "और",
-     "start": 41.198,
-     "end": 41.438
+     "text": "and",
+     "start": 41.412,
+     "end": 41.492
     },
     {
-     "text": "बात",
-     "start": 41.518,
-     "end": 41.758
+     "text": "the",
+     "start": 41.532,
+     "end": 41.572
     },
     {
-     "text": "निकल",
-     "start": 41.838,
-     "end": 42.078
+     "text": "words",
+     "start": 41.652,
+     "end": 41.972
     },
     {
-     "text": "गई",
-     "start": 42.118,
-     "end": 42.436
+     "text": "came",
+     "start": 42.092,
+     "end": 42.212
+    },
+    {
+     "text": "out",
+     "start": 42.372,
+     "end": 42.725
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "अगली बार, पहली कड़ी पर रुको। जो बात बार-बार सोच रहे हो, उसे छोड़ो… और आज ही, वो एक मैसेज भेज दो।",
-   "start": 42.676,
-   "end": 50.562,
+   "text": "Next time, at the first link… stop. The thought you keep replaying? Drop it. And today, send that one message.",
+   "start": 42.965,
+   "end": 51.396,
    "words": [
     {
-     "text": "अगली",
-     "start": 42.718,
-     "end": 42.918
+     "text": "Next",
+     "start": 43.076,
+     "end": 43.316
     },
     {
-     "text": "बार",
-     "start": 42.958,
-     "end": 43.398
+     "text": "time",
+     "start": 43.476,
+     "end": 43.756
     },
     {
-     "text": "पहली",
-     "start": 43.598,
-     "end": 43.838
+     "text": "at",
+     "start": 43.876,
+     "end": 43.956
     },
     {
-     "text": "कड़ी",
-     "start": 43.918,
-     "end": 44.078
+     "text": "the",
+     "start": 44.036,
+     "end": 44.196
     },
     {
-     "text": "पर",
-     "start": 44.158,
-     "end": 44.265
+     "text": "first",
+     "start": 44.356,
+     "end": 44.516
     },
     {
-     "text": "रुको",
-     "start": 44.291,
-     "end": 45.038
+     "text": "link",
+     "start": 44.596,
+     "end": 45.116
     },
     {
-     "text": "जो",
-     "start": 45.118,
-     "end": 45.198
+     "text": "stop",
+     "start": 45.396,
+     "end": 45.956
     },
     {
-     "text": "बात",
-     "start": 45.278,
-     "end": 45.518
+     "text": "The",
+     "start": 46.196,
+     "end": 46.356
     },
     {
-     "text": "बारबार",
-     "start": 45.598,
-     "end": 45.998
+     "text": "thought",
+     "start": 46.476,
+     "end": 46.596
     },
     {
-     "text": "सोच",
-     "start": 46.078,
-     "end": 46.278
+     "text": "you",
+     "start": 46.676,
+     "end": 46.756
     },
     {
-     "text": "रहे",
-     "start": 46.318,
-     "end": 46.558
+     "text": "keep",
+     "start": 46.836,
+     "end": 46.916
     },
     {
-     "text": "हो",
-     "start": 46.598,
-     "end": 46.958
+     "text": "replaying",
+     "start": 46.996,
+     "end": 47.756
     },
     {
-     "text": "उसे",
-     "start": 46.998,
-     "end": 47.198
+     "text": "Drop",
+     "start": 47.796,
+     "end": 48.116
     },
     {
-     "text": "छोड़ो",
-     "start": 47.278,
-     "end": 47.998
+     "text": "it",
+     "start": 48.196,
+     "end": 48.556
     },
     {
-     "text": "और",
-     "start": 48.078,
-     "end": 48.318
+     "text": "And",
+     "start": 48.889,
+     "end": 48.916
     },
     {
-     "text": "आज",
-     "start": 48.478,
-     "end": 48.678
+     "text": "today",
+     "start": 49.276,
+     "end": 49.716
     },
     {
-     "text": "ही",
-     "start": 48.718,
-     "end": 49.238
+     "text": "send",
+     "start": 49.796,
+     "end": 50.036
     },
     {
-     "text": "वो",
-     "start": 49.278,
-     "end": 49.358
+     "text": "that",
+     "start": 50.116,
+     "end": 50.436
     },
     {
-     "text": "एक",
-     "start": 49.438,
-     "end": 49.558
+     "text": "one",
+     "start": 50.516,
+     "end": 50.676
     },
     {
-     "text": "मैसेज",
-     "start": 49.598,
-     "end": 49.998
-    },
-    {
-     "text": "भेज",
-     "start": 50.038,
-     "end": 50.238
-    },
-    {
-     "text": "दो",
-     "start": 50.318,
-     "end": 50.562
+     "text": "message",
+     "start": 50.756,
+     "end": 51.396
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक तिरसठ। बोलने से पहले… रुकना।",
-   "start": 50.802,
-   "end": 56.734,
+   "text": "Gita, chapter two, verse sixty-three. Before those three seconds… stop.",
+   "start": 51.636,
+   "end": 57.684,
    "words": [
     {
-     "text": "गीता",
-     "start": 50.916,
-     "end": 51.716
+     "text": "Gita",
+     "start": 51.701,
+     "end": 52.341
     },
     {
-     "text": "अध्याय",
-     "start": 51.796,
-     "end": 52.196
+     "text": "chapter",
+     "start": 52.581,
+     "end": 52.901
     },
     {
-     "text": "दो",
-     "start": 52.276,
-     "end": 52.916
+     "text": "two",
+     "start": 52.981,
+     "end": 53.421
     },
     {
-     "text": "श्लोक",
-     "start": 52.996,
-     "end": 53.316
+     "text": "verse",
+     "start": 53.621,
+     "end": 53.781
     },
     {
-     "text": "तिरसठ",
-     "start": 53.476,
-     "end": 54.116
+     "text": "sixtythree",
+     "start": 53.861,
+     "end": 54.741
     },
     {
-     "text": "बोलने",
-     "start": 54.516,
-     "end": 54.836
+     "text": "Before",
+     "start": 55.061,
+     "end": 55.381
     },
     {
-     "text": "से",
-     "start": 54.916,
-     "end": 55.076
+     "text": "those",
+     "start": 55.461,
+     "end": 55.621
     },
     {
-     "text": "पहले",
-     "start": 55.116,
-     "end": 56.036
+     "text": "three",
+     "start": 55.701,
+     "end": 55.861
     },
     {
-     "text": "रुकना",
-     "start": 56.116,
-     "end": 56.734
+     "text": "seconds",
+     "start": 56.021,
+     "end": 56.821
+    },
+    {
+     "text": "stop",
+     "start": 57.141,
+     "end": 57.684
     }
    ]
   }
