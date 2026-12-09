@@ -4,7 +4,7 @@ and add/update its item in queue/queue.json on 'main' (approved+checked only whe
 usage: queue_add.py <id> <slot_ist e.g. 2026-12-08T07:30> [--checked]"""
 import json, os, shutil, subprocess, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[1]; REPO = Path("/home/claude/gita-automation"); TX = Path("/home/claude/media_tx")
+ROOT = Path(__file__).resolve().parents[1]; REPO = Path(os.environ.get("GA_REPO", "/home/claude/gita-automation")); TX = Path(os.environ.get("GA_MEDIA_TX", "/home/claude/media_tx"))
 def git(d, *a): r = subprocess.run(["git", "-C", str(d), "-c", "user.email=bot@gita-automation", "-c", "user.name=Gita Automation", *a], capture_output=True, text=True); \
     (r.returncode and sys.exit(f"git {a} failed: {r.stderr[-400:]}")); return r.stdout
 eid, slot = sys.argv[1], sys.argv[2]; checked = "--checked" in sys.argv

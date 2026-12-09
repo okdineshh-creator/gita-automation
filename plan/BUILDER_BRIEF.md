@@ -11,17 +11,29 @@ Read first (once): plan/SERIES_PLAN.md row for your id (at /home/claude/gita/pla
 (the template: copy its helpers and patterns), tools/cues_s002.py, episodes/s002/script.json (format incl. "tts" tags and "cap").
 
 ## Steps
-1. episodes/sNNN/script.json (same keys as s002). Lines: narrator "N" speaks about the viewer's life; Krishna/Arjuna lines
-   are ONLY faithful Hindi paraphrases of the cited verses (field "source"). First line = the hook from the plan (payoff up front).
-   "text" = clean Hindi (used for word timing + captions). "tts" = same text with ElevenLabs v4 audio tags to make it human
-   (Dinesh's order): e.g. [curious] [sighs] [frustrated] [laughs] [gentle laugh] [warmly] [excited] [playful] [worried]
-   [anxious] [whispers] [determined] [reassuring] [calm]. Krishna: calm/warm/gentle laugh, never shouty. 2-4 tags per line max.
-   "cap" = English caption chunks [[text, hindi_word_index], ...] with increasing indices; word indices count whitespace tokens
-   of "text" after replacing "…" with "… " and skipping tokens that are only punctuation (e.g. "—"). Last line = verse card
-   line ("गीता, अध्याय X, श्लोक Y। ..." + a short loop line that leads back to frame 1) with "verse_card" {ref_en, sa (Devanagari,
-   two lines with ।/॥), en (Besant 1905 text from the plan; if marked VERIFY keep the plan's text)}. No verse numbers anywhere else.
+1. ENGLISH RECIPE (from s033, Dinesh 9 Dec 2026). episodes/sNNN/script.json, same keys as episodes/s033/script.json (copy it as the
+   template) incl. "lang": "en" and "voices": {"N": "PiugkJEYUcLFTilZkV22" (Dinesh (English), his own cloned voice),
+   "krishna": "m5qndnI7u4OAdXhH0Mr5", "arjuna": "3Wxdd5OOkNks1q9m8yFK"}. EVERY line is English: narrator "N" speaks about the
+   viewer's life; Krishna/Arjuna lines are ONLY faithful plain-English paraphrases of the cited verses (field "source"): keep the
+   verse's own nouns and verbs (e.g. 9.26 says "water", not "a little water"; "offering", not "gift"); never put the modern
+   application in Krishna's mouth. A narrator line that applies the verse to modern life says it is the narrator's reading.
+   The SERIES_PLAN rows are written in Hindi: translate the idea, not word for word.
+   HOOK FIRST: write 4-6 English first-line options (problem + payoff in the viewer's words; a concrete number, name or object;
+   at most 8 spoken words so it is said within 3 s; tested with ig-reel beats.py on s033: a 12-word hook ran 4.3 s) to a file and run `.venv/bin/python tools/hookscore.py <file>`; use only the top one and only if it scores >= 80.
+   Use the same line as yt_title if it is <= 60 chars. Example that scored 81: "Only ₹500 for the envelope, so you skipped the wedding?"
+   "text" = clean English (word timing + captions; write numbers as words, e.g. "five hundred rupees"). "tts" = same text with
+   ElevenLabs v4 audio tags, 1-2 per line: [curious] [sighs] [worried] [warmly] [calm] [reassuring] [playful] [whispers]
+   [determined]. Never [frustrated]/[angry] on a line addressed to the viewer (it sounds like scolding in English).
+   "cap" = English caption chunks [[text, word_index], ...]; the text may differ in form (e.g. "Only ₹500" over "Only five
+   hundred rupees") but never in meaning; indices count whitespace tokens of "text" after replacing "…" with "… " and skipping
+   punctuation-only tokens. 2-5 words per chunk, never ending on a bare connective (what, and, the...). Target 105-115 words.
+   Last line = verse card line ("Gita, chapter nine, verse twenty-six. " + a short loop line that leads back to frame 1) with
+   "verse_card" {ref_en, sa (Devanagari, two lines with ।/॥), en (Besant 1905 text from the plan)}. No verse numbers anywhere else.
 2. `.venv/bin/python tools/voice_first.py episodes/sNNN` -> voice.wav + timeline.json (real word times) + captions.json.
-   Duration must be <= 59.7 s. If longer: shorten words (not meaning), delete episodes/sNNN/takes/<line>.* for changed lines, rerun.
+   Then `.venv/bin/python tools/verify_voice.py episodes/sNNN` (Whisper word check). For any line it flags, fix the text or tags,
+   delete only that line's takes/<line>.*, and rerun voice_first (it re-records only missing lines: CREDITS ARE LIMITED, never
+   delete takes of lines that passed; at most 2 re-takes per Short). Duration must be <= 59.7 s (English target 48-56 s);
+   if longer, shorten words (not meaning) the same way.
 3. tools/build_sNNN.py (copy structure of build_s002.py): 22-28 shots, each cut `at(line, word)` on a real word; one
    idea-object per the plan (spark/flame/glints; fx.py supports spark "shape":"flame", "gkeys" brightness keys, glint
    "shape":"phone", glint "on":[a,b]); EVERY shot has a shining object. Rules: frame 1 shows the problem happening; no two
@@ -60,3 +72,16 @@ Looked at the s002 and s003 contact sheets (14 frames each). Verdict: s003 match
 1. **Idea-object must read in frame 1.** s002 opens on a medium shot with a big bright flame in the hand; s003 opens on a wide where the gold shine is a few pixels. Open on a medium or closer, with the idea-object at least about 1/12 of the frame width and brighter than anything else in the shot. In any wide, enlarge the object or add a halo so it is still the first thing the eye lands on.
 2. **One staging at most twice (opening + loop).** s003 shows the same doorway two-shot (same set, same sizes, same sides) in 4 of 12 sampled frames. The middle of the Short must not return to the opening staging: change side, size or set.
 3. **Verse card and captions.** Keep the card text on the plain dark card for its whole >= 7.5 s; never fade the next scene in under it (s003's last frame has the verse lying over the moon and domes, hard to read). Cut to the loop shot only after the text is gone. No one-word filler caption chunks ("So,"): 2-5 words per chunk, and a chunk never ends on a bare connective.
+
+## Fable notes (9 Dec, first English Short s033: verdict SHIP; hook 9, big moment 8, variety 8, idea-object 7, card 7)
+1. **The idea-object is always the hottest pixel.** In any shot containing it, keep the sun disc/sky at about 60% luminance or
+   stage the object against the dark side; halo >= 1/12 frame width in close shots, >= 1/20 in wides. Rival lights (guests,
+   army) only on dark ground at about 50% of the object's brightness. In s033 the gold_army sun outshone the leaf: avoid that.
+2. **Captions always full white (or the gold keyword colour) with the dark stroke**, also on Krishna's lines; when a chunk sits
+   over a bright sun or crowd, frame the shot so the caption band (y 1350-1650) is over dark ground.
+3. **Wides: the main figure is >= 35% of frame height** and the ground line no higher than 85% of the frame (no dead black
+   bottom quarter). Never let two silhouettes overlap into one blob: keep a visible gap between bodies.
+4. Big moment on the key verse word between 50% and 75%, with a 0.8-1.0 s still breath before it (s033: "accept" at 53%).
+5. (ig-reel beat check on s033) No spoken sentence longer than about 4 s: split long narrator lines into two lines (e.g. s033 l07 ran
+   6.9 s). Run `python3 tools/beats.py <script.txt> --target <seconds>` if available; fix "hook past 3 s" and loop flags; ignore
+   its "no number" flag when the caption shows the number (₹500) and its static-frame flag when shots cut inside the line.

@@ -22,8 +22,9 @@ def tts(sc):
     for l in sc["lines"]:
         mp3, al = td / f"{l['id']}.mp3", td / f"{l['id']}.align.json"
         if mp3.exists() and al.exists(): continue
-        body = json.dumps({"text": l.get("tts", l["text"]), "model_id": "eleven_v4", "language_code": "hi", "voice_settings": VSET[l["who"]], "seed": 1017}).encode()
-        req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICES[l['who']]}/with-timestamps?output_format=mp3_44100_128",
+        lang = sc.get("lang", "hi"); vid = sc.get("voices", {}).get(l["who"], VOICES[l["who"]])   # per-episode language + voice (English recipe: lang "en", narrator Dinesh (English))
+        body = json.dumps({"text": l.get("tts", l["text"]), "model_id": "eleven_v4", "language_code": lang, "voice_settings": VSET[l["who"]], "seed": 1017}).encode()
+        req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128",
                                      data=body, method="POST", headers={"xi-api-key": key, "Content-Type": "application/json"})
         for attempt in range(4):
             try:

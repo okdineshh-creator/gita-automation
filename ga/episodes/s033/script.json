@@ -1,0 +1,288 @@
+{
+ "id": "s033",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Only ₹500 for the envelope, so you skipped the wedding?",
+ "caption_keywords": [
+  "₹500",
+  "envelope",
+  "skipped",
+  "wedding",
+  "big",
+  "hidden",
+  "krishna",
+  "accepts",
+  "leaf",
+  "flower",
+  "fruit",
+  "water",
+  "pure",
+  "heart",
+  "head",
+  "show",
+  "cousins",
+  "mixer-grinder",
+  "silver",
+  "devotion",
+  "offering",
+  "price",
+  "god"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Only five hundred rupees for the envelope, so you skipped the wedding?",
+   "en": "Only five hundred rupees for the envelope, so you skipped the wedding?",
+   "source": "modern illustration, not a Mahabharata event; hook from the plan row s033",
+   "cap": [
+    [
+     "Only ₹500",
+     0
+    ],
+    [
+     "for the envelope,",
+     4
+    ],
+    [
+     "so you skipped",
+     7
+    ],
+    [
+     "the wedding?",
+     10
+    ]
+   ],
+   "tts": "[worried] Only five hundred rupees for the envelope, so you skipped the wedding?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Your cousins bring a mixer-grinder and a silver set. Yours fits in one hand, so you hide it.",
+   "en": "Your cousins bring a mixer-grinder and a silver set. Yours fits in one hand, so you hide it.",
+   "source": "modern illustration (the narrator's picture)",
+   "cap": [
+    [
+     "Your cousins bring",
+     0
+    ],
+    [
+     "a mixer-grinder",
+     3
+    ],
+    [
+     "and a silver set.",
+     5
+    ],
+    [
+     "Yours fits",
+     9
+    ],
+    [
+     "in one hand,",
+     11
+    ],
+    [
+     "so you hide it.",
+     14
+    ]
+   ],
+   "tts": "[sighs] Your cousins bring a mixer-grinder and a silver set. Yours fits in one hand… so you hide it.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Now hear what Krishna himself said he accepts.",
+   "en": "Now hear what Krishna himself said he accepts.",
+   "source": "narrator's bridge to Gita 9.26",
+   "cap": [
+    [
+     "Now hear",
+     0
+    ],
+    [
+     "what Krishna himself",
+     2
+    ],
+    [
+     "said he accepts.",
+     5
+    ]
+   ],
+   "tts": "[curious] Now hear what Krishna himself said he accepts.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "krishna",
+   "text": "Whoever offers me, with devotion, a leaf, a flower, a fruit, or water…",
+   "en": "Whoever offers me, with devotion, a leaf, a flower, a fruit, or water…",
+   "source": "Gita 9.26a (paraphrase)",
+   "cap": [
+    [
+     "Whoever offers me,",
+     0
+    ],
+    [
+     "with devotion,",
+     3
+    ],
+    [
+     "a leaf, a flower,",
+     5
+    ],
+    [
+     "a fruit, or water…",
+     9
+    ]
+   ],
+   "tts": "[warmly] Whoever offers me, with devotion… a leaf, a flower, a fruit, or water…",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "that offering, made with devotion by a pure heart, I accept.",
+   "en": "that offering, made with devotion by a pure heart, I accept.",
+   "source": "Gita 9.26b (paraphrase)",
+   "cap": [
+    [
+     "that offering,",
+     0
+    ],
+    [
+     "made with devotion",
+     2
+    ],
+    [
+     "by a pure heart,",
+     5
+    ],
+    [
+     "I accept.",
+     9
+    ]
+   ],
+   "tts": "[calm] that offering, made with devotion by a pure heart… I accept.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "A leaf. Water. No price in that list. Only devotion.",
+   "en": "A leaf. Water. No price in that list. Only devotion.",
+   "source": "narrator's reading of Gita 9.26 (the list names no price; the verse names devotion)",
+   "cap": [
+    [
+     "A leaf. Water.",
+     0
+    ],
+    [
+     "No price",
+     3
+    ],
+    [
+     "in that list.",
+     5
+    ],
+    [
+     "Only devotion.",
+     8
+    ]
+   ],
+   "tts": "[reassuring] A leaf. Water. No price in that list. Only devotion.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "That verse is about offerings to God. I carry it to weddings too: hold your small gift out with both hands, and walk in, head up.",
+   "en": "That verse is about offerings to God. I carry it to weddings too: hold your small gift out with both hands, and walk in, head up.",
+   "source": "narrator's own application of Gita 9.26 to weddings, stated as his reading",
+   "cap": [
+    [
+     "That verse",
+     0
+    ],
+    [
+     "is about offerings",
+     2
+    ],
+    [
+     "to God.",
+     5
+    ],
+    [
+     "I carry it",
+     7
+    ],
+    [
+     "to weddings too:",
+     10
+    ],
+    [
+     "hold your small gift out",
+     13
+    ],
+    [
+     "with both hands,",
+     18
+    ],
+    [
+     "and walk in,",
+     21
+    ],
+    [
+     "head up.",
+     24
+    ]
+   ],
+   "tts": "[warmly] That verse is about offerings to God. I carry it to weddings too… hold your small gift out with both hands, and walk in, head up.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Gita, chapter nine, verse twenty-six. Next invite, don't count the envelope. Just show up.",
+   "en": "Gita, chapter nine, verse twenty-six. Next invite, don't count the envelope. Just show up.",
+   "source": "verse card + loop line back to frame 1 (the envelope)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Next invite,",
+     5
+    ],
+    [
+     "don't count",
+     7
+    ],
+    [
+     "the envelope.",
+     9
+    ],
+    [
+     "Just show up.",
+     11
+    ]
+   ],
+   "tts": "[calm] Gita, chapter nine, verse twenty-six. Next invite… don't count the envelope. Just show up.",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 9.26",
+    "sa": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥",
+    "en": "He who offereth to Me with devotion a leaf, a flower, a fruit, water, that I accept from the striving self, offered as it is with devotion."
+   }
+  }
+ ]
+}
