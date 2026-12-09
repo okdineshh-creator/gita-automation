@@ -1,6 +1,6 @@
 # active-memory handoff: BhagavadGita Chronicles (Dinesh's Gita channel)
 
-**Handoff #1** · 2026-12-09 · Lineage: #1 (2026-12-09): 2.5D Shorts s002-s020 rendered and queued; Instagram auto-posting works; YouTube via Composio found broken (uploads hidden); moving YouTube to Dinesh's own Google project like Umar's, blocked on 2-Step Verification.
+**Handoff #2** · 2026-12-09 · Lineage: #1 (2026-12-09): 2.5D Shorts s002-s020 rendered and queued; Instagram auto-posting works; YouTube via Composio found broken (uploads hidden); moving YouTube to Dinesh's own Google project like Umar's, blocked on 2-Step Verification. #2 (2026-12-09, ~18:45 IST): switched the channel to English from s033; re-voiced s003-s032 in English on the same shots (all passed the word check); Mac runner rendering and shipping them; YouTube upload still blocked: no route signed in to his channel can take a file.
 
 ## ENGLISH RECIPE OVERRIDE (Dinesh approved 9 Dec 2026, 15:10 IST) — read this first, it beats anything below
 - From s033 every Short is in ENGLISH: narrator = "Dinesh (English)" `PiugkJEYUcLFTilZkV22`, Krishna/Arjuna speak English in their usual voices. Ignore "Hindi voice" in your own task prompt.
@@ -20,109 +20,142 @@ You are continuing work from a previous chat. That chat is gone; this file is th
 6. Your first reply: at most 5 lines covering the goal, the current state, and the next step (section 11). Mention any files from section 13 that were not attached. Ask the questions in section 12 if there are any. End with "Ready to continue with <next step>?" Then wait for the user's go.
 
 ## 1. Mission
-- **Goal:** Run Dinesh's YouTube + Instagram channel "BhagavadGita Chronicles" fully automated: 6 new 2.5D Shorts a day (recipe v2), posted to YouTube and Instagram in parallel at fixed IST slots.
-- **Done looks like:** Every Short appears publicly on BOTH YouTube and Instagram at its slot, with no manual work from Dinesh.
-- **Why it matters / context:** Dinesh wants 1,000 subscribers before February 2027; views had dropped (~200 → 25).
+- **Goal:** Run "BhagavadGita Chronicles" (YouTube + Instagram) fully automated: 6 new 2.5D Shorts a day, English narration, posted to YouTube and Instagram at fixed IST slots.
+- **Right now:** get the English re-edits s003-s010 (on Instagram but never on YouTube) posted publicly on YouTube Shorts in order, then s011-s032 to YouTube too.
+- **Done looks like:** every Short publicly visible on BOTH YouTube and Instagram at its slot, no manual work from Dinesh. He judges by seeing videos on his YouTube channel.
+- **Why it matters:** 1,000 subscribers before February 2027. Channel on 9 Dec: 126-127 subscribers (+124 in 28 days), 42.9K views in 28 days. He is angry that nothing new reached YouTube.
 
 ## 2. About the user (as relevant to this work)
 - Dinesh, using his friend Umar's Claude account. Address him as **Dinesh**, in **English** only.
-- Owns the channel; MacBook Air M4 (device "dineshs-macbook-air-local"), linked to this chat through the Claude desktop app. On 9 Dec he said he will keep the laptop on the whole day from now on.
-- Not technical; needs click-by-click steps with exact on-screen locations.
-- Umar runs a similar channel, Sunset Surahs (Quran Shorts). Dinesh compares results with it.
+- MacBook Air M4, keeps it on all day. Not technical: give click-by-click steps.
+- Umar runs Sunset Surahs (Quran Shorts) and posts to YouTube with his own Google project "Sunset Surahs Poster" (Desktop OAuth client).
 
 ## 3. Style & communication
-- **Language:** English replies only (no Hindi/Hinglish), even if Dinesh writes that way.
-- **Tone:** direct, plain, no fluff, honest about failures.
-- **Reply length:** short; status updates 1-4 lines (what's done / what's running / what's next / what he must do).
-- **Formatting:** short bullets; numbered click-by-click steps for anything he must do; end every reply with "Health: N%".
-- **Working style:** do the work, don't ask permission for routine steps ("I approve everything"); ask only for things only he can do (logins, passkeys, 2SV).
-- **Avoid:** stating unverified things as fact; repeating long recaps; per-video approval asks.
+- **Language:** English replies only.
+- **Tone:** direct, plain, honest about failures; say "not done" when it isn't.
+- **Reply length:** short; status 1-4 lines. He wants a tabular, simple-words summary when asking for scores.
+- **Formatting:** short bullets, tables for lists of Shorts; end every reply with "Health: N%".
+- **Working style:** act, don't keep asking; give him only things only he can do (logins, OAuth clicks). Use the cheapest route (scripts over agents).
+- **Avoid:** routes that depend on other people when a local one exists; long recaps; claiming something is posted without seeing it public on the channel.
 
 ## 4. Hard rules (word for word)
-1. "I don't want the old style animation, not the 3D, not the 2D. I want the 2.5D" — never post old-style videos anywhere.
-2. "ok just post all these videos dont wait for my approval acording to time"
-3. Posting slots IST, 6/day: 07:30, 10:30, 13:00, 17:30, 20:00, 22:00; YouTube + Instagram in parallel.
-4. Titles/descriptions carry no verse numbers.
-5. Never invent dialogue for Krishna or Arjuna.
-6. Never commit or print the ElevenLabs key (`*.key` stays out of git).
-7. Never delete anything Dinesh hasn't asked to delete.
-8. Never use Composio accounts `github_fated-unfact` or `googledrive_claval-rectus` (Umar's).
-9. Use ElevenLabs audio tags (e.g. [sighs], [laughs], [warmly]) in scripts so voices sound human.
-10. Optimise every Short for lowest credits/tokens.
-11. "Do not start from scratch. Just add a single file or single engine into that" (9 Dec, about the YouTube poster).
+1. "everyhting in english narration , dialogues by any character"
+2. About the re-edits: "do not start from scratch… work on what you have. If you cannot completely, or you have to start from scratch on some parts, then just leave it as it is and just post them. The main thing to be noted is keep the voiceover on English, and then after each video, optimize yourself… Use the most least token as possible, but do not compromise on the quality and the quantity. And any glitches, I don't want any room for that."
+3. Post the re-edits "on YouTube Shorts in order".
+4. Posting slots IST, 6/day: 07:30, 10:30, 13:00, 17:30, 20:00, 22:00; YouTube + Instagram in parallel.
+5. Titles/descriptions carry no verse numbers.
+6. Never invent dialogue for Krishna or Arjuna (and keep every item a verse lists).
+7. Never commit or print the ElevenLabs key (`*.key` stays out of git).
+8. Never delete anything Dinesh hasn't asked to delete.
+9. Never use Composio accounts `github_fated-unfact` or `googledrive_claval-rectus` (Umar's).
+10. Never use Zapier.
+11. Never post Gita content to Umar's Sunset Surahs channel (it is the only channel in vidIQ and in the Chrome extension's browser).
+12. Connecting accounts / OAuth / passwords are Dinesh's action; only give him links.
+13. Only 2.5D Shorts; never old-style videos.
+14. End every reply with "Health: N%".
 
 ## 5. Corrections log
 | # | Claude did | The user wanted |
 |---|---|---|
-| 1 | Reported s002/s003 as posted on YouTube (API returned video ids) | They never appeared on the channel; verify visibility, not just the upload response |
-| 2 | Marked s004-s007 as "Dinesh uploads YouTube by hand" (a note from another session) | "nah i didnt upload them only 1 short that was about watching phone that one was posted maually" |
-| 3 | Planned a cloud-only poster without the laptop | He will keep the laptop on all day; copy Umar's method, add one file, don't rebuild |
+| 1 | Reported uploads as posted from API ids | Verify the video is public on the channel |
+| 2 | Kept offering routes needing others (vidIQ step 1, Umar's key) while nothing reached YouTube | "I did not even see a Single fucking video posted on my YouTube channel" — use the local access he gave and actually post |
+| 3 | Sent vidIQ connect links repeatedly | "nigga just use what umar is using" |
+| 4 | Planned cloud-only poster | Laptop stays on; copy Umar's method, add one file, don't rebuild |
 
 ## 6. Decisions
 | Decision | Why |
 |---|---|
-| Only 2.5D recipe-v2 Shorts from 8 Dec 07:30 | user's call |
-| YouTube to be uploaded through Dinesh's OWN Google Cloud project + OAuth (like Umar's "Sunset Surahs Poster") | Composio's shared YouTube app produces hidden uploads |
-| Plan: one new file in repo (poster/yt_upload.py + workflow step, refresh token as GitHub secret); Mac as fallback runner | "add a single file"; laptop on all day |
-| Instagram stays on Composio slot-poster tasks | works |
-| Composio YouTube uploads held for s004+ (posted.json markers) | stop creating hidden uploads |
+| English from s033; narrator "Dinesh (English)" | Dinesh: "Approve, switch" |
+| s033 v2 approved, queued 13 Dec 10:30 IST | "Approve, roll out" |
+| s003 English style approved; roll out s004-s032 | "Approve, roll out" |
+| Re-edits keep the same shots; only voice, hook, captions and cut timings change | his "do not start from scratch" |
+| Re-edits already on Instagram go to YouTube only (`posts_en/`); unposted ones replace the Hindi file in the Instagram queue | runner design |
+| YouTube route chosen: Umar's key (Python uploader on the Mac), then "Yes, use my Chrome" | user's call |
+| Space YouTube uploads ~3 h apart | Claude's advice, not yet confirmed |
 
 ## 7. Changed / rejected
-- Composio YOUTUBE_UPLOAD_VIDEO for YouTube → own Google project (uploads hidden by YouTube)
-- Uploading via YouTube Studio in the built-in browser → own-project API poster (Dinesh's choice changed 9 Dec)
-- ❌ Public GitHub repo render farm (blocked: would expose engine code)
-- ❌ A new "YouTube catch-up" scheduled task (creation was refused by the safety check)
-- ❌ Google Drive for posting (Composio Drive upload limit 5 MB)
+- Hindi narration → English ("Dinesh (English)")
+- vidIQ YouTube connection → dropped: step 1 needs the Google login that owns Sunset Surahs (Umar's)
+- Upload from Dinesh's Chrome → that Chrome holds only Umar's accounts (Sunset Surahs, "Built This Way", Umar); BhagavadGita Chronicles is not in it
+- Upload from the in-app browser → it IS signed in to his channel, but it has no file-upload tool, blocks a public page from reading localhost, and opens pop-ups in the same tab (all three tried 9 Dec)
+- ❌ Composio YouTube upload (uploads hidden)
+- ❌ Own Google Cloud project (blocked on 2-Step Verification for studio.dineshsalunke)
 
 ## 8. Data & facts (exact)
-- Channel: BhagavadGita Chronicles, channel id `UCs1Nq_I62sP3B7MsMzjUE7A`, owner Google account `studio.dineshsalunke@gmail.com`.
-- Instagram: @bhagavadgitachronicles, ig_user_id `28691924473843088`.
-- Composio accounts: GitHub `github_betta-jog` (okdineshh-creator); YouTube `youtube_agname-didna`.
-- Repo: private `okdineshh-creator/gita-automation`; videos on branch `media` at `posts/sNNN_post.mp4`; queue `queue/queue.json`, log `queue/posted.json` on `main`.
-- Slot posters (Claude scheduled tasks, prompt = plan/POST_TASK_PROMPT.md): `trig_01G3n4J3whapPfjtcuQdLG9q` (07:31, 10:31, 17:31 IST) and `trig_011ConwuqEPpR3y9yyvcTWDS` (13:01, 20:01, 22:01 IST).
-- Voices (ElevenLabs eleven_v4, Hindi): narrator `16djhwzCdIfFg98S0yiK`, Arjuna `3Wxdd5OOkNks1q9m8yFK`, Krishna `m5qndnI7u4OAdXhH0Mr5`. Key: `[secret removed: re-enter it]` (stored as elevenlabs.key in Drive borrowedlight41 → GitaChannel/reports).
+- Channel: BhagavadGita Chronicles `UCs1Nq_I62sP3B7MsMzjUE7A`, Google account `studio.dineshsalunke@gmail.com`. In the in-app browser open it with `https://studio.youtube.com/?authuser=1` (authuser=0 is "Silk & Syllable").
+- Instagram @bhagavadgitachronicles, ig_user_id `28691924473843088`.
+- Repo: private `okdineshh-creator/gita-automation`. Media branch: `posts/sNNN_post.mp4` (Instagram queue), `posts_en/sNNN_post.mp4` (English YouTube backlog).
+- ElevenLabs eleven_v4 voices: narrator `PiugkJEYUcLFTilZkV22` (Dinesh (English)), Krishna `m5qndnI7u4OAdXhH0Mr5`, Arjuna `3Wxdd5OOkNks1q9m8yFK`. ~25 credits per line, ~300 per Short. Key `[secret removed: re-enter it]` (file ga/tools/elevenlabs.key). Balance cannot be read (key is scoped).
+- Cloud triggers: producer `trig_01AxGB3B6eLoNXA5zJdqyZUj` (20:13 IST); workers `trig_011EoCNnXoGuQrkfDDVMpV6h`, `trig_01HNnDHwYREWFFLXPBzLJvWA`, `trig_01UwksiXro3iK5FNuptHSoh6`; posters `trig_011ConwuqEPpR3y9yyvcTWDS`, `trig_01G3n4J3whapPfjtcuQdLG9q`.
+- YouTube already: s001 oThX5IbXtZU, s002 A5tn3SqRfGU (public, manual). s008 BEGjVcAnwuw is a broken 1-second video (only Dinesh deletes it).
+- Hook gate: tools/hookscore.py ≥ 80. Render gate: frames = expected, no black, pops < 15, no frozen, loudness −16 to −13 LUFS.
 
-| Short | Slot IST | YouTube | Instagram |
-|---|---|---|---|
-| s001 (2 AM mind) | 7 Dec | oThX5IbXtZU (public, manual) | — |
-| s002 phone/studying | 8 Dec 07:30 | A5tn3SqRfGU public (Dinesh manual); API upload Kq8OG0ZpSjc hidden | reel/Dgq5f2CxwVl |
-| s003 friend's salary | 8 Dec 10:30 | API upload 7ivylRBhkXA hidden; file sent to Dinesh | reel/DgrNThEB931 |
-| s004 got everything, still empty | 8 Dec 13:00 | not on YouTube; file sent to Dinesh | reel/Dgre1ytMkgV |
-| s005 one angry sentence | 8 Dec 17:30 | not on YouTube; file sent to Dinesh | reel/Dgr9ZpghjCs |
-| s006-s020 | 8 Dec 20:00 → 6/day | held (marker YT_PENDING_OWN_PROJECT / MANUAL_BY_DINESH) | posts at slot |
-
-- Composio YouTube errors seen: 429 quotaExceeded "Video Uploads per day"; list/proxy calls 403 quotaExceeded earlier; on 9 Dec `/videos` list returned no items for both API uploads while `/search?forMine` still listed them.
+English re-edits (hook score from hookscore.py, 9 Dec ~18:40 IST):
+| Short | Hook | Score | Length s | Picture | Where |
+|---|---|---|---|---|---|
+| s003 | Still earning only half your friend's salary? | 100 | 52.4 | approved preview | YouTube folder |
+| s004 | New phone, but you're still empty two days later? | 87 | 58.1 | clean | YouTube folder |
+| s005 | Three seconds of anger, but you're still not talking? | 87 | 59.6 | clean | YouTube folder |
+| s006 | Two years' overtime, but he still got your promotion? | 87 | 51.0 | clean | YouTube folder |
+| s007 | Three bad months, and you still see no end? | 87 | 51.1 | clean | YouTube folder |
+| s008 | Interview in five minutes, but your hands still shake? | 87 | 54.4 | clean (frames 986-989 = intended blur) | YouTube folder |
+| s009 | Planning for three years, but you still haven't started? | 87 | 55.3 | rendering | — |
+| s010 | Swore "not today", but at eleven you still caved? | 87 | 54.5 | waiting | — |
+| s011 | A hundred compliments, but one insult ruins your day? | 81 | 54.7 | clean | IG 9 Dec 17:30 |
+| s012 | Who's still holding you back after five lost years? | 87 | 56.3 | clean | IG 9 Dec 20:00 |
+| s013 | Sleep four hours, work fourteen, but you're still behind? | 87 | 54.0 | clean | IG 9 Dec 22:00 |
+| s014 | Job, business, or study? You wasted twelve months deciding? | 81 | 52.7 | waiting | — |
+| s015 | Demanding team punctuality, but you're still ten minutes late? | 86 | 51.9 | waiting | — |
+| s016 | After lunch, you still can't stay awake at two? | 87 | 60.2 | waiting | — |
+| s017 | Three years later, he forgot, but you still can't? | 87 | 55.2 | waiting | — |
+| s018 | Ten years helping everyone, but your turn? Nobody came. | 100 | 51.8 | waiting | — |
+| s019 | Still can't forgive your mistake from ten years ago? | 87 | 55.5 | waiting | — |
+| s020 | Can't sit still five minutes without your mind wandering? | 87 | 55.5 | clean | IG 11 Dec 07:30 |
+| s021 | Can't take one Monday off without your office collapsing? | 87 | 45.8 | waiting | — |
+| s022 | Can't post without checking your likes twenty times? | 87 | 54.8 | waiting | — |
+| s023 | 'Just being honest' already lost you two friends? | 84 | 49.3 | waiting | — |
+| s024 | Regret your Friday night every Saturday morning? | 84 | 56.9 | waiting | — |
+| s025 | Can't stop thinking about your Dad's shaking hands? | 87 | 48.2 | waiting | — |
+| s026 | EMI, rent, Mom's medicines… you wake, and can't breathe? | 84 | 58.5 | waiting | — |
+| s027 | Five things started, but you still haven't finished one? | 87 | 49.5 | waiting | — |
+| s028 | Only one notification, and you already spent five thousand? | 100 | 53.1 | waiting | — |
+| s029 | 'Sir' to your boss, but only 'Hey!' to waiters? | 84 | 50.7 | waiting | — |
+| s030 | Five years you've tried, and they still won't change? | 87 | 54.0 | waiting | — |
+| s031 | Five hundred contacts, but nobody you can call tonight? | 100 | 48.2 | waiting | — |
+| s032 | Five snoozes, and you already hate yourself before eight? | 100 | 58.2 | waiting | — |
+| s033 | Only five hundred rupees? So you skipped the wedding? | 84 | 49.0 | v2 approved | IG 13 Dec 10:30 |
 
 ## 9. People, terms & names
-- **People:** Dinesh: channel owner, gives orders. Umar: account owner; his Sunset Surahs channel posts via a local poster.py on his Windows laptop using his own Google project "Sunset Surahs Poster" (Desktop OAuth client, published).
-- **Terms:** "recipe v2" = 2.5D puppet-engine Short recipe; "slot poster" = scheduled task that posts the queue item due now; "council" = multi-view review skill; "Fable 5.2 is the boss" = Fable as advisor/decider.
-- **Names in use:** sNNN episode ids; tools in ga/tools: build_sNNN.py, render2.py, fx.py, voice_first.py, card_fix.py, finish_ep.sh, render_queue2.sh, ship_loop.py, queue_add.py, slot_of.py, resume.sh.
+- **People:** Dinesh: owner, gives orders. Umar: Claude-account owner; his channel Sunset Surahs.
+- **Terms:** "re-edit" = same shots, new English voice/hook/captions; "runner" = tools/en_rollout.py; "the first skill" = ig-reel (hookscore.py, beats.py); Fable 5.2 = advisor/reviewer.
+- **Names in use:** tools/en_convert.py, tools/en_rollout.py, tools/verify_voice.py, tools/hookscore.py, tools/beats.py, tools/queue_add.py, tools/finish_ep.sh, poster/yt_upload.py, plan/EN_CONVERT_BRIEF.md, plan/BUILDER_BRIEF.md, plan/PRODUCER_PROMPT.md; markers EN_VOICED, EN_VOICED_HOLD, EN_RENDERED, EN_SHIPPED, EN_FAIL.
 
 ## 10. Work state
-| Item | Status | Version / location | Notes |
+| Item | Status | Location | Notes |
 |---|---|---|---|
-| Shorts s002-s016 | rendered, checked, queued | repo media branch | |
-| s017-s020 | rendering (cloud container, render_queue2 + ship_loop) | /home/claude/gita/src/ga | auto-queued by ship_loop when DONE; container restarts kill jobs → run tools/resume.sh |
-| Instagram posting | working | slot-poster tasks | |
-| YouTube posting | BROKEN via Composio, held | posted.json markers | needs own-project poster |
-| Own-project YouTube poster | not started | to add: poster/yt_upload.py | blocked on Google Cloud 2SV |
-| Handoff in repo | updated | handoff/HANDOFF_GITA_2026-12-07_2200.md ("Added 9 Dec 13:45") | |
-| Mac access | ~/GitaChannel and ~/GitaFolder granted | both nearly empty, no old client_secret | built-in browser signed in as studio.dineshsalunke |
+| English conversion s003-s032 | done, all {"bad": []} | episodes/sNNN | backup ~/GitaFolder/en_backup_2026-12-09 |
+| Render + ship runner | running (bg), `--hours 10` from 16:31 | ga/en_rollout.log | ~10-15 min per Short; s009 → s010 → then s014-s032 |
+| Hold watcher | running (nohup) | — | renames EN_VOICED_HOLD → EN_VOICED for s014-s032 once s004-s010 shipped/failed |
+| Instagram | working, English versions replace Hindi at slots | queue/queue.json | |
+| YouTube | NOTHING uploaded yet | — | blocked, see section 12 |
+| poster/yt_upload.py | written, untested, not committed | repo working dir | needs ~/.gita_yt/client_secret.json; uploads public, stops if not public; quota ~6 uploads/day per Google app |
+| s003 small copy | s003_yt.mp4 (HEVC, under 10 MB) | session folder youtube_upload/ | for the Chrome 10 MB upload limit |
+| Local file server | running, port 8799 | scratchpad/srv | serves youtube_upload/ |
+| Working copy | TEMPORARY folder | /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation | wiped on reboot; shipped Shorts are committed, unshipped ones only in the backup |
 
 ## 11. Next steps
-1. **Next action:** get Google Cloud unblocked: either Dinesh turns on 2-Step Verification for studio.dineshsalunke@gmail.com in his normal Chrome (myaccount.google.com/signinoptions/twosv; the passkey check failed in the Claude browser panel), or he names another Gmail with 2SV to host the project.
-2. In Google Cloud (built-in browser): create/find project (old one was "gita-chronicles"), enable YouTube Data API v3, OAuth consent screen External + **Publish app** (avoid the 7-day token expiry), create a Desktop OAuth client.
-3. Run the consent once with studio.dineshsalunke (choose channel BhagavadGita Chronicles, click Allow); capture the refresh token; store client id/secret/refresh token as GitHub secrets in gita-automation (never in chat or git).
-4. Add ONE file `poster/yt_upload.py` (+ a workflow step or Mac launchd fallback) that uploads queue items whose posted.json youtube is pending, at their slots; categoryId 27, public, selfDeclaredMadeForKids false.
-5. Upload backlog s003, s004, s005 (and s006+ that passed their slots) through it; verify each with videos.list that it is visible/processed before recording in posted.json.
-6. Remove the YT_PENDING_OWN_PROJECT markers' blocking once the poster runs; keep Instagram on the slot posters.
+1. **Next action:** unblock one YouTube upload route (section 12), upload s003 publicly, and check it shows as public on the channel before anything else.
+2. Upload s004 → s010 in order (~3 h apart), each verified public.
+3. Keep the runner going until s032 is shipped; check en_rollout.log for EN_FAIL.
+4. Then YouTube for s011-s032 at their slots; build poster/yt_upload.py into the slot posting once a key works.
+5. Check tonight's 20:13 IST producer run followed the English override (handoff/RUNLOG.md).
 
 ## 12. Open questions ⚠️
-- Can Dinesh pass the passkey/2SV step in normal Chrome, or which other Gmail should own the Google project?
-- Did Dinesh manually upload s003-s005 from the files sent on 8 Dec? (If yes, skip them to avoid duplicates.)
+- Which YouTube route? (a) Umar sends the "Sunset Surahs Poster" client_secret JSON to Dinesh's Downloads → Python uploader, full quality, automatic; (b) Dinesh signs studio.dineshsalunke into the Chrome that has the Claude extension → Chrome uploads under-10 MB copies; (c) OK to install Cloudflare's `cloudflared` (Homebrew) so the in-app browser can take the full file.
+- YouTube "altered or synthetic content" answer for these Shorts: not decided by Dinesh.
 
 ## 13. Re-attach checklist
-- Nothing to attach. State lives in repo okdineshh-creator/gita-automation (handoff/, plan/, queue/).
+- Nothing to attach. State is in repo okdineshh-creator/gita-automation (handoff/, plan/, queue/) and ~/GitaFolder/en_backup_2026-12-09.
 
 ---
-<sub>Audit: 13/13 sections · 11 rules · 3 corrections · 30 data points · secrets removed: yes · generated by active-memory</sub>
+<sub>Audit: 13/13 sections · 14 rules · 4 corrections · 60 data points · secrets removed: yes · generated by active-memory</sub>
