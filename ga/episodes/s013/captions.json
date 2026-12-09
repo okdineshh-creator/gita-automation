@@ -1,76 +1,68 @@
 {
  "l01": [
   [
-   "Four hours of sleep,",
+   "Sleep 4 hours,",
    0
   ],
   [
-   "fourteen hours of work,",
-   4
+   "work 14,",
+   3
   ],
   [
-   "and you still",
-   8
-  ],
-  [
-   "feel behind?",
-   10
+   "but you're still behind?",
+   5
   ],
   [
    "The Gita has",
-   16
+   9
   ],
   [
    "a plain rule for this.",
-   18
+   12
   ]
  ],
  "l02": [
   [
-   "You think,",
+   "You think:",
    0
   ],
   [
-   "let me tighten a bit more.",
-   3
+   "just a bit tighter.",
+   2
   ],
   [
    "But pull a bowstring",
-   7
+   6
   ],
   [
    "too tight,",
-   11
+   10
   ],
   [
    "and it shakes…",
-   13
+   12
   ],
   [
    "and snaps.",
-   16
+   15
   ]
  ],
  "l03": [
   [
-   "Leave it fully slack,",
+   "Leave it too loose,",
    0
   ],
   [
-   "and the arrow",
-   5
+   "and the arrow just",
+   4
   ],
   [
-   "just drops.",
-   7
+   "drops.",
+   8
   ],
   [
-   "Now hear",
-   10
-  ],
-  [
-   "Krishna's rule.",
-   11
+   "Now hear Krishna's rule.",
+   9
   ]
  ],
  "l04": [
@@ -79,96 +71,92 @@
    0
   ],
   [
-   "yoga is not for one",
+   "yoga is not",
    1
   ],
   [
-   "who eats too much,",
-   3
+   "for one who eats",
+   4
+  ],
+  [
+   "too much,",
+   8
   ],
   [
    "nor for one",
    10
   ],
   [
-   "who does not eat at all…",
-   11
+   "who eats nothing…",
+   13
   ],
   [
-   "not for one",
+   "nor for one",
    16
   ],
   [
    "who sleeps too much,",
-   17
+   19
   ],
   [
    "nor for one",
-   21
+   23
   ],
   [
-   "who is always awake.",
-   22
+   "who stays awake.",
+   26
   ]
  ],
  "l05": [
   [
-   "Food and rest,",
+   "One whose food",
    0
   ],
   [
-   "measured.",
-   4
+   "and rest are measured,",
+   3
   ],
   [
-   "Work,",
-   6
-  ],
-  [
-   "measured.",
+   "whose work is measured,",
    7
   ],
   [
-   "Sleep and waking,",
-   9
+   "whose sleep and waking",
+   11
   ],
   [
-   "measured…",
-   10
+   "are measured…",
+   15
   ],
   [
-   "that yoga",
-   12
-  ],
-  [
-   "ends sorrow.",
-   14
+   "his yoga ends his sorrow.",
+   17
   ]
  ],
  "l06": [
   [
-   "Cutting sleep",
+   "Cutting sleep is not",
    0
   ],
   [
-   "is not hard work.",
-   2
+   "hard work.",
+   4
   ],
   [
    "A string needs",
-   5
+   6
   ],
   [
    "the right tension…",
-   7
+   9
   ],
   [
-   "only then",
-   10
+   "only then does",
+   12
   ],
   [
-   "the arrow flies straight.",
-   11
+   "the arrow fly straight.",
+   15
   ]
  ],
  "l07": [
@@ -181,12 +169,12 @@
    5
   ],
   [
-   "not four hours.",
-   7
+   "not 4 hours.",
+   6
   ],
   [
    "Full sleep.",
-   10
+   9
   ]
  ]
 }

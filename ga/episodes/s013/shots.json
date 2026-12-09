@@ -70,7 +70,7 @@
    "name": "jerk awake",
    "at": {
     "line": "l01",
-    "word": 4,
+    "word": 3,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -144,7 +144,7 @@
    "name": "reach again",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 5,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -205,7 +205,7 @@
    "name": "behind",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 8,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -262,7 +262,7 @@
    "name": "plain rule",
    "at": {
     "line": "l01",
-    "word": 16,
+    "word": 9,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -457,7 +457,7 @@
    "name": "too tight",
    "at": {
     "line": "l02",
-    "word": 7,
+    "word": 6,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -519,7 +519,7 @@
    "name": "shakes",
    "at": {
     "line": "l02",
-    "word": 13,
+    "word": 12,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -561,7 +561,7 @@
    "name": "snaps",
    "at": {
     "line": "l02",
-    "word": 16,
+    "word": 15,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -683,7 +683,7 @@
    "name": "arrow drops",
    "at": {
     "line": "l03",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -747,7 +747,7 @@
    "name": "hear krishna",
    "at": {
     "line": "l03",
-    "word": 10,
+    "word": 9,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1043,7 +1043,7 @@
    "name": "always awake",
    "at": {
     "line": "l04",
-    "word": 21,
+    "word": 23,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1183,7 +1183,7 @@
    "name": "work measured",
    "at": {
     "line": "l05",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1245,7 +1245,7 @@
    "name": "sleep wake",
    "at": {
     "line": "l05",
-    "word": 9,
+    "word": 11,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1293,7 +1293,7 @@
    "name": "ends sorrow",
    "at": {
     "line": "l05",
-    "word": 12,
+    "word": 17,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1434,7 +1434,7 @@
    "name": "right tension",
    "at": {
     "line": "l06",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1492,7 +1492,7 @@
    "name": "straight",
    "at": {
     "line": "l06",
-    "word": 10,
+    "word": 12,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1555,11 +1555,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l07",
-    "word": 0,
-    "lead": 0.06
-   },
+   "at": 45.03333333333333,
    "set": "cosmic",
    "camera": [
     [
@@ -1654,7 +1650,7 @@
   },
   {
    "name": "loop",
-   "at": 54.06666666666667,
+   "at": 52.63333333333333,
    "loop": true
   }
  ]

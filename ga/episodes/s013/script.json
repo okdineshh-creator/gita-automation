@@ -20,106 +20,101 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "चार घंटे की नींद, चौदह घंटे का काम, फिर भी लगता है पीछे छूट रहे हो? गीता में इसका सीधा नियम है।",
-   "en": "Four hours of sleep, fourteen hours of work, and you still feel behind? The Gita has a plain rule for this.",
+   "text": "Sleep four hours, work fourteen, but you're still behind? The Gita has a plain rule for this.",
+   "en": "Sleep four hours, work fourteen, but you're still behind? The Gita has a plain rule for this.",
    "source": "modern illustration (the viewer's overwork); rule from Gita 6.16-6.17",
    "cap": [
     [
-     "Four hours of sleep,",
+     "Sleep 4 hours,",
      0
     ],
     [
-     "fourteen hours of work,",
-     4
+     "work 14,",
+     3
     ],
     [
-     "and you still",
-     8
-    ],
-    [
-     "feel behind?",
-     10
+     "but you're still behind?",
+     5
     ],
     [
      "The Gita has",
-     16
+     9
     ],
     [
      "a plain rule for this.",
-     18
+     12
     ]
    ],
-   "tts": "[curious] चार घंटे की नींद, चौदह घंटे का काम, फिर भी लगता है पीछे छूट रहे हो? [calm] गीता में इसका सीधा नियम है।"
+   "tts": "[worried] Sleep four hours, work fourteen, but you're still behind? [calm] The Gita has a plain rule for this.",
+   "hi": "चार घंटे की नींद, चौदह घंटे का काम, फिर भी लगता है पीछे छूट रहे हो? गीता में इसका सीधा नियम है।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "तुम सोचते हो, थोड़ा और कस लूँ। पर धनुष की डोरी ज़्यादा कसो, तो काँपती है… और टूट जाती है।",
-   "en": "You think: let me tighten a bit more. But pull a bowstring too tight, and it shakes… and snaps.",
+   "text": "You think: just a bit tighter. But pull a bowstring too tight, and it shakes… and snaps.",
+   "en": "You think: just a bit tighter. But pull a bowstring too tight, and it shakes… and snaps.",
    "source": "narrator's picture (not from the Gita)",
    "cap": [
     [
-     "You think,",
+     "You think:",
      0
     ],
     [
-     "let me tighten a bit more.",
-     3
+     "just a bit tighter.",
+     2
     ],
     [
      "But pull a bowstring",
-     7
+     6
     ],
     [
      "too tight,",
-     11
+     10
     ],
     [
      "and it shakes…",
-     13
+     12
     ],
     [
      "and snaps.",
-     16
+     15
     ]
    ],
-   "tts": "तुम सोचते हो, थोड़ा और कस लूँ। [softly] पर धनुष की डोरी ज़्यादा कसो, तो काँपती है… और टूट जाती है।"
+   "tts": "[curious] You think: just a bit tighter. [worried] But pull a bowstring too tight, and it shakes… and snaps.",
+   "hi": "तुम सोचते हो, थोड़ा और कस लूँ। पर धनुष की डोरी ज़्यादा कसो, तो काँपती है… और टूट जाती है।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "और बिल्कुल ढीली छोड़ दो, तो तीर गिर जाता है। अब कृष्ण का नियम सुनो।",
-   "en": "Leave it fully slack, and the arrow just drops. Now hear Krishna's rule.",
+   "text": "Leave it too loose, and the arrow just drops. Now hear Krishna's rule.",
+   "en": "Leave it too loose, and the arrow just drops. Now hear Krishna's rule.",
    "source": "narrator's picture (not from the Gita)",
    "cap": [
     [
-     "Leave it fully slack,",
+     "Leave it too loose,",
      0
     ],
     [
-     "and the arrow",
-     5
+     "and the arrow just",
+     4
     ],
     [
-     "just drops.",
-     7
+     "drops.",
+     8
     ],
     [
-     "Now hear",
-     10
-    ],
-    [
-     "Krishna's rule.",
-     11
+     "Now hear Krishna's rule.",
+     9
     ]
    ],
-   "tts": "और बिल्कुल ढीली छोड़ दो, तो तीर गिर जाता है। [warmly] अब कृष्ण का नियम सुनो।"
+   "tts": "[calm] Leave it too loose, and the arrow just drops. Now hear Krishna's rule.",
+   "hi": "और बिल्कुल ढीली छोड़ दो, तो तीर गिर जाता है। अब कृष्ण का नियम सुनो।"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "अर्जुन, योग न बहुत ज़्यादा खाने वाले का सधता है, न बिल्कुल न खाने वाले का… न बहुत सोने वाले का, न हमेशा जागने वाले का।",
-   "en": "Arjuna, yoga is not for one who eats too much, nor for one who does not eat at all… not for one who sleeps too much, nor for one who is always awake.",
+   "text": "Arjuna, yoga is not for one who eats too much, nor for one who eats nothing… nor for one who sleeps too much, nor for one who stays awake.",
+   "en": "Arjuna, yoga is not for one who eats too much, nor for one who eats nothing… nor for one who sleeps too much, nor for one who stays awake.",
    "source": "Gita 6.16 (paraphrase)",
    "cap": [
     [
@@ -127,121 +122,120 @@
      0
     ],
     [
-     "yoga is not for one",
+     "yoga is not",
      1
     ],
     [
-     "who eats too much,",
-     3
+     "for one who eats",
+     4
+    ],
+    [
+     "too much,",
+     8
     ],
     [
      "nor for one",
      10
     ],
     [
-     "who does not eat at all…",
-     11
+     "who eats nothing…",
+     13
     ],
     [
-     "not for one",
+     "nor for one",
      16
     ],
     [
      "who sleeps too much,",
-     17
+     19
     ],
     [
      "nor for one",
-     21
+     23
     ],
     [
-     "who is always awake.",
-     22
+     "who stays awake.",
+     26
     ]
    ],
-   "tts": "[calm] अर्जुन, योग न बहुत ज़्यादा खाने वाले का सधता है, न बिल्कुल न खाने वाले का… न बहुत सोने वाले का, न हमेशा जागने वाले का।"
+   "tts": "[calm] Arjuna, yoga is not for one who eats too much, nor for one who eats nothing… nor for one who sleeps too much, nor for one who stays awake.",
+   "hi": "अर्जुन, योग न बहुत ज़्यादा खाने वाले का सधता है, न बिल्कुल न खाने वाले का… न बहुत सोने वाले का, न हमेशा जागने वाले का।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "जिसका खाना और आराम नपा-तुला है, काम नपा-तुला है, सोना-जागना नपा-तुला है… उसका योग दुख मिटा देता है।",
+   "text": "One whose food and rest are measured, whose work is measured, whose sleep and waking are measured… his yoga ends his sorrow.",
    "en": "One whose food and rest are measured, whose work is measured, whose sleep and waking are measured… his yoga ends his sorrow.",
    "source": "Gita 6.17 (paraphrase)",
    "cap": [
     [
-     "Food and rest,",
+     "One whose food",
      0
     ],
     [
-     "measured.",
-     4
+     "and rest are measured,",
+     3
     ],
     [
-     "Work,",
-     6
-    ],
-    [
-     "measured.",
+     "whose work is measured,",
      7
     ],
     [
-     "Sleep and waking,",
-     9
+     "whose sleep and waking",
+     11
     ],
     [
-     "measured…",
-     10
+     "are measured…",
+     15
     ],
     [
-     "that yoga",
-     12
-    ],
-    [
-     "ends sorrow.",
-     14
+     "his yoga ends his sorrow.",
+     17
     ]
    ],
-   "tts": "[warmly] जिसका खाना और आराम नपा-तुला है, काम नपा-तुला है, सोना-जागना नपा-तुला है… [reassuring] उसका योग दुख मिटा देता है।"
+   "tts": "[warmly] One whose food and rest are measured, whose work is measured, whose sleep and waking are measured… his yoga ends his sorrow.",
+   "hi": "जिसका खाना और आराम नपा-तुला है, काम नपा-तुला है, सोना-जागना नपा-तुला है… उसका योग दुख मिटा देता है।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "नींद काटना मेहनत नहीं है। डोरी को सही कसाव चाहिए… तभी तीर सीधा जाता है।",
+   "text": "Cutting sleep is not hard work. A string needs the right tension… only then does the arrow fly straight.",
    "en": "Cutting sleep is not hard work. A string needs the right tension… only then does the arrow fly straight.",
    "source": "narrator's plain reading of 6.16-6.17",
    "cap": [
     [
-     "Cutting sleep",
+     "Cutting sleep is not",
      0
     ],
     [
-     "is not hard work.",
-     2
+     "hard work.",
+     4
     ],
     [
      "A string needs",
-     5
+     6
     ],
     [
      "the right tension…",
-     7
+     9
     ],
     [
-     "only then",
-     10
+     "only then does",
+     12
     ],
     [
-     "the arrow flies straight.",
-     11
+     "the arrow fly straight.",
+     15
     ]
    ],
-   "tts": "[reassuring] नींद काटना मेहनत नहीं है। डोरी को सही कसाव चाहिए… तभी तीर सीधा जाता है।"
+   "tts": "[reassuring] Cutting sleep is not hard work. A string needs the right tension… only then does the arrow fly straight.",
+   "hi": "नींद काटना मेहनत नहीं है। डोरी को सही कसाव चाहिए… तभी तीर सीधा जाता है।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "गीता, अध्याय छह, श्लोक सत्रह। आज रात… चार घंटे नहीं, पूरी नींद।",
-   "en": "Gita, chapter six, verse seventeen. Tonight… not four hours. Full sleep.",
+   "text": "Geeta, chapter six… verse seventeen. Tonight… not four hours, full sleep.",
+   "en": "Geeta, chapter six… verse seventeen. Tonight… not four hours, full sleep.",
    "cap": [
     [
      "​",
@@ -252,12 +246,12 @@
      5
     ],
     [
-     "not four hours.",
-     7
+     "not 4 hours.",
+     6
     ],
     [
      "Full sleep.",
-     10
+     9
     ]
    ],
    "verse_card": {
@@ -265,7 +259,14 @@
     "sa": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
     "en": "Yoga killeth out all pain for him who is regulated in eating and amusement, regulated in performing actions, regulated in sleeping and waking."
    },
-   "tts": "[calm] गीता, अध्याय छह, श्लोक सत्रह। [whispers] आज रात… चार घंटे नहीं, पूरी नींद।"
+   "tts": "[calm] Gita, chapter six… verse seventeen. [warmly] Tonight… not four hours. Full sleep.",
+   "hi": "गीता, अध्याय छह, श्लोक सत्रह। आज रात… चार घंटे नहीं, पूरी नींद।"
   }
- ]
+ ],
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ }
 }

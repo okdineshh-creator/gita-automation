@@ -1,0 +1,134 @@
+{
+ "lines": {
+  "l01": {
+   "text": "Sleep four hours, work fourteen, but you're still behind? The Gita has a plain rule for this.",
+   "tts": "[worried] Sleep four hours, work fourteen, but you're still behind? [calm] The Gita has a plain rule for this."
+  },
+  "l02": {
+   "text": "You think: just a bit tighter. But pull a bowstring too tight, and it shakes… and snaps.",
+   "tts": "[curious] You think: just a bit tighter. [worried] But pull a bowstring too tight, and it shakes… and snaps."
+  },
+  "l03": {
+   "text": "Leave it too loose, and the arrow just drops. Now hear Krishna's rule.",
+   "tts": "[calm] Leave it too loose, and the arrow just drops. Now hear Krishna's rule."
+  },
+  "l04": {
+   "text": "Arjuna, yoga is not for one who eats too much, nor for one who eats nothing… nor for one who sleeps too much, nor for one who stays awake.",
+   "tts": "[calm] Arjuna, yoga is not for one who eats too much, nor for one who eats nothing… nor for one who sleeps too much, nor for one who stays awake."
+  },
+  "l05": {
+   "text": "One whose food and rest are measured, whose work is measured, whose sleep and waking are measured… his yoga ends his sorrow.",
+   "tts": "[warmly] One whose food and rest are measured, whose work is measured, whose sleep and waking are measured… his yoga ends his sorrow."
+  },
+  "l06": {
+   "text": "Cutting sleep is not hard work. A string needs the right tension… only then does the arrow fly straight.",
+   "tts": "[reassuring] Cutting sleep is not hard work. A string needs the right tension… only then does the arrow fly straight."
+  },
+  "l07": {
+   "text": "Geeta, chapter six… verse seventeen. Tonight… not four hours, full sleep.",
+   "tts": "[calm] Gita, chapter six… verse seventeen. [warmly] Tonight… not four hours. Full sleep."
+  }
+ },
+ "map": {
+  "l01": {
+   "4": 3,
+   "8": 5,
+   "12": 8,
+   "16": 9
+  },
+  "l02": {
+   "0": 0,
+   "3": 3,
+   "7": 6,
+   "13": 12,
+   "16": 15
+  },
+  "l03": {
+   "0": 0,
+   "5": 4,
+   "10": 9
+  },
+  "l04": {
+   "0": 0,
+   "1": 1,
+   "10": 10,
+   "16": 16,
+   "21": 23
+  },
+  "l05": {
+   "0": 0,
+   "6": 7,
+   "9": 11,
+   "12": 17
+  },
+  "l06": {
+   "0": 0,
+   "5": 6,
+   "10": 12
+  },
+  "l07": {
+   "0": 0,
+   "5": 5
+  }
+ },
+ "meta": {
+  "yt_title": "Sleep four hours, work fourteen, but you're still behind?",
+  "yt_description": "Sleep four hours, work fourteen, but you're still behind?\nKrishna gives a plain rule: measured food, measured work, measured sleep.\nA string pulled too tight snaps. Rest is part of the work.\n\n#BhagavadGita #Krishna #burnout #sleep #balance",
+  "yt_tags": [
+   "bhagavad gita",
+   "krishna",
+   "burnout",
+   "sleep",
+   "overwork",
+   "work life balance",
+   "gita shorts",
+   "arjuna",
+   "hindu wisdom",
+   "bhagavad gita in english",
+   "rest"
+  ],
+  "ig_caption": "Sleep four hours, work fourteen, but you're still behind? The Gita has a plain rule about food, work and sleep. Send this to the friend who is \"fine, just tired\". #bhagavadgita #burnout #krishna #sleep #balance"
+ },
+ "cap": {
+  "l01": [
+   [
+    "Sleep 4 hours,",
+    0
+   ],
+   [
+    "work 14,",
+    3
+   ],
+   [
+    "but you're still behind?",
+    5
+   ],
+   [
+    "The Gita has",
+    9
+   ],
+   [
+    "a plain rule for this.",
+    12
+   ]
+  ],
+  "l07": [
+   [
+    "​",
+    0
+   ],
+   [
+    "Tonight…",
+    5
+   ],
+   [
+    "not 4 hours.",
+    6
+   ],
+   [
+    "Full sleep.",
+    9
+   ]
+  ]
+ }
+}
