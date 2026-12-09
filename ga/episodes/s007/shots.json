@@ -62,7 +62,7 @@
    "name": "bad time",
    "at": {
     "line": "l01",
-    "word": 1,
+    "word": 3,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1638,7 +1638,7 @@
   },
   {
    "name": "loop",
-   "at": 49.666666666666664,
+   "at": 49.7,
    "loop": true
   }
  ]

@@ -57,7 +57,7 @@ shot("edge", 0, "bedchamber",
      [SIT(adjust=dict(HEADIN, nod=14), actions=[["pose",0.3,1.0,{"nod":20,"lean":6},"soft"]])],
      cam=[[0,750,1300,2.6,1060,"lin"],[1,745,1300,2.75,1060,"inout"]],
      fx={"glints":[moon()]}, size="medium", before=[BST])
-shot("bad time", at("l01",1), "bedchamber",
+shot("bad time", at("l01",3), "bedchamber",
      [SIT(adjust=dict(HEADIN, nod=20, lean=6), actions=[["pose",0.2,0.6,{"nod":10,"arm_near":[90,120],"hn":1},"soft"],["pose",0.7,0.14,{"eye":0.0}],["pose",0.86,0.16,{"eye":1.0}]])],
      cam=[[0,BX+6,BHY,5.8,860,"lin"],[1,BX+6,BHY,6.4,860,"inout"]],
      fx={"glints":[light(BX+150, BHY-40, size=110, base=0.35)]}, size="medium", before=[BST])

@@ -48,9 +48,9 @@ Dialogue: 2,0:00:37.52,0:00:39.37,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}no
 Dialogue: 2,0:00:39.37,0:00:39.84,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Tonight,
 Dialogue: 2,0:00:39.84,0:00:41.12,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}just endure it.
 Dialogue: 2,0:00:41.12,0:00:42.17,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Morning{\c&H00FFFFFF} will come.
-Dialogue: 0,0:00:42.07,0:00:49.67,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 2.14
-Dialogue: 1,0:00:42.07,0:00:49.67,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 2.14
-Dialogue: 1,0:00:42.07,0:00:49.67,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
-Dialogue: 1,0:00:42.22,0:00:49.67,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।
-Dialogue: 1,0:00:42.22,0:00:49.67,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥
-Dialogue: 1,0:00:42.52,0:00:49.67,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}The contacts of matter, O son of Kunti, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bharata.
+Dialogue: 0,0:00:42.07,0:00:49.70,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 2.14
+Dialogue: 1,0:00:42.07,0:00:49.70,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 2.14
+Dialogue: 1,0:00:42.07,0:00:49.70,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:42.22,0:00:49.70,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।
+Dialogue: 1,0:00:42.22,0:00:49.70,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥
+Dialogue: 1,0:00:42.52,0:00:49.70,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}The contacts of matter, O son of Kunti, giving cold and heat, pleasure and pain, they come and go, impermanent; endure them bravely, O Bharata.

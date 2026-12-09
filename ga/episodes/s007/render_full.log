@@ -28,3 +28,9 @@ shot 20 look at winter              176 fr 1.588s/fr black=0 pops=0 still=0
 shot 26 card a                      206 fr 1.124s/fr black=0 pops=0 still=0
 shot 27 card b                      250 fr 0.936s/fr black=0 pops=0 still=0
 joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s007/picture3.mp4 | shots needing a look: none
+28 shots, 4 to render, 24 reused
+shot 02 bad time                     58 fr 0.506s/fr black=0 pops=0 still=0
+shot 28 loop                         84 fr 0.47s/fr black=0 pops=0 still=0
+shot 01 edge                         84 fr 0.477s/fr black=0 pops=0 still=0
+shot 27 card b                      252 fr 0.349s/fr black=0 pops=0 still=0
+joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s007/picture3.mp4 | shots needing a look: none

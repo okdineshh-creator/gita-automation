@@ -3,13 +3,13 @@
   "i": 0,
   "name": "edge",
   "t0": 0.0,
-  "t1": 0.36666666666666664,
-  "frames": 22,
-  "sec_per_frame": 2.486,
+  "t1": 1.4,
+  "frames": 84,
+  "sec_per_frame": 0.477,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 2.3202
+  "motion_med": 1.9477
  },
  "3": {
   "i": 2,
@@ -74,14 +74,14 @@
  "2": {
   "i": 1,
   "name": "bad time",
-  "t0": 0.36666666666666664,
+  "t0": 1.4,
   "t1": 2.3666666666666667,
-  "frames": 120,
-  "sec_per_frame": 2.046,
+  "frames": 58,
+  "sec_per_frame": 0.506,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 1.9384
+  "motion_med": 2.0619
  },
  "12": {
   "i": 11,
@@ -278,10 +278,10 @@
  "28": {
   "i": 27,
   "name": "loop",
-  "t0": 49.666666666666664,
-  "t1": 51.06666666666667,
+  "t0": 49.7,
+  "t1": 51.1,
   "frames": 84,
-  "sec_per_frame": 1.429,
+  "sec_per_frame": 0.47,
   "black": 0,
   "pops": [],
   "still_frames": 0,
@@ -327,12 +327,12 @@
   "i": 26,
   "name": "card b",
   "t0": 45.5,
-  "t1": 49.666666666666664,
-  "frames": 250,
-  "sec_per_frame": 0.936,
+  "t1": 49.7,
+  "frames": 252,
+  "sec_per_frame": 0.349,
   "black": 0,
   "pops": [],
   "still_frames": 0,
-  "motion_med": 1.8687
+  "motion_med": 1.8671
  }
 }
