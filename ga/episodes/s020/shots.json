@@ -58,7 +58,7 @@
    "name": "fifty places",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 16,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -126,7 +126,7 @@
    "name": "told krishna",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 18,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -209,7 +209,7 @@
    "name": "like the wind",
    "at": {
     "line": "l01",
-    "word": 19,
+    "word": 22,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -393,7 +393,7 @@
    "name": "the meeting",
    "at": {
     "line": "l02",
-    "word": 8,
+    "word": 10,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -493,7 +493,7 @@
    "name": "restless",
    "at": {
     "line": "l03",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -742,7 +742,7 @@
    "name": "stopping wind",
    "at": {
     "line": "l03",
-    "word": 14,
+    "word": 19,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -943,7 +943,7 @@
    "name": "son of kunti",
    "at": {
     "line": "l04",
-    "word": 15,
+    "word": 13,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1009,7 +1009,7 @@
    "name": "by practice",
    "at": {
     "line": "l04",
-    "word": 17,
+    "word": 18,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1195,7 +1195,7 @@
    "name": "bring it back",
    "at": {
     "line": "l05",
-    "word": 5,
+    "word": 9,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1302,7 +1302,7 @@
    "name": "dont chase",
    "at": {
     "line": "l05",
-    "word": 13,
+    "word": 15,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1348,7 +1348,7 @@
   },
   {
    "name": "card",
-   "at": 46.833333333333336,
+   "at": 46.38333333333333,
    "set": "cosmic",
    "camera": [
     [
@@ -1395,7 +1395,7 @@
   },
   {
    "name": "loop",
-   "at": 54.4,
+   "at": 54.06666666666667,
    "loop": true
   }
  ]
