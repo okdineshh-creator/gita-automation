@@ -176,8 +176,14 @@
       "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
     },
     "notes": [
-      "Instagram only via slot poster"
-    ]
+      "Instagram only via slot poster",
+      "Instagram posted by slot poster; YouTube left for Dinesh's own-project poster"
+    ],
+    "instagram": {
+      "media_id": "18086238644355815",
+      "permalink": "https://www.instagram.com/reel/DguiIpfNJwO/",
+      "at": "2026-12-09T12:03:28Z"
+    }
   },
   {
     "id": "s012",
