@@ -21,122 +21,118 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "इस बार घर गए तो पापा के हाथ काँपते दिखे? कृष्ण ने बचपन, जवानी और बुढ़ापे को एक ही सफ़र के पड़ाव बताया था।",
-   "en": "Went home this time and saw your father's hands shake? Krishna described childhood, youth and old age as stops on one journey.",
+   "text": "Can't stop thinking about your Dad's shaking hands? Krishna called childhood, youth and old age stops on one journey.",
+   "en": "Can't stop thinking about your Dad's shaking hands? Krishna called childhood, youth and old age stops on one journey.",
    "source": "modern illustration, not a Mahabharata event (the viewer's ageing parents; the old man is unnamed, not Arjuna's father); framing drawn from Gita 2.13",
-   "tts": "[softly] इस बार घर गए तो पापा के हाथ काँपते दिखे? [calm] कृष्ण ने बचपन, जवानी और बुढ़ापे को एक ही सफ़र के पड़ाव बताया था।",
+   "tts": "[worried] Can't stop thinking about your Dad's shaking hands? [calm] Krishna called childhood, youth and old age stops on one journey.",
    "cap": [
     [
-     "Went home this time,",
+     "Can't stop thinking about",
      0
     ],
     [
-     "saw Papa's hands trembling?",
+     "your Dad's shaking hands?",
      4
     ],
     [
      "Krishna called childhood,",
-     10
+     8
     ],
     [
      "youth and old age",
-     13
+     11
     ],
     [
      "stops on one journey.",
-     17
+     15
     ]
-   ]
+   ],
+   "hi": "इस बार घर गए तो पापा के हाथ काँपते दिखे? कृष्ण ने बचपन, जवानी और बुढ़ापे को एक ही सफ़र के पड़ाव बताया था।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "जो कंधे तुम्हें उठाकर घुमाते थे, आज ख़ुद सहारा ढूँढते हैं।",
-   "en": "The shoulders that once carried you around now look for support themselves.",
+   "text": "The shoulders that once carried you around. Today, they look for support themselves.",
+   "en": "The shoulders that once carried you around. Today, they look for support themselves.",
    "source": "modern illustration, not a Mahabharata event (the viewer's ageing parents; the old man is unnamed, not Arjuna's father)",
-   "tts": "[sighs] जो कंधे तुम्हें उठाकर घुमाते थे, आज ख़ुद सहारा ढूँढते हैं।",
+   "tts": "[sighs] The shoulders that once carried you around. Today, they look for support themselves.",
    "cap": [
     [
-     "The shoulders that",
+     "The shoulders that once",
      0
     ],
     [
-     "once carried you around",
-     2
+     "carried you around.",
+     4
     ],
     [
-     "now look",
-     6
-    ],
-    [
-     "for support themselves.",
+     "Today,",
      7
+    ],
+    [
+     "they look for support themselves.",
+     8
     ]
-   ]
+   ],
+   "hi": "जो कंधे तुम्हें उठाकर घुमाते थे, आज ख़ुद सहारा ढूँढते हैं।"
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन से कहा था…",
+   "text": "Krishna told Arjuna…",
    "en": "Krishna told Arjuna…",
    "source": "narrator link to Gita 2.13",
-   "tts": "[calm] कृष्ण ने अर्जुन से कहा था…",
+   "tts": "[calm] Krishna told Arjuna…",
    "cap": [
     [
      "Krishna told Arjuna…",
      0
     ]
-   ]
+   ],
+   "hi": "कृष्ण ने अर्जुन से कहा था…"
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जैसे शरीर में रहने वाले को इसी शरीर में बचपन, जवानी और बुढ़ापा मिलता है, वैसे ही उसे दूसरा शरीर मिलता है।",
-   "en": "Just as the one who dwells in the body meets childhood, youth and old age in this body, so he receives another body.",
+   "text": "Just as the one who dwells in this body goes through childhood, youth and old age, so he receives another body.",
+   "en": "Just as the one who dwells in this body goes through childhood, youth and old age, so he receives another body.",
    "source": "Gita 2.13 (paraphrase)",
-   "tts": "[calm] जैसे शरीर में रहने वाले को इसी शरीर में बचपन, जवानी और बुढ़ापा मिलता है, [warmly] वैसे ही उसे दूसरा शरीर मिलता है।",
+   "tts": "[calm] Just as the one who dwells in this body goes through childhood, youth and old age, so he receives another body.",
    "cap": [
     [
      "Just as the one",
      0
     ],
     [
-     "who lives in the body",
-     3
+     "who dwells",
+     4
     ],
     [
-     "in this same body",
+     "in this body goes",
      6
     ],
     [
-     "meets childhood,",
-     9
-    ],
-    [
-     "youth and old age,",
+     "through childhood,",
      10
     ],
     [
-     "in the same way",
-     15
+     "youth and old age,",
+     12
     ],
     [
-     "he receives",
-     17
-    ],
-    [
-     "another body.",
-     18
+     "so he receives another body.",
+     16
     ]
-   ]
+   ],
+   "hi": "जैसे शरीर में रहने वाले को इसी शरीर में बचपन, जवानी और बुढ़ापा मिलता है, वैसे ही उसे दूसरा शरीर मिलता है।"
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "धीर इंसान इससे विचलित नहीं होता।",
+   "text": "The steady one is not shaken by this.",
    "en": "The steady one is not shaken by this.",
    "source": "Gita 2.13 (paraphrase)",
-   "tts": "[reassuring] धीर इंसान इससे विचलित नहीं होता।",
+   "tts": "[reassuring] The steady one is not shaken by this.",
    "cap": [
     [
      "The steady one",
@@ -144,102 +140,109 @@
     ],
     [
      "is not shaken by this.",
-     2
+     3
     ]
-   ]
+   ],
+   "hi": "धीर इंसान इससे विचलित नहीं होता।"
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "कृष्ण ये नहीं कहते कि दुखी मत हो। वो कहते हैं: अंदर वाला वही है।",
+   "text": "Krishna doesn't say: don't be sad. He says: the one inside is the same.",
    "en": "Krishna doesn't say: don't be sad. He says: the one inside is the same.",
    "source": "narrator's honest reading of 2.13: the steadfast one is not shaken; sadness is not forbidden; the dweller (dehi) is the same through every age",
-   "tts": "[gently] कृष्ण ये नहीं कहते कि दुखी मत हो। [warmly] वो कहते हैं: अंदर वाला वही है।",
+   "tts": "[warmly] Krishna doesn't say: don't be sad. He says: the one inside is the same.",
    "cap": [
     [
-     "Krishna doesn't say",
+     "Krishna doesn't say:",
      0
     ],
     [
-     "\"don't be sad.\"",
-     5
+     "don't be sad.",
+     3
     ],
     [
      "He says:",
-     8
+     6
     ],
     [
      "the one inside",
-     11
+     8
     ],
     [
      "is the same.",
-     13
+     11
     ]
-   ]
+   ],
+   "hi": "कृष्ण ये नहीं कहते कि दुखी मत हो। वो कहते हैं: अंदर वाला वही है।"
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "काँपते हाथों के पीछे वही इंसान है, जिसने तुम्हें चलना सिखाया। आज रात फ़ोन करो।",
-   "en": "Behind those shaking hands is the same person who taught you to walk. Call them tonight.",
+   "text": "Behind those shaking hands is the same person. The one who taught you to walk. Call him tonight.",
+   "en": "Behind those shaking hands is the same person. The one who taught you to walk. Call him tonight.",
    "source": "modern illustration, not a Mahabharata event (the viewer's ageing parents; the old man is unnamed, not Arjuna's father)",
-   "tts": "[warmly] काँपते हाथों के पीछे वही इंसान है, जिसने तुम्हें चलना सिखाया। [softly] आज रात फ़ोन करो।",
+   "tts": "[warmly] Behind those shaking hands is the same person. The one who taught you to walk. [reassuring] Call him tonight.",
    "cap": [
     [
      "Behind those shaking hands",
      0
     ],
     [
-     "is the same person",
+     "is the same person.",
      4
     ],
     [
-     "who taught you",
-     7
+     "The one who taught",
+     8
     ],
     [
-     "to walk.",
-     9
+     "you to walk.",
+     12
     ],
     [
-     "Call them tonight.",
-     11
+     "Call him tonight.",
+     15
     ]
-   ]
+   ],
+   "hi": "काँपते हाथों के पीछे वही इंसान है, जिसने तुम्हें चलना सिखाया। आज रात फ़ोन करो।"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक तेरह। और अगली बार घर जाओ, तो वो हाथ थाम लेना।",
-   "en": "Gita, chapter two, verse thirteen. And next time you go home, hold that hand.",
-   "tts": "[calm] गीता, अध्याय दो, श्लोक तेरह। [warmly] और अगली बार घर जाओ, तो वो हाथ थाम लेना।",
+   "text": "Gita, chapter two, verse thirteen. And next time you're home, hold Dad's hands.",
+   "en": "Gita, chapter two, verse thirteen. And next time you're home, hold Dad's hands.",
+   "tts": "[calm] Gita, chapter two, verse thirteen. [warmly] And next time you're home, hold Dad's hands.",
    "cap": [
     [
      "​",
      0
     ],
     [
-     "And next time",
+     "And next time you're",
      5
     ],
     [
-     "you go home,",
-     8
+     "home,",
+     9
     ],
     [
-     "hold that hand.",
-     11
+     "hold Dad's hands.",
+     10
     ]
    ],
    "verse_card": {
     "ref_en": "Bhagavad Gita 2.13",
     "sa": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥",
     "en": "As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat."
-   }
+   },
+   "hi": "गीता, अध्याय दो, श्लोक तेरह। और अगली बार घर जाओ, तो वो हाथ थाम लेना।"
   }
  ],
- "sound": {
-  "cues": []
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
  }
 }

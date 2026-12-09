@@ -593,7 +593,7 @@
    "name": "son face",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 6,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -659,7 +659,7 @@
    "name": "krishna said",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 8,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -728,7 +728,7 @@
    "name": "childhood",
    "at": {
     "line": "l01",
-    "word": 12,
+    "word": 10,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -775,7 +775,7 @@
    "name": "youth",
    "at": {
     "line": "l01",
-    "word": 13,
+    "word": 11,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -819,7 +819,7 @@
    "name": "old age",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 13,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1042,7 +1042,7 @@
    "name": "needs support",
    "at": {
     "line": "l02",
-    "word": 6,
+    "word": 7,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1195,7 +1195,7 @@
    "name": "steps in",
    "at": {
     "line": "l02",
-    "word": 8,
+    "word": 11,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1380,7 +1380,7 @@
    "name": "dweller",
    "at": {
     "line": "l04",
-    "word": 3,
+    "word": 5,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1428,7 +1428,7 @@
    "name": "child",
    "at": {
     "line": "l04",
-    "word": 9,
+    "word": 11,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1475,7 +1475,7 @@
    "name": "young",
    "at": {
     "line": "l04",
-    "word": 10,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -1519,7 +1519,7 @@
    "name": "old",
    "at": {
     "line": "l04",
-    "word": 12,
+    "word": 14,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1566,7 +1566,7 @@
    "name": "another body",
    "at": {
     "line": "l04",
-    "word": 15,
+    "word": 16,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1680,7 +1680,7 @@
    "name": "not shaken",
    "at": {
     "line": "l05",
-    "word": 3,
+    "word": 5,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -1812,7 +1812,7 @@
    "name": "he says",
    "at": {
     "line": "l06",
-    "word": 8,
+    "word": 6,
     "lead": 0.06
    },
    "set": "seaside_army",
@@ -1874,7 +1874,7 @@
    "name": "same inside",
    "at": {
     "line": "l06",
-    "word": 11,
+    "word": 10,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -2170,7 +2170,7 @@
    "name": "taught walk",
    "at": {
     "line": "l07",
-    "word": 5,
+    "word": 7,
     "lead": 0.06
    },
    "set": "forest_ashram",
@@ -2239,7 +2239,7 @@
    "name": "call tonight",
    "at": {
     "line": "l07",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "bedchamber",
@@ -2301,11 +2301,7 @@
   },
   {
    "name": "card",
-   "at": {
-    "line": "l08",
-    "word": 0,
-    "lead": 0.86
-   },
+   "at": 39.2,
    "set": "cosmic",
    "camera": [
     [
@@ -2355,7 +2351,7 @@
   },
   {
    "name": "loop",
-   "at": 49.56666666666667,
+   "at": 46.8,
    "loop": true
   }
  ]

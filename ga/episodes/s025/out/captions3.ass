@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.17,0:00:01.45,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Can't stop thinking about
+Dialogue: 2,0:00:01.45,0:00:03.34,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your Dad's shaking {\c&H006AD3FF}hands?{\c&H00FFFFFF}
+Dialogue: 2,0:00:03.34,0:00:05.21,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna called {\c&H006AD3FF}childhood,{\c&H00FFFFFF}
+Dialogue: 2,0:00:05.21,0:00:06.73,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}youth and {\c&H006AD3FF}old age{\c&H00FFFFFF}
+Dialogue: 2,0:00:06.73,0:00:08.32,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}stops on one {\c&H006AD3FF}journey.{\c&H00FFFFFF}
+Dialogue: 2,0:00:09.32,0:00:10.76,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The shoulders that once
+Dialogue: 2,0:00:10.76,0:00:12.52,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}carried you around.
+Dialogue: 2,0:00:12.52,0:00:13.40,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Today,
+Dialogue: 2,0:00:13.40,0:00:15.39,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}they look for support themselves.
+Dialogue: 2,0:00:15.44,0:00:17.24,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna told Arjuna…
+Dialogue: 2,0:00:17.44,0:00:18.24,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Just as the one
+Dialogue: 2,0:00:18.24,0:00:18.76,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}who dwells
+Dialogue: 2,0:00:18.76,0:00:19.88,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}in this {\c&H006AD3FF}body{\c&H00BEE7FF} goes
+Dialogue: 2,0:00:19.88,0:00:20.88,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}through {\c&H006AD3FF}childhood,{\c&H00BEE7FF}
+Dialogue: 2,0:00:20.88,0:00:22.64,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}youth and {\c&H006AD3FF}old age,{\c&H00BEE7FF}
+Dialogue: 2,0:00:22.64,0:00:24.62,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}so he receives another {\c&H006AD3FF}body.{\c&H00BEE7FF}
+Dialogue: 2,0:00:24.70,0:00:25.74,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The {\c&H006AD3FF}steady{\c&H00BEE7FF} one
+Dialogue: 2,0:00:25.74,0:00:27.59,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is not shaken by this.
+Dialogue: 2,0:00:27.72,0:00:29.09,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna doesn't say:
+Dialogue: 2,0:00:29.09,0:00:30.45,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}don't be sad.
+Dialogue: 2,0:00:30.45,0:00:31.41,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}He says:
+Dialogue: 2,0:00:31.41,0:00:32.45,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the one inside
+Dialogue: 2,0:00:32.45,0:00:33.54,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is the {\c&H006AD3FF}same.{\c&H00FFFFFF}
+Dialogue: 2,0:00:33.64,0:00:35.40,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Behind those shaking {\c&H006AD3FF}hands{\c&H00FFFFFF}
+Dialogue: 2,0:00:35.40,0:00:37.16,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is the {\c&H006AD3FF}same{\c&H00FFFFFF} person.
+Dialogue: 2,0:00:37.16,0:00:37.88,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The one who taught
+Dialogue: 2,0:00:37.88,0:00:39.08,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}you to {\c&H006AD3FF}walk.{\c&H00FFFFFF}
+Dialogue: 2,0:00:39.08,0:00:40.22,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Call him {\c&H006AD3FF}tonight.{\c&H00FFFFFF}
+Dialogue: 0,0:00:39.20,0:00:46.80,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 2.13
+Dialogue: 1,0:00:39.20,0:00:46.80,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 2.13
+Dialogue: 1,0:00:39.20,0:00:46.80,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:39.35,0:00:46.80,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।
+Dialogue: 1,0:00:39.35,0:00:46.80,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥
+Dialogue: 1,0:00:39.65,0:00:46.80,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}As the dweller in the body experienceth in the body childhood, youth, old age, so passeth he on to another body; the steadfast one grieveth not thereat.

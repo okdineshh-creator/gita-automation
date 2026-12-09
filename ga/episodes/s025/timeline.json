@@ -1,645 +1,620 @@
 {
- "duration": 50.96666666666667,
+ "duration": 48.2,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "इस बार घर गए तो पापा के हाथ काँपते दिखे? कृष्ण ने बचपन, जवानी और बुढ़ापे को एक ही सफ़र के पड़ाव बताया था।",
+   "text": "Can't stop thinking about your Dad's shaking hands? Krishna called childhood, youth and old age stops on one journey.",
    "start": 0.08,
-   "end": 8.95,
+   "end": 8.127,
    "words": [
     {
-     "text": "इस",
-     "start": 0.08,
-     "end": 0.231
+     "text": "Cant",
+     "start": 0.168,
+     "end": 0.408
     },
     {
-     "text": "बार",
-     "start": 0.311,
-     "end": 0.551
+     "text": "stop",
+     "start": 0.488,
+     "end": 0.728
     },
     {
-     "text": "घर",
-     "start": 0.791,
-     "end": 0.951
+     "text": "thinking",
+     "start": 0.888,
+     "end": 1.048
     },
     {
-     "text": "गए",
-     "start": 1.031,
-     "end": 1.271
+     "text": "about",
+     "start": 1.128,
+     "end": 1.368
     },
     {
-     "text": "तो",
-     "start": 1.351,
-     "end": 1.511
+     "text": "your",
+     "start": 1.448,
+     "end": 1.528
     },
     {
-     "text": "पापा",
-     "start": 1.911,
-     "end": 2.191
+     "text": "Dads",
+     "start": 1.568,
+     "end": 1.928
     },
     {
-     "text": "के",
-     "start": 2.231,
-     "end": 2.351
+     "text": "shaking",
+     "start": 1.968,
+     "end": 2.248
     },
     {
-     "text": "हाथ",
-     "start": 2.391,
-     "end": 2.631
+     "text": "hands",
+     "start": 2.328,
+     "end": 2.968
     },
     {
-     "text": "काँपते",
-     "start": 2.671,
-     "end": 2.991
+     "text": "Krishna",
+     "start": 3.341,
+     "end": 3.608
     },
     {
-     "text": "दिखे",
-     "start": 3.031,
-     "end": 3.591
+     "text": "called",
+     "start": 3.688,
+     "end": 4.008
     },
     {
-     "text": "कृष्ण",
-     "start": 3.898,
-     "end": 4.151
+     "text": "childhood",
+     "start": 4.328,
+     "end": 5.128
     },
     {
-     "text": "ने",
-     "start": 4.231,
-     "end": 4.391
+     "text": "youth",
+     "start": 5.208,
+     "end": 5.528
     },
     {
-     "text": "बचपन",
-     "start": 4.631,
-     "end": 5.351
+     "text": "and",
+     "start": 5.688,
+     "end": 5.848
     },
     {
-     "text": "जवानी",
-     "start": 5.431,
-     "end": 5.991
+     "text": "old",
+     "start": 5.928,
+     "end": 6.168
     },
     {
-     "text": "और",
-     "start": 6.071,
-     "end": 6.191
+     "text": "age",
+     "start": 6.248,
+     "end": 6.488
     },
     {
-     "text": "बुढ़ापे",
-     "start": 6.231,
-     "end": 6.711
+     "text": "stops",
+     "start": 6.728,
+     "end": 7.048
     },
     {
-     "text": "को",
-     "start": 6.791,
-     "end": 6.951
+     "text": "on",
+     "start": 7.128,
+     "end": 7.208
     },
     {
-     "text": "एक",
-     "start": 7.191,
-     "end": 7.351
+     "text": "one",
+     "start": 7.368,
+     "end": 7.528
     },
     {
-     "text": "ही",
-     "start": 7.391,
-     "end": 7.511
-    },
-    {
-     "text": "सफ़र",
-     "start": 7.551,
-     "end": 7.751
-    },
-    {
-     "text": "के",
-     "start": 7.831,
-     "end": 7.911
-    },
-    {
-     "text": "पड़ाव",
-     "start": 7.991,
-     "end": 8.231
-    },
-    {
-     "text": "बताया",
-     "start": 8.271,
-     "end": 8.551
-    },
-    {
-     "text": "था",
-     "start": 8.631,
-     "end": 8.95
+     "text": "journey",
+     "start": 7.608,
+     "end": 8.127
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "जो कंधे तुम्हें उठाकर घुमाते थे, आज ख़ुद सहारा ढूँढते हैं।",
-   "start": 9.19,
-   "end": 15.257,
+   "text": "The shoulders that once carried you around. Today, they look for support themselves.",
+   "start": 8.367,
+   "end": 15.196,
    "words": [
     {
-     "text": "जो",
-     "start": 10.288,
-     "end": 10.448
+     "text": "The",
+     "start": 9.319,
+     "end": 9.399
     },
     {
-     "text": "कंधे",
-     "start": 10.528,
-     "end": 10.928
+     "text": "shoulders",
+     "start": 9.559,
+     "end": 10.119
     },
     {
-     "text": "तुम्हें",
-     "start": 10.968,
-     "end": 11.248
+     "text": "that",
+     "start": 10.239,
+     "end": 10.359
     },
     {
-     "text": "उठाकर",
-     "start": 11.288,
-     "end": 11.728
+     "text": "once",
+     "start": 10.439,
+     "end": 10.679
     },
     {
-     "text": "घुमाते",
-     "start": 11.808,
-     "end": 12.208
+     "text": "carried",
+     "start": 10.759,
+     "end": 11.079
     },
     {
-     "text": "थे",
-     "start": 12.288,
-     "end": 13.168
+     "text": "you",
+     "start": 11.159,
+     "end": 11.239
     },
     {
-     "text": "आज",
-     "start": 13.248,
-     "end": 13.568
+     "text": "around",
+     "start": 11.479,
+     "end": 11.959
     },
     {
-     "text": "ख़ुद",
-     "start": 13.888,
-     "end": 14.048
+     "text": "Today",
+     "start": 12.519,
+     "end": 13.319
     },
     {
-     "text": "सहारा",
-     "start": 14.128,
-     "end": 14.448
+     "text": "they",
+     "start": 13.399,
+     "end": 13.479
     },
     {
-     "text": "ढूँढते",
-     "start": 14.528,
-     "end": 14.928
+     "text": "look",
+     "start": 13.559,
+     "end": 13.639
     },
     {
-     "text": "हैं",
-     "start": 14.968,
-     "end": 15.257
+     "text": "for",
+     "start": 13.719,
+     "end": 13.799
+    },
+    {
+     "text": "support",
+     "start": 13.879,
+     "end": 14.199
+    },
+    {
+     "text": "themselves",
+     "start": 14.239,
+     "end": 15.196
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन से कहा था…",
-   "start": 15.497,
-   "end": 17.434,
+   "text": "Krishna told Arjuna…",
+   "start": 15.436,
+   "end": 16.975,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 15.497,
-     "end": 15.815
+     "text": "Krishna",
+     "start": 15.436,
+     "end": 15.796
     },
     {
-     "text": "ने",
-     "start": 15.895,
-     "end": 16.135
+     "text": "told",
+     "start": 15.876,
+     "end": 16.116
     },
     {
-     "text": "अर्जुन",
-     "start": 16.215,
-     "end": 16.495
-    },
-    {
-     "text": "से",
-     "start": 16.535,
-     "end": 16.695
-    },
-    {
-     "text": "कहा",
-     "start": 16.735,
-     "end": 16.935
-    },
-    {
-     "text": "था",
-     "start": 17.015,
-     "end": 17.434
+     "text": "Arjuna",
+     "start": 16.276,
+     "end": 16.975
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "जैसे शरीर में रहने वाले को इसी शरीर में बचपन, जवानी और बुढ़ापा मिलता है, वैसे ही उसे दूसरा शरीर मिलता है।",
-   "start": 17.754,
-   "end": 26.106,
+   "text": "Just as the one who dwells in this body goes through childhood, youth and old age, so he receives another body.",
+   "start": 17.295,
+   "end": 24.432,
    "words": [
     {
-     "text": "जैसे",
-     "start": 17.817,
-     "end": 18.137
+     "text": "Just",
+     "start": 17.44,
+     "end": 17.6
     },
     {
-     "text": "शरीर",
-     "start": 18.177,
-     "end": 18.457
+     "text": "as",
+     "start": 17.68,
+     "end": 17.76
     },
     {
-     "text": "में",
-     "start": 18.537,
-     "end": 18.657
+     "text": "the",
+     "start": 17.8,
+     "end": 17.84
     },
     {
-     "text": "रहने",
-     "start": 18.697,
-     "end": 18.937
+     "text": "one",
+     "start": 18.0,
+     "end": 18.16
     },
     {
-     "text": "वाले",
-     "start": 19.017,
-     "end": 19.257
+     "text": "who",
+     "start": 18.24,
+     "end": 18.4
     },
     {
-     "text": "को",
-     "start": 19.337,
-     "end": 19.657
+     "text": "dwells",
+     "start": 18.44,
+     "end": 18.72
     },
     {
-     "text": "इसी",
-     "start": 19.737,
-     "end": 19.977
+     "text": "in",
+     "start": 18.76,
+     "end": 18.8
     },
     {
-     "text": "शरीर",
-     "start": 20.057,
-     "end": 20.297
+     "text": "this",
+     "start": 18.88,
+     "end": 19.04
     },
     {
-     "text": "में",
-     "start": 20.457,
-     "end": 20.697
+     "text": "body",
+     "start": 19.12,
+     "end": 19.52
     },
     {
-     "text": "बचपन",
-     "start": 20.777,
-     "end": 21.377
+     "text": "goes",
+     "start": 19.56,
+     "end": 19.76
     },
     {
-     "text": "जवानी",
-     "start": 21.417,
-     "end": 21.977
+     "text": "through",
+     "start": 19.88,
+     "end": 20.0
     },
     {
-     "text": "और",
-     "start": 22.057,
-     "end": 22.217
+     "text": "childhood",
+     "start": 20.16,
+     "end": 20.8
     },
     {
-     "text": "बुढ़ापा",
-     "start": 22.244,
-     "end": 22.617
+     "text": "youth",
+     "start": 20.88,
+     "end": 21.28
     },
     {
-     "text": "मिलता",
-     "start": 22.657,
-     "end": 22.977
+     "text": "and",
+     "start": 21.4,
+     "end": 21.52
     },
     {
-     "text": "है",
-     "start": 23.017,
-     "end": 23.657
+     "text": "old",
+     "start": 21.6,
+     "end": 21.76
     },
     {
-     "text": "वैसे",
-     "start": 23.804,
-     "end": 24.097
+     "text": "age",
+     "start": 21.84,
+     "end": 22.56
     },
     {
-     "text": "ही",
-     "start": 24.137,
-     "end": 24.377
+     "text": "so",
+     "start": 22.64,
+     "end": 22.88
     },
     {
-     "text": "उसे",
-     "start": 24.417,
-     "end": 24.777
+     "text": "he",
+     "start": 22.96,
+     "end": 23.04
     },
     {
-     "text": "दूसरा",
-     "start": 24.817,
-     "end": 25.137
+     "text": "receives",
+     "start": 23.12,
+     "end": 23.6
     },
     {
-     "text": "शरीर",
-     "start": 25.177,
-     "end": 25.417
+     "text": "another",
+     "start": 23.76,
+     "end": 23.92
     },
     {
-     "text": "मिलता",
-     "start": 25.497,
-     "end": 25.777
-    },
-    {
-     "text": "है",
-     "start": 25.817,
-     "end": 26.106
+     "text": "body",
+     "start": 24.0,
+     "end": 24.432
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "धीर इंसान इससे विचलित नहीं होता।",
-   "start": 26.346,
-   "end": 28.857,
+   "text": "The steady one is not shaken by this.",
+   "start": 24.672,
+   "end": 27.323,
    "words": [
     {
-     "text": "धीर",
-     "start": 26.546,
-     "end": 26.666
+     "text": "The",
+     "start": 24.704,
+     "end": 24.784
     },
     {
-     "text": "इंसान",
-     "start": 26.706,
-     "end": 27.266
+     "text": "steady",
+     "start": 24.864,
+     "end": 25.184
     },
     {
-     "text": "इससे",
-     "start": 27.346,
-     "end": 27.586
+     "text": "one",
+     "start": 25.264,
+     "end": 25.504
     },
     {
-     "text": "विचलित",
-     "start": 27.626,
-     "end": 28.026
+     "text": "is",
+     "start": 25.744,
+     "end": 25.904
     },
     {
-     "text": "नहीं",
-     "start": 28.066,
-     "end": 28.306
+     "text": "not",
+     "start": 26.024,
+     "end": 26.144
     },
     {
-     "text": "होता",
-     "start": 28.359,
-     "end": 28.857
+     "text": "shaken",
+     "start": 26.224,
+     "end": 26.544
+    },
+    {
+     "text": "by",
+     "start": 26.624,
+     "end": 26.784
+    },
+    {
+     "text": "this",
+     "start": 26.944,
+     "end": 27.323
     }
    ]
   },
   {
    "id": "l06",
    "who": "N",
-   "text": "कृष्ण ये नहीं कहते कि दुखी मत हो। वो कहते हैं: अंदर वाला वही है।",
-   "start": 29.177,
-   "end": 35.535,
+   "text": "Krishna doesn't say: don't be sad. He says: the one inside is the same.",
+   "start": 27.643,
+   "end": 33.35,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 29.186,
-     "end": 29.586
+     "text": "Krishna",
+     "start": 27.718,
+     "end": 28.054
     },
     {
-     "text": "ये",
-     "start": 29.986,
-     "end": 30.146
+     "text": "doesnt",
+     "start": 28.174,
+     "end": 28.454
     },
     {
-     "text": "नहीं",
-     "start": 30.226,
-     "end": 30.426
+     "text": "say",
+     "start": 28.614,
+     "end": 28.934
     },
     {
-     "text": "कहते",
-     "start": 30.466,
-     "end": 30.866
+     "text": "dont",
+     "start": 29.094,
+     "end": 29.334
     },
     {
-     "text": "कि",
-     "start": 30.946,
-     "end": 31.106
+     "text": "be",
+     "start": 29.414,
+     "end": 29.494
     },
     {
-     "text": "दुखी",
-     "start": 31.266,
-     "end": 31.506
+     "text": "sad",
+     "start": 29.574,
+     "end": 30.374
     },
     {
-     "text": "मत",
-     "start": 31.586,
-     "end": 31.746
+     "text": "He",
+     "start": 30.454,
+     "end": 30.534
     },
     {
-     "text": "हो",
-     "start": 31.826,
-     "end": 32.066
+     "text": "says",
+     "start": 30.614,
+     "end": 31.334
     },
     {
-     "text": "वो",
-     "start": 32.613,
-     "end": 32.706
+     "text": "the",
+     "start": 31.414,
+     "end": 31.494
     },
     {
-     "text": "कहते",
-     "start": 32.786,
-     "end": 33.106
+     "text": "one",
+     "start": 31.574,
+     "end": 31.654
     },
     {
-     "text": "हैं",
-     "start": 33.186,
-     "end": 33.706
+     "text": "inside",
+     "start": 32.014,
+     "end": 32.374
     },
     {
-     "text": "अंदर",
-     "start": 33.986,
-     "end": 34.306
+     "text": "is",
+     "start": 32.454,
+     "end": 32.534
     },
     {
-     "text": "वाला",
-     "start": 34.386,
-     "end": 34.706
+     "text": "the",
+     "start": 32.614,
+     "end": 32.774
     },
     {
-     "text": "वही",
-     "start": 34.866,
-     "end": 35.106
-    },
-    {
-     "text": "है",
-     "start": 35.186,
-     "end": 35.535
+     "text": "same",
+     "start": 32.974,
+     "end": 33.35
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "काँपते हाथों के पीछे वही इंसान है, जिसने तुम्हें चलना सिखाया। आज रात फ़ोन करो।",
-   "start": 35.775,
-   "end": 42.535,
+   "text": "Behind those shaking hands is the same person. The one who taught you to walk. Call him tonight.",
+   "start": 33.59,
+   "end": 40.03,
    "words": [
     {
-     "text": "काँपते",
-     "start": 35.851,
-     "end": 36.198
+     "text": "Behind",
+     "start": 33.636,
+     "end": 33.956
     },
     {
-     "text": "हाथों",
-     "start": 36.278,
-     "end": 36.598
+     "text": "those",
+     "start": 34.036,
+     "end": 34.276
     },
     {
-     "text": "के",
-     "start": 36.638,
-     "end": 36.758
+     "text": "shaking",
+     "start": 34.356,
+     "end": 34.756
     },
     {
-     "text": "पीछे",
-     "start": 36.838,
-     "end": 37.238
+     "text": "hands",
+     "start": 34.836,
+     "end": 35.316
     },
     {
-     "text": "वही",
-     "start": 37.398,
-     "end": 37.638
+     "text": "is",
+     "start": 35.396,
+     "end": 35.476
     },
     {
-     "text": "इंसान",
-     "start": 37.678,
-     "end": 38.118
+     "text": "the",
+     "start": 35.596,
+     "end": 35.716
     },
     {
-     "text": "है",
-     "start": 38.198,
-     "end": 38.638
+     "text": "same",
+     "start": 35.876,
+     "end": 36.036
     },
     {
-     "text": "जिसने",
-     "start": 38.918,
-     "end": 39.158
+     "text": "person",
+     "start": 36.116,
+     "end": 36.876
     },
     {
-     "text": "तुम्हें",
-     "start": 39.238,
-     "end": 39.478
+     "text": "The",
+     "start": 37.156,
+     "end": 37.236
     },
     {
-     "text": "चलना",
-     "start": 39.558,
-     "end": 39.798
+     "text": "one",
+     "start": 37.316,
+     "end": 37.476
     },
     {
-     "text": "सिखाया",
-     "start": 39.878,
-     "end": 40.678
+     "text": "who",
+     "start": 37.556,
+     "end": 37.636
     },
     {
-     "text": "आज",
-     "start": 41.078,
-     "end": 41.278
+     "text": "taught",
+     "start": 37.676,
+     "end": 37.796
     },
     {
-     "text": "रात",
-     "start": 41.318,
-     "end": 41.798
+     "text": "you",
+     "start": 37.876,
+     "end": 37.956
     },
     {
-     "text": "फ़ोन",
-     "start": 41.878,
-     "end": 42.118
+     "text": "to",
+     "start": 38.036,
+     "end": 38.116
     },
     {
-     "text": "करो",
-     "start": 42.158,
-     "end": 42.535
+     "text": "walk",
+     "start": 38.196,
+     "end": 38.756
+    },
+    {
+     "text": "Call",
+     "start": 39.076,
+     "end": 39.236
+    },
+    {
+     "text": "him",
+     "start": 39.316,
+     "end": 39.396
+    },
+    {
+     "text": "tonight",
+     "start": 39.516,
+     "end": 40.03
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक तेरह। और अगली बार घर जाओ, तो वो हाथ थाम लेना।",
-   "start": 42.775,
-   "end": 49.392,
+   "text": "Gita, chapter two, verse thirteen. And next time you're home, hold Dad's hands.",
+   "start": 40.27,
+   "end": 46.082,
    "words": [
     {
-     "text": "गीता",
-     "start": 42.819,
-     "end": 43.299
+     "text": "Gita",
+     "start": 40.322,
+     "end": 40.922
     },
     {
-     "text": "अध्याय",
-     "start": 43.699,
-     "end": 44.099
+     "text": "chapter",
+     "start": 41.122,
+     "end": 41.442
     },
     {
-     "text": "दो",
-     "start": 44.179,
-     "end": 44.619
+     "text": "two",
+     "start": 41.522,
+     "end": 41.922
     },
     {
-     "text": "श्लोक",
-     "start": 44.819,
-     "end": 45.139
+     "text": "verse",
+     "start": 42.082,
+     "end": 42.322
     },
     {
-     "text": "तेरह",
-     "start": 45.299,
-     "end": 45.699
+     "text": "thirteen",
+     "start": 42.362,
+     "end": 43.042
     },
     {
-     "text": "और",
-     "start": 46.312,
-     "end": 46.379
+     "text": "And",
+     "start": 43.415,
+     "end": 43.442
     },
     {
-     "text": "अगली",
-     "start": 46.419,
-     "end": 46.659
+     "text": "next",
+     "start": 43.522,
+     "end": 43.682
     },
     {
-     "text": "बार",
-     "start": 46.739,
-     "end": 46.899
+     "text": "time",
+     "start": 43.802,
+     "end": 43.922
     },
     {
-     "text": "घर",
-     "start": 46.979,
-     "end": 47.139
+     "text": "youre",
+     "start": 43.962,
+     "end": 44.082
     },
     {
-     "text": "जाओ",
-     "start": 47.219,
-     "end": 47.859
+     "text": "home",
+     "start": 44.162,
+     "end": 44.802
     },
     {
-     "text": "तो",
-     "start": 47.899,
-     "end": 48.019
+     "text": "hold",
+     "start": 44.882,
+     "end": 45.122
     },
     {
-     "text": "वो",
-     "start": 48.059,
-     "end": 48.179
+     "text": "Dads",
+     "start": 45.162,
+     "end": 45.442
     },
     {
-     "text": "हाथ",
-     "start": 48.259,
-     "end": 48.579
-    },
-    {
-     "text": "थाम",
-     "start": 48.659,
-     "end": 48.899
-    },
-    {
-     "text": "लेना",
-     "start": 48.979,
-     "end": 49.392
+     "text": "hands",
+     "start": 45.522,
+     "end": 46.082
     }
    ]
   }
