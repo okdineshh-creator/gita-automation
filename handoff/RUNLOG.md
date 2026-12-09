@@ -27,3 +27,4 @@
 - Wrong: verify_voice.py crashes in a fresh venv (faster-whisper 1.2.1 vs av 19: 'metadata_errors'); one builder pinned av<16 in .venv, others used wrappers -> setup_session.sh should pin "av<16". Parallel large-Whisper checks OOM on 7 GB.
 - Minor: s034/s036 run 47.7 s (just under 48 s target); s036 card ~7.3 s may need card_fix.py; idea-objects weak against gold_army/seaside suns.
 - 2026-12-09 20:50 IST main chat: setup_session.sh now pins "av<16" (fixes the verify_voice crash with faster-whisper 1.2.1 that tonight's producer reported; resolves to av 15.1.0).
+- 2026-12-09 22:10 IST main chat: YouTube posting restored through YouTube Studio in Claude's built-in browser. s003 public; s004-s022 scheduled natively (9-11 Dec). See handoff/HANDOFF_GITA_2026-12-09_2210_YOUTUBE_STUDIO.md.
