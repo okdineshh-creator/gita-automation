@@ -271,7 +271,7 @@
    "name": "arjuna asked",
    "at": {
     "line": "l01",
-    "word": 11,
+    "word": 8,
     "lead": 0.06
    },
    "set": "split",
@@ -342,7 +342,7 @@
    "name": "steady mind",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 12,
     "lead": 0.06
    },
    "set": "split",
@@ -504,7 +504,7 @@
    "name": "lights up",
    "at": {
     "line": "l02",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -567,7 +567,7 @@
    "name": "look away",
    "at": {
     "line": "l02",
-    "word": 8,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -799,7 +799,7 @@
    "name": "ask medium",
    "at": {
     "line": "l03",
-    "word": 5,
+    "word": 6,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -879,7 +879,7 @@
    "name": "krishna listens",
    "at": {
     "line": "l03",
-    "word": 14,
+    "word": 15,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -953,7 +953,7 @@
    "name": "sit walk",
    "at": {
     "line": "l03",
-    "word": 18,
+    "word": 19,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1105,7 +1105,7 @@
    "name": "himself",
    "at": {
     "line": "l04",
-    "word": 11,
+    "word": 8,
     "lead": 0.06
    },
    "set": "split",
@@ -1228,7 +1228,7 @@
    "name": "gives up",
    "at": {
     "line": "l05",
-    "word": 3,
+    "word": 8,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1376,7 +1376,7 @@
    "name": "content",
    "at": {
     "line": "l05",
-    "word": 18,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1443,7 +1443,7 @@
    "name": "called steady",
    "at": {
     "line": "l05",
-    "word": 21,
+    "word": 20,
     "lead": 0.06
    },
    "set": "split",
@@ -1595,7 +1595,7 @@
    "name": "burns inside",
    "at": {
     "line": "l06",
-    "word": 7,
+    "word": 8,
     "lead": 0.06
    },
    "set": "split",
@@ -1657,7 +1657,7 @@
    "name": "looks or not",
    "at": {
     "line": "l06",
-    "word": 11,
+    "word": 12,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1718,7 +1718,7 @@
   },
   {
    "name": "card",
-   "at": 50.3,
+   "at": 46.233333333333334,
    "set": "cosmic",
    "camera": [
     [
@@ -1768,7 +1768,7 @@
   },
   {
    "name": "loop",
-   "at": 57.9,
+   "at": 53.833333333333336,
    "loop": true
   }
  ]
