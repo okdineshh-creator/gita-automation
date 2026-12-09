@@ -82,7 +82,7 @@
    "name": "small",
    "at": {
     "line": "l01",
-    "word": 4,
+    "word": 7,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -147,7 +147,7 @@
    "name": "krishna called",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 13,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -195,7 +195,7 @@
    "name": "dangerous",
    "at": {
     "line": "l01",
-    "word": 15,
+    "word": 17,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -412,7 +412,7 @@
    "name": "own path",
    "at": {
     "line": "l02",
-    "word": 9,
+    "word": 10,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -477,7 +477,7 @@
    "name": "dull",
    "at": {
     "line": "l02",
-    "word": 12,
+    "word": 17,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -606,7 +606,7 @@
    "name": "reach",
    "at": {
     "line": "l03",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -729,7 +729,7 @@
    "name": "empty face",
    "at": {
     "line": "l03",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -907,7 +907,7 @@
    "name": "flaws",
    "at": {
     "line": "l05",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -954,7 +954,7 @@
    "name": "better",
    "at": {
     "line": "l05",
-    "word": 6,
+    "word": 9,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -1020,7 +1020,7 @@
    "name": "done well",
    "at": {
     "line": "l05",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "dwaraka",
@@ -1166,7 +1166,7 @@
    "name": "danger",
    "at": {
     "line": "l06",
-    "word": 3,
+    "word": 2,
     "lead": 0.06
    },
    "set": "forest_clearing",
@@ -1352,7 +1352,7 @@
    "name": "yours",
    "at": {
     "line": "l07",
-    "word": 10,
+    "word": 11,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1478,7 +1478,7 @@
    "name": "one step",
    "at": {
     "line": "l08",
-    "word": 7,
+    "word": 6,
     "lead": 0.06
    },
    "set": "gold_army",
@@ -1716,7 +1716,7 @@
   },
   {
    "name": "loop",
-   "at": 54.233333333333334,
+   "at": 51.03333333333333,
    "loop": true
   }
  ]

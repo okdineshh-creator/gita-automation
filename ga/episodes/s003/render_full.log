@@ -97,3 +97,33 @@ shot 26 card a                      211 fr 0.845s/fr black=0 pops=0 still=0
 shot 28 loop                         84 fr 0.742s/fr black=0 pops=0 still=0
 shot 27 card b                      292 fr 0.784s/fr black=0 pops=0 still=0
 joined -> /home/claude/gita/src/ga/episodes/s003/picture3.mp4 | shots needing a look: none
+28 shots, 28 to render, 0 reused
+shot 08 dull                         48 fr 0.47s/fr black=0 pops=0 still=0
+shot 09 grab                         51 fr 0.469s/fr black=0 pops=0 still=0
+shot 11 empty                        43 fr 0.551s/fr black=0 pops=0 still=0
+shot 06 praise                      120 fr 0.494s/fr black=0 pops=0 still=0
+shot 10 reach                       113 fr 0.529s/fr black=0 pops=0 still=0
+shot 12 empty face                   72 fr 0.542s/fr black=0 pops=0 still=0
+shot 07 own path                    111 fr 0.585s/fr black=0 pops=0 still=0
+shot 02 small                       132 fr 0.5s/fr black=0 pops=0 still=0
+shot 04 dangerous                   121 fr 0.577s/fr black=0 pops=0 still=0
+shot 05 his car                     141 fr 0.497s/fr black=0 pops=0 still=0
+shot 03 krishna called               74 fr 0.945s/fr black=0 pops=0 still=0
+shot 01 court                       182 fr 0.514s/fr black=0 pops=0 still=0
+shot 16 better                       50 fr 0.632s/fr black=0 pops=0 still=0
+shot 17 done well                    63 fr 0.686s/fr black=0 pops=0 still=0
+shot 15 flaws                       118 fr 0.727s/fr black=0 pops=0 still=0
+shot 18 anothers                     95 fr 0.881s/fr black=0 pops=0 still=0
+shot 22 yours                        72 fr 0.919s/fr black=0 pops=0 still=0
+shot 21 your road                   108 fr 0.867s/fr black=0 pops=0 still=0
+shot 14 own dharma                   81 fr 1.476s/fr black=0 pops=0 still=0
+shot 20 his road                    165 fr 0.841s/fr black=0 pops=0 still=0
+shot 19 danger                      107 fr 1.561s/fr black=0 pops=0 still=0
+shot 25 real win                     92 fr 0.995s/fr black=0 pops=0 still=0
+shot 28 loop                         84 fr 0.912s/fr black=0 pops=0 still=0
+shot 24 one step                    125 fr 1.072s/fr black=0 pops=0 still=0
+shot 23 copying                     172 fr 0.872s/fr black=0 pops=0 still=0
+shot 13 told                        151 fr 1.36s/fr black=0 pops=0 still=0
+shot 26 card a                      217 fr 0.623s/fr black=0 pops=0 still=0
+shot 27 card b                      238 fr 0.539s/fr black=0 pops=0 still=0
+joined -> /private/tmp/claude-501/s/380313010667/scratchpad/ga/gita-automation/ga/episodes/s003/picture3.mp4 | shots needing a look: none

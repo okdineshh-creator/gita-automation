@@ -1,27 +1,27 @@
 {
  "l01": [
   [
-   "Heard your friend's salary,",
+   "Still earning only half",
    0
   ],
   [
-   "and your own life",
+   "your friend's salary?",
    4
   ],
   [
-   "started to feel small?",
+   "And your own life",
    7
   ],
   [
-   "Krishna called",
-   10
+   "feels small?",
+   11
   ],
   [
-   "this road",
-   12
+   "Krishna calls",
+   13
   ],
   [
-   "dangerous.",
+   "this a dangerous road.",
    15
   ]
  ],
@@ -31,20 +31,24 @@
    0
   ],
   [
-   "his house,",
+   "his house.",
    2
   ],
   [
-   "all the praise for him…",
+   "All the praise goes",
    4
   ],
   [
-   "and your own path",
-   9
+   "to him.",
+   8
+  ],
+  [
+   "And your own road",
+   10
   ],
   [
    "starts to look dull.",
-   12
+   14
   ]
  ],
  "l03": [
@@ -53,26 +57,22 @@
    0
   ],
   [
-   "his road for yourself…",
-   3
+   "his road for yourself.",
+   4
   ],
   [
-   "but your hands",
+   "But your hands come",
    8
   ],
   [
-   "come up empty.",
-   10
+   "up empty.",
+   12
   ]
  ],
  "l04": [
   [
-   "Krishna told Arjuna",
+   "Krishna told Arjuna plainly:",
    0
-  ],
-  [
-   "plainly:",
-   4
   ]
  ],
  "l05": [
@@ -82,14 +82,14 @@
   ],
   [
    "flaws and all,",
-   2
+   3
   ],
   [
-   "is better than another's dharma",
+   "is better than another's",
    6
   ],
   [
-   "done well.",
+   "dharma done well.",
    10
   ]
  ],
@@ -100,47 +100,47 @@
   ],
   [
    "is full of danger.",
-   3
+   2
   ]
  ],
  "l07": [
   [
-   "So,",
+   "So his salary",
    0
-  ],
-  [
-   "his salary",
-   1
   ],
   [
    "is his road.",
    3
   ],
   [
-   "Your road,",
+   "Your road may be",
    6
   ],
   [
-   "unfinished maybe…",
-   8
+   "unfinished…",
+   10
   ],
   [
    "but it's yours.",
-   10
+   11
   ]
  ],
  "l08": [
   [
-   "Copying him",
+   "Copying him is nothing",
    0
   ],
   [
-   "is nothing but fear.",
-   3
+   "but fear.",
+   4
   ],
   [
-   "One step on your own road…",
-   7
+   "One step",
+   6
+  ],
+  [
+   "on your own road…",
+   8
   ],
   [
    "that's the real win.",
@@ -153,12 +153,16 @@
    0
   ],
   [
-   "Next time you hear a salary…",
+   "Next time you hear",
    5
   ],
   [
+   "a friend's salary…",
+   9
+  ],
+  [
    "remember your own road.",
-   11
+   12
   ]
  ]
 }

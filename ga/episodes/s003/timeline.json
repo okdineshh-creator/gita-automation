@@ -1,689 +1,684 @@
 {
- "duration": 55.63333333333333,
+ "duration": 52.43333333333333,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "दोस्त की सैलरी सुनी, और अपनी ज़िंदगी छोटी लगने लगी? कृष्ण ने इस रास्ते को ख़तरनाक कहा था।",
+   "text": "Still earning only half your friend's salary? And your own life feels small? Krishna calls this a dangerous road.",
    "start": 0.08,
-   "end": 7.871,
+   "end": 7.561,
    "words": [
     {
-     "text": "दोस्त",
-     "start": 0.233,
-     "end": 0.473
+     "text": "Still",
+     "start": 0.206,
+     "end": 0.526
     },
     {
-     "text": "की",
-     "start": 0.513,
-     "end": 0.633
+     "text": "earning",
+     "start": 0.606,
+     "end": 0.926
     },
     {
-     "text": "सैलरी",
-     "start": 0.713,
-     "end": 1.033
+     "text": "only",
+     "start": 1.086,
+     "end": 1.246
     },
     {
-     "text": "सुनी",
-     "start": 1.113,
-     "end": 1.713
+     "text": "half",
+     "start": 1.326,
+     "end": 1.566
     },
     {
-     "text": "और",
-     "start": 2.593,
-     "end": 2.713
+     "text": "your",
+     "start": 1.646,
+     "end": 1.726
     },
     {
-     "text": "अपनी",
-     "start": 2.753,
-     "end": 2.953
+     "text": "friends",
+     "start": 1.846,
+     "end": 2.046
     },
     {
-     "text": "ज़िंदगी",
-     "start": 3.033,
-     "end": 3.513
+     "text": "salary",
+     "start": 2.286,
+     "end": 2.806
     },
     {
-     "text": "छोटी",
-     "start": 3.753,
-     "end": 3.993
+     "text": "And",
+     "start": 3.086,
+     "end": 3.246
     },
     {
-     "text": "लगने",
-     "start": 4.073,
-     "end": 4.313
+     "text": "your",
+     "start": 3.326,
+     "end": 3.406
     },
     {
-     "text": "लगी",
-     "start": 4.353,
-     "end": 5.033
+     "text": "own",
+     "start": 3.486,
+     "end": 3.646
     },
     {
-     "text": "कृष्ण",
-     "start": 5.102,
-     "end": 5.353
+     "text": "life",
+     "start": 3.766,
+     "end": 3.886
     },
     {
-     "text": "ने",
-     "start": 5.433,
-     "end": 5.673
+     "text": "feels",
+     "start": 3.966,
+     "end": 4.206
     },
     {
-     "text": "इस",
-     "start": 5.753,
-     "end": 5.913
+     "text": "small",
+     "start": 4.406,
+     "end": 4.886
     },
     {
-     "text": "रास्ते",
-     "start": 5.953,
-     "end": 6.313
+     "text": "Krishna",
+     "start": 5.299,
+     "end": 5.566
     },
     {
-     "text": "को",
-     "start": 6.393,
-     "end": 6.633
+     "text": "calls",
+     "start": 5.566,
+     "end": 5.806
     },
     {
-     "text": "ख़तरनाक",
-     "start": 6.673,
-     "end": 7.193
+     "text": "this",
+     "start": 5.966,
+     "end": 6.286
     },
     {
-     "text": "कहा",
-     "start": 7.273,
-     "end": 7.433
+     "text": "a",
+     "start": 6.366,
+     "end": 6.446
     },
     {
-     "text": "था",
-     "start": 7.513,
-     "end": 7.871
+     "text": "dangerous",
+     "start": 6.526,
+     "end": 7.006
+    },
+    {
+     "text": "road",
+     "start": 7.086,
+     "end": 7.561
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "उसकी गाड़ी, उसका घर, सबकी तारीफ़ उसी के लिए… और अपना रास्ता फीका लगने लगता है।",
-   "start": 8.111,
-   "end": 15.869,
+   "text": "His car, his house. All the praise goes to him. And your own road starts to look dull.",
+   "start": 7.801,
+   "end": 15.283,
    "words": [
     {
-     "text": "उसकी",
-     "start": 8.139,
-     "end": 8.459
+     "text": "His",
+     "start": 8.538,
+     "end": 8.658
     },
     {
-     "text": "गाड़ी",
-     "start": 8.539,
-     "end": 9.179
+     "text": "car",
+     "start": 8.738,
+     "end": 9.458
     },
     {
-     "text": "उसका",
-     "start": 9.219,
-     "end": 9.499
+     "text": "his",
+     "start": 9.578,
+     "end": 9.698
     },
     {
-     "text": "घर",
-     "start": 9.659,
-     "end": 10.299
+     "text": "house",
+     "start": 9.778,
+     "end": 10.618
     },
     {
-     "text": "सबकी",
-     "start": 10.379,
-     "end": 10.699
+     "text": "All",
+     "start": 10.898,
+     "end": 11.138
     },
     {
-     "text": "तारीफ़",
-     "start": 10.779,
-     "end": 11.152
+     "text": "the",
+     "start": 11.178,
+     "end": 11.218
     },
     {
-     "text": "उसी",
-     "start": 11.179,
-     "end": 11.419
+     "text": "praise",
+     "start": 11.298,
+     "end": 11.538
     },
     {
-     "text": "के",
-     "start": 11.499,
-     "end": 11.579
+     "text": "goes",
+     "start": 11.618,
+     "end": 11.858
     },
     {
-     "text": "लिए",
-     "start": 11.659,
-     "end": 12.059
+     "text": "to",
+     "start": 11.898,
+     "end": 11.938
     },
     {
-     "text": "और",
-     "start": 13.459,
-     "end": 13.539
+     "text": "him",
+     "start": 12.018,
+     "end": 12.818
     },
     {
-     "text": "अपना",
-     "start": 13.579,
-     "end": 13.859
+     "text": "And",
+     "start": 12.898,
+     "end": 12.978
     },
     {
-     "text": "रास्ता",
-     "start": 13.899,
-     "end": 14.299
+     "text": "your",
+     "start": 13.098,
+     "end": 13.218
     },
     {
-     "text": "फीका",
-     "start": 14.619,
-     "end": 14.939
+     "text": "own",
+     "start": 13.298,
+     "end": 13.538
     },
     {
-     "text": "लगने",
-     "start": 14.979,
-     "end": 15.219
+     "text": "road",
+     "start": 13.618,
+     "end": 13.938
     },
     {
-     "text": "लगता",
-     "start": 15.259,
-     "end": 15.539
+     "text": "starts",
+     "start": 14.018,
+     "end": 14.338
     },
     {
-     "text": "है",
-     "start": 15.579,
-     "end": 15.869
+     "text": "to",
+     "start": 14.378,
+     "end": 14.418
+    },
+    {
+     "text": "look",
+     "start": 14.498,
+     "end": 14.658
+    },
+    {
+     "text": "dull",
+     "start": 14.738,
+     "end": 15.283
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "मन करता है — उसी की राह पकड़ लूँ… पर हाथ कुछ नहीं आता।",
-   "start": 16.109,
-   "end": 20.789,
+   "text": "You want to grab his road for yourself. But your hands come up empty.",
+   "start": 15.523,
+   "end": 19.958,
    "words": [
     {
-     "text": "मन",
-     "start": 16.131,
-     "end": 16.291
+     "text": "You",
+     "start": 15.549,
+     "end": 15.709
     },
     {
-     "text": "करता",
-     "start": 16.371,
-     "end": 16.691
+     "text": "want",
+     "start": 15.789,
+     "end": 15.869
     },
     {
-     "text": "है",
-     "start": 16.771,
-     "end": 16.931
+     "text": "to",
+     "start": 15.949,
+     "end": 16.029
     },
     {
-     "text": "उसी",
-     "start": 17.491,
-     "end": 17.731
+     "text": "grab",
+     "start": 16.149,
+     "end": 16.269
     },
     {
-     "text": "की",
-     "start": 17.811,
-     "end": 17.891
+     "text": "his",
+     "start": 16.389,
+     "end": 16.509
     },
     {
-     "text": "राह",
-     "start": 17.931,
-     "end": 18.091
+     "text": "road",
+     "start": 16.629,
+     "end": 16.749
     },
     {
-     "text": "पकड़",
-     "start": 18.131,
-     "end": 18.424
+     "text": "for",
+     "start": 16.829,
+     "end": 16.909
     },
     {
-     "text": "लूँ",
-     "start": 18.451,
-     "end": 18.691
+     "text": "yourself",
+     "start": 17.029,
+     "end": 18.149
     },
     {
-     "text": "पर",
-     "start": 19.24,
-     "end": 19.331
+     "text": "But",
+     "start": 18.269,
+     "end": 18.349
     },
     {
-     "text": "हाथ",
-     "start": 19.411,
-     "end": 19.731
+     "text": "your",
+     "start": 18.429,
+     "end": 18.589
     },
     {
-     "text": "कुछ",
-     "start": 19.811,
-     "end": 19.971
+     "text": "hands",
+     "start": 18.749,
+     "end": 18.909
     },
     {
-     "text": "नहीं",
-     "start": 20.051,
-     "end": 20.211
+     "text": "come",
+     "start": 18.989,
+     "end": 19.069
     },
     {
-     "text": "आता",
-     "start": 20.291,
-     "end": 20.789
+     "text": "up",
+     "start": 19.149,
+     "end": 19.309
+    },
+    {
+     "text": "empty",
+     "start": 19.389,
+     "end": 19.958
     }
    ]
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन से साफ़ कहा था —",
-   "start": 21.029,
-   "end": 23.422,
+   "text": "Krishna told Arjuna plainly:",
+   "start": 20.198,
+   "end": 22.274,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 21.102,
-     "end": 21.358
+     "text": "Krishna",
+     "start": 20.198,
+     "end": 20.56
     },
     {
-     "text": "ने",
-     "start": 21.438,
-     "end": 21.598
+     "text": "told",
+     "start": 20.64,
+     "end": 20.88
     },
     {
-     "text": "अर्जुन",
-     "start": 21.678,
-     "end": 21.998
+     "text": "Arjuna",
+     "start": 20.96,
+     "end": 21.44
     },
     {
-     "text": "से",
-     "start": 22.078,
-     "end": 22.318
-    },
-    {
-     "text": "साफ़",
-     "start": 22.398,
-     "end": 22.718
-    },
-    {
-     "text": "कहा",
-     "start": 22.758,
-     "end": 22.958
-    },
-    {
-     "text": "था",
-     "start": 23.038,
-     "end": 23.198
+     "text": "plainly",
+     "start": 21.6,
+     "end": 22.274
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "अपना धर्म, कमियों के साथ भी, दूसरे के अच्छे से निभाए धर्म से बेहतर है।",
-   "start": 23.742,
-   "end": 29.43,
+   "text": "Your own dharma, flaws and all, is better than another's dharma done well.",
+   "start": 22.594,
+   "end": 27.662,
    "words": [
     {
-     "text": "अपना",
-     "start": 23.776,
-     "end": 24.056
+     "text": "Your",
+     "start": 22.702,
+     "end": 22.942
     },
     {
-     "text": "धर्म",
-     "start": 24.096,
-     "end": 24.976
+     "text": "own",
+     "start": 23.022,
+     "end": 23.182
     },
     {
-     "text": "कमियों",
-     "start": 25.056,
-     "end": 25.376
+     "text": "dharma",
+     "start": 23.262,
+     "end": 23.902
     },
     {
-     "text": "के",
-     "start": 25.416,
-     "end": 25.496
+     "text": "flaws",
+     "start": 24.062,
+     "end": 24.382
     },
     {
-     "text": "साथ",
-     "start": 25.536,
-     "end": 25.776
+     "text": "and",
+     "start": 24.462,
+     "end": 24.542
     },
     {
-     "text": "भी",
-     "start": 25.856,
-     "end": 26.256
+     "text": "all",
+     "start": 24.662,
+     "end": 25.102
     },
     {
-     "text": "दूसरे",
-     "start": 26.576,
-     "end": 26.976
+     "text": "is",
+     "start": 25.222,
+     "end": 25.342
     },
     {
-     "text": "के",
-     "start": 27.056,
-     "end": 27.216
+     "text": "better",
+     "start": 25.462,
+     "end": 25.582
     },
     {
-     "text": "अच्छे",
-     "start": 27.296,
-     "end": 27.616
+     "text": "than",
+     "start": 25.662,
+     "end": 25.822
     },
     {
-     "text": "से",
-     "start": 27.696,
-     "end": 27.776
+     "text": "anothers",
+     "start": 26.022,
+     "end": 26.302
     },
     {
-     "text": "निभाए",
-     "start": 27.816,
-     "end": 28.176
+     "text": "dharma",
+     "start": 26.382,
+     "end": 26.702
     },
     {
-     "text": "धर्म",
-     "start": 28.256,
-     "end": 28.496
+     "text": "done",
+     "start": 26.862,
+     "end": 27.022
     },
     {
-     "text": "से",
-     "start": 28.536,
-     "end": 28.656
-    },
-    {
-     "text": "बेहतर",
-     "start": 28.736,
-     "end": 29.056
-    },
-    {
-     "text": "है",
-     "start": 29.096,
-     "end": 29.43
+     "text": "well",
+     "start": 27.182,
+     "end": 27.662
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "दूसरे का धर्म… भय से भरा है।",
-   "start": 29.67,
-   "end": 32.79,
+   "text": "Another's dharma… is full of danger.",
+   "start": 27.902,
+   "end": 30.892,
    "words": [
     {
-     "text": "दूसरे",
-     "start": 29.763,
-     "end": 30.083
+     "text": "Anothers",
+     "start": 27.902,
+     "end": 28.341
     },
     {
-     "text": "का",
-     "start": 30.163,
-     "end": 30.283
+     "text": "dharma",
+     "start": 28.421,
+     "end": 29.381
     },
     {
-     "text": "धर्म",
-     "start": 30.323,
-     "end": 31.123
+     "text": "is",
+     "start": 29.501,
+     "end": 29.621
     },
     {
-     "text": "भय",
-     "start": 31.723,
-     "end": 31.843
+     "text": "full",
+     "start": 29.781,
+     "end": 29.941
     },
     {
-     "text": "से",
-     "start": 31.923,
-     "end": 32.083
+     "text": "of",
+     "start": 30.021,
+     "end": 30.101
     },
     {
-     "text": "भरा",
-     "start": 32.123,
-     "end": 32.323
-    },
-    {
-     "text": "है",
-     "start": 32.403,
-     "end": 32.79
+     "text": "danger",
+     "start": 30.181,
+     "end": 30.892
     }
    ]
   },
   {
    "id": "l07",
    "who": "N",
-   "text": "मतलब — उसकी सैलरी उसका रास्ता है। तुम्हारा रास्ता अधूरा सही… पर तुम्हारा है।",
-   "start": 33.11,
-   "end": 39.922,
+   "text": "So his salary is his road. Your road may be unfinished… but it's yours.",
+   "start": 31.212,
+   "end": 36.793,
    "words": [
     {
-     "text": "मतलब",
-     "start": 33.171,
-     "end": 33.651
+     "text": "So",
+     "start": 31.273,
+     "end": 31.433
     },
     {
-     "text": "उसकी",
-     "start": 34.104,
-     "end": 34.451
+     "text": "his",
+     "start": 31.673,
+     "end": 31.913
     },
     {
-     "text": "सैलरी",
-     "start": 34.491,
-     "end": 35.011
+     "text": "salary",
+     "start": 32.153,
+     "end": 32.393
     },
     {
-     "text": "उसका",
-     "start": 35.171,
-     "end": 35.411
+     "text": "is",
+     "start": 32.553,
+     "end": 32.633
     },
     {
-     "text": "रास्ता",
-     "start": 35.491,
-     "end": 35.891
+     "text": "his",
+     "start": 32.753,
+     "end": 32.873
     },
     {
-     "text": "है",
-     "start": 35.971,
-     "end": 36.411
+     "text": "road",
+     "start": 33.073,
+     "end": 33.513
     },
     {
-     "text": "तुम्हारा",
-     "start": 36.76,
-     "end": 37.091
+     "text": "Your",
+     "start": 34.025,
+     "end": 34.073
     },
     {
-     "text": "रास्ता",
-     "start": 37.171,
-     "end": 37.651
+     "text": "road",
+     "start": 34.193,
+     "end": 34.313
     },
     {
-     "text": "अधूरा",
-     "start": 37.691,
-     "end": 38.051
+     "text": "may",
+     "start": 34.393,
+     "end": 34.553
     },
     {
-     "text": "सही",
-     "start": 38.131,
-     "end": 38.691
+     "text": "be",
+     "start": 34.593,
+     "end": 34.633
     },
     {
-     "text": "पर",
-     "start": 38.931,
-     "end": 39.091
+     "text": "unfinished",
+     "start": 34.713,
+     "end": 35.593
     },
     {
-     "text": "तुम्हारा",
-     "start": 39.171,
-     "end": 39.571
+     "text": "but",
+     "start": 35.833,
+     "end": 35.913
     },
     {
-     "text": "है",
-     "start": 39.651,
-     "end": 39.922
+     "text": "its",
+     "start": 35.993,
+     "end": 36.153
+    },
+    {
+     "text": "yours",
+     "start": 36.193,
+     "end": 36.793
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "उसकी नकल में डर ही डर है। अपनी राह पर एक कदम… वही असली जीत है।",
-   "start": 40.162,
-   "end": 45.568,
+   "text": "Copying him is nothing but fear. One step on your own road… that's the real win.",
+   "start": 37.033,
+   "end": 43.208,
    "words": [
     {
-     "text": "उसकी",
-     "start": 40.204,
-     "end": 40.444
+     "text": "Copying",
+     "start": 37.033,
+     "end": 37.495
     },
     {
-     "text": "नकल",
-     "start": 40.604,
-     "end": 40.844
+     "text": "him",
+     "start": 37.575,
+     "end": 37.815
     },
     {
-     "text": "में",
-     "start": 40.924,
-     "end": 41.244
+     "text": "is",
+     "start": 37.975,
+     "end": 38.135
     },
     {
-     "text": "डर",
-     "start": 41.284,
-     "end": 41.404
+     "text": "nothing",
+     "start": 38.215,
+     "end": 38.535
     },
     {
-     "text": "ही",
-     "start": 41.484,
-     "end": 41.564
+     "text": "but",
+     "start": 38.615,
+     "end": 38.775
     },
     {
-     "text": "डर",
-     "start": 41.644,
-     "end": 41.804
+     "text": "fear",
+     "start": 38.935,
+     "end": 39.535
     },
     {
-     "text": "है",
-     "start": 41.844,
-     "end": 42.244
+     "text": "One",
+     "start": 39.895,
+     "end": 40.055
     },
     {
-     "text": "अपनी",
-     "start": 42.657,
-     "end": 42.844
+     "text": "step",
+     "start": 40.135,
+     "end": 40.375
     },
     {
-     "text": "राह",
-     "start": 42.924,
-     "end": 43.084
+     "text": "on",
+     "start": 40.455,
+     "end": 40.535
     },
     {
-     "text": "पर",
-     "start": 43.164,
-     "end": 43.404
+     "text": "your",
+     "start": 40.655,
+     "end": 40.775
     },
     {
-     "text": "एक",
-     "start": 43.484,
-     "end": 43.644
+     "text": "own",
+     "start": 40.855,
+     "end": 41.015
     },
     {
-     "text": "कदम",
-     "start": 43.684,
-     "end": 44.364
+     "text": "road",
+     "start": 41.095,
+     "end": 41.815
     },
     {
-     "text": "वही",
-     "start": 44.444,
-     "end": 44.684
+     "text": "thats",
+     "start": 41.975,
+     "end": 42.295
     },
     {
-     "text": "असली",
-     "start": 44.724,
-     "end": 44.964
+     "text": "the",
+     "start": 42.375,
+     "end": 42.455
     },
     {
-     "text": "जीत",
-     "start": 45.004,
-     "end": 45.244
+     "text": "real",
+     "start": 42.575,
+     "end": 42.695
     },
     {
-     "text": "है",
-     "start": 45.324,
-     "end": 45.568
+     "text": "win",
+     "start": 42.775,
+     "end": 43.208
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय तीन, श्लोक पैंतीस। अगली बार किसी की सैलरी सुनो… तो अपना रास्ता याद रखना।",
-   "start": 45.808,
-   "end": 54.081,
+   "text": "Gita, chapter three, verse thirty-five. Next time you hear a friend's salary… remember your own road.",
+   "start": 43.448,
+   "end": 50.865,
    "words": [
     {
-     "text": "गीता",
-     "start": 45.908,
-     "end": 46.628
+     "text": "Gita",
+     "start": 43.505,
+     "end": 44.105
     },
     {
-     "text": "अध्याय",
-     "start": 46.708,
-     "end": 47.108
+     "text": "chapter",
+     "start": 44.305,
+     "end": 44.625
     },
     {
-     "text": "तीन",
-     "start": 47.268,
-     "end": 47.908
+     "text": "three",
+     "start": 44.705,
+     "end": 45.225
     },
     {
-     "text": "श्लोक",
-     "start": 47.948,
-     "end": 48.228
+     "text": "verse",
+     "start": 45.425,
+     "end": 45.665
     },
     {
-     "text": "पैंतीस",
-     "start": 48.388,
-     "end": 48.948
+     "text": "thirtyfive",
+     "start": 45.705,
+     "end": 46.625
     },
     {
-     "text": "अगली",
-     "start": 49.428,
-     "end": 49.748
+     "text": "Next",
+     "start": 47.132,
+     "end": 47.185
     },
     {
-     "text": "बार",
-     "start": 49.828,
-     "end": 50.148
+     "text": "time",
+     "start": 47.305,
+     "end": 47.425
     },
     {
-     "text": "किसी",
-     "start": 50.228,
-     "end": 50.428
+     "text": "you",
+     "start": 47.505,
+     "end": 47.585
     },
     {
-     "text": "की",
-     "start": 50.468,
-     "end": 50.668
+     "text": "hear",
+     "start": 47.665,
+     "end": 47.745
     },
     {
-     "text": "सैलरी",
-     "start": 50.788,
-     "end": 51.188
+     "text": "a",
+     "start": 47.825,
+     "end": 47.905
     },
     {
-     "text": "सुनो",
-     "start": 51.268,
-     "end": 51.908
+     "text": "friends",
+     "start": 48.025,
+     "end": 48.305
     },
     {
-     "text": "तो",
-     "start": 52.215,
-     "end": 52.308
+     "text": "salary",
+     "start": 48.785,
+     "end": 49.305
     },
     {
-     "text": "अपना",
-     "start": 52.388,
-     "end": 52.668
+     "text": "remember",
+     "start": 49.345,
+     "end": 49.745
     },
     {
-     "text": "रास्ता",
-     "start": 52.708,
-     "end": 53.108
+     "text": "your",
+     "start": 49.825,
+     "end": 50.065
     },
     {
-     "text": "याद",
-     "start": 53.268,
-     "end": 53.508
+     "text": "own",
+     "start": 50.145,
+     "end": 50.305
     },
     {
-     "text": "रखना",
-     "start": 53.588,
-     "end": 54.081
+     "text": "road",
+     "start": 50.385,
+     "end": 50.865
     }
    ]
   }

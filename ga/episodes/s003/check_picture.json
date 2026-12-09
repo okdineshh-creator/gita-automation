@@ -1,12 +1,12 @@
 {
- "frames": 3338,
- "expected": 3338,
+ "frames": 3146,
+ "expected": 3146,
  "black": [],
  "pops": [],
  "frozen": 0,
  "weak_cuts": [
-  3254
+  3062
  ],
- "loop_diff": 0.63,
+ "loop_diff": 0.61,
  "shots": 28
 }
