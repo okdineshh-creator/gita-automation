@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.08,0:00:01.23,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Who's still holding you
+Dialogue: 2,0:00:01.23,0:00:02.39,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}back after five lost
+Dialogue: 2,0:00:02.39,0:00:03.19,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}years?
+Dialogue: 2,0:00:03.19,0:00:04.15,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Your {\c&H006AD3FF}boss?{\c&H00FFFFFF}
+Dialogue: 2,0:00:04.15,0:00:04.95,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}No.
+Dialogue: 2,0:00:04.95,0:00:05.75,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Luck?{\c&H00FFFFFF}
+Dialogue: 2,0:00:05.75,0:00:06.63,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}No.
+Dialogue: 2,0:00:06.63,0:00:08.23,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna named him…
+Dialogue: 2,0:00:08.23,0:00:09.22,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and it's you.
+Dialogue: 2,0:00:10.14,0:00:11.66,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The alarm rang.
+Dialogue: 2,0:00:11.66,0:00:12.58,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}You switched it off
+Dialogue: 2,0:00:12.58,0:00:13.58,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}yourself.{\c&H00FFFFFF}
+Dialogue: 2,0:00:13.58,0:00:14.94,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The work was there.
+Dialogue: 2,0:00:14.94,0:00:16.54,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}You put it off {\c&H006AD3FF}yourself.{\c&H00FFFFFF}
+Dialogue: 2,0:00:16.59,0:00:18.29,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Krishna told Arjuna about
+Dialogue: 2,0:00:18.29,0:00:19.89,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}this very fight…
+Dialogue: 2,0:00:19.89,0:00:21.23,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the one inside.
+Dialogue: 2,0:00:21.44,0:00:22.48,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Let a person {\c&H006AD3FF}lift{\c&H00BEE7FF}
+Dialogue: 2,0:00:22.48,0:00:23.64,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}himself by his own
+Dialogue: 2,0:00:23.64,0:00:24.36,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}self,
+Dialogue: 2,0:00:24.36,0:00:26.03,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and not let himself fall.
+Dialogue: 2,0:00:26.08,0:00:27.50,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Because you {\c&H006AD3FF}yourself{\c&H00BEE7FF}
+Dialogue: 2,0:00:27.50,0:00:29.18,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}are your own {\c&H006AD3FF}friend…{\c&H00BEE7FF}
+Dialogue: 2,0:00:29.18,0:00:30.62,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and you {\c&H006AD3FF}yourself,{\c&H00BEE7FF}
+Dialogue: 2,0:00:30.62,0:00:31.85,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your own {\c&H006AD3FF}enemy.{\c&H00BEE7FF}
+Dialogue: 2,0:00:32.01,0:00:33.93,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Whoever has {\c&H006AD3FF}conquered{\c&H00BEE7FF} himself
+Dialogue: 2,0:00:33.93,0:00:35.40,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is his own {\c&H006AD3FF}friend.{\c&H00BEE7FF}
+Dialogue: 2,0:00:35.55,0:00:36.99,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Whoever has not,
+Dialogue: 2,0:00:36.99,0:00:38.43,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}his own self acts
+Dialogue: 2,0:00:38.43,0:00:39.54,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}like an {\c&H006AD3FF}enemy.{\c&H00BEE7FF}
+Dialogue: 2,0:00:39.62,0:00:40.42,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The {\c&H006AD3FF}hand{\c&H00FFFFFF} that holds
+Dialogue: 2,0:00:40.42,0:00:41.38,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}you back?
+Dialogue: 2,0:00:41.38,0:00:42.74,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}That same {\c&H006AD3FF}hand{\c&H00FFFFFF} can
+Dialogue: 2,0:00:42.74,0:00:43.78,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}lift{\c&H00FFFFFF} you up.
+Dialogue: 2,0:00:43.84,0:00:44.56,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Today,{\c&H00FFFFFF}
+Dialogue: 2,0:00:44.56,0:00:45.92,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}do one thing.
+Dialogue: 2,0:00:45.92,0:00:46.72,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The one you've been
+Dialogue: 2,0:00:46.72,0:00:47.61,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}putting off.
+Dialogue: 0,0:00:47.27,0:00:54.90,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 6.5
+Dialogue: 1,0:00:47.27,0:00:54.90,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 6.5
+Dialogue: 1,0:00:47.27,0:00:54.90,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:47.42,0:00:54.90,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।
+Dialogue: 1,0:00:47.42,0:00:54.90,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥
+Dialogue: 1,0:00:47.72,0:00:54.90,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}Let him raise the self by the Self and not let the self become depressed; for verily is the Self the friend of the self, and also the Self the self's enemy;

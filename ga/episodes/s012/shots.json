@@ -93,7 +93,7 @@
    "name": "not boss",
    "at": {
     "line": "l01",
-    "word": 6,
+    "word": 10,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -155,7 +155,7 @@
    "name": "not luck",
    "at": {
     "line": "l01",
-    "word": 8,
+    "word": 12,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -219,7 +219,7 @@
    "name": "krishna named",
    "at": {
     "line": "l01",
-    "word": 10,
+    "word": 14,
     "lead": 0.06
    },
    "set": "cosmic",
@@ -289,7 +289,7 @@
    "name": "name is yours",
    "at": {
     "line": "l01",
-    "word": 16,
+    "word": 17,
     "lead": 0.06
    },
    "set": "split",
@@ -411,7 +411,7 @@
    "name": "switched off",
    "at": {
     "line": "l02",
-    "word": 2,
+    "word": 3,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -464,7 +464,7 @@
    "name": "work there",
    "at": {
     "line": "l02",
-    "word": 6,
+    "word": 9,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -519,7 +519,7 @@
    "name": "put off",
    "at": {
     "line": "l02",
-    "word": 9,
+    "word": 12,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -672,7 +672,7 @@
    "name": "inside",
    "at": {
     "line": "l03",
-    "word": 10,
+    "word": 7,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -781,7 +781,7 @@
    "name": "own self",
    "at": {
     "line": "l04",
-    "word": 3,
+    "word": 4,
     "lead": 0.06
    },
    "set": "split",
@@ -850,7 +850,7 @@
    "name": "not fall",
    "at": {
     "line": "l04",
-    "word": 7,
+    "word": 10,
     "lead": 0.06
    },
    "set": "palace_night",
@@ -1186,7 +1186,7 @@
    "name": "side by side",
    "at": {
     "line": "l06",
-    "word": 5,
+    "word": 4,
     "lead": 0.06
    },
    "set": "battlefield",
@@ -1412,7 +1412,7 @@
    "name": "hand holds",
    "at": {
     "line": "l08",
-    "word": 1,
+    "word": 0,
     "lead": 0.06
    },
    "set": "split",
@@ -1611,7 +1611,7 @@
    "name": "putting off",
    "at": {
     "line": "l09",
-    "word": 8,
+    "word": 6,
     "lead": 0.06
    },
    "set": "split",
@@ -1673,11 +1673,7 @@
   },
   {
    "name": "card a",
-   "at": {
-    "line": "l10",
-    "word": 0,
-    "lead": 0.06
-   },
+   "at": 47.266666666666666,
    "set": "battlefield",
    "camera": [
     [
@@ -1807,7 +1803,7 @@
   },
   {
    "name": "loop",
-   "at": 53.63333333333333,
+   "at": 54.9,
    "loop": true
   }
  ]

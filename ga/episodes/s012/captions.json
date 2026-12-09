@@ -1,70 +1,94 @@
 {
  "l01": [
   [
-   "Who holds you back the most?",
+   "Who's still holding you",
    0
   ],
   [
-   "Not your boss.",
-   6
+   "back after five lost",
+   4
   ],
   [
-   "Not luck.",
+   "years?",
    8
   ],
   [
-   "Krishna named him…",
-   10
+   "Your boss?",
+   9
   ],
   [
-   "and the name is yours.",
-   16
+   "No.",
+   11
+  ],
+  [
+   "Luck?",
+   12
+  ],
+  [
+   "No.",
+   13
+  ],
+  [
+   "Krishna named him…",
+   14
+  ],
+  [
+   "and it's you.",
+   17
   ]
  ],
  "l02": [
   [
-   "The alarm rang,",
+   "The alarm rang.",
    0
   ],
   [
-   "you switched it off yourself.",
-   2
+   "You switched it off",
+   3
   ],
   [
-   "The work was right there,",
-   6
+   "yourself.",
+   7
   ],
   [
-   "you put it off yourself.",
-   9
+   "The work was there.",
+   8
+  ],
+  [
+   "You put it off yourself.",
+   12
   ]
  ],
  "l03": [
   [
-   "Krishna told Arjuna",
+   "Krishna told Arjuna about",
    0
   ],
   [
-   "about this very fight…",
+   "this very fight…",
    4
   ],
   [
    "the one inside.",
-   10
+   7
   ]
  ],
  "l04": [
   [
-   "Let a person lift himself",
+   "Let a person lift",
    0
   ],
   [
-   "by his own self,",
-   3
+   "himself by his own",
+   4
+  ],
+  [
+   "self,",
+   8
   ],
   [
    "and not let himself fall.",
-   7
+   9
   ]
  ],
  "l05": [
@@ -74,7 +98,7 @@
   ],
   [
    "are your own friend…",
-   4
+   3
   ],
   [
    "and you yourself,",
@@ -92,7 +116,7 @@
   ],
   [
    "is his own friend.",
-   5
+   4
   ]
  ],
  "l07": [
@@ -101,43 +125,47 @@
    0
   ],
   [
-   "his own self",
+   "his own self acts",
    3
   ],
   [
-   "acts like an enemy.",
+   "like an enemy.",
    7
   ]
  ],
  "l08": [
   [
-   "Meaning:",
+   "The hand that holds",
    0
   ],
   [
-   "the hand that holds you back",
-   1
+   "you back?",
+   4
   ],
   [
-   "is the same hand",
+   "That same hand can",
    6
   ],
   [
-   "that can lift you up.",
-   8
+   "lift you up.",
+   10
   ]
  ],
  "l09": [
   [
-   "Today, just one thing:",
+   "Today,",
    0
   ],
   [
-   "do the one thing",
+   "do one thing.",
+   1
+  ],
+  [
+   "The one you've been",
    4
   ],
   [
-   "you've been putting off.",
+   "putting off.",
    8
   ]
  ],
@@ -147,12 +175,12 @@
    0
   ],
   [
-   "Now tell me…",
+   "Now…",
    5
   ],
   [
-   "who holds you back?",
-   7
+   "who's holding you back?",
+   6
   ]
  ]
 }

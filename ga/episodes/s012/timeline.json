@@ -1,728 +1,718 @@
 {
- "duration": 55.03333333333333,
+ "duration": 56.3,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "तुम्हें सबसे ज़्यादा कौन रोकता है? बॉस नहीं। क़िस्मत नहीं। कृष्ण ने उसका नाम बताया था… और वो नाम तुम्हारा है।",
+   "text": "Who's still holding you back after five lost years? Your boss? No. Luck? No. Krishna named him… and it's you.",
    "start": 0.08,
-   "end": 8.998,
+   "end": 9.028,
    "words": [
     {
-     "text": "तुम्हें",
+     "text": "Whos",
      "start": 0.08,
-     "end": 0.461
+     "end": 0.308
     },
     {
-     "text": "सबसे",
-     "start": 0.541,
-     "end": 0.861
+     "text": "still",
+     "start": 0.428,
+     "end": 0.548
     },
     {
-     "text": "ज़्यादा",
-     "start": 0.877,
-     "end": 1.261
+     "text": "holding",
+     "start": 0.628,
+     "end": 0.868
     },
     {
-     "text": "कौन",
-     "start": 1.301,
-     "end": 1.501
+     "text": "you",
+     "start": 0.948,
+     "end": 1.108
     },
     {
-     "text": "रोकता",
-     "start": 1.541,
-     "end": 1.861
+     "text": "back",
+     "start": 1.228,
+     "end": 1.348
     },
     {
-     "text": "है",
-     "start": 1.901,
-     "end": 2.541
+     "text": "after",
+     "start": 1.428,
+     "end": 1.668
     },
     {
-     "text": "बॉस",
-     "start": 2.621,
-     "end": 2.861
+     "text": "five",
+     "start": 1.748,
+     "end": 1.988
     },
     {
-     "text": "नहीं",
-     "start": 2.941,
-     "end": 3.581
+     "text": "lost",
+     "start": 2.068,
+     "end": 2.308
     },
     {
-     "text": "क़िस्मत",
-     "start": 3.601,
-     "end": 3.981
+     "text": "years",
+     "start": 2.388,
+     "end": 2.988
     },
     {
-     "text": "नहीं",
-     "start": 4.021,
-     "end": 4.781
+     "text": "Your",
+     "start": 3.188,
+     "end": 3.268
     },
     {
-     "text": "कृष्ण",
-     "start": 4.918,
-     "end": 5.181
+     "text": "boss",
+     "start": 3.348,
+     "end": 3.948
     },
     {
-     "text": "ने",
-     "start": 5.261,
-     "end": 5.341
+     "text": "No",
+     "start": 4.148,
+     "end": 4.708
     },
     {
-     "text": "उसका",
-     "start": 5.381,
-     "end": 5.661
+     "text": "Luck",
+     "start": 4.948,
+     "end": 5.508
     },
     {
-     "text": "नाम",
-     "start": 5.741,
-     "end": 5.901
+     "text": "No",
+     "start": 5.748,
+     "end": 6.308
     },
     {
-     "text": "बताया",
-     "start": 5.981,
-     "end": 6.301
+     "text": "Krishna",
+     "start": 6.628,
+     "end": 7.028
     },
     {
-     "text": "था",
-     "start": 6.381,
-     "end": 7.101
+     "text": "named",
+     "start": 7.108,
+     "end": 7.348
     },
     {
-     "text": "और",
-     "start": 7.181,
-     "end": 7.301
+     "text": "him",
+     "start": 7.428,
+     "end": 7.948
     },
     {
-     "text": "वो",
-     "start": 7.341,
-     "end": 7.501
+     "text": "and",
+     "start": 8.228,
+     "end": 8.308
     },
     {
-     "text": "नाम",
-     "start": 7.581,
-     "end": 7.821
+     "text": "its",
+     "start": 8.388,
+     "end": 8.548
     },
     {
-     "text": "तुम्हारा",
-     "start": 8.221,
-     "end": 8.621
-    },
-    {
-     "text": "है",
-     "start": 8.701,
-     "end": 8.998
+     "text": "you",
+     "start": 8.628,
+     "end": 9.028
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "अलार्म बजा, तुमने ख़ुद बंद किया। काम सामने था, तुमने ख़ुद टाला।",
-   "start": 9.238,
-   "end": 15.245,
+   "text": "The alarm rang. You switched it off yourself. The work was there. You put it off yourself.",
+   "start": 9.268,
+   "end": 16.353,
    "words": [
     {
-     "text": "अलार्म",
-     "start": 10.121,
-     "end": 10.521
+     "text": "The",
+     "start": 10.135,
+     "end": 10.215
     },
     {
-     "text": "बजा",
-     "start": 10.601,
-     "end": 11.241
+     "text": "alarm",
+     "start": 10.455,
+     "end": 10.695
     },
     {
-     "text": "तुमने",
-     "start": 11.268,
-     "end": 11.641
+     "text": "rang",
+     "start": 10.935,
+     "end": 11.415
     },
     {
-     "text": "ख़ुद",
-     "start": 11.681,
-     "end": 11.881
+     "text": "You",
+     "start": 11.655,
+     "end": 11.815
     },
     {
-     "text": "बंद",
-     "start": 11.921,
-     "end": 12.121
+     "text": "switched",
+     "start": 11.935,
+     "end": 12.135
     },
     {
-     "text": "किया",
-     "start": 12.201,
-     "end": 12.681
+     "text": "it",
+     "start": 12.175,
+     "end": 12.215
     },
     {
-     "text": "काम",
-     "start": 12.99,
-     "end": 13.241
+     "text": "off",
+     "start": 12.295,
+     "end": 12.455
     },
     {
-     "text": "सामने",
-     "start": 13.321,
-     "end": 13.721
+     "text": "yourself",
+     "start": 12.575,
+     "end": 13.375
     },
     {
-     "text": "था",
-     "start": 13.801,
-     "end": 14.221
+     "text": "The",
+     "start": 13.575,
+     "end": 13.655
     },
     {
-     "text": "तुमने",
-     "start": 14.241,
-     "end": 14.521
+     "text": "work",
+     "start": 13.735,
+     "end": 13.975
     },
     {
-     "text": "ख़ुद",
-     "start": 14.541,
-     "end": 14.761
+     "text": "was",
+     "start": 14.095,
+     "end": 14.215
     },
     {
-     "text": "टाला",
-     "start": 14.801,
-     "end": 15.245
+     "text": "there",
+     "start": 14.375,
+     "end": 14.735
+    },
+    {
+     "text": "You",
+     "start": 14.935,
+     "end": 15.015
+    },
+    {
+     "text": "put",
+     "start": 15.095,
+     "end": 15.175
+    },
+    {
+     "text": "it",
+     "start": 15.255,
+     "end": 15.335
+    },
+    {
+     "text": "off",
+     "start": 15.415,
+     "end": 15.495
+    },
+    {
+     "text": "yourself",
+     "start": 15.575,
+     "end": 16.353
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "कृष्ण ने अर्जुन से इसी लड़ाई की बात की थी — अंदर वाली।",
-   "start": 15.485,
-   "end": 19.567,
+   "text": "Krishna told Arjuna about this very fight… the one inside.",
+   "start": 16.593,
+   "end": 20.958,
    "words": [
     {
-     "text": "कृष्ण",
-     "start": 15.485,
-     "end": 15.78
+     "text": "Krishna",
+     "start": 16.593,
+     "end": 16.891
     },
     {
-     "text": "ने",
-     "start": 15.86,
-     "end": 16.1
+     "text": "told",
+     "start": 16.971,
+     "end": 17.211
     },
     {
-     "text": "अर्जुन",
-     "start": 16.14,
-     "end": 16.42
+     "text": "Arjuna",
+     "start": 17.291,
+     "end": 17.771
     },
     {
-     "text": "से",
-     "start": 16.5,
-     "end": 16.82
+     "text": "about",
+     "start": 17.851,
+     "end": 18.171
     },
     {
-     "text": "इसी",
-     "start": 16.86,
-     "end": 17.06
+     "text": "this",
+     "start": 18.291,
+     "end": 18.411
     },
     {
-     "text": "लड़ाई",
-     "start": 17.14,
-     "end": 17.38
+     "text": "very",
+     "start": 18.571,
+     "end": 18.811
     },
     {
-     "text": "की",
-     "start": 17.46,
-     "end": 17.54
+     "text": "fight",
+     "start": 18.971,
+     "end": 19.851
     },
     {
-     "text": "बात",
-     "start": 17.62,
-     "end": 17.78
+     "text": "the",
+     "start": 19.891,
+     "end": 19.931
     },
     {
-     "text": "की",
-     "start": 17.86,
-     "end": 17.94
+     "text": "one",
+     "start": 20.011,
+     "end": 20.171
     },
     {
-     "text": "थी",
-     "start": 18.02,
-     "end": 18.18
-    },
-    {
-     "text": "अंदर",
-     "start": 18.793,
-     "end": 19.06
-    },
-    {
-     "text": "वाली",
-     "start": 19.14,
-     "end": 19.567
+     "text": "inside",
+     "start": 20.451,
+     "end": 20.958
     }
    ]
   },
   {
    "id": "l04",
    "who": "krishna",
-   "text": "इंसान ख़ुद ही ख़ुद को ऊपर उठाए, ख़ुद को गिरने न दे।",
-   "start": 19.887,
-   "end": 23.923,
+   "text": "Let a person lift himself by his own self, and not let himself fall.",
+   "start": 21.278,
+   "end": 25.84,
    "words": [
     {
-     "text": "इंसान",
-     "start": 19.887,
-     "end": 20.411
+     "text": "Let",
+     "start": 21.445,
+     "end": 21.485
     },
     {
-     "text": "ख़ुद",
-     "start": 20.651,
-     "end": 20.811
+     "text": "a",
+     "start": 21.565,
+     "end": 21.645
     },
     {
-     "text": "ही",
-     "start": 20.891,
-     "end": 20.971
+     "text": "person",
+     "start": 21.845,
+     "end": 22.045
     },
     {
-     "text": "ख़ुद",
-     "start": 21.051,
-     "end": 21.211
+     "text": "lift",
+     "start": 22.125,
+     "end": 22.365
     },
     {
-     "text": "को",
-     "start": 21.291,
-     "end": 21.451
+     "text": "himself",
+     "start": 22.485,
+     "end": 22.925
     },
     {
-     "text": "ऊपर",
-     "start": 21.531,
-     "end": 21.771
+     "text": "by",
+     "start": 22.965,
+     "end": 23.005
     },
     {
-     "text": "उठाए",
-     "start": 21.811,
-     "end": 22.651
+     "text": "his",
+     "start": 23.085,
+     "end": 23.325
     },
     {
-     "text": "ख़ुद",
-     "start": 22.731,
-     "end": 22.891
+     "text": "own",
+     "start": 23.405,
+     "end": 23.565
     },
     {
-     "text": "को",
-     "start": 22.971,
-     "end": 23.051
+     "text": "self",
+     "start": 23.645,
+     "end": 24.285
     },
     {
-     "text": "गिरने",
-     "start": 23.131,
-     "end": 23.451
+     "text": "and",
+     "start": 24.365,
+     "end": 24.445
     },
     {
-     "text": "न",
-     "start": 23.491,
-     "end": 23.531
+     "text": "not",
+     "start": 24.525,
+     "end": 24.685
     },
     {
-     "text": "दे",
-     "start": 23.611,
-     "end": 23.923
+     "text": "let",
+     "start": 24.765,
+     "end": 24.845
+    },
+    {
+     "text": "himself",
+     "start": 24.925,
+     "end": 25.405
+    },
+    {
+     "text": "fall",
+     "start": 25.565,
+     "end": 25.84
     }
    ]
   },
   {
    "id": "l05",
    "who": "krishna",
-   "text": "क्योंकि तुम ख़ुद ही अपने दोस्त हो… और ख़ुद ही अपने दुश्मन।",
-   "start": 24.163,
-   "end": 28.583,
+   "text": "Because you yourself are your own friend… and you yourself, your own enemy.",
+   "start": 26.08,
+   "end": 31.658,
    "words": [
     {
-     "text": "क्योंकि",
-     "start": 24.238,
-     "end": 24.512
+     "text": "Because",
+     "start": 26.08,
+     "end": 26.378
     },
     {
-     "text": "तुम",
-     "start": 24.592,
-     "end": 24.832
+     "text": "you",
+     "start": 26.538,
+     "end": 26.698
     },
     {
-     "text": "ख़ुद",
-     "start": 24.912,
-     "end": 25.112
+     "text": "yourself",
+     "start": 26.778,
+     "end": 27.418
     },
     {
-     "text": "ही",
-     "start": 25.152,
-     "end": 25.232
+     "text": "are",
+     "start": 27.498,
+     "end": 27.658
     },
     {
-     "text": "अपने",
-     "start": 25.272,
-     "end": 25.512
+     "text": "your",
+     "start": 27.778,
+     "end": 27.898
     },
     {
-     "text": "दोस्त",
-     "start": 25.552,
-     "end": 25.872
+     "text": "own",
+     "start": 28.018,
+     "end": 28.138
     },
     {
-     "text": "हो",
-     "start": 25.912,
-     "end": 26.312
+     "text": "friend",
+     "start": 28.218,
+     "end": 29.098
     },
     {
-     "text": "और",
-     "start": 26.672,
-     "end": 27.152
+     "text": "and",
+     "start": 29.178,
+     "end": 29.338
     },
     {
-     "text": "ख़ुद",
-     "start": 27.312,
-     "end": 27.472
+     "text": "you",
+     "start": 29.418,
+     "end": 29.578
     },
     {
-     "text": "ही",
-     "start": 27.552,
-     "end": 27.632
+     "text": "yourself",
+     "start": 29.658,
+     "end": 30.538
     },
     {
-     "text": "अपने",
-     "start": 27.672,
-     "end": 27.912
+     "text": "your",
+     "start": 30.618,
+     "end": 30.778
     },
     {
-     "text": "दुश्मन",
-     "start": 27.952,
-     "end": 28.583
+     "text": "own",
+     "start": 30.858,
+     "end": 31.018
+    },
+    {
+     "text": "enemy",
+     "start": 31.098,
+     "end": 31.658
     }
    ]
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "जिसने ख़ुद को जीत लिया, वो अपना दोस्त है।",
-   "start": 28.823,
-   "end": 32.028,
+   "text": "Whoever has conquered himself is his own friend.",
+   "start": 31.898,
+   "end": 35.207,
    "words": [
     {
-     "text": "जिसने",
-     "start": 28.935,
-     "end": 29.255
+     "text": "Whoever",
+     "start": 32.007,
+     "end": 32.327
     },
     {
-     "text": "ख़ुद",
-     "start": 29.335,
-     "end": 29.495
+     "text": "has",
+     "start": 32.407,
+     "end": 32.567
     },
     {
-     "text": "को",
-     "start": 29.575,
-     "end": 29.655
+     "text": "conquered",
+     "start": 32.647,
+     "end": 33.047
     },
     {
-     "text": "जीत",
-     "start": 29.735,
-     "end": 29.895
+     "text": "himself",
+     "start": 33.167,
+     "end": 33.847
     },
     {
-     "text": "लिया",
-     "start": 29.975,
-     "end": 30.615
+     "text": "is",
+     "start": 33.927,
+     "end": 34.087
     },
     {
-     "text": "वो",
-     "start": 30.695,
-     "end": 30.775
+     "text": "his",
+     "start": 34.207,
+     "end": 34.327
     },
     {
-     "text": "अपना",
-     "start": 30.855,
-     "end": 31.175
+     "text": "own",
+     "start": 34.407,
+     "end": 34.647
     },
     {
-     "text": "दोस्त",
-     "start": 31.255,
-     "end": 31.575
-    },
-    {
-     "text": "है",
-     "start": 31.655,
-     "end": 32.028
+     "text": "friend",
+     "start": 34.847,
+     "end": 35.207
     }
    ]
   },
   {
    "id": "l07",
    "who": "krishna",
-   "text": "जिसने नहीं जीता, उसका अपना आप ही दुश्मन जैसा बर्ताव करता है।",
-   "start": 32.268,
-   "end": 36.902,
+   "text": "Whoever has not, his own self acts like an enemy.",
+   "start": 35.447,
+   "end": 39.268,
    "words": [
     {
-     "text": "जिसने",
-     "start": 32.316,
-     "end": 32.716
+     "text": "Whoever",
+     "start": 35.549,
+     "end": 35.869
     },
     {
-     "text": "नहीं",
-     "start": 32.756,
-     "end": 32.996
+     "text": "has",
+     "start": 35.949,
+     "end": 36.109
     },
     {
-     "text": "जीता",
-     "start": 33.036,
-     "end": 33.916
+     "text": "not",
+     "start": 36.189,
+     "end": 36.749
     },
     {
-     "text": "उसका",
-     "start": 33.996,
-     "end": 34.316
+     "text": "his",
+     "start": 36.989,
+     "end": 37.229
     },
     {
-     "text": "अपना",
-     "start": 34.369,
-     "end": 34.716
+     "text": "own",
+     "start": 37.309,
+     "end": 37.469
     },
     {
-     "text": "आप",
-     "start": 34.836,
-     "end": 34.996
+     "text": "self",
+     "start": 37.549,
+     "end": 38.029
     },
     {
-     "text": "ही",
-     "start": 35.036,
-     "end": 35.116
+     "text": "acts",
+     "start": 38.109,
+     "end": 38.349
     },
     {
-     "text": "दुश्मन",
-     "start": 35.196,
-     "end": 35.516
+     "text": "like",
+     "start": 38.429,
+     "end": 38.589
     },
     {
-     "text": "जैसा",
-     "start": 35.556,
-     "end": 35.796
+     "text": "an",
+     "start": 38.669,
+     "end": 38.749
     },
     {
-     "text": "बर्ताव",
-     "start": 35.836,
-     "end": 36.156
-    },
-    {
-     "text": "करता",
-     "start": 36.236,
-     "end": 36.516
-    },
-    {
-     "text": "है",
-     "start": 36.556,
-     "end": 36.902
+     "text": "enemy",
+     "start": 38.829,
+     "end": 39.268
     }
    ]
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "मतलब — जो हाथ तुम्हें रोकता है, वही हाथ तुम्हें उठा भी सकता है।",
-   "start": 37.222,
-   "end": 42.37,
+   "text": "The hand that holds you back? That same hand can lift you up.",
+   "start": 39.588,
+   "end": 43.592,
    "words": [
     {
-     "text": "मतलब",
-     "start": 37.281,
-     "end": 37.761
+     "text": "The",
+     "start": 39.625,
+     "end": 39.705
     },
     {
-     "text": "जो",
-     "start": 38.241,
-     "end": 38.401
+     "text": "hand",
+     "start": 39.825,
+     "end": 39.945
     },
     {
-     "text": "हाथ",
-     "start": 38.481,
-     "end": 38.721
+     "text": "that",
+     "start": 40.025,
+     "end": 40.105
     },
     {
-     "text": "तुम्हें",
-     "start": 38.801,
-     "end": 39.041
+     "text": "holds",
+     "start": 40.225,
+     "end": 40.345
     },
     {
-     "text": "रोकता",
-     "start": 39.081,
-     "end": 39.481
+     "text": "you",
+     "start": 40.425,
+     "end": 40.505
     },
     {
-     "text": "है",
-     "start": 39.521,
-     "end": 40.001
+     "text": "back",
+     "start": 40.585,
+     "end": 41.145
     },
     {
-     "text": "वही",
-     "start": 40.241,
-     "end": 40.481
+     "text": "That",
+     "start": 41.385,
+     "end": 41.625
     },
     {
-     "text": "हाथ",
-     "start": 40.561,
-     "end": 40.801
+     "text": "same",
+     "start": 41.705,
+     "end": 42.025
     },
     {
-     "text": "तुम्हें",
-     "start": 40.881,
-     "end": 41.201
+     "text": "hand",
+     "start": 42.105,
+     "end": 42.425
     },
     {
-     "text": "उठा",
-     "start": 41.281,
-     "end": 41.521
+     "text": "can",
+     "start": 42.505,
+     "end": 42.665
     },
     {
-     "text": "भी",
-     "start": 41.561,
-     "end": 41.681
+     "text": "lift",
+     "start": 42.745,
+     "end": 42.985
     },
     {
-     "text": "सकता",
-     "start": 41.721,
-     "end": 42.041
+     "text": "you",
+     "start": 43.065,
+     "end": 43.145
     },
     {
-     "text": "है",
-     "start": 42.081,
-     "end": 42.37
+     "text": "up",
+     "start": 43.225,
+     "end": 43.592
     }
    ]
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "आज बस एक काम: वो एक चीज़ करो, जो तुम टाल रहे थे।",
-   "start": 42.61,
-   "end": 46.861,
+   "text": "Today, do one thing. The one you've been putting off.",
+   "start": 43.832,
+   "end": 47.419,
    "words": [
     {
-     "text": "आज",
-     "start": 42.665,
-     "end": 42.825
+     "text": "Today",
+     "start": 43.842,
+     "end": 44.362
     },
     {
-     "text": "बस",
-     "start": 42.905,
-     "end": 43.225
+     "text": "do",
+     "start": 44.562,
+     "end": 44.802
     },
     {
-     "text": "एक",
-     "start": 43.305,
-     "end": 43.465
+     "text": "one",
+     "start": 44.882,
+     "end": 45.122
     },
     {
-     "text": "काम",
-     "start": 43.545,
-     "end": 44.265
+     "text": "thing",
+     "start": 45.202,
+     "end": 45.682
     },
     {
-     "text": "वो",
-     "start": 44.305,
-     "end": 44.585
+     "text": "The",
+     "start": 45.922,
+     "end": 46.002
     },
     {
-     "text": "एक",
-     "start": 44.665,
-     "end": 44.825
+     "text": "one",
+     "start": 46.082,
+     "end": 46.242
     },
     {
-     "text": "चीज़",
-     "start": 44.865,
-     "end": 45.118
+     "text": "youve",
+     "start": 46.322,
+     "end": 46.402
     },
     {
-     "text": "करो",
-     "start": 45.145,
-     "end": 45.625
+     "text": "been",
+     "start": 46.482,
+     "end": 46.642
     },
     {
-     "text": "जो",
-     "start": 45.665,
-     "end": 45.745
+     "text": "putting",
+     "start": 46.722,
+     "end": 46.962
     },
     {
-     "text": "तुम",
-     "start": 45.785,
-     "end": 46.025
-    },
-    {
-     "text": "टाल",
-     "start": 46.065,
-     "end": 46.265
-    },
-    {
-     "text": "रहे",
-     "start": 46.345,
-     "end": 46.505
-    },
-    {
-     "text": "थे",
-     "start": 46.585,
-     "end": 46.861
+     "text": "off",
+     "start": 47.042,
+     "end": 47.419
     }
    ]
   },
   {
    "id": "l10",
    "who": "N",
-   "text": "गीता, अध्याय छह, श्लोक पाँच। अब बताओ… तुम्हें कौन रोकता है?",
-   "start": 47.101,
-   "end": 53.025,
+   "text": "Gita, chapter six, verse five. Now… who's holding you back?",
+   "start": 47.659,
+   "end": 52.98,
    "words": [
     {
-     "text": "गीता",
-     "start": 47.218,
-     "end": 48.018
+     "text": "Gita",
+     "start": 47.78,
+     "end": 48.38
     },
     {
-     "text": "अध्याय",
-     "start": 48.098,
-     "end": 48.578
+     "text": "chapter",
+     "start": 48.58,
+     "end": 48.9
     },
     {
-     "text": "छह",
-     "start": 48.658,
-     "end": 49.298
+     "text": "six",
+     "start": 49.06,
+     "end": 49.5
     },
     {
-     "text": "श्लोक",
-     "start": 49.378,
-     "end": 49.698
+     "text": "verse",
+     "start": 49.62,
+     "end": 49.86
     },
     {
-     "text": "पाँच",
-     "start": 49.858,
-     "end": 50.458
+     "text": "five",
+     "start": 49.94,
+     "end": 50.54
     },
     {
-     "text": "अब",
-     "start": 50.722,
-     "end": 50.818
+     "text": "Now",
+     "start": 50.9,
+     "end": 51.54
     },
     {
-     "text": "बताओ",
-     "start": 50.898,
-     "end": 51.698
+     "text": "whos",
+     "start": 51.7,
+     "end": 51.94
     },
     {
-     "text": "तुम्हें",
-     "start": 51.725,
-     "end": 52.018
+     "text": "holding",
+     "start": 52.02,
+     "end": 52.26
     },
     {
-     "text": "कौन",
-     "start": 52.098,
-     "end": 52.258
+     "text": "you",
+     "start": 52.34,
+     "end": 52.42
     },
     {
-     "text": "रोकता",
-     "start": 52.338,
-     "end": 52.698
-    },
-    {
-     "text": "है",
-     "start": 52.738,
-     "end": 53.025
+     "text": "back",
+     "start": 52.5,
+     "end": 52.98
     }
    ]
   }
