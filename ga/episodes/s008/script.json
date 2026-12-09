@@ -19,59 +19,61 @@
   {
    "id": "l01",
    "who": "N",
-   "text": "इंटरव्यू से पहले हाथ काँप रहे हैं? महान धनुर्धर अर्जुन के हाथ से तो धनुष ही छूट गया था।",
-   "en": "Hands shaking before the interview? The great archer Arjuna's bow slipped right out of his hand.",
+   "text": "Interview in five minutes, but your hands still shake? The great archer Arjuna's bow slipped from his hand.",
+   "en": "Interview in five minutes, but your hands still shake? The great archer Arjuna's bow slipped from his hand.",
    "source": "modern illustration (the viewer's interview), drawn from Gita 1.29-1.30",
    "cap": [
     [
-     "Hands shaking",
+     "Interview in five minutes,",
      0
     ],
     [
-     "before the interview?",
-     2
+     "but your hands still",
+     4
     ],
     [
-     "The great archer Arjuna…",
-     7
+     "shake?",
+     8
     ],
     [
-     "his bow",
-     11
+     "The great archer Arjuna's",
+     9
     ],
     [
-     "slipped right out of his hand.",
-     14
+     "bow slipped from his hand.",
+     13
     ]
    ],
-   "tts": "[curious] इंटरव्यू से पहले हाथ काँप रहे हैं? [warmly] महान धनुर्धर अर्जुन के हाथ से तो धनुष ही छूट गया था।"
+   "tts": "[worried] Interview in five minutes, but your hands still shake? [calm] The great archer Arjuna's bow slipped from his hand.",
+   "hi": "इंटरव्यू से पहले हाथ काँप रहे हैं? महान धनुर्धर अर्जुन के हाथ से तो धनुष ही छूट गया था।"
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "उसके सामने उसके अपने ही खड़े थे। उसने कृष्ण से कहा —",
-   "en": "His own family stood in front of him. He told Krishna:",
+   "text": "In front of him stood his own family. He told Krishna:",
+   "en": "In front of him stood his own family. He told Krishna:",
    "source": "narrator; context of Gita 1.26-1.28 (grief at facing his own kin)",
    "cap": [
     [
-     "His own family",
+     "In front of him",
      0
     ],
     [
-     "stood in front of him.",
-     3
+     "stood his own family.",
+     4
     ],
     [
      "He told Krishna:",
-     7
+     8
     ]
    ],
-   "tts": "[softly] उसके सामने उसके अपने ही खड़े थे। उसने कृष्ण से कहा —"
+   "tts": "[calm] In front of him stood his own family. He told Krishna:",
+   "hi": "उसके सामने उसके अपने ही खड़े थे। उसने कृष्ण से कहा —"
   },
   {
    "id": "l03",
    "who": "arjuna",
-   "text": "कृष्ण… मेरे हाथ-पैर ढीले पड़ रहे हैं, मुँह सूख रहा है, शरीर काँप रहा है।",
+   "text": "Krishna… my limbs are giving way, my mouth is dry, my body is trembling.",
    "en": "Krishna… my limbs are giving way, my mouth is dry, my body is trembling.",
    "source": "Gita 1.29 (paraphrase)",
    "cap": [
@@ -80,34 +82,39 @@
      0
     ],
     [
-     "my limbs give way,",
+     "my limbs are giving",
      1
     ],
     [
-     "my mouth is dry,",
-     7
+     "way,",
+     5
     ],
     [
-     "my body trembles.",
-     11
+     "my mouth is dry,",
+     6
+    ],
+    [
+     "my body is trembling.",
+     10
     ]
    ],
-   "tts": "[anxious] कृष्ण… मेरे हाथ-पैर ढीले पड़ रहे हैं, [worried] मुँह सूख रहा है, शरीर काँप रहा है।"
+   "tts": "[worried] Krishna… my limbs are giving way, my mouth is dry, my body is trembling.",
+   "hi": "कृष्ण… मेरे हाथ-पैर ढीले पड़ रहे हैं, मुँह सूख रहा है, शरीर काँप रहा है।"
   },
   {
    "id": "l04",
    "who": "arjuna",
-   "text": "गांडीव हाथ से फिसल रहा है… मैं खड़ा भी नहीं रह पा रहा, मन चकरा रहा है।",
+   "text": "Gandiva is slipping from my hand… I can't even stand, my mind is spinning.",
    "en": "Gandiva is slipping from my hand… I can't even stand, my mind is spinning.",
    "source": "Gita 1.30 (paraphrase)",
    "cap": [
     [
-     "Gandiva",
+     "Gandiva is slipping",
      0
     ],
     [
-     "is slipping from my hand…",
-     1
+     "from my hand…",
+     3
     ],
     [
      "I can't even stand,",
@@ -115,42 +122,44 @@
     ],
     [
      "my mind is spinning.",
-     13
+     10
     ]
    ],
-   "tts": "[anxious] गांडीव हाथ से फिसल रहा है… [whispers] मैं खड़ा भी नहीं रह पा रहा, मन चकरा रहा है।"
+   "tts": "[worried] Gandiva is slipping from my hand… I can't even stand, my mind is spinning.",
+   "hi": "गांडीव हाथ से फिसल रहा है… मैं खड़ा भी नहीं रह पा रहा, मन चकरा रहा है।"
   },
   {
    "id": "l05",
    "who": "N",
-   "text": "सूखा मुँह, काँपते हाथ… सबसे बड़े धनुर्धर ने भी यही महसूस किया।",
-   "en": "Dry mouth, shaking hands… the greatest archer felt all of it too.",
+   "text": "Dry mouth. Shaking hands. The greatest archer felt it too.",
+   "en": "Dry mouth. Shaking hands. The greatest archer felt it too.",
    "source": "narrator, linking 1.29-1.30 to the viewer",
    "cap": [
     [
-     "Dry mouth,",
+     "Dry mouth.",
      0
     ],
     [
-     "shaking hands…",
+     "Shaking hands.",
      2
     ],
     [
-     "the greatest archer",
+     "The greatest archer felt",
      4
     ],
     [
-     "felt it too.",
+     "it too.",
      8
     ]
    ],
-   "tts": "[calm] सूखा मुँह, काँपते हाथ… [warmly] सबसे बड़े धनुर्धर ने भी यही महसूस किया।"
+   "tts": "[calm] Dry mouth. Shaking hands. [reassuring] The greatest archer felt it too.",
+   "hi": "सूखा मुँह, काँपते हाथ… सबसे बड़े धनुर्धर ने भी यही महसूस किया।"
   },
   {
    "id": "l06",
    "who": "krishna",
-   "text": "पार्थ, इस कमज़ोरी के आगे मत झुको, ये तुम्हें शोभा नहीं देती।",
-   "en": "Partha, do not yield to this weakness; it does not suit you.",
+   "text": "Partha, this weakness… do not yield to it. It does not suit you.",
+   "en": "Partha, this weakness… do not yield to it. It does not suit you.",
    "source": "Gita 2.3a (paraphrase)",
    "cap": [
     [
@@ -158,51 +167,57 @@
      0
     ],
     [
-     "do not yield",
+     "this weakness…",
      1
     ],
     [
-     "to this weakness;",
-     5
+     "do not yield",
+     3
     ],
     [
-     "it does not suit you.",
-     7
+     "to it.",
+     6
+    ],
+    [
+     "It does not suit you.",
+     8
     ]
    ],
-   "tts": "[calm] पार्थ, इस कमज़ोरी के आगे मत झुको, [warmly] ये तुम्हें शोभा नहीं देती।"
+   "tts": "[determined] Partha, this weakness… do not yield to it. It does not suit you.",
+   "hi": "पार्थ, इस कमज़ोरी के आगे मत झुको, ये तुम्हें शोभा नहीं देती।"
   },
   {
    "id": "l07",
    "who": "krishna",
-   "text": "दिल की इस छोटी कमज़ोरी को छोड़ो… और खड़े हो जाओ, परंतप!",
-   "en": "Shake off this small weakness of the heart… and stand up, Parantapa!",
+   "text": "Shake off this small weakness of the heart… and stand up, Parantap!",
+   "en": "Shake off this small weakness of the heart… and stand up, Parantap!",
    "source": "Gita 2.3b (paraphrase)",
    "cap": [
     [
-     "Shake off",
+     "Shake off this small",
      0
     ],
     [
-     "this small weakness of the heart…",
-     3
+     "weakness of the heart…",
+     4
     ],
     [
      "and stand up,",
-     7
+     8
     ],
     [
-     "Parantapa!",
+     "Parantap!",
      11
     ]
    ],
-   "tts": "[warmly] दिल की इस छोटी कमज़ोरी को छोड़ो… [determined] और खड़े हो जाओ, परंतप!"
+   "tts": "[determined] Shake off this small weakness of the heart… and stand up, Parantap!",
+   "hi": "दिल की इस छोटी कमज़ोरी को छोड़ो… और खड़े हो जाओ, परंतप!"
   },
   {
    "id": "l08",
    "who": "N",
-   "text": "काँपना ठीक है, झुकना नहीं। गहरी साँस लो, उठो… और अंदर जाओ।",
-   "en": "Shaking is fine. Giving in is not. Take a deep breath, stand up… and walk in.",
+   "text": "Shaking is fine. Giving in is not. Breathe deep, stand up… and walk in.",
+   "en": "Shaking is fine. Giving in is not. Breathe deep, stand up… and walk in.",
    "source": "narrator's plain reading of 2.3",
    "cap": [
     [
@@ -214,25 +229,26 @@
      3
     ],
     [
-     "Take a deep breath,",
-     5
+     "Breathe deep,",
+     7
     ],
     [
      "stand up…",
-     8
+     9
     ],
     [
      "and walk in.",
-     9
+     11
     ]
    ],
-   "tts": "[reassuring] काँपना ठीक है, झुकना नहीं। [calm] गहरी साँस लो, उठो… [determined] और अंदर जाओ।"
+   "tts": "[reassuring] Shaking is fine. Giving in is not. [determined] Breathe deep, stand up… and walk in.",
+   "hi": "काँपना ठीक है, झुकना नहीं। गहरी साँस लो, उठो… और अंदर जाओ।"
   },
   {
    "id": "l09",
    "who": "N",
-   "text": "गीता, अध्याय दो, श्लोक तीन। हाथ फिर काँपें… तो याद रखना, अर्जुन के भी काँपे थे।",
-   "en": "Gita, chapter two, verse three. If your hands shake again… remember, Arjuna's shook too.",
+   "text": "Gita, chapter two, verse three. Hands shaking again? Remember, Arjuna's shook too.",
+   "en": "Gita, chapter two, verse three. Hands shaking again? Remember, Arjuna's shook too.",
    "source": "verse card + loop line",
    "cap": [
     [
@@ -240,24 +256,31 @@
      0
     ],
     [
-     "If your hands shake again…",
+     "Hands shaking again?",
      5
     ],
     [
-     "remember,",
+     "Remember,",
      8
     ],
     [
      "Arjuna's shook too.",
-     11
+     9
     ]
    ],
-   "tts": "[calm] गीता, अध्याय दो, श्लोक तीन। [warmly] हाथ फिर काँपें… तो याद रखना, अर्जुन के भी काँपे थे।",
+   "tts": "[calm] Gita… chapter two… verse three. [warmly] Hands shaking again? Remember, Arjuna's shook too.",
    "verse_card": {
     "ref_en": "Bhagavad Gita 2.3",
     "sa": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।\nक्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥",
     "en": "Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!"
-   }
+   },
+   "hi": "गीता, अध्याय दो, श्लोक तीन। हाथ फिर काँपें… तो याद रखना, अर्जुन के भी काँपे थे।"
   }
- ]
+ ],
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ }
 }
