@@ -36,3 +36,4 @@
 - To resume s040/s042/s044 after credits top up: from ga/, `voice_first.py episodes/<id>` (records only missing lines), then the builder's remaining steps (s044 lists them in episodes/s044/VOICE_PENDING). Next nightly N-rule (highest READY+1) will skip these three: build them first.
 - Notes: s041 l05 and s043 l03 kept original takes despite Whisper mishearing ("Arjun", "pain"); their takes were rebuilt from voice.wav, so don't rerun voice_first.py on s041/s043.
 2026-12-10 worker3: s045 slot 2026-12-15T10:30 queued (checked: frames 3326/3326, no black/pops, 55MB, -14.7 LUFS)
+- 2026-12-10 worker2: s043 slot 2026-12-14T22:00 queued (checked: 3030/3030 frames, no black/pops, 52MB, -15.3 LUFS)
