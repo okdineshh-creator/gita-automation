@@ -32,3 +32,6 @@
 - 2026-12-09 worker3: s039 slot 2026-12-14T10:30 queued (checks pass, pop 8.1 ok)
 - 2026-12-09 worker1: s034 slot 2026-12-13T13:00 queued (checked, all pass); s037 slot 2026-12-13T22:00 queued (checked, all pass)
 - 2026-12-09 worker2: s035 slot 2026-12-13T17:30 queued (checks pass); s038 slot 2026-12-14T07:30 queued (checks pass)
+- 2026-12-10 20:45 IST nightly producer: built s041, s043, s045 (READY, verse cards verified, pushed 3c17ddb). s040, s042, s044 NOT READY: ElevenLabs quota exhausted (9 credits left) mid-voice. Scripts/shots/cues committed; s040 l01-l04 and s044 l01-l09 takes committed, s042 has no takes.
+- To resume s040/s042/s044 after credits top up: from ga/, `voice_first.py episodes/<id>` (records only missing lines), then the builder's remaining steps (s044 lists them in episodes/s044/VOICE_PENDING). Next nightly N-rule (highest READY+1) will skip these three: build them first.
+- Notes: s041 l05 and s043 l03 kept original takes despite Whisper mishearing ("Arjun", "pain"); their takes were rebuilt from voice.wav, so don't rerun voice_first.py on s041/s043.
