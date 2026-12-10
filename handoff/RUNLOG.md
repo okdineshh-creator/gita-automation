@@ -37,3 +37,4 @@
 - Notes: s041 l05 and s043 l03 kept original takes despite Whisper mishearing ("Arjun", "pain"); their takes were rebuilt from voice.wav, so don't rerun voice_first.py on s041/s043.
 2026-12-10 worker3: s045 slot 2026-12-15T10:30 queued (checked: frames 3326/3326, no black/pops, 55MB, -14.7 LUFS)
 - 2026-12-10 worker2: s043 slot 2026-12-14T22:00 queued (checked: 3030/3030 frames, no black/pops, 52MB, -15.3 LUFS)
+- 2026-12-10 worker1: s041 slot 2026-12-14T17:30 queued (checked: frames 3336/3336, no pops, 54.5MB, -15.1 LUFS)
