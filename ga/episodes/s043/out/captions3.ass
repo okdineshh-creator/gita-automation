@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.12,0:00:01.80,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}In bed at {\c&H006AD3FF}11,{\c&H00FFFFFF}
+Dialogue: 2,0:00:01.80,0:00:02.68,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}still answering
+Dialogue: 2,0:00:02.68,0:00:03.63,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your {\c&H006AD3FF}boss?{\c&H00FFFFFF}
+Dialogue: 2,0:00:04.55,0:00:05.99,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Lights{\c&H00FFFFFF} off,
+Dialogue: 2,0:00:05.99,0:00:07.11,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and {\c&H006AD3FF}five{\c&H00FFFFFF} chats
+Dialogue: 2,0:00:07.11,0:00:08.20,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}keep pinging.
+Dialogue: 2,0:00:08.30,0:00:09.34,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Every {\c&H006AD3FF}ping{\c&H00FFFFFF}
+Dialogue: 2,0:00:09.34,0:00:10.18,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}pulls your head
+Dialogue: 2,0:00:10.18,0:00:11.33,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}back to {\c&H006AD3FF}work.{\c&H00FFFFFF}
+Dialogue: 2,0:00:11.38,0:00:12.41,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Krishna's{\c&H00FFFFFF} picture
+Dialogue: 2,0:00:12.41,0:00:13.85,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}for switching off
+Dialogue: 2,0:00:13.85,0:00:15.20,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is a {\c&H006AD3FF}tortoise.{\c&H00FFFFFF}
+Dialogue: 2,0:00:15.26,0:00:17.26,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}When, like a {\c&H006AD3FF}tortoise{\c&H00BEE7FF}
+Dialogue: 2,0:00:17.26,0:00:18.38,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}drawing in its {\c&H006AD3FF}limbs{\c&H00BEE7FF}
+Dialogue: 2,0:00:18.38,0:00:19.75,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}from every side,
+Dialogue: 2,0:00:19.84,0:00:21.84,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}one{\c&H00BEE7FF} withdraws the senses
+Dialogue: 2,0:00:21.84,0:00:22.60,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}from the objects
+Dialogue: 2,0:00:22.60,0:00:23.64,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}of sense,
+Dialogue: 2,0:00:23.75,0:00:25.19,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}then his {\c&H006AD3FF}understanding{\c&H00BEE7FF}
+Dialogue: 2,0:00:25.19,0:00:26.13,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is {\c&H006AD3FF}steady.{\c&H00BEE7FF}
+Dialogue: 2,0:00:26.21,0:00:27.33,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The verse is about
+Dialogue: 2,0:00:27.33,0:00:28.77,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}a {\c&H006AD3FF}steady{\c&H00FFFFFF} mind.
+Dialogue: 2,0:00:28.77,0:00:29.73,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}The office is
+Dialogue: 2,0:00:29.73,0:00:30.76,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}my {\c&H006AD3FF}example.{\c&H00FFFFFF}
+Dialogue: 2,0:00:30.86,0:00:31.98,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Nobody{\c&H00FFFFFF} is telling you
+Dialogue: 2,0:00:31.98,0:00:33.44,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}to ignore your {\c&H006AD3FF}job.{\c&H00FFFFFF}
+Dialogue: 2,0:00:33.51,0:00:35.03,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}But when {\c&H006AD3FF}work{\c&H00FFFFFF} is done,
+Dialogue: 2,0:00:35.03,0:00:36.55,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}draw your {\c&H006AD3FF}limbs{\c&H00FFFFFF} in,
+Dialogue: 2,0:00:36.55,0:00:37.69,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}one{\c&H00FFFFFF} by one.
+Dialogue: 2,0:00:37.77,0:00:39.05,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Mute{\c&H00FFFFFF} the group,
+Dialogue: 2,0:00:39.05,0:00:40.65,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}put the phone away,
+Dialogue: 2,0:00:40.65,0:00:41.69,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and let the mind
+Dialogue: 2,0:00:41.69,0:00:42.53,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}come {\c&H006AD3FF}home.{\c&H00FFFFFF}
+Dialogue: 0,0:00:41.38,0:00:49.10,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 2.58
+Dialogue: 1,0:00:41.38,0:00:49.10,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 2.58
+Dialogue: 1,0:00:41.38,0:00:49.10,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:41.53,0:00:49.10,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः ।
+Dialogue: 1,0:00:41.53,0:00:49.10,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥
+Dialogue: 1,0:00:41.83,0:00:49.10,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}When, again, as a tortoise draws in on all sides its limbs, he withdraws his senses from the objects of sense, then is his understanding well-poised.

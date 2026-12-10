@@ -1,0 +1,10 @@
+{
+ "frames": 3030,
+ "expected": 3030,
+ "black": [],
+ "pops": [],
+ "frozen": 0,
+ "weak_cuts": [],
+ "loop_diff": 1.19,
+ "shots": 26
+}
