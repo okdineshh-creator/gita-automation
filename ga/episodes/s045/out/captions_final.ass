@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
+Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
+Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1
+Style: Sa,Noto Sans Devanagari,78,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+Style: EnCard,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.12,0:00:00.76,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Ten{\c&H00FFFFFF} years
+Dialogue: 2,0:00:00.76,0:00:02.00,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}in your job,
+Dialogue: 2,0:00:02.00,0:00:03.39,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}and still {\c&H006AD3FF}ashamed?{\c&H00FFFFFF}
+Dialogue: 2,0:00:03.50,0:00:04.81,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}A {\c&H006AD3FF}cousin{\c&H00FFFFFF} asks,
+Dialogue: 2,0:00:04.81,0:00:06.24,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}so what do you do?
+Dialogue: 2,0:00:07.24,0:00:07.96,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}And you change
+Dialogue: 2,0:00:07.96,0:00:10.03,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}the {\c&H006AD3FF}subject,{\c&H00FFFFFF} fast.
+Dialogue: 2,0:00:10.14,0:00:11.30,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Everyone else seems
+Dialogue: 2,0:00:11.30,0:00:11.66,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}to have
+Dialogue: 2,0:00:11.66,0:00:13.19,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}a {\c&H006AD3FF}shinier{\c&H00FFFFFF} title.
+Dialogue: 2,0:00:14.29,0:00:15.01,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}So you {\c&H006AD3FF}hide{\c&H00FFFFFF}
+Dialogue: 2,0:00:15.01,0:00:16.05,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your {\c&H006AD3FF}work,{\c&H00FFFFFF}
+Dialogue: 2,0:00:16.05,0:00:16.77,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}like {\c&H006AD3FF}dust{\c&H00FFFFFF}
+Dialogue: 2,0:00:16.77,0:00:17.81,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}on your {\c&H006AD3FF}hands.{\c&H00FFFFFF}
+Dialogue: 2,0:00:17.86,0:00:19.36,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}Krishna{\c&H00FFFFFF} saw that work
+Dialogue: 2,0:00:19.36,0:00:20.62,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}very differently.
+Dialogue: 2,0:00:20.69,0:00:21.81,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}He from whom
+Dialogue: 2,0:00:21.81,0:00:23.22,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}all {\c&H006AD3FF}beings{\c&H00BEE7FF} come,
+Dialogue: 2,0:00:23.33,0:00:24.77,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}by whom all this
+Dialogue: 2,0:00:24.77,0:00:25.87,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}is {\c&H006AD3FF}pervaded,{\c&H00BEE7FF}
+Dialogue: 2,0:00:26.08,0:00:27.56,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}by {\c&H006AD3FF}worshipping{\c&H00BEE7FF} him
+Dialogue: 2,0:00:27.56,0:00:29.12,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}through his {\c&H006AD3FF}own{\c&H00BEE7FF} work,
+Dialogue: 2,0:00:29.17,0:00:30.38,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}a person reaches
+Dialogue: 2,0:00:30.38,0:00:31.33,Char,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}perfection.{\c&H00BEE7FF}
+Dialogue: 2,0:00:31.39,0:00:32.67,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}His {\c&H006AD3FF}own{\c&H00FFFFFF} work.
+Dialogue: 2,0:00:32.67,0:00:33.96,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}Not a grander one.
+Dialogue: 2,0:00:34.01,0:00:35.20,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}In the Gita,
+Dialogue: 2,0:00:35.20,0:00:36.56,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}that means {\c&H006AD3FF}work{\c&H00FFFFFF}
+Dialogue: 2,0:00:36.56,0:00:38.04,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}that fits your {\c&H006AD3FF}nature.{\c&H00FFFFFF}
+Dialogue: 2,0:00:38.12,0:00:39.32,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}It doesn't say
+Dialogue: 2,0:00:39.32,0:00:40.91,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}{\c&H006AD3FF}never{\c&H00FFFFFF} change jobs.
+Dialogue: 2,0:00:41.13,0:00:42.21,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}It says the {\c&H006AD3FF}work{\c&H00FFFFFF}
+Dialogue: 2,0:00:42.21,0:00:44.04,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}itself can be {\c&H006AD3FF}worship.{\c&H00FFFFFF}
+Dialogue: 2,0:00:44.13,0:00:44.77,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}So next time
+Dialogue: 2,0:00:44.77,0:00:45.97,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}someone asks,
+Dialogue: 2,0:00:45.97,0:00:46.53,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}answer with
+Dialogue: 2,0:00:46.53,0:00:47.48,Narr,,0,0,0,,{\an5\pos(540,1500)\fad(90,60)}your {\c&H006AD3FF}head{\c&H00FFFFFF} up.
+Dialogue: 0,0:00:46.23,0:00:54.03,RefGlow,,0,0,0,,{\an8\pos(540,150)\fad(500,300)\blur10}Bhagavad Gita 18.46
+Dialogue: 1,0:00:46.23,0:00:54.03,RefBig,,0,0,0,,{\an8\pos(540,150)\fad(500,300)}Bhagavad Gita 18.46
+Dialogue: 1,0:00:46.23,0:00:54.03,Rule,,0,0,0,,{\an8\pos(540,236)\fad(500,300)\p1}m 0 0 l 560 0 l 560 4 l 0 4{\p0}
+Dialogue: 1,0:00:46.38,0:00:54.03,Sa,,0,0,0,,{\an8\pos(540,268)\fad(500,300)}यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।
+Dialogue: 1,0:00:46.38,0:00:54.03,Sa,,0,0,0,,{\an8\pos(540,372)\fad(500,300)}स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥
+Dialogue: 1,0:00:46.68,0:00:54.03,EnCard,,0,0,0,,{\an8\pos(540,520)\fad(500,300)}He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection.

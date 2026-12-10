@@ -35,3 +35,4 @@
 - 2026-12-10 20:45 IST nightly producer: built s041, s043, s045 (READY, verse cards verified, pushed 3c17ddb). s040, s042, s044 NOT READY: ElevenLabs quota exhausted (9 credits left) mid-voice. Scripts/shots/cues committed; s040 l01-l04 and s044 l01-l09 takes committed, s042 has no takes.
 - To resume s040/s042/s044 after credits top up: from ga/, `voice_first.py episodes/<id>` (records only missing lines), then the builder's remaining steps (s044 lists them in episodes/s044/VOICE_PENDING). Next nightly N-rule (highest READY+1) will skip these three: build them first.
 - Notes: s041 l05 and s043 l03 kept original takes despite Whisper mishearing ("Arjun", "pain"); their takes were rebuilt from voice.wav, so don't rerun voice_first.py on s041/s043.
+2026-12-10 worker3: s045 slot 2026-12-15T10:30 queued (checked: frames 3326/3326, no black/pops, 55MB, -14.7 LUFS)
