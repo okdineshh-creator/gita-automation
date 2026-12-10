@@ -1,0 +1,350 @@
+{
+ "id": "s042",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Why does God bless him, but never you?",
+ "caption_keywords": [
+  "god",
+  "bless",
+  "never",
+  "easy",
+  "test",
+  "luck",
+  "side",
+  "krishna",
+  "himself",
+  "same",
+  "all",
+  "hateful",
+  "dear",
+  "devotion",
+  "them",
+  "nobody",
+  "door",
+  "not",
+  "promise",
+  "compare",
+  "look",
+  "up"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Why does God bless him, but never you?",
+   "en": "Why does God bless him, but never you?",
+   "source": "modern illustration, not a Mahabharata event; hook (hookscore 81)",
+   "cap": [
+    [
+     "Why does God",
+     0
+    ],
+    [
+     "bless him,",
+     3
+    ],
+    [
+     "but never you?",
+     5
+    ]
+   ],
+   "tts": "[curious] Why does God bless him… but never you?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "His life looks easy. Yours feels like a test.",
+   "en": "His life looks easy. Yours feels like a test.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "His life looks easy.",
+     0
+    ],
+    [
+     "Yours feels",
+     4
+    ],
+    [
+     "like a test.",
+     6
+    ]
+   ],
+   "tts": "[sighs] His life looks easy. Yours feels like a test.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "His house, his job, his luck.",
+   "en": "His house, his job, his luck.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "His house,",
+     0
+    ],
+    [
+     "his job,",
+     2
+    ],
+    [
+     "his luck.",
+     4
+    ]
+   ],
+   "tts": "[worried] His house, his job, his luck.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Easy to think God picked a side.",
+   "en": "Easy to think God picked a side.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Easy to think",
+     0
+    ],
+    [
+     "God picked a side.",
+     3
+    ]
+   ],
+   "tts": "[sighs] Easy to think God picked a side.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Krishna answered that in one sentence about himself.",
+   "en": "Krishna answered that in one sentence about himself.",
+   "source": "narrator's bridge to Gita 9.29",
+   "cap": [
+    [
+     "Krishna answered that",
+     0
+    ],
+    [
+     "in one sentence",
+     3
+    ],
+    [
+     "about himself.",
+     6
+    ]
+   ],
+   "tts": "[curious] Krishna answered that in one sentence about himself.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "I am the same to all beings.",
+   "en": "I am the same to all beings.",
+   "source": "Gita 9.29a (paraphrase)",
+   "cap": [
+    [
+     "I am the same",
+     0
+    ],
+    [
+     "to all beings.",
+     4
+    ]
+   ],
+   "tts": "[calm] I am the same to all beings.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "No one is hateful to me, and no one is dear.",
+   "en": "No one is hateful to me, and no one is dear.",
+   "source": "Gita 9.29b (paraphrase)",
+   "cap": [
+    [
+     "No one is hateful",
+     0
+    ],
+    [
+     "to me,",
+     4
+    ],
+    [
+     "and no one",
+     6
+    ],
+    [
+     "is dear.",
+     9
+    ]
+   ],
+   "tts": "[calm] No one is hateful to me… and no one is dear.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "But those who worship me with devotion are in me,",
+   "en": "But those who worship me with devotion are in me,",
+   "source": "Gita 9.29c (paraphrase)",
+   "cap": [
+    [
+     "But those",
+     0
+    ],
+    [
+     "who worship me",
+     2
+    ],
+    [
+     "with devotion",
+     5
+    ],
+    [
+     "are in me,",
+     7
+    ]
+   ],
+   "tts": "[warmly] But those who worship me with devotion… are in me,",
+   "gap": 0.8
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "and I am also in them.",
+   "en": "and I am also in them.",
+   "source": "Gita 9.29d (paraphrase)",
+   "cap": [
+    [
+     "and I am",
+     0
+    ],
+    [
+     "also in them.",
+     3
+    ]
+   ],
+   "tts": "[warmly] and I am also in them.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "So nobody is left out. And the door is devotion.",
+   "en": "So nobody is left out. And the door is devotion.",
+   "source": "narrator's reading of both halves of Gita 9.29",
+   "cap": [
+    [
+     "So nobody",
+     0
+    ],
+    [
+     "is left out.",
+     2
+    ],
+    [
+     "And the door",
+     5
+    ],
+    [
+     "is devotion.",
+     8
+    ]
+   ],
+   "tts": "[reassuring] So nobody is left out. And the door… is devotion.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "That is not a promise of an easy life.",
+   "en": "That is not a promise of an easy life.",
+   "source": "narrator's honesty line: the verse never promises an easy life",
+   "cap": [
+    [
+     "That is not",
+     0
+    ],
+    [
+     "a promise",
+     3
+    ],
+    [
+     "of an easy life.",
+     5
+    ]
+   ],
+   "tts": "[calm] That is not a promise of an easy life.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Turn to him with devotion, and he is in you.",
+   "en": "Turn to him with devotion, and he is in you.",
+   "source": "narrator's restatement of Gita 9.29cd",
+   "cap": [
+    [
+     "Turn to him",
+     0
+    ],
+    [
+     "with devotion,",
+     3
+    ],
+    [
+     "and he",
+     5
+    ],
+    [
+     "is in you.",
+     7
+    ]
+   ],
+   "tts": "[warmly] Turn to him with devotion, and he is in you.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Gita, chapter nine, verse twenty-nine. Next time you compare, look up instead.",
+   "en": "Gita, chapter nine, verse twenty-nine. Next time you compare, look up instead.",
+   "source": "verse card + loop line back to frame 1 (he looks up, then across at the other man's fall)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Next time",
+     5
+    ],
+    [
+     "you compare,",
+     7
+    ],
+    [
+     "look up instead.",
+     9
+    ]
+   ],
+   "tts": "[calm] Gita, chapter nine, verse twenty-nine. [warmly] Next time you compare, look up instead.",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 9.29",
+    "sa": "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।\nये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ॥",
+    "en": "The same am I to all beings; there is none hateful to me nor dear. They verily who worship Me with devotion, they are in me, and I also in them."
+   }
+  }
+ ]
+}

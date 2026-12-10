@@ -1,0 +1,698 @@
+{
+ "duration": 58.7,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Day three at the gym, and you quit?",
+   "start": 0.3,
+   "end": 3.64,
+   "words": [
+    {
+     "text": "Day",
+     "start": 0.3,
+     "end": 0.635
+    },
+    {
+     "text": "three",
+     "start": 0.685,
+     "end": 1.11
+    },
+    {
+     "text": "at",
+     "start": 1.16,
+     "end": 1.45
+    },
+    {
+     "text": "the",
+     "start": 1.5,
+     "end": 1.835
+    },
+    {
+     "text": "gym",
+     "start": 1.885,
+     "end": 2.22
+    },
+    {
+     "text": "and",
+     "start": 2.49,
+     "end": 2.825
+    },
+    {
+     "text": "you",
+     "start": 2.875,
+     "end": 3.21
+    },
+    {
+     "text": "quit",
+     "start": 3.26,
+     "end": 3.64
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Everything aches. It hurts. So you stopped going.",
+   "start": 4.11,
+   "end": 7.815,
+   "words": [
+    {
+     "text": "Everything",
+     "start": 4.11,
+     "end": 4.76
+    },
+    {
+     "text": "aches",
+     "start": 4.81,
+     "end": 5.235
+    },
+    {
+     "text": "It",
+     "start": 5.285,
+     "end": 5.575
+    },
+    {
+     "text": "hurts",
+     "start": 5.625,
+     "end": 6.05
+    },
+    {
+     "text": "So",
+     "start": 6.1,
+     "end": 6.39
+    },
+    {
+     "text": "you",
+     "start": 6.44,
+     "end": 6.775
+    },
+    {
+     "text": "stopped",
+     "start": 6.825,
+     "end": 7.34
+    },
+    {
+     "text": "going",
+     "start": 7.39,
+     "end": 7.815
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Krishna described this exact quitting.",
+   "start": 8.065,
+   "end": 10.75,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 8.065,
+     "end": 8.58
+    },
+    {
+     "text": "described",
+     "start": 8.63,
+     "end": 9.235
+    },
+    {
+     "text": "this",
+     "start": 9.285,
+     "end": 9.665
+    },
+    {
+     "text": "exact",
+     "start": 9.715,
+     "end": 10.14
+    },
+    {
+     "text": "quitting",
+     "start": 10.19,
+     "end": 10.75
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "He even quoted the excuse.",
+   "start": 11.0,
+   "end": 13.145,
+   "words": [
+    {
+     "text": "He",
+     "start": 11.0,
+     "end": 11.29
+    },
+    {
+     "text": "even",
+     "start": 11.34,
+     "end": 11.72
+    },
+    {
+     "text": "quoted",
+     "start": 11.77,
+     "end": 12.24
+    },
+    {
+     "text": "the",
+     "start": 12.29,
+     "end": 12.625
+    },
+    {
+     "text": "excuse",
+     "start": 12.675,
+     "end": 13.145
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "One who gives up an action, saying, it is painful,",
+   "start": 13.395,
+   "end": 17.995,
+   "words": [
+    {
+     "text": "One",
+     "start": 13.395,
+     "end": 13.73
+    },
+    {
+     "text": "who",
+     "start": 13.78,
+     "end": 14.115
+    },
+    {
+     "text": "gives",
+     "start": 14.165,
+     "end": 14.59
+    },
+    {
+     "text": "up",
+     "start": 14.64,
+     "end": 14.93
+    },
+    {
+     "text": "an",
+     "start": 14.98,
+     "end": 15.27
+    },
+    {
+     "text": "action",
+     "start": 15.32,
+     "end": 15.79
+    },
+    {
+     "text": "saying",
+     "start": 16.06,
+     "end": 16.53
+    },
+    {
+     "text": "it",
+     "start": 16.8,
+     "end": 17.09
+    },
+    {
+     "text": "is",
+     "start": 17.14,
+     "end": 17.43
+    },
+    {
+     "text": "painful",
+     "start": 17.48,
+     "end": 17.995
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "out of fear of bodily suffering,",
+   "start": 18.465,
+   "end": 21.085,
+   "words": [
+    {
+     "text": "out",
+     "start": 18.465,
+     "end": 18.8
+    },
+    {
+     "text": "of",
+     "start": 18.85,
+     "end": 19.14
+    },
+    {
+     "text": "fear",
+     "start": 19.19,
+     "end": 19.57
+    },
+    {
+     "text": "of",
+     "start": 19.62,
+     "end": 19.91
+    },
+    {
+     "text": "bodily",
+     "start": 19.96,
+     "end": 20.43
+    },
+    {
+     "text": "suffering",
+     "start": 20.48,
+     "end": 21.085
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "that giving up is of passion,",
+   "start": 21.555,
+   "end": 24.04,
+   "words": [
+    {
+     "text": "that",
+     "start": 21.555,
+     "end": 21.935
+    },
+    {
+     "text": "giving",
+     "start": 21.985,
+     "end": 22.455
+    },
+    {
+     "text": "up",
+     "start": 22.505,
+     "end": 22.795
+    },
+    {
+     "text": "is",
+     "start": 22.845,
+     "end": 23.135
+    },
+    {
+     "text": "of",
+     "start": 23.185,
+     "end": 23.475
+    },
+    {
+     "text": "passion",
+     "start": 23.525,
+     "end": 24.04
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "and he does not gain the fruit of giving up.",
+   "start": 24.51,
+   "end": 28.49,
+   "words": [
+    {
+     "text": "and",
+     "start": 24.51,
+     "end": 24.845
+    },
+    {
+     "text": "he",
+     "start": 24.895,
+     "end": 25.185
+    },
+    {
+     "text": "does",
+     "start": 25.235,
+     "end": 25.615
+    },
+    {
+     "text": "not",
+     "start": 25.665,
+     "end": 26.0
+    },
+    {
+     "text": "gain",
+     "start": 26.05,
+     "end": 26.43
+    },
+    {
+     "text": "the",
+     "start": 26.48,
+     "end": 26.815
+    },
+    {
+     "text": "fruit",
+     "start": 26.865,
+     "end": 27.29
+    },
+    {
+     "text": "of",
+     "start": 27.34,
+     "end": 27.63
+    },
+    {
+     "text": "giving",
+     "start": 27.68,
+     "end": 28.15
+    },
+    {
+     "text": "up",
+     "start": 28.2,
+     "end": 28.49
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Notice the excuse: it is painful. The same words as yours.",
+   "start": 28.74,
+   "end": 33.465,
+   "words": [
+    {
+     "text": "Notice",
+     "start": 28.74,
+     "end": 29.21
+    },
+    {
+     "text": "the",
+     "start": 29.26,
+     "end": 29.595
+    },
+    {
+     "text": "excuse",
+     "start": 29.645,
+     "end": 30.115
+    },
+    {
+     "text": "it",
+     "start": 30.165,
+     "end": 30.455
+    },
+    {
+     "text": "is",
+     "start": 30.505,
+     "end": 30.795
+    },
+    {
+     "text": "painful",
+     "start": 30.845,
+     "end": 31.36
+    },
+    {
+     "text": "The",
+     "start": 31.41,
+     "end": 31.745
+    },
+    {
+     "text": "same",
+     "start": 31.795,
+     "end": 32.175
+    },
+    {
+     "text": "words",
+     "start": 32.225,
+     "end": 32.65
+    },
+    {
+     "text": "as",
+     "start": 32.7,
+     "end": 32.99
+    },
+    {
+     "text": "yours",
+     "start": 33.04,
+     "end": 33.465
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Just sore? My reading: that is the moment… to keep going.",
+   "start": 33.715,
+   "end": 38.79,
+   "words": [
+    {
+     "text": "Just",
+     "start": 33.715,
+     "end": 34.095
+    },
+    {
+     "text": "sore",
+     "start": 34.145,
+     "end": 34.525
+    },
+    {
+     "text": "My",
+     "start": 34.795,
+     "end": 35.085
+    },
+    {
+     "text": "reading",
+     "start": 35.135,
+     "end": 35.65
+    },
+    {
+     "text": "that",
+     "start": 35.7,
+     "end": 36.08
+    },
+    {
+     "text": "is",
+     "start": 36.13,
+     "end": 36.42
+    },
+    {
+     "text": "the",
+     "start": 36.47,
+     "end": 36.805
+    },
+    {
+     "text": "moment",
+     "start": 36.855,
+     "end": 37.325
+    },
+    {
+     "text": "to",
+     "start": 37.595,
+     "end": 37.885
+    },
+    {
+     "text": "keep",
+     "start": 37.935,
+     "end": 38.315
+    },
+    {
+     "text": "going",
+     "start": 38.365,
+     "end": 38.79
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "A real injury or illness is different. Rest for that.",
+   "start": 39.04,
+   "end": 43.38,
+   "words": [
+    {
+     "text": "A",
+     "start": 39.04,
+     "end": 39.285
+    },
+    {
+     "text": "real",
+     "start": 39.335,
+     "end": 39.715
+    },
+    {
+     "text": "injury",
+     "start": 39.765,
+     "end": 40.235
+    },
+    {
+     "text": "or",
+     "start": 40.285,
+     "end": 40.575
+    },
+    {
+     "text": "illness",
+     "start": 40.625,
+     "end": 41.14
+    },
+    {
+     "text": "is",
+     "start": 41.19,
+     "end": 41.48
+    },
+    {
+     "text": "different",
+     "start": 41.53,
+     "end": 42.135
+    },
+    {
+     "text": "Rest",
+     "start": 42.185,
+     "end": 42.565
+    },
+    {
+     "text": "for",
+     "start": 42.615,
+     "end": 42.95
+    },
+    {
+     "text": "that",
+     "start": 43.0,
+     "end": 43.38
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Tomorrow, do just ten minutes, and walk through the ache.",
+   "start": 43.63,
+   "end": 48.545,
+   "words": [
+    {
+     "text": "Tomorrow",
+     "start": 43.63,
+     "end": 44.19
+    },
+    {
+     "text": "do",
+     "start": 44.46,
+     "end": 44.75
+    },
+    {
+     "text": "just",
+     "start": 44.8,
+     "end": 45.18
+    },
+    {
+     "text": "ten",
+     "start": 45.23,
+     "end": 45.565
+    },
+    {
+     "text": "minutes",
+     "start": 45.615,
+     "end": 46.13
+    },
+    {
+     "text": "and",
+     "start": 46.4,
+     "end": 46.735
+    },
+    {
+     "text": "walk",
+     "start": 46.785,
+     "end": 47.165
+    },
+    {
+     "text": "through",
+     "start": 47.215,
+     "end": 47.73
+    },
+    {
+     "text": "the",
+     "start": 47.78,
+     "end": 48.115
+    },
+    {
+     "text": "ache",
+     "start": 48.165,
+     "end": 48.545
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Gita, chapter eighteen, verse eight. Pack your bag tonight. See you at the gym, on…",
+   "start": 48.795,
+   "end": 55.99,
+   "words": [
+    {
+     "text": "Gita",
+     "start": 48.795,
+     "end": 49.175
+    },
+    {
+     "text": "chapter",
+     "start": 49.445,
+     "end": 49.96
+    },
+    {
+     "text": "eighteen",
+     "start": 50.01,
+     "end": 50.57
+    },
+    {
+     "text": "verse",
+     "start": 50.84,
+     "end": 51.265
+    },
+    {
+     "text": "eight",
+     "start": 51.315,
+     "end": 51.74
+    },
+    {
+     "text": "Pack",
+     "start": 51.79,
+     "end": 52.17
+    },
+    {
+     "text": "your",
+     "start": 52.22,
+     "end": 52.6
+    },
+    {
+     "text": "bag",
+     "start": 52.65,
+     "end": 52.985
+    },
+    {
+     "text": "tonight",
+     "start": 53.035,
+     "end": 53.55
+    },
+    {
+     "text": "See",
+     "start": 53.6,
+     "end": 53.935
+    },
+    {
+     "text": "you",
+     "start": 53.985,
+     "end": 54.32
+    },
+    {
+     "text": "at",
+     "start": 54.37,
+     "end": 54.66
+    },
+    {
+     "text": "the",
+     "start": 54.71,
+     "end": 55.045
+    },
+    {
+     "text": "gym",
+     "start": 55.095,
+     "end": 55.43
+    },
+    {
+     "text": "on",
+     "start": 55.7,
+     "end": 55.99
+    }
+   ]
+  }
+ ],
+ "note": "DRAFT timing"
+}

@@ -1,0 +1,679 @@
+{
+ "duration": 50.5,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "In bed at eleven, still answering your boss?",
+   "start": 0.08,
+   "end": 3.477,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.122,
+     "end": 0.282
+    },
+    {
+     "text": "bed",
+     "start": 0.362,
+     "end": 0.522
+    },
+    {
+     "text": "at",
+     "start": 0.602,
+     "end": 0.682
+    },
+    {
+     "text": "eleven",
+     "start": 0.802,
+     "end": 1.522
+    },
+    {
+     "text": "still",
+     "start": 1.802,
+     "end": 2.122
+    },
+    {
+     "text": "answering",
+     "start": 2.202,
+     "end": 2.602
+    },
+    {
+     "text": "your",
+     "start": 2.682,
+     "end": 2.762
+    },
+    {
+     "text": "boss",
+     "start": 2.842,
+     "end": 3.477
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Lights off, and five chats keep pinging.",
+   "start": 3.677,
+   "end": 8.051,
+   "words": [
+    {
+     "text": "Lights",
+     "start": 4.548,
+     "end": 4.868
+    },
+    {
+     "text": "off",
+     "start": 4.948,
+     "end": 5.908
+    },
+    {
+     "text": "and",
+     "start": 5.988,
+     "end": 6.068
+    },
+    {
+     "text": "five",
+     "start": 6.308,
+     "end": 6.628
+    },
+    {
+     "text": "chats",
+     "start": 6.708,
+     "end": 7.028
+    },
+    {
+     "text": "keep",
+     "start": 7.108,
+     "end": 7.348
+    },
+    {
+     "text": "pinging",
+     "start": 7.428,
+     "end": 8.051
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Every ping pulls your head back to work.",
+   "start": 8.251,
+   "end": 11.177,
+   "words": [
+    {
+     "text": "Every",
+     "start": 8.296,
+     "end": 8.616
+    },
+    {
+     "text": "ping",
+     "start": 8.856,
+     "end": 9.176
+    },
+    {
+     "text": "pulls",
+     "start": 9.336,
+     "end": 9.576
+    },
+    {
+     "text": "your",
+     "start": 9.656,
+     "end": 9.816
+    },
+    {
+     "text": "head",
+     "start": 9.936,
+     "end": 10.056
+    },
+    {
+     "text": "back",
+     "start": 10.176,
+     "end": 10.296
+    },
+    {
+     "text": "to",
+     "start": 10.376,
+     "end": 10.456
+    },
+    {
+     "text": "work",
+     "start": 10.536,
+     "end": 11.177
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Krishna's picture for switching off is a tortoise.",
+   "start": 11.377,
+   "end": 15.047,
+   "words": [
+    {
+     "text": "Krishnas",
+     "start": 11.377,
+     "end": 11.927
+    },
+    {
+     "text": "picture",
+     "start": 12.127,
+     "end": 12.327
+    },
+    {
+     "text": "for",
+     "start": 12.407,
+     "end": 12.487
+    },
+    {
+     "text": "switching",
+     "start": 12.567,
+     "end": 12.887
+    },
+    {
+     "text": "off",
+     "start": 13.047,
+     "end": 13.367
+    },
+    {
+     "text": "is",
+     "start": 13.847,
+     "end": 13.927
+    },
+    {
+     "text": "a",
+     "start": 14.007,
+     "end": 14.167
+    },
+    {
+     "text": "tortoise",
+     "start": 14.207,
+     "end": 15.047
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "krishna",
+   "text": "When, like a tortoise drawing in its limbs from every side,",
+   "start": 15.247,
+   "end": 19.604,
+   "words": [
+    {
+     "text": "When",
+     "start": 15.256,
+     "end": 15.817
+    },
+    {
+     "text": "like",
+     "start": 16.056,
+     "end": 16.216
+    },
+    {
+     "text": "a",
+     "start": 16.297,
+     "end": 16.376
+    },
+    {
+     "text": "tortoise",
+     "start": 16.417,
+     "end": 17.016
+    },
+    {
+     "text": "drawing",
+     "start": 17.257,
+     "end": 17.577
+    },
+    {
+     "text": "in",
+     "start": 17.617,
+     "end": 17.656
+    },
+    {
+     "text": "its",
+     "start": 17.777,
+     "end": 17.896
+    },
+    {
+     "text": "limbs",
+     "start": 17.976,
+     "end": 18.296
+    },
+    {
+     "text": "from",
+     "start": 18.376,
+     "end": 18.617
+    },
+    {
+     "text": "every",
+     "start": 18.696,
+     "end": 18.937
+    },
+    {
+     "text": "side",
+     "start": 19.016,
+     "end": 19.604
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "one withdraws the senses from the objects of sense,",
+   "start": 19.804,
+   "end": 23.494,
+   "words": [
+    {
+     "text": "one",
+     "start": 19.842,
+     "end": 20.002
+    },
+    {
+     "text": "withdraws",
+     "start": 20.242,
+     "end": 20.562
+    },
+    {
+     "text": "the",
+     "start": 20.642,
+     "end": 20.722
+    },
+    {
+     "text": "senses",
+     "start": 20.802,
+     "end": 21.442
+    },
+    {
+     "text": "from",
+     "start": 21.842,
+     "end": 21.922
+    },
+    {
+     "text": "the",
+     "start": 22.002,
+     "end": 22.082
+    },
+    {
+     "text": "objects",
+     "start": 22.162,
+     "end": 22.562
+    },
+    {
+     "text": "of",
+     "start": 22.602,
+     "end": 22.642
+    },
+    {
+     "text": "sense",
+     "start": 22.802,
+     "end": 23.494
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "then his understanding is steady.",
+   "start": 23.694,
+   "end": 25.983,
+   "words": [
+    {
+     "text": "then",
+     "start": 23.75,
+     "end": 23.99
+    },
+    {
+     "text": "his",
+     "start": 24.07,
+     "end": 24.31
+    },
+    {
+     "text": "understanding",
+     "start": 24.47,
+     "end": 25.11
+    },
+    {
+     "text": "is",
+     "start": 25.19,
+     "end": 25.35
+    },
+    {
+     "text": "steady",
+     "start": 25.59,
+     "end": 25.983
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "The verse is about a steady mind. The office is my example.",
+   "start": 26.183,
+   "end": 30.607,
+   "words": [
+    {
+     "text": "The",
+     "start": 26.209,
+     "end": 26.289
+    },
+    {
+     "text": "verse",
+     "start": 26.369,
+     "end": 26.689
+    },
+    {
+     "text": "is",
+     "start": 26.849,
+     "end": 26.929
+    },
+    {
+     "text": "about",
+     "start": 27.089,
+     "end": 27.249
+    },
+    {
+     "text": "a",
+     "start": 27.329,
+     "end": 27.369
+    },
+    {
+     "text": "steady",
+     "start": 27.409,
+     "end": 27.729
+    },
+    {
+     "text": "mind",
+     "start": 27.809,
+     "end": 28.289
+    },
+    {
+     "text": "The",
+     "start": 28.769,
+     "end": 28.849
+    },
+    {
+     "text": "office",
+     "start": 29.009,
+     "end": 29.489
+    },
+    {
+     "text": "is",
+     "start": 29.569,
+     "end": 29.649
+    },
+    {
+     "text": "my",
+     "start": 29.729,
+     "end": 29.809
+    },
+    {
+     "text": "example",
+     "start": 29.889,
+     "end": 30.607
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Nobody is telling you to ignore your job.",
+   "start": 30.807,
+   "end": 33.291,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 30.856,
+     "end": 31.256
+    },
+    {
+     "text": "is",
+     "start": 31.336,
+     "end": 31.416
+    },
+    {
+     "text": "telling",
+     "start": 31.496,
+     "end": 31.736
+    },
+    {
+     "text": "you",
+     "start": 31.816,
+     "end": 31.896
+    },
+    {
+     "text": "to",
+     "start": 31.976,
+     "end": 32.056
+    },
+    {
+     "text": "ignore",
+     "start": 32.256,
+     "end": 32.456
+    },
+    {
+     "text": "your",
+     "start": 32.536,
+     "end": 32.616
+    },
+    {
+     "text": "job",
+     "start": 32.696,
+     "end": 33.291
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "But when work is done, draw your limbs in, one by one.",
+   "start": 33.491,
+   "end": 37.54,
+   "words": [
+    {
+     "text": "But",
+     "start": 33.512,
+     "end": 33.592
+    },
+    {
+     "text": "when",
+     "start": 33.672,
+     "end": 33.832
+    },
+    {
+     "text": "work",
+     "start": 33.912,
+     "end": 34.072
+    },
+    {
+     "text": "is",
+     "start": 34.152,
+     "end": 34.312
+    },
+    {
+     "text": "done",
+     "start": 34.472,
+     "end": 34.832
+    },
+    {
+     "text": "draw",
+     "start": 35.032,
+     "end": 35.272
+    },
+    {
+     "text": "your",
+     "start": 35.352,
+     "end": 35.512
+    },
+    {
+     "text": "limbs",
+     "start": 35.592,
+     "end": 35.832
+    },
+    {
+     "text": "in",
+     "start": 35.912,
+     "end": 36.352
+    },
+    {
+     "text": "one",
+     "start": 36.552,
+     "end": 36.792
+    },
+    {
+     "text": "by",
+     "start": 36.872,
+     "end": 37.112
+    },
+    {
+     "text": "one",
+     "start": 37.272,
+     "end": 37.54
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Mute the group, put the phone away, and let the mind come home.",
+   "start": 37.74,
+   "end": 42.379,
+   "words": [
+    {
+     "text": "Mute",
+     "start": 37.77,
+     "end": 38.01
+    },
+    {
+     "text": "the",
+     "start": 38.05,
+     "end": 38.09
+    },
+    {
+     "text": "group",
+     "start": 38.17,
+     "end": 38.81
+    },
+    {
+     "text": "put",
+     "start": 39.05,
+     "end": 39.21
+    },
+    {
+     "text": "the",
+     "start": 39.25,
+     "end": 39.29
+    },
+    {
+     "text": "phone",
+     "start": 39.37,
+     "end": 39.61
+    },
+    {
+     "text": "away",
+     "start": 39.81,
+     "end": 40.33
+    },
+    {
+     "text": "and",
+     "start": 40.65,
+     "end": 40.81
+    },
+    {
+     "text": "let",
+     "start": 40.89,
+     "end": 40.97
+    },
+    {
+     "text": "the",
+     "start": 41.05,
+     "end": 41.13
+    },
+    {
+     "text": "mind",
+     "start": 41.21,
+     "end": 41.53
+    },
+    {
+     "text": "come",
+     "start": 41.69,
+     "end": 41.85
+    },
+    {
+     "text": "home",
+     "start": 41.93,
+     "end": 42.379
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Gita, chapter two, verse fifty-eight. Next ping at eleven? Be the tortoise.",
+   "start": 42.579,
+   "end": 48.523,
+   "words": [
+    {
+     "text": "Gita",
+     "start": 42.628,
+     "end": 43.428
+    },
+    {
+     "text": "chapter",
+     "start": 43.508,
+     "end": 43.828
+    },
+    {
+     "text": "two",
+     "start": 43.908,
+     "end": 44.468
+    },
+    {
+     "text": "verse",
+     "start": 44.548,
+     "end": 44.708
+    },
+    {
+     "text": "fiftyeight",
+     "start": 44.788,
+     "end": 45.908
+    },
+    {
+     "text": "Next",
+     "start": 45.988,
+     "end": 46.228
+    },
+    {
+     "text": "ping",
+     "start": 46.308,
+     "end": 46.388
+    },
+    {
+     "text": "at",
+     "start": 46.428,
+     "end": 46.468
+    },
+    {
+     "text": "eleven",
+     "start": 46.548,
+     "end": 47.348
+    },
+    {
+     "text": "Be",
+     "start": 47.428,
+     "end": 47.508
+    },
+    {
+     "text": "the",
+     "start": 47.588,
+     "end": 47.668
+    },
+    {
+     "text": "tortoise",
+     "start": 47.748,
+     "end": 48.523
+    }
+   ]
+  }
+ ],
+ "note": "Real word times (ElevenLabs alignment), voice recorded first."
+}

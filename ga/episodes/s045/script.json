@@ -1,0 +1,373 @@
+{
+ "id": "s045",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Ten years in your job, and still ashamed?",
+ "caption_keywords": [
+  "ten",
+  "years",
+  "ashamed",
+  "cousin",
+  "subject",
+  "shinier",
+  "hide",
+  "dust",
+  "hands",
+  "krishna",
+  "beings",
+  "pervaded",
+  "worshipping",
+  "own",
+  "work",
+  "perfection",
+  "nature",
+  "never",
+  "worship",
+  "head"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Ten years in your job, and still ashamed?",
+   "en": "Ten years in your job, and still ashamed?",
+   "source": "modern illustration, not a Mahabharata event; hook (hookscore 81)",
+   "cap": [
+    [
+     "Ten years",
+     0
+    ],
+    [
+     "in your job,",
+     2
+    ],
+    [
+     "and still ashamed?",
+     5
+    ]
+   ],
+   "tts": "[worried] Ten years in your job… and still ashamed?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "A cousin asks, so what do you do?",
+   "en": "A cousin asks, so what do you do?",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "A cousin asks,",
+     0
+    ],
+    [
+     "so what do you do?",
+     3
+    ]
+   ],
+   "tts": "[curious] A cousin asks, so what do you do?",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "And you change the subject, fast.",
+   "en": "And you change the subject, fast.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "And you change",
+     0
+    ],
+    [
+     "the subject, fast.",
+     3
+    ]
+   ],
+   "tts": "[sighs] And you change the subject, fast.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Everyone else seems to have a shinier title.",
+   "en": "Everyone else seems to have a shinier title.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture); the warriors with chest-lights are unnamed",
+   "cap": [
+    [
+     "Everyone else seems",
+     0
+    ],
+    [
+     "to have",
+     3
+    ],
+    [
+     "a shinier title.",
+     5
+    ]
+   ],
+   "tts": "[worried] Everyone else seems to have a shinier title.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "So you hide your work, like dust on your hands.",
+   "en": "So you hide your work, like dust on your hands.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "So you hide",
+     0
+    ],
+    [
+     "your work,",
+     3
+    ],
+    [
+     "like dust",
+     5
+    ],
+    [
+     "on your hands.",
+     7
+    ]
+   ],
+   "tts": "[sighs] So you hide your work, like dust on your hands.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Krishna saw that work very differently.",
+   "en": "Krishna saw that work very differently.",
+   "source": "narrator's bridge to Gita 18.46",
+   "cap": [
+    [
+     "Krishna saw that work",
+     0
+    ],
+    [
+     "very differently.",
+     4
+    ]
+   ],
+   "tts": "[curious] Krishna saw that work very differently.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "He from whom all beings come,",
+   "en": "He from whom all beings come,",
+   "source": "Gita 18.46a (paraphrase)",
+   "cap": [
+    [
+     "He from whom",
+     0
+    ],
+    [
+     "all beings come,",
+     3
+    ]
+   ],
+   "tts": "[calm] He from whom all beings come,",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "by whom all this is pervaded,",
+   "en": "by whom all this is pervaded,",
+   "source": "Gita 18.46b (paraphrase)",
+   "cap": [
+    [
+     "by whom all this",
+     0
+    ],
+    [
+     "is pervaded,",
+     4
+    ]
+   ],
+   "tts": "[calm] by whom all this is pervaded,",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "by worshipping him through his own work,",
+   "en": "by worshipping him through his own work,",
+   "source": "Gita 18.46c (paraphrase)",
+   "cap": [
+    [
+     "by worshipping him",
+     0
+    ],
+    [
+     "through his own work,",
+     3
+    ]
+   ],
+   "tts": "[warmly] by worshipping him… through his own work,",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "krishna",
+   "text": "a person reaches perfection.",
+   "en": "a person reaches perfection.",
+   "source": "Gita 18.46d (paraphrase)",
+   "cap": [
+    [
+     "a person reaches",
+     0
+    ],
+    [
+     "perfection.",
+     3
+    ]
+   ],
+   "tts": "[calm] a person reaches perfection.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "His own work. Not a grander one.",
+   "en": "His own work. Not a grander one.",
+   "source": "narrator's emphasis on 'own work' (svakarma)",
+   "cap": [
+    [
+     "His own work.",
+     0
+    ],
+    [
+     "Not a grander one.",
+     3
+    ]
+   ],
+   "tts": "[reassuring] His own work. Not a grander one.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "In the Gita, that means work that fits your nature.",
+   "en": "In the Gita, that means work that fits your nature.",
+   "source": "narrator's honesty line: 'own work' is the work that belongs to one's nature",
+   "cap": [
+    [
+     "In the Gita,",
+     0
+    ],
+    [
+     "that means work",
+     3
+    ],
+    [
+     "that fits your nature.",
+     6
+    ]
+   ],
+   "tts": "[calm] In the Gita, that means work that fits your nature.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "It doesn't say never change jobs.",
+   "en": "It doesn't say never change jobs.",
+   "source": "narrator's honesty line: the verse does not forbid changing work",
+   "cap": [
+    [
+     "It doesn't say",
+     0
+    ],
+    [
+     "never change jobs.",
+     3
+    ]
+   ],
+   "tts": "[calm] It doesn't say never change jobs.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "It says the work itself can be worship.",
+   "en": "It says the work itself can be worship.",
+   "source": "narrator's summary of Gita 18.46 (worshipping him through one's own work)",
+   "cap": [
+    [
+     "It says the work",
+     0
+    ],
+    [
+     "itself can be worship.",
+     4
+    ]
+   ],
+   "tts": "[warmly] It says the work itself can be worship.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "So next time someone asks, answer with your head up.",
+   "en": "So next time someone asks, answer with your head up.",
+   "source": "narrator's own practical step, his reading of 18.46",
+   "cap": [
+    [
+     "So next time",
+     0
+    ],
+    [
+     "someone asks,",
+     3
+    ],
+    [
+     "answer with",
+     5
+    ],
+    [
+     "your head up.",
+     7
+    ]
+   ],
+   "tts": "[determined] So next time someone asks, answer with your head up.",
+   "gap": 0.2
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Gita, chapter eighteen, verse forty-six. So, what do you do?",
+   "en": "Gita, chapter eighteen, verse forty-six. So, what do you do?",
+   "source": "verse card + loop line back to frame 1 (the question he dodged)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "So, what do you do?",
+     5
+    ]
+   ],
+   "tts": "[calm] Gita, chapter eighteen, verse forty-six. [playful] So, what do you do?",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 18.46",
+    "sa": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् ।\nस्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥",
+    "en": "He from whom is the emanation of beings, by Whom all This is pervaded, by worshipping Him in his own duty a man winneth perfection."
+   }
+  }
+ ]
+}

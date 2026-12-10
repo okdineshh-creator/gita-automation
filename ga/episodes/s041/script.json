@@ -1,0 +1,351 @@
+{
+ "id": "s041",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Ten complaints before lunch? You're not alone.",
+ "caption_keywords": [
+  "10",
+  "complaints",
+  "lunch",
+  "alone",
+  "nothing",
+  "secret",
+  "quality",
+  "fault",
+  "secret",
+  "wisdom",
+  "knowledge",
+  "freed",
+  "only",
+  "reading",
+  "one",
+  "good"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Ten complaints before lunch? You're not alone.",
+   "en": "Ten complaints before lunch? You're not alone.",
+   "source": "hook (hookscore 100)",
+   "cap": [
+    [
+     "10 complaints",
+     0
+    ],
+    [
+     "before lunch?",
+     2
+    ],
+    [
+     "You're not alone.",
+     4
+    ]
+   ],
+   "tts": "[curious] Ten complaints before lunch? You're not alone.",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "The traffic. The boss. The food. The weather.",
+   "en": "The traffic. The boss. The food. The weather.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "The traffic.",
+     0
+    ],
+    [
+     "The boss.",
+     2
+    ],
+    [
+     "The food.",
+     4
+    ],
+    [
+     "The weather.",
+     6
+    ]
+   ],
+   "tts": "[sighs] The traffic. The boss. The food. The weather.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Even the family group chat. Nothing feels right.",
+   "en": "Even the family group chat. Nothing feels right.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Even the family group chat.",
+     0
+    ],
+    [
+     "Nothing feels right.",
+     5
+    ]
+   ],
+   "tts": "[worried] Even the family group chat. Nothing feels right.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Krishna had his deepest secret ready to tell.",
+   "en": "Krishna had his deepest secret ready to tell.",
+   "source": "narrator's bridge to Gita 9.1",
+   "cap": [
+    [
+     "Krishna had",
+     0
+    ],
+    [
+     "his deepest secret",
+     2
+    ],
+    [
+     "ready to tell.",
+     5
+    ]
+   ],
+   "tts": "[curious] Krishna had his deepest secret ready to tell.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "But first, he named one quality in Arjuna.",
+   "en": "But first, he named one quality in Arjuna.",
+   "source": "narrator's bridge to Gita 9.1 (anasuyave: the uncarping); Whisper hears 'Arjun' at the line end, the audio says Arjuna (kept: quota exhausted)",
+   "cap": [
+    [
+     "But first,",
+     0
+    ],
+    [
+     "he named one quality",
+     2
+    ],
+    [
+     "in Arjuna.",
+     6
+    ]
+   ],
+   "tts": "[warmly] But first, he named one quality in Arjuna.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "To you, who do not find fault,",
+   "en": "To you, who do not find fault,",
+   "source": "Gita 9.1a (paraphrase: to thee, the uncarping)",
+   "cap": [
+    [
+     "To you,",
+     0
+    ],
+    [
+     "who do not find fault,",
+     2
+    ]
+   ],
+   "tts": "[warmly] To you, who do not find fault,",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "I shall now declare this most secret thing.",
+   "en": "I shall now declare this most secret thing.",
+   "source": "Gita 9.1b (paraphrase: verily shall I declare this profoundest secret)",
+   "cap": [
+    [
+     "I shall now declare",
+     0
+    ],
+    [
+     "this most secret thing.",
+     4
+    ]
+   ],
+   "tts": "[calm] I shall now declare this most secret thing.",
+   "gap": 0.8
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "Wisdom together with knowledge.",
+   "en": "Wisdom together with knowledge.",
+   "source": "Gita 9.1c (paraphrase: wisdom with knowledge combined)",
+   "cap": [
+    [
+     "Wisdom together",
+     0
+    ],
+    [
+     "with knowledge.",
+     2
+    ]
+   ],
+   "tts": "[calm] Wisdom… together with knowledge.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "Knowing it, you will be freed from evil.",
+   "en": "Knowing it, you will be freed from evil.",
+   "source": "Gita 9.1d (paraphrase: which, having known, thou shalt be freed from evil)",
+   "cap": [
+    [
+     "Knowing it,",
+     0
+    ],
+    [
+     "you will be freed",
+     2
+    ],
+    [
+     "from evil.",
+     6
+    ]
+   ],
+   "tts": "[reassuring] Knowing it, you will be freed from evil.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Notice, the verse only gives Arjuna that name.",
+   "en": "Notice, the verse only gives Arjuna that name.",
+   "source": "narrator's honesty line: 9.1 only addresses Arjuna as the uncarping",
+   "cap": [
+    [
+     "Notice, the verse",
+     0
+    ],
+    [
+     "only gives Arjuna",
+     3
+    ],
+    [
+     "that name.",
+     6
+    ]
+   ],
+   "tts": "[calm] Notice, the verse only gives Arjuna that name.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "That a fault-finding mind can't receive it is my reading.",
+   "en": "That a fault-finding mind can't receive it is my reading.",
+   "source": "narrator's own reading, said as such",
+   "cap": [
+    [
+     "That a fault-finding mind",
+     0
+    ],
+    [
+     "can't receive it",
+     4
+    ],
+    [
+     "is my reading.",
+     7
+    ]
+   ],
+   "tts": "[calm] That a fault-finding mind can't receive it… is my reading.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "So before your next complaint, name one good thing.",
+   "en": "So before your next complaint, name one good thing.",
+   "source": "narrator's practical step",
+   "cap": [
+    [
+     "So before",
+     0
+    ],
+    [
+     "your next complaint,",
+     2
+    ],
+    [
+     "name one good thing.",
+     5
+    ]
+   ],
+   "tts": "[warmly] So before your next complaint, name one good thing.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "The person beside you. The food. The ride home.",
+   "en": "The person beside you. The food. The ride home.",
+   "source": "narrator's practical step",
+   "cap": [
+    [
+     "The person beside you.",
+     0
+    ],
+    [
+     "The food.",
+     4
+    ],
+    [
+     "The ride home.",
+     6
+    ]
+   ],
+   "tts": "[warmly] The person beside you. The food. The ride home.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Gita, chapter nine, verse one. Now count tomorrow's complaints before lunch.",
+   "en": "Gita, chapter nine, verse one. Now count tomorrow's complaints before lunch.",
+   "source": "verse card + loop line back to frame 1 (complaints before lunch)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "Now count",
+     5
+    ],
+    [
+     "tomorrow's complaints",
+     7
+    ],
+    [
+     "before lunch.",
+     9
+    ]
+   ],
+   "tts": "[calm] Gita, chapter nine, verse one. [playful] Now count tomorrow's complaints before lunch.",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 9.1",
+    "sa": "इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे ।\nज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात् ॥",
+    "en": "To thee, the uncarping, verily shall I declare this profoundest Secret, wisdom with knowledge combined, which, having known, thou shalt be freed from evil."
+   }
+  }
+ ]
+}

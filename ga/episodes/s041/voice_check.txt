@@ -1,0 +1,1 @@
+{"bad": [], "accepted": {"l05": "Whisper hears Arjun for Arjuna at line end; audio judged fine; no re-take possible (ElevenLabs quota exhausted)"}}

@@ -1,0 +1,750 @@
+{
+ "duration": 55.43333333333333,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Ten years in your job, and still ashamed?",
+   "start": 0.08,
+   "end": 3.239,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 0.119,
+     "end": 0.359
+    },
+    {
+     "text": "years",
+     "start": 0.439,
+     "end": 0.679
+    },
+    {
+     "text": "in",
+     "start": 0.759,
+     "end": 0.839
+    },
+    {
+     "text": "your",
+     "start": 0.959,
+     "end": 1.079
+    },
+    {
+     "text": "job",
+     "start": 1.279,
+     "end": 1.879
+    },
+    {
+     "text": "and",
+     "start": 1.999,
+     "end": 2.119
+    },
+    {
+     "text": "still",
+     "start": 2.279,
+     "end": 2.439
+    },
+    {
+     "text": "ashamed",
+     "start": 2.599,
+     "end": 3.239
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "A cousin asks, so what do you do?",
+   "start": 3.439,
+   "end": 6.092,
+   "words": [
+    {
+     "text": "A",
+     "start": 3.505,
+     "end": 3.532
+    },
+    {
+     "text": "cousin",
+     "start": 3.572,
+     "end": 3.852
+    },
+    {
+     "text": "asks",
+     "start": 3.932,
+     "end": 4.572
+    },
+    {
+     "text": "so",
+     "start": 4.812,
+     "end": 5.212
+    },
+    {
+     "text": "what",
+     "start": 5.292,
+     "end": 5.372
+    },
+    {
+     "text": "do",
+     "start": 5.452,
+     "end": 5.532
+    },
+    {
+     "text": "you",
+     "start": 5.572,
+     "end": 5.612
+    },
+    {
+     "text": "do",
+     "start": 5.692,
+     "end": 6.092
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "And you change the subject, fast.",
+   "start": 6.292,
+   "end": 9.879,
+   "words": [
+    {
+     "text": "And",
+     "start": 7.236,
+     "end": 7.396
+    },
+    {
+     "text": "you",
+     "start": 7.476,
+     "end": 7.556
+    },
+    {
+     "text": "change",
+     "start": 7.636,
+     "end": 7.876
+    },
+    {
+     "text": "the",
+     "start": 7.956,
+     "end": 8.036
+    },
+    {
+     "text": "subject",
+     "start": 8.116,
+     "end": 9.076
+    },
+    {
+     "text": "fast",
+     "start": 9.156,
+     "end": 9.879
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Everyone else seems to have a shinier title.",
+   "start": 10.079,
+   "end": 13.045,
+   "words": [
+    {
+     "text": "Everyone",
+     "start": 10.136,
+     "end": 10.536
+    },
+    {
+     "text": "else",
+     "start": 10.696,
+     "end": 10.936
+    },
+    {
+     "text": "seems",
+     "start": 11.016,
+     "end": 11.256
+    },
+    {
+     "text": "to",
+     "start": 11.296,
+     "end": 11.336
+    },
+    {
+     "text": "have",
+     "start": 11.416,
+     "end": 11.576
+    },
+    {
+     "text": "a",
+     "start": 11.656,
+     "end": 11.736
+    },
+    {
+     "text": "shinier",
+     "start": 11.816,
+     "end": 12.296
+    },
+    {
+     "text": "title",
+     "start": 12.536,
+     "end": 13.045
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "So you hide your work, like dust on your hands.",
+   "start": 13.245,
+   "end": 17.656,
+   "words": [
+    {
+     "text": "So",
+     "start": 14.292,
+     "end": 14.372
+    },
+    {
+     "text": "you",
+     "start": 14.452,
+     "end": 14.612
+    },
+    {
+     "text": "hide",
+     "start": 14.692,
+     "end": 14.932
+    },
+    {
+     "text": "your",
+     "start": 15.012,
+     "end": 15.092
+    },
+    {
+     "text": "work",
+     "start": 15.172,
+     "end": 15.812
+    },
+    {
+     "text": "like",
+     "start": 16.052,
+     "end": 16.292
+    },
+    {
+     "text": "dust",
+     "start": 16.372,
+     "end": 16.692
+    },
+    {
+     "text": "on",
+     "start": 16.772,
+     "end": 16.852
+    },
+    {
+     "text": "your",
+     "start": 16.932,
+     "end": 17.012
+    },
+    {
+     "text": "hands",
+     "start": 17.252,
+     "end": 17.656
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Krishna saw that work very differently.",
+   "start": 17.856,
+   "end": 20.471,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 17.856,
+     "end": 18.242
+    },
+    {
+     "text": "saw",
+     "start": 18.322,
+     "end": 18.562
+    },
+    {
+     "text": "that",
+     "start": 18.682,
+     "end": 18.802
+    },
+    {
+     "text": "work",
+     "start": 18.962,
+     "end": 19.122
+    },
+    {
+     "text": "very",
+     "start": 19.362,
+     "end": 19.602
+    },
+    {
+     "text": "differently",
+     "start": 19.682,
+     "end": 20.471
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "He from whom all beings come,",
+   "start": 20.671,
+   "end": 23.07,
+   "words": [
+    {
+     "text": "He",
+     "start": 20.691,
+     "end": 20.931
+    },
+    {
+     "text": "from",
+     "start": 21.171,
+     "end": 21.331
+    },
+    {
+     "text": "whom",
+     "start": 21.411,
+     "end": 21.731
+    },
+    {
+     "text": "all",
+     "start": 21.811,
+     "end": 22.051
+    },
+    {
+     "text": "beings",
+     "start": 22.131,
+     "end": 22.531
+    },
+    {
+     "text": "come",
+     "start": 22.611,
+     "end": 23.07
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "by whom all this is pervaded,",
+   "start": 23.27,
+   "end": 25.716,
+   "words": [
+    {
+     "text": "by",
+     "start": 23.326,
+     "end": 23.486
+    },
+    {
+     "text": "whom",
+     "start": 23.566,
+     "end": 23.966
+    },
+    {
+     "text": "all",
+     "start": 24.126,
+     "end": 24.366
+    },
+    {
+     "text": "this",
+     "start": 24.526,
+     "end": 24.686
+    },
+    {
+     "text": "is",
+     "start": 24.766,
+     "end": 24.926
+    },
+    {
+     "text": "pervaded",
+     "start": 24.966,
+     "end": 25.716
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "by worshipping him through his own work,",
+   "start": 25.916,
+   "end": 28.97,
+   "words": [
+    {
+     "text": "by",
+     "start": 26.084,
+     "end": 26.116
+    },
+    {
+     "text": "worshipping",
+     "start": 26.276,
+     "end": 26.836
+    },
+    {
+     "text": "him",
+     "start": 26.916,
+     "end": 27.156
+    },
+    {
+     "text": "through",
+     "start": 27.556,
+     "end": 27.716
+    },
+    {
+     "text": "his",
+     "start": 27.876,
+     "end": 28.036
+    },
+    {
+     "text": "own",
+     "start": 28.116,
+     "end": 28.276
+    },
+    {
+     "text": "work",
+     "start": 28.356,
+     "end": 28.97
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "krishna",
+   "text": "a person reaches perfection.",
+   "start": 29.17,
+   "end": 31.183,
+   "words": [
+    {
+     "text": "a",
+     "start": 29.17,
+     "end": 29.19
+    },
+    {
+     "text": "person",
+     "start": 29.543,
+     "end": 29.783
+    },
+    {
+     "text": "reaches",
+     "start": 29.863,
+     "end": 30.263
+    },
+    {
+     "text": "perfection",
+     "start": 30.383,
+     "end": 31.143
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "His own work. Not a grander one.",
+   "start": 31.383,
+   "end": 33.809,
+   "words": [
+    {
+     "text": "His",
+     "start": 31.386,
+     "end": 31.626
+    },
+    {
+     "text": "own",
+     "start": 31.706,
+     "end": 31.866
+    },
+    {
+     "text": "work",
+     "start": 31.946,
+     "end": 32.466
+    },
+    {
+     "text": "Not",
+     "start": 32.666,
+     "end": 32.826
+    },
+    {
+     "text": "a",
+     "start": 32.866,
+     "end": 32.906
+    },
+    {
+     "text": "grander",
+     "start": 32.986,
+     "end": 33.306
+    },
+    {
+     "text": "one",
+     "start": 33.466,
+     "end": 33.809
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "In the Gita, that means work that fits your nature.",
+   "start": 34.009,
+   "end": 37.894,
+   "words": [
+    {
+     "text": "In",
+     "start": 34.009,
+     "end": 34.078
+    },
+    {
+     "text": "the",
+     "start": 34.158,
+     "end": 34.198
+    },
+    {
+     "text": "Gita",
+     "start": 34.238,
+     "end": 34.958
+    },
+    {
+     "text": "that",
+     "start": 35.198,
+     "end": 35.358
+    },
+    {
+     "text": "means",
+     "start": 35.438,
+     "end": 35.758
+    },
+    {
+     "text": "work",
+     "start": 36.158,
+     "end": 36.478
+    },
+    {
+     "text": "that",
+     "start": 36.558,
+     "end": 36.718
+    },
+    {
+     "text": "fits",
+     "start": 36.878,
+     "end": 37.118
+    },
+    {
+     "text": "your",
+     "start": 37.198,
+     "end": 37.278
+    },
+    {
+     "text": "nature",
+     "start": 37.358,
+     "end": 37.894
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "It doesn't say never change jobs.",
+   "start": 38.094,
+   "end": 40.759,
+   "words": [
+    {
+     "text": "It",
+     "start": 38.119,
+     "end": 38.199
+    },
+    {
+     "text": "doesnt",
+     "start": 38.319,
+     "end": 38.599
+    },
+    {
+     "text": "say",
+     "start": 38.759,
+     "end": 38.919
+    },
+    {
+     "text": "never",
+     "start": 39.319,
+     "end": 39.639
+    },
+    {
+     "text": "change",
+     "start": 39.719,
+     "end": 40.039
+    },
+    {
+     "text": "jobs",
+     "start": 40.119,
+     "end": 40.759
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "It says the work itself can be worship.",
+   "start": 40.959,
+   "end": 43.887,
+   "words": [
+    {
+     "text": "It",
+     "start": 41.133,
+     "end": 41.167
+    },
+    {
+     "text": "says",
+     "start": 41.327,
+     "end": 41.487
+    },
+    {
+     "text": "the",
+     "start": 41.607,
+     "end": 41.727
+    },
+    {
+     "text": "work",
+     "start": 41.887,
+     "end": 42.047
+    },
+    {
+     "text": "itself",
+     "start": 42.207,
+     "end": 42.767
+    },
+    {
+     "text": "can",
+     "start": 42.847,
+     "end": 43.007
+    },
+    {
+     "text": "be",
+     "start": 43.087,
+     "end": 43.167
+    },
+    {
+     "text": "worship",
+     "start": 43.287,
+     "end": 43.887
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "So next time someone asks, answer with your head up.",
+   "start": 44.087,
+   "end": 47.332,
+   "words": [
+    {
+     "text": "So",
+     "start": 44.132,
+     "end": 44.212
+    },
+    {
+     "text": "next",
+     "start": 44.292,
+     "end": 44.532
+    },
+    {
+     "text": "time",
+     "start": 44.612,
+     "end": 44.692
+    },
+    {
+     "text": "someone",
+     "start": 44.772,
+     "end": 45.092
+    },
+    {
+     "text": "asks",
+     "start": 45.172,
+     "end": 45.772
+    },
+    {
+     "text": "answer",
+     "start": 45.972,
+     "end": 46.292
+    },
+    {
+     "text": "with",
+     "start": 46.372,
+     "end": 46.452
+    },
+    {
+     "text": "your",
+     "start": 46.532,
+     "end": 46.692
+    },
+    {
+     "text": "head",
+     "start": 46.772,
+     "end": 46.932
+    },
+    {
+     "text": "up",
+     "start": 47.012,
+     "end": 47.332
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Gita, chapter eighteen, verse forty-six. So, what do you do?",
+   "start": 47.532,
+   "end": 52.658,
+   "words": [
+    {
+     "text": "Gita",
+     "start": 47.596,
+     "end": 48.316
+    },
+    {
+     "text": "chapter",
+     "start": 48.396,
+     "end": 48.716
+    },
+    {
+     "text": "eighteen",
+     "start": 48.796,
+     "end": 49.516
+    },
+    {
+     "text": "verse",
+     "start": 49.596,
+     "end": 49.756
+    },
+    {
+     "text": "fortysix",
+     "start": 49.916,
+     "end": 50.636
+    },
+    {
+     "text": "So",
+     "start": 51.116,
+     "end": 51.516
+    },
+    {
+     "text": "what",
+     "start": 51.756,
+     "end": 51.836
+    },
+    {
+     "text": "do",
+     "start": 51.916,
+     "end": 51.996
+    },
+    {
+     "text": "you",
+     "start": 52.076,
+     "end": 52.156
+    },
+    {
+     "text": "do",
+     "start": 52.236,
+     "end": 52.636
+    }
+   ]
+  }
+ ],
+ "note": "Real word times (ElevenLabs alignment), voice recorded first."
+}

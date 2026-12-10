@@ -1,0 +1,2 @@
+{"bad": ["l03"]}
+l03 'ping' heard as 'pain' by Whisper (large confirmed); re-take impossible: ElevenLabs quota exhausted (9 credits left). Kept original take; caption shows 'Every ping'.
