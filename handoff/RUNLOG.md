@@ -47,3 +47,4 @@
 - Next ids when resumed: s040, s042, s044 (voice only), then s046+.
 - 2026-12-11T17:30Z worker2: no unrendered READY episodes for slot 2 after 100 min (all 40 READY already on media); nothing rendered
 - 2026-12-11 17:31Z render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered.
+- 2026-12-11 17:36Z render worker 3: no unrendered READY episodes for position 3,6,9.. after 100 min wait; nothing rendered
