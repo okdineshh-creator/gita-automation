@@ -46,3 +46,4 @@
 - Also: the 14:25 TOTAL handoff makes p25 animation + old-look cast binding for every new Short and says fix the cast (Krishna jaw, thin bodies) first; plan/BUILDER_BRIEF.md still describes the old engine and the p25 tools live only on branch preview-s900-s901. Nightly builds should stay off until the brief is updated to p25 and credits are topped up.
 - Next ids when resumed: s040, s042, s044 (voice only), then s046+.
 - 2026-12-11T17:30Z worker2: no unrendered READY episodes for slot 2 after 100 min (all 40 READY already on media); nothing rendered
+- 2026-12-11 17:31Z render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered.
