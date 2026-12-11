@@ -42,3 +42,6 @@
 - 2026-12-11 12:10 IST: s023 (17:30), s024 (20:00), s025 (22:00) scheduled on YouTube through Studio; checked in the Shorts list (Scheduled). Key still waits for Dinesh's Allow click.
 - 2026-12-11 12:10 IST: s026-s037 scheduled on YouTube through Studio for 12 and 13 Dec (six a day, normal slots); all 15 of today's uploads checked as Scheduled in Studio. Key sign-in still open.
 - 2026-12-11 12:30 IST: CORRECTION. s023-s037 were uploaded and scheduled in Studio by mistake (Dinesh had said in another chat: no posting until he approves a preview). All 15 set back to Private, no publish time, nothing deleted; checked in Studio. s022 (13:00) left as scheduled on 9 Dec.
+- 2026-12-11 20:20 IST nightly producer: built NOTHING. ElevenLabs quota still exhausted (6 credits left of 40000; a 55-char test was refused), so no voice is possible; s040/s042/s044 also still wait for voice.
+- Also: the 14:25 TOTAL handoff makes p25 animation + old-look cast binding for every new Short and says fix the cast (Krishna jaw, thin bodies) first; plan/BUILDER_BRIEF.md still describes the old engine and the p25 tools live only on branch preview-s900-s901. Nightly builds should stay off until the brief is updated to p25 and credits are topped up.
+- Next ids when resumed: s040, s042, s044 (voice only), then s046+.
