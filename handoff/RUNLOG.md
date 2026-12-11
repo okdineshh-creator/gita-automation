@@ -45,3 +45,4 @@
 - 2026-12-11 20:20 IST nightly producer: built NOTHING. ElevenLabs quota still exhausted (6 credits left of 40000; a 55-char test was refused), so no voice is possible; s040/s042/s044 also still wait for voice.
 - Also: the 14:25 TOTAL handoff makes p25 animation + old-look cast binding for every new Short and says fix the cast (Krishna jaw, thin bodies) first; plan/BUILDER_BRIEF.md still describes the old engine and the p25 tools live only on branch preview-s900-s901. Nightly builds should stay off until the brief is updated to p25 and credits are topped up.
 - Next ids when resumed: s040, s042, s044 (voice only), then s046+.
+- 2026-12-11T17:30Z worker2: no unrendered READY episodes for slot 2 after 100 min (all 40 READY already on media); nothing rendered
