@@ -1,0 +1,349 @@
+{
+ "id": "s901",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "A man hangs over a snake. All he wants is honey.",
+ "caption_keywords": [
+  "hangs",
+  "well",
+  "snake",
+  "honey",
+  "vidura",
+  "hundred",
+  "beasts",
+  "creepers",
+  "elephant",
+  "mice",
+  "drinking",
+  "body",
+  "time",
+  "year",
+  "pleasure"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "A man hangs in a dark well, over a snake.",
+   "en": "A man hangs in a dark well, over a snake.",
+   "source": "hook; Mahabharata, Stri Parva 5 (the man in the well): open loop, how? why?",
+   "cap": [
+    [
+     "A man hangs",
+     0
+    ],
+    [
+     "in a dark well,",
+     3
+    ],
+    [
+     "over a snake.",
+     7
+    ]
+   ],
+   "tts": "[whispers] A man hangs in a dark well, over a snake.",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "And all he wants is more honey.",
+   "en": "And all he wants is more honey.",
+   "source": "Stri Parva 5 (he drinks the honey, his thirst unquenched): open loop, what honey?",
+   "cap": [
+    [
+     "And all he wants",
+     0
+    ],
+    [
+     "is more honey.",
+     4
+    ]
+   ],
+   "tts": "[curious] And all he wants is more honey.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Vidura told this to a king who lost a hundred sons.",
+   "en": "Vidura told this to a king who lost a hundred sons.",
+   "source": "Stri Parva 5-6 (Vidura to Dhritarashtra, after he lost his hundred sons): open loop, what story?",
+   "cap": [
+    [
+     "Vidura told this",
+     0
+    ],
+    [
+     "to a king who lost",
+     3
+    ],
+    [
+     "a hundred sons.",
+     8
+    ]
+   ],
+   "tts": "[calm] Vidura told this to a king who lost a hundred sons.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "A man was running from wild beasts.",
+   "en": "A man was running from wild beasts.",
+   "source": "Stri Parva 5 (a forest full of beasts): open loop, then?",
+   "cap": [
+    [
+     "A man was running",
+     0
+    ],
+    [
+     "from wild beasts.",
+     4
+    ]
+   ],
+   "tts": "[worried] A man was running from wild beasts.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "He fell into a well, hidden by creepers.",
+   "en": "He fell into a well, hidden by creepers.",
+   "source": "Stri Parva 5 (a well covered with creepers): open loop, did he die?",
+   "cap": [
+    [
+     "He fell into a well,",
+     0
+    ],
+    [
+     "hidden by creepers.",
+     5
+    ]
+   ],
+   "tts": "[worried] He fell into a well, hidden by creepers.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "The creepers caught him, upside down.",
+   "en": "The creepers caught him, upside down.",
+   "source": "Stri Parva 5 (entangled, hanging head downwards): open loop, what is below?",
+   "cap": [
+    [
+     "The creepers caught him,",
+     0
+    ],
+    [
+     "upside down.",
+     4
+    ]
+   ],
+   "tts": "[whispers] The creepers caught him, upside down.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Below him, a huge snake.",
+   "en": "Below him, a huge snake.",
+   "source": "Stri Parva 5 (a mighty snake in the well): open loop, and above?",
+   "cap": [
+    [
+     "Below him,",
+     0
+    ],
+    [
+     "a huge snake.",
+     2
+    ]
+   ],
+   "tts": "[whispers] Below him, a huge snake.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Above, an elephant with six faces and twelve feet.",
+   "en": "Above, an elephant with six faces and twelve feet.",
+   "source": "Stri Parva 5 (six faces, twelve feet, at the well's mouth): open loop, can he climb out?",
+   "cap": [
+    [
+     "Above, an elephant",
+     0
+    ],
+    [
+     "with six faces",
+     3
+    ],
+    [
+     "and twelve feet.",
+     6
+    ]
+   ],
+   "tts": "[curious] Above, an elephant with six faces and twelve feet.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "White and black mice chew the creeper holding him.",
+   "en": "White and black mice chew the creeper holding him.",
+   "source": "Stri Parva 5 (white and black rats gnaw the tree): open loop, what does he do?",
+   "cap": [
+    [
+     "White and black mice",
+     0
+    ],
+    [
+     "chew the creeper",
+     4
+    ],
+    [
+     "holding him.",
+     7
+    ]
+   ],
+   "tts": "[worried] White and black mice chew the creeper holding him.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "But honey drips into his mouth.",
+   "en": "But honey drips into his mouth.",
+   "source": "Stri Parva 5 (honey drops from the bees' comb): open loop, does he try to escape?",
+   "cap": [
+    [
+     "But honey drips",
+     0
+    ],
+    [
+     "into his mouth.",
+     3
+    ]
+   ],
+   "tts": "[calm] But honey drips into his mouth.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "He keeps drinking, and keeps wanting more.",
+   "en": "He keeps drinking, and keeps wanting more.",
+   "source": "Stri Parva 5 (his thirst not quenched): open loop, what does it mean?",
+   "cap": [
+    [
+     "He keeps drinking,",
+     0
+    ],
+    [
+     "and keeps wanting more.",
+     3
+    ]
+   ],
+   "tts": "[sighs] He keeps drinking, and keeps wanting more.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Vidura said: the well is our body. The snake, time.",
+   "en": "Vidura said: the well is our body. The snake, time.",
+   "source": "Stri Parva 6 (Vidura's explanation, narrator paraphrase)",
+   "cap": [
+    [
+     "Vidura said:",
+     0
+    ],
+    [
+     "the well is our body.",
+     2
+    ],
+    [
+     "The snake, time.",
+     7
+    ]
+   ],
+   "tts": "[calm] Vidura said: the well is our body. The snake, time.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "The elephant is the year. The mice, our days and nights.",
+   "en": "The elephant is the year. The mice, our days and nights.",
+   "source": "Stri Parva 6 (six faces the seasons, twelve feet the months; rats the days and nights)",
+   "cap": [
+    [
+     "The elephant is the year.",
+     0
+    ],
+    [
+     "The mice,",
+     5
+    ],
+    [
+     "our days and nights.",
+     7
+    ]
+   ],
+   "tts": "[calm] The elephant is the year. The mice, our days and nights.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "And the honey? Every small pleasure we chase.",
+   "en": "And the honey? Every small pleasure we chase.",
+   "source": "Stri Parva 6 (the honey: the pleasures of desire), narrator paraphrase",
+   "cap": [
+    [
+     "And the honey?",
+     0
+    ],
+    [
+     "Every small pleasure",
+     3
+    ],
+    [
+     "we chase.",
+     6
+    ]
+   ],
+   "tts": "[warmly] And the honey? Every small pleasure we chase.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "Mahabharata. So… what's your honey?",
+   "en": "Mahabharata. So… what's your honey?",
+   "source": "source card + loop line back to frame 1 (the honey)",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "So… what's your honey?",
+     1
+    ]
+   ],
+   "tts": "[calm] Mahabharata. [playful] So… what's your honey?",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Mahabharata, Stri Parva 5-6",
+    "sa": "",
+    "en": "The well is the body, the snake is Time, the elephant is the year, the white and black rats are the days and nights, and the honey is the pleasure of desire."
+   }
+  }
+ ]
+}
