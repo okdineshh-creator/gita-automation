@@ -125,6 +125,8 @@ def human(c, rig, pose, kind="traveller", t=0.0, seed=0):
     """root at the hip, facing right, about 620 px tall at scale 1. Angles in degrees, 0 = hanging straight down,
     negative = forward. pose keys: root torso neck jaw eye look(x,y) brow(-1 sad .. 1 angry) smile sh_/el_/wr_/hand_ f|b
     hip_/kn_/ft_ f|b trail (cloth blown back, deg) flutter. Loose cloth, shawl and hair always hang toward the ground."""
+    if kind in ("arjuna", "krishna"):                       # the old puppets3 look on this rig: see tools/p25_cast.py
+        from p25_cast import cast_human; return cast_human(c, rig, pose, kind, t, seed)
     g = pose.get; root = g("root", 0.0); tor = g("torso", 0.0); thin = 0.84 if kind == "vidura" else 1.0
     trail = g("trail", 0.0); fl = g("flutter", 5.0); down = -(root + tor) + trail          # local angle that points at the ground
     def hand(k):

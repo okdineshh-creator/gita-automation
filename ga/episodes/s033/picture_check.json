@@ -1,0 +1,146 @@
+[
+ {
+  "shot": "1 hook palm",
+  "t0": 0,
+  "dur": 2.56,
+  "dark": 0.17,
+  "motion": 7.56,
+  "ok": true
+ },
+ {
+  "shot": "2 skipped",
+  "t0": 2.56,
+  "dur": 2.1,
+  "dark": 0.09,
+  "motion": 9.92,
+  "ok": true
+ },
+ {
+  "shot": "3 mixer-grinder",
+  "t0": 4.66,
+  "dur": 2.0,
+  "dark": 0.11,
+  "motion": 10.35,
+  "ok": true
+ },
+ {
+  "shot": "4 silver set",
+  "t0": 6.66,
+  "dur": 1.6,
+  "dark": 0.09,
+  "motion": 11.05,
+  "ok": true
+ },
+ {
+  "shot": "5 one hand",
+  "t0": 8.25,
+  "dur": 1.84,
+  "dark": 0.01,
+  "motion": 4.9,
+  "ok": true
+ },
+ {
+  "shot": "6 hide it",
+  "t0": 10.09,
+  "dur": 1.43,
+  "dark": 0.1,
+  "motion": 8.47,
+  "ok": true
+ },
+ {
+  "shot": "7 krishna",
+  "t0": 11.53,
+  "dur": 3.34,
+  "dark": 0.2,
+  "motion": 8.83,
+  "ok": true
+ },
+ {
+  "shot": "8a with devotion",
+  "t0": 14.87,
+  "dur": 2.72,
+  "dark": 0.19,
+  "motion": 5.62,
+  "ok": true
+ },
+ {
+  "shot": "8b four lights",
+  "t0": 17.59,
+  "dur": 3.54,
+  "dark": 0.16,
+  "motion": 6.19,
+  "ok": true
+ },
+ {
+  "shot": "9 pure heart",
+  "t0": 21.13,
+  "dur": 4.12,
+  "dark": 0.16,
+  "motion": 4.72,
+  "ok": true
+ },
+ {
+  "shot": "10 I accept",
+  "t0": 25.25,
+  "dur": 1.33,
+  "dark": 0.17,
+  "motion": 13.54,
+  "ok": true
+ },
+ {
+  "shot": "11 no price",
+  "t0": 26.58,
+  "dur": 3.52,
+  "dark": 0.01,
+  "motion": 12.49,
+  "ok": true
+ },
+ {
+  "shot": "12 only devotion",
+  "t0": 30.1,
+  "dur": 1.55,
+  "dark": 0.12,
+  "motion": 5.29,
+  "ok": true
+ },
+ {
+  "shot": "13 to weddings",
+  "t0": 31.65,
+  "dur": 4.65,
+  "dark": 0.23,
+  "motion": 6.29,
+  "ok": true
+ },
+ {
+  "shot": "14 both hands",
+  "t0": 36.3,
+  "dur": 2.44,
+  "dark": 0.22,
+  "motion": 5.96,
+  "ok": true
+ },
+ {
+  "shot": "15 head up",
+  "t0": 38.74,
+  "dur": 1.47,
+  "dark": 0.15,
+  "motion": 22.25,
+  "ok": true
+ },
+ {
+  "shot": "card",
+  "t0": 40.21,
+  "dur": 7.43,
+  "dark": 0.34,
+  "motion": 6.48,
+  "ok": true
+ },
+ {
+  "shot": "loop",
+  "t0": 47.63,
+  "dur": 1.4,
+  "dark": 0.11,
+  "motion": 15.95,
+  "ok": true
+ }
+]
