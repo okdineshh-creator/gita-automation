@@ -274,8 +274,8 @@
   {
    "id": "l11",
    "who": "N",
-   "text": "For me... it was nothing. For him... it was his whole life.",
-   "en": "For me... it was nothing. For him... it was his whole life.",
+   "text": "For me... it was nothing. But for him... it was his whole life.",
+   "en": "For me... it was nothing. But for him... it was his whole life.",
    "source": "the scale; opens: what does it mean?",
    "cap": [
     [
@@ -287,15 +287,15 @@
      2
     ],
     [
-     "For him...",
+     "But for him...",
      5
     ],
     [
      "it was his whole life.",
-     7
+     8
     ]
    ],
-   "tts": "For me... it was nothing. For him... it was his whole life.",
+   "tts": "For me... it was nothing. But for him... it was his whole life.",
    "gap": 0.2
   },
   {

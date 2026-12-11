@@ -447,7 +447,7 @@ def build(ep):
     sfx(t_tip - 0.2, "swish_long", 0.4); sfx(t_tip, "wind_gust", 0.4); sfx(t_tip + 0.3, "chime_cloud", 0.3)
 
     # ---- l11  For me... / it was nothing. / For him... / it was his whole life.
-    t_him = at("l11", 5); t_whole = at("l11", 10); t12 = at("l12")
+    t_him = at("l11", 5); t_whole = at("l11", 11); t12 = at("l12")
     F.shot("nothing", t11, lambda c, t, V: tip(c, t, V, after=ramp(t, t11, 0.6)), [(0, (TX + 40, 900, 1.7)), (t_him - t11, (TX + 60, 860, 1.9), "inout")], amb="amb_forest")
     def whole(c, t, V):
         g = ramp(t, t_whole + 0.5, 0.7, "in"); tip(c, t, V, after=1.0, gone=g, look_back=1.0)

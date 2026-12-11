@@ -9,13 +9,14 @@ usage: voice_fit.py <episode dir> <raw voice file> [--tempo 0.94] [--gap 0.45] [
 import argparse, json, re, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
-ap = argparse.ArgumentParser(); ap.add_argument("ep"); ap.add_argument("raw"); ap.add_argument("--tempo", type=float, default=1.0); ap.add_argument("--gap", type=float, default=0.45)
-ap.add_argument("--pauses", default=""); ap.add_argument("--card", type=float, default=7.6); ap.add_argument("--tail", type=float, default=1.4); ap.add_argument("--lead", type=float, default=0.12)
-a = ap.parse_args(); ep = Path(a.ep); SR = 48000
+ap = argparse.ArgumentParser(); ap.add_argument("ep"); ap.add_argument("rawfile"); ap.add_argument("--tempo", type=float, default=1.0); ap.add_argument("--gap", type=float, default=0.45)
+ap.add_argument("--pauses", default=""); ap.add_argument("--card", type=float, default=7.6); ap.add_argument("--tail", type=float, default=1.4); ap.add_argument("--lead", type=float, default=0.12); ap.add_argument("--raw", action="store_true", help="a real recording: no EQ, no compressor"); ap.add_argument("--maxgap", type=float, default=0.0, help="shorten silences BETWEEN lines to this many seconds (0 = keep)")
+a = ap.parse_args(); a.raw_flag = a.raw; a.raw = a.rawfile; ep = Path(a.ep); SR = 48000
 sc = json.loads((ep / "script.json").read_text(encoding="utf-8")); pauses = dict((k, float(v)) for k, v in (p.split("=") for p in a.pauses.split(",") if p))
 tmp = ep / "_voice_clean.wav"
 chain = f"atempo={a.tempo}," if abs(a.tempo - 1) > 1e-3 else ""
 chain += "highpass=f=70,equalizer=f=220:t=q:w=1.0:g=1.2,equalizer=f=3400:t=q:w=1.2:g=1.5,equalizer=f=10500:t=h:w=4000:g=2.5,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160:makeup=1.5"
+if a.raw_flag: chain = "anull"
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", a.raw, "-af", chain, "-ar", str(SR), "-ac", "1", str(tmp)], check=True)
 from faster_whisper import WhisperModel
 _a, _sr = sf.read(str(tmp), dtype="float32")                      # decode here: PyAV versions disagree with faster-whisper's own decoder
@@ -31,15 +32,18 @@ for li, (l, tk) in enumerate(zip(sc["lines"], toks)):
     ws = W[k:k + len(tk)]; k += len(tk)
     nxt = W[k][1] if k < len(W) else len(y) / SR
     cut = (ws[-1][2] + nxt) / 2 if k < len(W) else len(y) / SR      # cut in the middle of the silence after the line
-    seg = y[int(cut_prev * SR):int(cut * SR)].copy(); f = int(0.006 * SR); seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
-    have = ws[0][1] - cut_prev                                       # silence already in front of the first word
+    st, en = cut_prev, cut
+    if a.maxgap > 0 and li > 0: st = max(cut_prev, ws[0][1] - a.maxgap / 2)
+    if a.maxgap > 0 and k < len(W): en = min(cut, ws[-1][2] + a.maxgap / 2)
+    seg = y[int(st * SR):int(en * SR)].copy(); f = int(0.006 * SR); seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
+    have = ws[0][1] - st                                       # silence already in front of the first word
     want = a.lead if li == 0 else pauses.get(l["id"], a.gap) / 2
     pad = max(0.0, want - have); out.append(np.zeros(int(pad * SR), np.float32)); pos += pad
-    sh = pos - cut_prev
+    sh = pos - st
     lines.append(dict(id=l["id"], who=l["who"], text=l["text"], start=round(ws[0][1] + sh, 3), end=round(ws[-1][2] + sh, 3),
                       words=[dict(text=t, start=round(w[1] + sh, 3), end=round(w[2] + sh, 3)) for t, w in zip(tk, ws)]))
     out.append(seg); pos += len(seg) / SR
-    tailpad = max(0.0, pauses.get(sc["lines"][li + 1]["id"], a.gap) / 2 - (cut - ws[-1][2])) if li + 1 < len(sc["lines"]) else 0.0
+    tailpad = max(0.0, pauses.get(sc["lines"][li + 1]["id"], a.gap) / 2 - (en - ws[-1][2])) if li + 1 < len(sc["lines"]) else 0.0
     out.append(np.zeros(int(tailpad * SR), np.float32)); pos += tailpad; cut_prev = cut
 last = sc["lines"][-1]; D = lines[-1]["end"] + 0.5
 if last.get("verse_card"): D = max(D, lines[-1]["start"] - 0.3 + a.card)
