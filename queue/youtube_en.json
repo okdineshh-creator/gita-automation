@@ -201,5 +201,47 @@
       "via": "studio",
       "when": "2026-12-12T22:00"
     }
+  },
+  "s032": {
+    "video_id": "0lM8nv8jRGA",
+    "status": {
+      "via": "studio",
+      "when": "2026-12-13T07:30"
+    }
+  },
+  "s033": {
+    "video_id": "qPb1Ck8Ot5k",
+    "status": {
+      "via": "studio",
+      "when": "2026-12-13T10:30"
+    }
+  },
+  "s034": {
+    "video_id": "dVbHUo-KkMA",
+    "status": {
+      "via": "studio",
+      "when": "2026-12-13T13:00"
+    }
+  },
+  "s035": {
+    "video_id": "YJaIv8k9TK8",
+    "status": {
+      "via": "studio",
+      "when": "2026-12-13T17:30"
+    }
+  },
+  "s036": {
+    "video_id": "NNKHZUU-g2Y",
+    "status": {
+      "via": "studio",
+      "when": "2026-12-13T20:00"
+    }
+  },
+  "s037": {
+    "video_id": "C3ybPaOA7y8",
+    "status": {
+      "via": "studio",
+      "when": "2026-12-13T22:00"
+    }
   }
 }

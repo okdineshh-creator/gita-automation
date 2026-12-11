@@ -2,7 +2,17 @@
 
 Newer than HANDOFF_GITA_2026-12-09_2210_YOUTUBE_STUDIO.md (still the reference for the Studio upload method).
 
-## State
+## UPDATE 11 Dec 12:10 IST (read this first)
+- Dinesh did not finish the sign-in, so I scheduled through Studio instead (browser was still signed in). All checked in Studio's Shorts list (Scheduled, no notices):
+  - 11 Dec: s023 17:30 ZIJQx2WvfsA, s024 20:00 NuzlKIREbGA, s025 22:00 z9y75espf98
+  - 12 Dec: s026 07:30 kKVYq9B33eM, s027 10:30 Kgc4Vf73S8A, s028 13:00 P5TE-Qy19z8, s029 17:30 Au6y9M1fgBQ, s030 20:00 00hOGlyEGFQ, s031 22:00 mfIACaeyCJw
+  - 13 Dec: s032 07:30 0lM8nv8jRGA, s033 10:30 qPb1Ck8Ot5k, s034 13:00 dVbHUo-KkMA, s035 17:30 YJaIv8k9TK8, s036 20:00 NNKHZUU-g2Y, s037 22:00 C3ybPaOA7y8
+- queue/posted.json and queue/youtube_en.json hold these ids (source of truth; yt_studio_plan.json stops at s025).
+- YouTube is covered until 13 Dec 22:00. Next to schedule: s038 (14 Dec 07:30), s039 (10:30) and whatever the nightly producer adds.
+- The key is still wanted for the automatic setup from 14 Dec. No code is kept on screen any more: when Dinesh writes that he is at the laptop, run device-start, open the code page, he does the four clicks, run device-finish. Then steps 3 and 4 of "After the token exists" (durable copy, daily scheduled task).
+- Studio method additions (11 Dec): raw GitHub tokens die within 1-2 minutes, so fetch all blobs first (Promise.all) and upload after. The "Upload videos" menu item only exists after one real click on the Create button (find "Create", click by ref). The success dialog for a fast upload is "Video processing ... will be set to public on <date> at <time>" with no video link in it: match on the title. Click "Got it" only when the prechecks dialog is really open (inner dialog .opened). 15 uploads in 20 minutes, no limit hit.
+
+## State (as of 10:35 IST, superseded above)
 - YouTube: s003-s020 public (oEmbed 200, checked 11 Dec 10:00 IST). s021 (11 Dec 10:30) and s022 (13:00) scheduled in Studio.
 - NOT on YouTube yet: s023 (11 Dec 17:30), s024 (20:00), s025 (22:00), s026 onward. posted.json still has YT_PENDING_OWN_PROJECT for them.
 - Instagram keeps posting through the slot posters. Nothing changed there.

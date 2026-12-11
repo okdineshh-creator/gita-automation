@@ -40,3 +40,4 @@
 - 2026-12-10 worker1: s041 slot 2026-12-14T17:30 queued (checked: frames 3336/3336, no pops, 54.5MB, -15.1 LUFS)
 - 2026-12-11 10:35 IST: YouTube key in progress. Device-code sign-in built (poster/yt_api.py device-start/device-finish), waiting for Dinesh's Allow click. s005-s020 confirmed public. See handoff/HANDOFF_GITA_2026-12-11_1035_YT_KEY.md
 - 2026-12-11 12:10 IST: s023 (17:30), s024 (20:00), s025 (22:00) scheduled on YouTube through Studio; checked in the Shorts list (Scheduled). Key still waits for Dinesh's Allow click.
+- 2026-12-11 12:10 IST: s026-s037 scheduled on YouTube through Studio for 12 and 13 Dec (six a day, normal slots); all 15 of today's uploads checked as Scheduled in Studio. Key sign-in still open.
