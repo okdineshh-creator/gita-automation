@@ -2,7 +2,14 @@
 
 Newer than HANDOFF_GITA_2026-12-09_2210_YOUTUBE_STUDIO.md (still the reference for the Studio upload method).
 
-## UPDATE 11 Dec 12:10 IST (read this first)
+## CORRECTION 11 Dec 12:30 IST (overrides the UPDATE below; read with HANDOFF_GITA_2026-12-11_1145.md)
+- In another chat on 11 Dec Dinesh said: continue posting only after he approves a preview; ask him before uploading anything. The chat that wrote this file did not know and uploaded and scheduled s023-s037 in Studio around 11:50-12:05 IST.
+- Undone at 12:10-12:25 IST: all 15 are now PRIVATE with no publish time (checked in Studio's Shorts list: 15 Private; the only Scheduled item is s022 Q4eIPB30Wb8, 11 Dec 13:00, scheduled on 9 Dec). Nothing was deleted. The video ids below are still valid private uploads; if Dinesh approves, schedule them from https://studio.youtube.com/video/<id>/edit (Visibility > Schedule) instead of uploading again.
+- Edit-page lesson: after clicking Save wait for the "Changes saved" toast (about 5 s) before leaving the page, or the change is lost.
+- Not touched: Instagram slot posters, nightly producer, render workers (producer and render workers were enabled at 12:25 IST).
+- The key: client made, sign-in still waits for Dinesh. Do not upload with it until he approves posting.
+
+## UPDATE 11 Dec 12:10 IST (superseded by the correction above)
 - Dinesh did not finish the sign-in, so I scheduled through Studio instead (browser was still signed in). All checked in Studio's Shorts list (Scheduled, no notices):
   - 11 Dec: s023 17:30 ZIJQx2WvfsA, s024 20:00 NuzlKIREbGA, s025 22:00 z9y75espf98
   - 12 Dec: s026 07:30 kKVYq9B33eM, s027 10:30 Kgc4Vf73S8A, s028 13:00 P5TE-Qy19z8, s029 17:30 Au6y9M1fgBQ, s030 20:00 00hOGlyEGFQ, s031 22:00 mfIACaeyCJw
