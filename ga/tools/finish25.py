@@ -11,6 +11,7 @@ ap = argparse.ArgumentParser(); ap.add_argument("ep"); ap.add_argument("--pic", 
 ap.add_argument("--cap-y", type=int, default=1500); ap.add_argument("--tail", type=float, default=1.4)
 a = ap.parse_args(); ep = Path(a.ep).resolve(); out = ep / "out"; out.mkdir(exist_ok=True); FONTS = Path(__file__).resolve().parents[1] / "engine" / "fonts"
 sc = json.loads((ep / "script.json").read_text(encoding="utf-8")); tl = json.loads((ep / "timeline.json").read_text(encoding="utf-8")); D = tl["duration"]
+CAPS = json.loads((ep / "captions.json").read_text(encoding="utf-8")) if (ep / "captions.json").exists() else {}
 by = {l["id"]: l for l in tl["lines"]}; KEY = {k.lower() for k in sc.get("caption_keywords", [])}; GOLD = "&H006AD3FF"; WHITE = "&H00FFFFFF"
 def ts(t): t = max(0.0, t); return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 def colour(text): return " ".join((f"{{\\c{GOLD}}}{w}{{\\c{WHITE}}}" if re.sub(r"\W", "", w).lower() in KEY else w) for w in text.split())
@@ -22,17 +23,20 @@ def wrap(text, n=30):
     return lines + [cur]
 ev = []
 for l in sc["lines"]:
-    T = by[l["id"]]; W = T["words"]; caps = [c for c in l.get("cap", []) if c[0].strip("\u200b ")]
+    T = by[l["id"]]; W = T["words"]; caps = [c for c in (l.get("cap") or CAPS.get(l["id"], [])) if c[0].strip("\u200b ")]; st = "Narr" if l.get("who", "N") == "N" else "Char"
     for i, (text, wi) in enumerate(caps):
         t0 = W[min(wi, len(W) - 1)]["start"] - 0.04; t0 = 0.0 if t0 < 0.3 else t0; t1 = W[min(caps[i + 1][1], len(W) - 1)]["start"] - 0.04 if i + 1 < len(caps) else T["end"] + 0.22
-        ev.append(f"Dialogue: 2,{ts(t0)},{ts(t1)},Narr,,0,0,0,,{{\\an5\\pos(540,{a.cap_y})\\fad(90,60)}}{colour(text)}")
+        ev.append(f"Dialogue: 2,{ts(t0)},{ts(t1)},{st},,0,0,0,,{{\\an5\\pos(540,{a.cap_y})\\fad(90,60)}}{colour(text)}")
     vc = l.get("verse_card")
     if vc:
         c0 = T["start"] - 0.3; c1 = D - a.tail; f = "\\fad(500,300)"
         ev.append(f"Dialogue: 0,{ts(c0)},{ts(c1)},RefGlow,,0,0,0,,{{\\an8\\pos(540,170){f}\\blur10}}{vc['ref_en']}")
         ev.append(f"Dialogue: 1,{ts(c0)},{ts(c1)},RefBig,,0,0,0,,{{\\an8\\pos(540,170){f}}}{vc['ref_en']}")
         ev.append(f"Dialogue: 1,{ts(c0)},{ts(c1)},Rule,,0,0,0,,{{\\an8\\pos(540,258){f}\\p1}}m 0 0 l 560 0 l 560 4 l 0 4{{\\p0}}")
-        for k, ln in enumerate(wrap(vc["en"])): ev.append(f"Dialogue: 1,{ts(c0 + 0.3)},{ts(c1)},EnCard,,0,0,0,,{{\\an8\\pos(540,{300 + k * 66}){f}}}{ln}")
+        sa = [x for x in vc.get("sa", "").split("\n") if x.strip()]; y0 = 296
+        for k, ln in enumerate(sa): ev.append(f"Dialogue: 1,{ts(c0 + 0.15)},{ts(c1)},Sa,,0,0,0,,{{\\an8\\pos(540,{y0 + k * 100}){f}}}{ln}")
+        y0 += len(sa) * 100 + (30 if sa else 0)
+        for k, ln in enumerate(wrap(vc["en"], 34 if sa else 30)): ev.append(f"Dialogue: 1,{ts(c0 + 0.3)},{ts(c1)},EnCard,,0,0,0,,{{\\an8\\pos(540,{y0 + k * 62}){f}}}{ln}")
 HEAD = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -43,6 +47,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Narr,DejaVu Sans,66,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Char,DejaVu Sans,64,&H00BEE7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,3,5,60,60,0,1
+Style: Sa,Noto Sans Devanagari,60,&H00E0F3FF,&H000000FF,&H00140A0A,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,60,60,0,1
 Style: RefBig,DejaVu Serif,64,&H006AD3FF,&H000000FF,&H00101020,&H00000000,-1,0,0,0,100,100,3,0,1,2.5,0,8,80,80,0,1
 Style: RefGlow,DejaVu Serif,64,&H806AD3FF,&H000000FF,&H903A9BFF,&HFF000000,-1,0,0,0,100,100,3,0,1,10,0,8,80,80,0,1
 Style: Rule,DejaVu Sans,20,&H006AD3FF,&H000000FF,&H00000000,&HFF000000,0,0,0,0,100,100,0,0,1,0,0,8,80,80,0,1

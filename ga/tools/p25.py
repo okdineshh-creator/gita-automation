@@ -173,7 +173,7 @@ def human(c, rig, pose, kind="traveller", t=0.0, seed=0):
     jaw = g("jaw", 0.0)
     c.save(); c.translate(-8, -42); c.rotate(jaw)
     rig.add(c, P((-6, -6), (38, -2), (63, 0), (60, 12), (50, 28), (22, 34), (-4, 22)))
-    if kind == "traveller": rig.add(c, P((30, 24), (54, 16), (52, 44), (34, 50)))                              # short beard
+    if kind == "traveller" and g("beard", True): rig.add(c, P((30, 24), (54, 16), (52, 44), (34, 50)))          # short beard
     elif kind == "vidura": rig.add(c, ribbon(chain(38, 22, -(root + tor + g("neck", 0.0) + jaw) + 4, 5, 26, 0, 4, t, 3), 44, 8))
     elif kind == "king": rig.add(c, ribbon(chain(38, 22, -(root + tor + g("neck", 0.0) + jaw) + 2, 6, 28, 0, 3, t, 2), 52, 10))
     c.restore()
@@ -182,6 +182,14 @@ def human(c, rig, pose, kind="traveller", t=0.0, seed=0):
         rig.add(c, oval(-30, -112, 26, 22))                                                                    # top-knot
         rig.add(c, ribbon(chain(-44, -104, hd + 6, 5, 26, 0, fl * 1.6, t + 0.2, 6.0), 26, 6))                   # loose hair
         rig.later(c, lambda cc: dot(cc, -12, -40, 5.5, GOLD))                                                  # earring
+        cr = g("crown", None)                                                                                  # pose crown="prince" | "peacock" (Krishna)
+        if cr:
+            rig.add(c, P((-40, -104), (46, -104), (42, -132), (30, -118), (20, -148), (6, -122), (-6, -150), (-18, -122), (-30, -140), (-40, -120)))
+            rig.later(c, lambda cc: [dot(cc, x, -110, 5, GOLD if k % 2 == 0 else CYAN) for k, x in enumerate((-28, -10, 8, 26))])
+        if cr == "peacock":
+            fp = chain(-4, -140, 180 + 16 + 4 * math.sin(t * 2), 3, 30, -6, 3, t, 3)
+            rig.add(c, ribbon(fp, 8, 44)); fx, fy = fp[-1]
+            rig.later(c, lambda cc: (glow(cc, fx, fy, 16, (90, 230, 190)), dot(cc, fx, fy, 6, (60, 110, 255))))
     elif kind == "vidura":
         rig.add(c, P((-52, -92), (-30, -128), (26, -132), (56, -104), (48, -92), (-48, -84)))                   # turban
         rig.add(c, ribbon(chain(-46, -100, hd, 4, 26, 0, fl, t, 4), 30, 10))

@@ -13,7 +13,7 @@ import numpy as np, cv2, skia
 # ------------------------------------------------------------------ style
 INK = skia.Color(10, 9, 16); RIM = skia.Color(255, 214, 160); RIM_COOL = skia.Color(200, 225, 255)
 GOLD = (255, 205, 90); AMBER = (255, 150, 50); CYAN = (130, 220, 255); WHITE = (255, 250, 235); GREEN = (120, 255, 140)
-def col(rgb, a=255): return skia.Color(int(rgb[0]), int(rgb[1]), int(rgb[2]), int(a))
+def col(rgb, a=255): return skia.Color(int(rgb[0]), int(rgb[1]), int(rgb[2]), int(min(255, max(0, a))))   # clamped: overshooting eases must never crash a render
 def ease(u, k="inout"):
     u = min(max(u, 0.0), 1.0)
     if k == "inout": return u * u * (3 - 2 * u)
