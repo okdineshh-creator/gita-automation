@@ -457,12 +457,16 @@
     "slot_ist": "2026-12-11T17:30",
     "status": "partial",
     "youtube": {
-      "video_id": "YT_PENDING_OWN_PROJECT",
-      "url": null,
-      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+      "video_id": "ZIJQx2WvfsA",
+      "url": "https://youtube.com/shorts/ZIJQx2WvfsA",
+      "at": "2026-12-11T06:23:34Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-11T17:30",
+      "state": "scheduled natively on YouTube (private until then)"
     },
     "notes": [
-      "Instagram only via slot poster"
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube"
     ]
   },
   {
@@ -470,12 +474,16 @@
     "slot_ist": "2026-12-11T20:00",
     "status": "partial",
     "youtube": {
-      "video_id": "YT_PENDING_OWN_PROJECT",
-      "url": null,
-      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+      "video_id": "NuzlKIREbGA",
+      "url": "https://youtube.com/shorts/NuzlKIREbGA",
+      "at": "2026-12-11T06:23:34Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-11T20:00",
+      "state": "scheduled natively on YouTube (private until then)"
     },
     "notes": [
-      "Instagram only via slot poster"
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube"
     ]
   },
   {
@@ -483,12 +491,16 @@
     "slot_ist": "2026-12-11T22:00",
     "status": "partial",
     "youtube": {
-      "video_id": "YT_PENDING_OWN_PROJECT",
-      "url": null,
-      "note": "Composio YouTube uploads get hidden; YouTube waits for Dinesh's own-project poster. Automation must not upload via Composio."
+      "video_id": "z9y75espf98",
+      "url": "https://youtube.com/shorts/z9y75espf98",
+      "at": "2026-12-11T06:23:34Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-11T22:00",
+      "state": "scheduled natively on YouTube (private until then)"
     },
     "notes": [
-      "Instagram only via slot poster"
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube"
     ]
   },
   {

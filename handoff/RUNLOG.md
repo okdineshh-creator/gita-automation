@@ -39,3 +39,4 @@
 - 2026-12-10 worker2: s043 slot 2026-12-14T22:00 queued (checked: 3030/3030 frames, no black/pops, 52MB, -15.3 LUFS)
 - 2026-12-10 worker1: s041 slot 2026-12-14T17:30 queued (checked: frames 3336/3336, no pops, 54.5MB, -15.1 LUFS)
 - 2026-12-11 10:35 IST: YouTube key in progress. Device-code sign-in built (poster/yt_api.py device-start/device-finish), waiting for Dinesh's Allow click. s005-s020 confirmed public. See handoff/HANDOFF_GITA_2026-12-11_1035_YT_KEY.md
+- 2026-12-11 12:10 IST: s023 (17:30), s024 (20:00), s025 (22:00) scheduled on YouTube through Studio; checked in the Shorts list (Scheduled). Key still waits for Dinesh's Allow click.
