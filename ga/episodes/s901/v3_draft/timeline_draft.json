@@ -1,0 +1,736 @@
+{
+ "duration": 64.1,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "A man hangs in a dark well, over a snake.",
+   "start": 0.3,
+   "end": 4.32,
+   "words": [
+    {
+     "text": "A",
+     "start": 0.3,
+     "end": 0.545
+    },
+    {
+     "text": "man",
+     "start": 0.595,
+     "end": 0.93
+    },
+    {
+     "text": "hangs",
+     "start": 0.98,
+     "end": 1.405
+    },
+    {
+     "text": "in",
+     "start": 1.455,
+     "end": 1.745
+    },
+    {
+     "text": "a",
+     "start": 1.795,
+     "end": 2.04
+    },
+    {
+     "text": "dark",
+     "start": 2.09,
+     "end": 2.47
+    },
+    {
+     "text": "well",
+     "start": 2.52,
+     "end": 2.9
+    },
+    {
+     "text": "over",
+     "start": 3.17,
+     "end": 3.55
+    },
+    {
+     "text": "a",
+     "start": 3.6,
+     "end": 3.845
+    },
+    {
+     "text": "snake",
+     "start": 3.895,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "And all he wants is more honey.",
+   "start": 4.57,
+   "end": 7.35,
+   "words": [
+    {
+     "text": "And",
+     "start": 4.57,
+     "end": 4.905
+    },
+    {
+     "text": "all",
+     "start": 4.955,
+     "end": 5.29
+    },
+    {
+     "text": "he",
+     "start": 5.34,
+     "end": 5.63
+    },
+    {
+     "text": "wants",
+     "start": 5.68,
+     "end": 6.105
+    },
+    {
+     "text": "is",
+     "start": 6.155,
+     "end": 6.445
+    },
+    {
+     "text": "more",
+     "start": 6.495,
+     "end": 6.875
+    },
+    {
+     "text": "honey",
+     "start": 6.925,
+     "end": 7.35
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Vidura told this to a king who lost a hundred sons.",
+   "start": 7.6,
+   "end": 12.1,
+   "words": [
+    {
+     "text": "Vidura",
+     "start": 7.6,
+     "end": 8.07
+    },
+    {
+     "text": "told",
+     "start": 8.12,
+     "end": 8.5
+    },
+    {
+     "text": "this",
+     "start": 8.55,
+     "end": 8.93
+    },
+    {
+     "text": "to",
+     "start": 8.98,
+     "end": 9.27
+    },
+    {
+     "text": "a",
+     "start": 9.32,
+     "end": 9.565
+    },
+    {
+     "text": "king",
+     "start": 9.615,
+     "end": 9.995
+    },
+    {
+     "text": "who",
+     "start": 10.045,
+     "end": 10.38
+    },
+    {
+     "text": "lost",
+     "start": 10.43,
+     "end": 10.81
+    },
+    {
+     "text": "a",
+     "start": 10.86,
+     "end": 11.105
+    },
+    {
+     "text": "hundred",
+     "start": 11.155,
+     "end": 11.67
+    },
+    {
+     "text": "sons",
+     "start": 11.72,
+     "end": 12.1
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "A man was running from wild beasts.",
+   "start": 12.35,
+   "end": 15.31,
+   "words": [
+    {
+     "text": "A",
+     "start": 12.35,
+     "end": 12.595
+    },
+    {
+     "text": "man",
+     "start": 12.645,
+     "end": 12.98
+    },
+    {
+     "text": "was",
+     "start": 13.03,
+     "end": 13.365
+    },
+    {
+     "text": "running",
+     "start": 13.415,
+     "end": 13.93
+    },
+    {
+     "text": "from",
+     "start": 13.98,
+     "end": 14.36
+    },
+    {
+     "text": "wild",
+     "start": 14.41,
+     "end": 14.79
+    },
+    {
+     "text": "beasts",
+     "start": 14.84,
+     "end": 15.31
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "He fell into a well, hidden by creepers.",
+   "start": 15.56,
+   "end": 19.125,
+   "words": [
+    {
+     "text": "He",
+     "start": 15.56,
+     "end": 15.85
+    },
+    {
+     "text": "fell",
+     "start": 15.9,
+     "end": 16.28
+    },
+    {
+     "text": "into",
+     "start": 16.33,
+     "end": 16.71
+    },
+    {
+     "text": "a",
+     "start": 16.76,
+     "end": 17.005
+    },
+    {
+     "text": "well",
+     "start": 17.055,
+     "end": 17.435
+    },
+    {
+     "text": "hidden",
+     "start": 17.705,
+     "end": 18.175
+    },
+    {
+     "text": "by",
+     "start": 18.225,
+     "end": 18.515
+    },
+    {
+     "text": "creepers",
+     "start": 18.565,
+     "end": 19.125
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "The creepers caught him, upside down.",
+   "start": 19.375,
+   "end": 22.395,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.375,
+     "end": 19.71
+    },
+    {
+     "text": "creepers",
+     "start": 19.76,
+     "end": 20.32
+    },
+    {
+     "text": "caught",
+     "start": 20.37,
+     "end": 20.84
+    },
+    {
+     "text": "him",
+     "start": 20.89,
+     "end": 21.225
+    },
+    {
+     "text": "upside",
+     "start": 21.495,
+     "end": 21.965
+    },
+    {
+     "text": "down",
+     "start": 22.015,
+     "end": 22.395
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Below him, a huge snake.",
+   "start": 22.645,
+   "end": 24.875,
+   "words": [
+    {
+     "text": "Below",
+     "start": 22.645,
+     "end": 23.07
+    },
+    {
+     "text": "him",
+     "start": 23.12,
+     "end": 23.455
+    },
+    {
+     "text": "a",
+     "start": 23.725,
+     "end": 23.97
+    },
+    {
+     "text": "huge",
+     "start": 24.02,
+     "end": 24.4
+    },
+    {
+     "text": "snake",
+     "start": 24.45,
+     "end": 24.875
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Above, an elephant with six faces and twelve feet.",
+   "start": 25.125,
+   "end": 29.345,
+   "words": [
+    {
+     "text": "Above",
+     "start": 25.125,
+     "end": 25.55
+    },
+    {
+     "text": "an",
+     "start": 25.82,
+     "end": 26.11
+    },
+    {
+     "text": "elephant",
+     "start": 26.16,
+     "end": 26.72
+    },
+    {
+     "text": "with",
+     "start": 26.77,
+     "end": 27.15
+    },
+    {
+     "text": "six",
+     "start": 27.2,
+     "end": 27.535
+    },
+    {
+     "text": "faces",
+     "start": 27.585,
+     "end": 28.01
+    },
+    {
+     "text": "and",
+     "start": 28.06,
+     "end": 28.395
+    },
+    {
+     "text": "twelve",
+     "start": 28.445,
+     "end": 28.915
+    },
+    {
+     "text": "feet",
+     "start": 28.965,
+     "end": 29.345
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "White and black mice chew the creeper holding him.",
+   "start": 29.595,
+   "end": 33.64,
+   "words": [
+    {
+     "text": "White",
+     "start": 29.595,
+     "end": 30.02
+    },
+    {
+     "text": "and",
+     "start": 30.07,
+     "end": 30.405
+    },
+    {
+     "text": "black",
+     "start": 30.455,
+     "end": 30.88
+    },
+    {
+     "text": "mice",
+     "start": 30.93,
+     "end": 31.31
+    },
+    {
+     "text": "chew",
+     "start": 31.36,
+     "end": 31.74
+    },
+    {
+     "text": "the",
+     "start": 31.79,
+     "end": 32.125
+    },
+    {
+     "text": "creeper",
+     "start": 32.175,
+     "end": 32.69
+    },
+    {
+     "text": "holding",
+     "start": 32.74,
+     "end": 33.255
+    },
+    {
+     "text": "him",
+     "start": 33.305,
+     "end": 33.64
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "But honey drips into his mouth.",
+   "start": 33.89,
+   "end": 36.465,
+   "words": [
+    {
+     "text": "But",
+     "start": 33.89,
+     "end": 34.225
+    },
+    {
+     "text": "honey",
+     "start": 34.275,
+     "end": 34.7
+    },
+    {
+     "text": "drips",
+     "start": 34.75,
+     "end": 35.175
+    },
+    {
+     "text": "into",
+     "start": 35.225,
+     "end": 35.605
+    },
+    {
+     "text": "his",
+     "start": 35.655,
+     "end": 35.99
+    },
+    {
+     "text": "mouth",
+     "start": 36.04,
+     "end": 36.465
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "He keeps drinking, and keeps wanting more.",
+   "start": 36.715,
+   "end": 40.165,
+   "words": [
+    {
+     "text": "He",
+     "start": 36.715,
+     "end": 37.005
+    },
+    {
+     "text": "keeps",
+     "start": 37.055,
+     "end": 37.48
+    },
+    {
+     "text": "drinking",
+     "start": 37.53,
+     "end": 38.09
+    },
+    {
+     "text": "and",
+     "start": 38.36,
+     "end": 38.695
+    },
+    {
+     "text": "keeps",
+     "start": 38.745,
+     "end": 39.17
+    },
+    {
+     "text": "wanting",
+     "start": 39.22,
+     "end": 39.735
+    },
+    {
+     "text": "more",
+     "start": 39.785,
+     "end": 40.165
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Vidura said: the well is our body. The snake, time.",
+   "start": 40.415,
+   "end": 44.795,
+   "words": [
+    {
+     "text": "Vidura",
+     "start": 40.415,
+     "end": 40.885
+    },
+    {
+     "text": "said",
+     "start": 40.935,
+     "end": 41.315
+    },
+    {
+     "text": "the",
+     "start": 41.365,
+     "end": 41.7
+    },
+    {
+     "text": "well",
+     "start": 41.75,
+     "end": 42.13
+    },
+    {
+     "text": "is",
+     "start": 42.18,
+     "end": 42.47
+    },
+    {
+     "text": "our",
+     "start": 42.52,
+     "end": 42.855
+    },
+    {
+     "text": "body",
+     "start": 42.905,
+     "end": 43.285
+    },
+    {
+     "text": "The",
+     "start": 43.335,
+     "end": 43.67
+    },
+    {
+     "text": "snake",
+     "start": 43.72,
+     "end": 44.145
+    },
+    {
+     "text": "time",
+     "start": 44.415,
+     "end": 44.795
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "The elephant is the year. The mice, our days and nights.",
+   "start": 45.045,
+   "end": 49.9,
+   "words": [
+    {
+     "text": "The",
+     "start": 45.045,
+     "end": 45.38
+    },
+    {
+     "text": "elephant",
+     "start": 45.43,
+     "end": 45.99
+    },
+    {
+     "text": "is",
+     "start": 46.04,
+     "end": 46.33
+    },
+    {
+     "text": "the",
+     "start": 46.38,
+     "end": 46.715
+    },
+    {
+     "text": "year",
+     "start": 46.765,
+     "end": 47.145
+    },
+    {
+     "text": "The",
+     "start": 47.195,
+     "end": 47.53
+    },
+    {
+     "text": "mice",
+     "start": 47.58,
+     "end": 47.96
+    },
+    {
+     "text": "our",
+     "start": 48.23,
+     "end": 48.565
+    },
+    {
+     "text": "days",
+     "start": 48.615,
+     "end": 48.995
+    },
+    {
+     "text": "and",
+     "start": 49.045,
+     "end": 49.38
+    },
+    {
+     "text": "nights",
+     "start": 49.43,
+     "end": 49.9
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "And the honey? Every small pleasure we chase.",
+   "start": 50.15,
+   "end": 53.94,
+   "words": [
+    {
+     "text": "And",
+     "start": 50.15,
+     "end": 50.485
+    },
+    {
+     "text": "the",
+     "start": 50.535,
+     "end": 50.87
+    },
+    {
+     "text": "honey",
+     "start": 50.92,
+     "end": 51.345
+    },
+    {
+     "text": "Every",
+     "start": 51.615,
+     "end": 52.04
+    },
+    {
+     "text": "small",
+     "start": 52.09,
+     "end": 52.515
+    },
+    {
+     "text": "pleasure",
+     "start": 52.565,
+     "end": 53.125
+    },
+    {
+     "text": "we",
+     "start": 53.175,
+     "end": 53.465
+    },
+    {
+     "text": "chase",
+     "start": 53.515,
+     "end": 53.94
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "Mahabharata. So… what's your honey?",
+   "start": 54.19,
+   "end": 56.825,
+   "words": [
+    {
+     "text": "Mahabharata",
+     "start": 54.19,
+     "end": 54.885
+    },
+    {
+     "text": "So",
+     "start": 54.935,
+     "end": 55.225
+    },
+    {
+     "text": "whats",
+     "start": 55.495,
+     "end": 55.92
+    },
+    {
+     "text": "your",
+     "start": 55.97,
+     "end": 56.35
+    },
+    {
+     "text": "honey",
+     "start": 56.4,
+     "end": 56.825
+    }
+   ]
+  }
+ ],
+ "note": "DRAFT timing"
+}
