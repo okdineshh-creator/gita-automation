@@ -20,6 +20,7 @@ import os
 import pathlib
 import subprocess
 import sys
+import time
 import urllib.parse
 
 import requests
@@ -29,6 +30,11 @@ OAUTH = pathlib.Path(os.environ.get("GITA_YT_OAUTH", ROOT / "poster/.yt_oauth.js
 CLIENT = pathlib.Path(os.environ.get("GITA_YT_CLIENT", ROOT / "poster/.yt_client_secret.json"))
 REPO = "okdineshh-creator/gita-automation"
 CHANNEL = "UCs1Nq_I62sP3B7MsMzjUE7A"
+DEVICE_CLIENT = pathlib.Path(os.environ.get("GITA_YT_DEVICE_CLIENT", ROOT / "poster/.yt_device_client.json"))
+PENDING = ROOT / "poster/.yt_device_pending.json"
+# Google's "TVs and Limited Input devices" sign-in only allows these YouTube scopes.
+DEVICE_SCOPES = ["https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly",
+                 "https://www.googleapis.com/auth/youtube"]
 REDIRECT = "http://127.0.0.1:8765/"
 SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -62,10 +68,21 @@ def todo(hours=36.0, only=None):
     return out
 
 
-def client():
-    c = json.loads(CLIENT.read_text())
+def client(path=None):
+    c = json.loads((path or CLIENT).read_text())
     c = c.get("installed") or c.get("web") or c
     return c["client_id"], c["client_secret"]
+
+
+def save_token(cid, sec, j):
+    """Store the refresh token (never printed) and report which channel it belongs to."""
+    OAUTH.write_text(json.dumps({"client_id": cid, "client_secret": sec, "refresh_token": j["refresh_token"]}))
+    os.chmod(OAUTH, 0o600)
+    me = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=30, params={"part": "snippet", "mine": "true"},
+                      headers={"Authorization": f"Bearer {j['access_token']}"}).json()
+    ch = [(c["id"], c["snippet"]["title"]) for c in me.get("items", [])]
+    print("token saved; scope:", j.get("scope"), "| channel:", ch or me.get("error", {}).get("message"),
+          "OK" if any(c[0] == CHANNEL for c in ch) else "WRONG CHANNEL - do not upload")
 
 
 def access_token():
@@ -161,12 +178,41 @@ def main():
         j = r.json()
         if "refresh_token" not in j:
             sys.exit(f"STOP: no refresh token ({r.status_code} {j.get('error')}: {j.get('error_description')})")
-        OAUTH.write_text(json.dumps({"client_id": cid, "client_secret": sec, "refresh_token": j["refresh_token"]}))
-        os.chmod(OAUTH, 0o600)
-        me = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=30, params={"part": "snippet", "mine": "true"},
-                          headers={"Authorization": f"Bearer {j['access_token']}"}).json()
-        ch = [(c["id"], c["snippet"]["title"]) for c in me.get("items", [])]
-        print("token saved; channel:", ch, "OK" if any(c[0] == CHANNEL for c in ch) else "WRONG CHANNEL - do not upload")
+        save_token(cid, sec, j)
+    elif cmd == "device-start":
+        # Sign-in with a short code typed at google.com/device: no redirect, so it works from the cloud.
+        cid, _ = client(DEVICE_CLIENT)
+        for scope in DEVICE_SCOPES:
+            r = requests.post("https://oauth2.googleapis.com/device/code", timeout=30, data={"client_id": cid, "scope": scope})
+            j = r.json()
+            if r.status_code == 200:
+                break
+            print("scope refused:", scope.split("/")[-1], r.status_code, j.get("error"))
+        else:
+            sys.exit("STOP: Google refused the device sign-in request")
+        PENDING.write_text(json.dumps({"device_code": j["device_code"], "interval": j.get("interval", 5),
+                                       "expires": time.time() + j.get("expires_in", 1800)}))
+        os.chmod(PENDING, 0o600)
+        print("code:", j["user_code"], "| page:", j["verification_url"], "| valid minutes:", j.get("expires_in", 1800) // 60, "| scope:", scope)
+    elif cmd == "device-finish":
+        cid, sec = client(DEVICE_CLIENT)
+        pend = json.loads(PENDING.read_text())
+        end = time.time() + float(opt("--wait", 240))
+        while True:
+            r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
+                "client_id": cid, "client_secret": sec, "device_code": pend["device_code"],
+                "grant_type": "urn:ietf:params:oauth:grant-type:device_code"})
+            j = r.json()
+            if "refresh_token" in j:
+                save_token(cid, sec, j)
+                PENDING.unlink()
+                return
+            if j.get("error") not in ("authorization_pending", "slow_down"):
+                sys.exit(f"STOP: {r.status_code} {j.get('error')}: {j.get('error_description')}")
+            if time.time() + pend["interval"] > min(end, pend["expires"]):
+                print("pending: not approved yet" if time.time() < pend["expires"] else "expired: run device-start again")
+                return
+            time.sleep(pend["interval"] + (5 if j.get("error") == "slow_down" else 0))
     elif cmd == "plan":
         for it, slot in todo(float(opt("--hours", 36)), only):
             print(it["id"], slot.strftime("%d %b %H:%M"), "|", it["yt_title"])
