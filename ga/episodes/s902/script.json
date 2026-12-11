@@ -1,0 +1,449 @@
+{
+ "id": "s902",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "title": "I watched a rat drowning for 10 minutes",
+ "caption_keywords": [
+  "rat",
+  "drowning",
+  "bucket",
+  "mom",
+  "sink",
+  "sank",
+  "bubbles",
+  "breath",
+  "again",
+  "never",
+  "myself",
+  "tipped",
+  "easy",
+  "life",
+  "god",
+  "swim",
+  "responsible",
+  "daya",
+  "ahimsa",
+  "kind",
+  "hurt",
+  "dharma",
+  "krishna",
+  "dear",
+  "sanatan",
+  "hindu",
+  "proud",
+  "single",
+  "day",
+  "waiting",
+  "nothing",
+  "outside",
+  "pain",
+  "tests"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "I watched a rat drowning... for ten minutes.",
+   "en": "I watched a rat drowning... for ten minutes.",
+   "source": "hook, Dinesh's own night, 12 Dec 2026: why did you only watch?",
+   "cap": [
+    [
+     "I watched a rat",
+     0
+    ],
+    [
+     "drowning...",
+     4
+    ],
+    [
+     "for ten minutes.",
+     5
+    ]
+   ],
+   "tts": "I watched a rat drowning... for ten minutes.",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "He fell in our water bucket... at night.",
+   "en": "He fell in our water bucket... at night.",
+   "source": "where; opens: why not pull him out?",
+   "cap": [
+    [
+     "He fell in",
+     0
+    ],
+    [
+     "our water bucket...",
+     3
+    ],
+    [
+     "at night.",
+     6
+    ]
+   ],
+   "tts": "He fell in our water bucket... at night.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "This rat... makes my mom shout. Every. Single. Day.",
+   "en": "This rat... makes my mom shout. Every. Single. Day.",
+   "source": "why not; opens: so what did you decide?",
+   "cap": [
+    [
+     "This rat...",
+     0
+    ],
+    [
+     "makes my mom shout.",
+     2
+    ],
+    [
+     "Every. Single. Day.",
+     6
+    ]
+   ],
+   "tts": "This rat... makes my mom shout. Every. Single. Day.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "So I thought... let him sink.",
+   "en": "So I thought... let him sink.",
+   "source": "the decision; opens: did he sink?",
+   "cap": [
+    [
+     "So I thought...",
+     0
+    ],
+    [
+     "let him sink.",
+     3
+    ]
+   ],
+   "tts": "So I thought... let him sink.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "He sank. Bubbles came up.",
+   "en": "He sank. Bubbles came up.",
+   "source": "he sank; opens: is he gone?",
+   "cap": [
+    [
+     "He sank.",
+     0
+    ],
+    [
+     "Bubbles came up.",
+     2
+    ]
+   ],
+   "tts": "He sank. Bubbles came up.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "And then... he swam back up! For one more breath.",
+   "en": "And then... he swam back up! For one more breath.",
+   "source": "not gone; opens: how long can he?",
+   "cap": [
+    [
+     "And then...",
+     0
+    ],
+    [
+     "he swam back up!",
+     2
+    ],
+    [
+     "For one more breath.",
+     6
+    ]
+   ],
+   "tts": "And then... he swam back up! For one more breath.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Again. And again. And again...",
+   "en": "Again. And again. And again...",
+   "source": "he keeps going; opens: will he give up?",
+   "cap": [
+    [
+     "Again.",
+     0
+    ],
+    [
+     "And again.",
+     1
+    ],
+    [
+     "And again...",
+     3
+    ]
+   ],
+   "tts": "Again. And again. And again...",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "I kept waiting for him to give up. He never did.",
+   "en": "I kept waiting for him to give up. He never did.",
+   "source": "patience / testing; opens: why does that hit you?",
+   "cap": [
+    [
+     "I kept waiting",
+     0
+    ],
+    [
+     "for him to give up.",
+     3
+    ],
+    [
+     "He never did.",
+     8
+    ]
+   ],
+   "tts": "I kept waiting for him to give up. He never did.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "And I saw myself in him. Because my life... is hard right now too.",
+   "en": "And I saw myself in him. Because my life... is hard right now too.",
+   "source": "the personal turn; opens: so what did you do?",
+   "cap": [
+    [
+     "And I saw myself",
+     0
+    ],
+    [
+     "in him.",
+     4
+    ],
+    [
+     "Because my life...",
+     6
+    ],
+    [
+     "is hard right now too.",
+     9
+    ]
+   ],
+   "tts": "And I saw myself in him. Because my life... is hard right now too.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "So I picked up the bucket... carried it outside... and tipped it.",
+   "en": "So I picked up the bucket... carried it outside... and tipped it.",
+   "source": "the rescue; opens: what did it cost?",
+   "cap": [
+    [
+     "So I picked up",
+     0
+    ],
+    [
+     "the bucket...",
+     4
+    ],
+    [
+     "carried it outside...",
+     6
+    ],
+    [
+     "and tipped it.",
+     9
+    ]
+   ],
+   "tts": "So I picked up the bucket... carried it outside... and tipped it.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "For me... it was nothing. For him... it was his whole life.",
+   "en": "For me... it was nothing. For him... it was his whole life.",
+   "source": "the scale; opens: what does it mean?",
+   "cap": [
+    [
+     "For me...",
+     0
+    ],
+    [
+     "it was nothing.",
+     2
+    ],
+    [
+     "For him...",
+     5
+    ],
+    [
+     "it was his whole life.",
+     7
+    ]
+   ],
+   "tts": "For me... it was nothing. For him... it was his whole life.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Maybe God tests us like that? Watching us swim.",
+   "en": "Maybe God tests us like that? Watching us swim.",
+   "source": "Dinesh's moral as a question (his wording, 12 Dec 03:35)",
+   "cap": [
+    [
+     "Maybe God",
+     0
+    ],
+    [
+     "tests us like that?",
+     2
+    ],
+    [
+     "Watching us swim.",
+     6
+    ]
+   ],
+   "tts": "Maybe God tests us like that? Watching us swim.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "If you see pain... you are responsible.",
+   "en": "If you see pain... you are responsible.",
+   "source": "Dinesh's line; opens: says who?",
+   "cap": [
+    [
+     "If you see pain...",
+     0
+    ],
+    [
+     "you are responsible.",
+     4
+    ]
+   ],
+   "tts": "If you see pain... you are responsible.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Daya... means be kind. Ahimsa... means do not hurt.",
+   "en": "Daya... means be kind. Ahimsa... means do not hurt.",
+   "source": "daya, ahimsa explained simply",
+   "cap": [
+    [
+     "Daya...",
+     0
+    ],
+    [
+     "means be kind.",
+     1
+    ],
+    [
+     "Ahimsa...",
+     4
+    ],
+    [
+     "means do not hurt.",
+     5
+    ]
+   ],
+   "tts": "Daya... means be kind. Ahimsa... means do not hurt.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "This... is your dharma.",
+   "en": "This... is your dharma.",
+   "source": "opens: where is that written?",
+   "cap": [
+    [
+     "This...",
+     0
+    ],
+    [
+     "is your dharma.",
+     1
+    ]
+   ],
+   "tts": "This... is your dharma.",
+   "gap": 0.2
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Krishna says: one who hates no living being... and is kind to all... is dear to me.",
+   "en": "Krishna says: one who hates no living being... and is kind to all... is dear to me.",
+   "source": "faithful short paraphrase of Gita 12.13-14 (advesta sarva-bhutanam maitrah karuna eva ca ... sa me priyah)",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "one who hates",
+     2
+    ],
+    [
+     "no living being...",
+     5
+    ],
+    [
+     "and is kind to all...",
+     8
+    ],
+    [
+     "is dear to me.",
+     13
+    ]
+   ],
+   "tts": "Krishna says: one who hates no living being... and is kind to all... is dear to me.",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 12.13",
+    "sa": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥",
+    "en": "He who hates no being, who is friendly and kind to all... he is dear to Me."
+   }
+  },
+  {
+   "id": "l17",
+   "who": "N",
+   "text": "This is Sanatan Dharma. Be a proud Hindu.",
+   "en": "This is Sanatan Dharma. Be a proud Hindu.",
+   "source": "Dinesh's closing line",
+   "cap": [
+    [
+     "This is",
+     0
+    ],
+    [
+     "Sanatan Dharma.",
+     2
+    ],
+    [
+     "Be a proud Hindu.",
+     4
+    ]
+   ],
+   "tts": "This is Sanatan Dharma. Be a proud Hindu.",
+   "gap": 0.2
+  }
+ ]
+}

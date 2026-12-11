@@ -18,7 +18,9 @@ chain = f"atempo={a.tempo}," if abs(a.tempo - 1) > 1e-3 else ""
 chain += "highpass=f=70,equalizer=f=220:t=q:w=1.0:g=1.2,equalizer=f=3400:t=q:w=1.2:g=1.5,equalizer=f=10500:t=h:w=4000:g=2.5,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160:makeup=1.5"
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", a.raw, "-af", chain, "-ar", str(SR), "-ac", "1", str(tmp)], check=True)
 from faster_whisper import WhisperModel
-segs, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(str(tmp), word_timestamps=True, beam_size=5)
+_a, _sr = sf.read(str(tmp), dtype="float32")                      # decode here: PyAV versions disagree with faster-whisper's own decoder
+from scipy.signal import resample_poly
+segs, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(resample_poly(_a, 1, _sr // 16000).astype(np.float32), word_timestamps=True, beam_size=5)
 W = [(w.word.strip(), float(w.start), float(w.end)) for s in segs for w in s.words]
 toks = [[re.sub(r"[^\w']", "", x) for x in l["text"].replace("…", " ").split() if re.sub(r"[^\w']", "", x)] for l in sc["lines"]]
 if sum(map(len, toks)) != len(W): sys.exit(f"word count mismatch: script {sum(map(len, toks))} vs voice {len(W)} -> listen to the take; a word was added, dropped or merged\n" + " ".join(w[0] for w in W))
