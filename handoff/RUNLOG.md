@@ -53,3 +53,4 @@
 - To resume: update the brief to p25 (merge preview-s900-s901 tools), fix the cast, top up ElevenLabs; next ids s040/s042/s044 (voice only), then s046+.
 - 2026-12-12 render worker 1: no unrendered READY episodes for my slots after 100 min wait; nothing rendered.
 - 2026-12-12 17:34Z render worker 2: no unrendered READY episode for my slot after 100 min wait; nothing rendered.
+- 2026-12-12T17:38Z render worker 3/3: no unrendered READY episodes at my positions (3,6,9…) after 100 min wait; nothing rendered.
