@@ -26,10 +26,11 @@ for l in sc["lines"]:
     T = by[l["id"]]; W = T["words"]; caps = [c for c in (l.get("cap") or CAPS.get(l["id"], [])) if c[0].strip("\u200b ")]; st = "Narr" if l.get("who", "N") == "N" else "Char"
     for i, (text, wi) in enumerate(caps):
         t0 = W[min(wi, len(W) - 1)]["start"] - 0.04; t0 = 0.0 if t0 < 0.3 else t0; t1 = W[min(caps[i + 1][1], len(W) - 1)]["start"] - 0.04 if i + 1 < len(caps) else T["end"] + 0.22
-        ev.append(f"Dialogue: 2,{ts(t0)},{ts(t1)},{st},,0,0,0,,{{\\an5\\pos(540,{a.cap_y})\\fad(90,60)}}{colour(text)}")
+        ev.append(f"Dialogue: 2,{ts(t0)},{ts(t1)},{st},,0,0,0,,{{\\an5\\pos(540,{a.cap_y})\\fad({0 if t0 <= 0 else 90},60)}}{colour(text)}")
     vc = l.get("verse_card")
     if vc:
         c0 = T["start"] - 0.3; c1 = D - a.tail; f = "\\fad(500,300)"
+        if vc.get("end_before"): c1 = by[vc["end_before"]]["start"] - 0.12      # card leaves before a later line (s903: the loop line)
         ev.append(f"Dialogue: 0,{ts(c0)},{ts(c1)},RefGlow,,0,0,0,,{{\\an8\\pos(540,170){f}\\blur10}}{vc['ref_en']}")
         ev.append(f"Dialogue: 1,{ts(c0)},{ts(c1)},RefBig,,0,0,0,,{{\\an8\\pos(540,170){f}}}{vc['ref_en']}")
         ev.append(f"Dialogue: 1,{ts(c0)},{ts(c1)},Rule,,0,0,0,,{{\\an8\\pos(540,258){f}\\p1}}m 0 0 l 560 0 l 560 4 l 0 4{{\\p0}}")

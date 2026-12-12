@@ -1,0 +1,950 @@
+{
+ "duration": 62.76,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Krishna didn't kill Ashwatthama. He did something worse.",
+   "start": 0.12,
+   "end": 3.42,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 0.12,
+     "end": 0.44
+    },
+    {
+     "text": "didn't",
+     "start": 0.44,
+     "end": 0.9
+    },
+    {
+     "text": "kill",
+     "start": 0.9,
+     "end": 1.06
+    },
+    {
+     "text": "Ashwatthama",
+     "start": 1.06,
+     "end": 1.6
+    },
+    {
+     "text": "He",
+     "start": 2.22,
+     "end": 2.4
+    },
+    {
+     "text": "did",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "something",
+     "start": 2.56,
+     "end": 3.06
+    },
+    {
+     "text": "worse",
+     "start": 3.06,
+     "end": 3.42
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "The war was over. His side had lost.",
+   "start": 4.251,
+   "end": 6.291,
+   "words": [
+    {
+     "text": "The",
+     "start": 4.251,
+     "end": 4.391
+    },
+    {
+     "text": "war",
+     "start": 4.391,
+     "end": 4.631
+    },
+    {
+     "text": "was",
+     "start": 4.631,
+     "end": 4.851
+    },
+    {
+     "text": "over",
+     "start": 4.851,
+     "end": 5.231
+    },
+    {
+     "text": "His",
+     "start": 5.531,
+     "end": 5.611
+    },
+    {
+     "text": "side",
+     "start": 5.611,
+     "end": 5.871
+    },
+    {
+     "text": "had",
+     "start": 5.871,
+     "end": 6.031
+    },
+    {
+     "text": "lost",
+     "start": 6.031,
+     "end": 6.291
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "So that night, he walked into the enemy camp... while they slept.",
+   "start": 6.961,
+   "end": 10.621,
+   "words": [
+    {
+     "text": "So",
+     "start": 6.961,
+     "end": 7.101
+    },
+    {
+     "text": "that",
+     "start": 7.101,
+     "end": 7.321
+    },
+    {
+     "text": "night",
+     "start": 7.321,
+     "end": 7.601
+    },
+    {
+     "text": "he",
+     "start": 7.601,
+     "end": 7.821
+    },
+    {
+     "text": "walked",
+     "start": 7.821,
+     "end": 8.041
+    },
+    {
+     "text": "into",
+     "start": 8.041,
+     "end": 8.321
+    },
+    {
+     "text": "the",
+     "start": 8.321,
+     "end": 8.441
+    },
+    {
+     "text": "enemy",
+     "start": 8.441,
+     "end": 8.621
+    },
+    {
+     "text": "camp",
+     "start": 8.621,
+     "end": 9.161
+    },
+    {
+     "text": "while",
+     "start": 9.161,
+     "end": 10.141
+    },
+    {
+     "text": "they",
+     "start": 10.141,
+     "end": 10.341
+    },
+    {
+     "text": "slept",
+     "start": 10.341,
+     "end": 10.621
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "By morning, the five sons of Draupadi were dead.",
+   "start": 11.343,
+   "end": 13.803,
+   "words": [
+    {
+     "text": "By",
+     "start": 11.343,
+     "end": 11.503
+    },
+    {
+     "text": "morning",
+     "start": 11.503,
+     "end": 11.863
+    },
+    {
+     "text": "the",
+     "start": 12.123,
+     "end": 12.163
+    },
+    {
+     "text": "five",
+     "start": 12.193,
+     "end": 12.383
+    },
+    {
+     "text": "sons",
+     "start": 12.383,
+     "end": 12.683
+    },
+    {
+     "text": "of",
+     "start": 12.683,
+     "end": 12.883
+    },
+    {
+     "text": "Draupadi",
+     "start": 12.883,
+     "end": 13.343
+    },
+    {
+     "text": "were",
+     "start": 13.343,
+     "end": 13.563
+    },
+    {
+     "text": "dead",
+     "start": 13.563,
+     "end": 13.803
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "The Pandavas hunted him down. Cornered, he picked up a blade of grass...",
+   "start": 14.366,
+   "end": 18.466,
+   "words": [
+    {
+     "text": "The",
+     "start": 14.366,
+     "end": 14.526
+    },
+    {
+     "text": "Pandavas",
+     "start": 14.526,
+     "end": 15.086
+    },
+    {
+     "text": "hunted",
+     "start": 15.086,
+     "end": 15.346
+    },
+    {
+     "text": "him",
+     "start": 15.346,
+     "end": 15.586
+    },
+    {
+     "text": "down",
+     "start": 15.586,
+     "end": 16.326
+    },
+    {
+     "text": "Cornered",
+     "start": 16.526,
+     "end": 16.846
+    },
+    {
+     "text": "he",
+     "start": 17.186,
+     "end": 17.266
+    },
+    {
+     "text": "picked",
+     "start": 17.266,
+     "end": 17.466
+    },
+    {
+     "text": "up",
+     "start": 17.466,
+     "end": 17.686
+    },
+    {
+     "text": "a",
+     "start": 17.686,
+     "end": 17.806
+    },
+    {
+     "text": "blade",
+     "start": 17.806,
+     "end": 17.986
+    },
+    {
+     "text": "of",
+     "start": 17.986,
+     "end": 18.186
+    },
+    {
+     "text": "grass",
+     "start": 18.186,
+     "end": 18.466
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "and turned it into a weapon of the gods.",
+   "start": 19.281,
+   "end": 21.521,
+   "words": [
+    {
+     "text": "and",
+     "start": 19.281,
+     "end": 19.901
+    },
+    {
+     "text": "turned",
+     "start": 19.901,
+     "end": 20.181
+    },
+    {
+     "text": "it",
+     "start": 20.181,
+     "end": 20.361
+    },
+    {
+     "text": "into",
+     "start": 20.361,
+     "end": 20.581
+    },
+    {
+     "text": "a",
+     "start": 20.581,
+     "end": 20.721
+    },
+    {
+     "text": "weapon",
+     "start": 20.721,
+     "end": 20.941
+    },
+    {
+     "text": "of",
+     "start": 20.941,
+     "end": 21.161
+    },
+    {
+     "text": "the",
+     "start": 21.161,
+     "end": 21.321
+    },
+    {
+     "text": "gods",
+     "start": 21.321,
+     "end": 21.521
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Then he aimed it at a child still in the womb.",
+   "start": 22.314,
+   "end": 24.914,
+   "words": [
+    {
+     "text": "Then",
+     "start": 22.314,
+     "end": 22.534
+    },
+    {
+     "text": "he",
+     "start": 22.534,
+     "end": 22.694
+    },
+    {
+     "text": "aimed",
+     "start": 22.694,
+     "end": 23.014
+    },
+    {
+     "text": "it",
+     "start": 23.014,
+     "end": 23.154
+    },
+    {
+     "text": "at",
+     "start": 23.154,
+     "end": 23.374
+    },
+    {
+     "text": "a",
+     "start": 23.374,
+     "end": 23.494
+    },
+    {
+     "text": "child",
+     "start": 23.494,
+     "end": 23.814
+    },
+    {
+     "text": "still",
+     "start": 23.814,
+     "end": 24.254
+    },
+    {
+     "text": "in",
+     "start": 24.254,
+     "end": 24.534
+    },
+    {
+     "text": "the",
+     "start": 24.534,
+     "end": 24.674
+    },
+    {
+     "text": "womb",
+     "start": 24.674,
+     "end": 24.914
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Krishna promised the child would live. Then he turned to Ashwatthama.",
+   "start": 25.531,
+   "end": 29.931,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 25.531,
+     "end": 25.971
+    },
+    {
+     "text": "promised",
+     "start": 25.971,
+     "end": 26.351
+    },
+    {
+     "text": "the",
+     "start": 26.351,
+     "end": 26.691
+    },
+    {
+     "text": "child",
+     "start": 26.691,
+     "end": 26.951
+    },
+    {
+     "text": "would",
+     "start": 26.951,
+     "end": 27.171
+    },
+    {
+     "text": "live",
+     "start": 27.171,
+     "end": 27.491
+    },
+    {
+     "text": "Then",
+     "start": 28.151,
+     "end": 28.351
+    },
+    {
+     "text": "he",
+     "start": 28.351,
+     "end": 28.551
+    },
+    {
+     "text": "turned",
+     "start": 28.551,
+     "end": 28.791
+    },
+    {
+     "text": "to",
+     "start": 28.791,
+     "end": 29.051
+    },
+    {
+     "text": "Ashwatthama",
+     "start": 29.051,
+     "end": 29.931
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "For three thousand years, you will wander this earth. Alone. With no one to speak to.",
+   "start": 30.96,
+   "end": 36.04,
+   "words": [
+    {
+     "text": "For",
+     "start": 30.96,
+     "end": 31.16
+    },
+    {
+     "text": "three",
+     "start": 31.16,
+     "end": 31.46
+    },
+    {
+     "text": "thousand",
+     "start": 31.46,
+     "end": 31.92
+    },
+    {
+     "text": "years",
+     "start": 31.92,
+     "end": 32.14
+    },
+    {
+     "text": "you",
+     "start": 32.14,
+     "end": 32.54
+    },
+    {
+     "text": "will",
+     "start": 32.54,
+     "end": 32.7
+    },
+    {
+     "text": "wander",
+     "start": 32.7,
+     "end": 33.02
+    },
+    {
+     "text": "this",
+     "start": 33.02,
+     "end": 33.3
+    },
+    {
+     "text": "earth",
+     "start": 33.3,
+     "end": 33.62
+    },
+    {
+     "text": "Alone",
+     "start": 33.62,
+     "end": 34.44
+    },
+    {
+     "text": "With",
+     "start": 34.44,
+     "end": 35.12
+    },
+    {
+     "text": "no",
+     "start": 35.12,
+     "end": 35.34
+    },
+    {
+     "text": "one",
+     "start": 35.34,
+     "end": 35.48
+    },
+    {
+     "text": "to",
+     "start": 35.48,
+     "end": 35.62
+    },
+    {
+     "text": "speak",
+     "start": 35.62,
+     "end": 35.82
+    },
+    {
+     "text": "to",
+     "start": 35.82,
+     "end": 36.04
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He was born with a jewel in his forehead. It kept away weapons, disease, and hunger.",
+   "start": 36.838,
+   "end": 41.818,
+   "words": [
+    {
+     "text": "He",
+     "start": 36.838,
+     "end": 36.978
+    },
+    {
+     "text": "was",
+     "start": 36.978,
+     "end": 37.098
+    },
+    {
+     "text": "born",
+     "start": 37.098,
+     "end": 37.378
+    },
+    {
+     "text": "with",
+     "start": 37.378,
+     "end": 37.618
+    },
+    {
+     "text": "a",
+     "start": 37.618,
+     "end": 37.718
+    },
+    {
+     "text": "jewel",
+     "start": 37.718,
+     "end": 37.918
+    },
+    {
+     "text": "in",
+     "start": 37.918,
+     "end": 38.238
+    },
+    {
+     "text": "his",
+     "start": 38.238,
+     "end": 38.398
+    },
+    {
+     "text": "forehead",
+     "start": 38.398,
+     "end": 38.858
+    },
+    {
+     "text": "It",
+     "start": 39.338,
+     "end": 39.458
+    },
+    {
+     "text": "kept",
+     "start": 39.458,
+     "end": 39.678
+    },
+    {
+     "text": "away",
+     "start": 39.678,
+     "end": 39.958
+    },
+    {
+     "text": "weapons",
+     "start": 39.958,
+     "end": 40.538
+    },
+    {
+     "text": "disease",
+     "start": 40.798,
+     "end": 41.078
+    },
+    {
+     "text": "and",
+     "start": 41.458,
+     "end": 41.518
+    },
+    {
+     "text": "hunger",
+     "start": 41.528,
+     "end": 41.818
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "That night, he had to give it up.",
+   "start": 42.553,
+   "end": 44.193,
+   "words": [
+    {
+     "text": "That",
+     "start": 42.553,
+     "end": 42.773
+    },
+    {
+     "text": "night",
+     "start": 42.773,
+     "end": 43.033
+    },
+    {
+     "text": "he",
+     "start": 43.033,
+     "end": 43.273
+    },
+    {
+     "text": "had",
+     "start": 43.273,
+     "end": 43.533
+    },
+    {
+     "text": "to",
+     "start": 43.533,
+     "end": 43.693
+    },
+    {
+     "text": "give",
+     "start": 43.693,
+     "end": 43.873
+    },
+    {
+     "text": "it",
+     "start": 43.873,
+     "end": 44.013
+    },
+    {
+     "text": "up",
+     "start": 44.013,
+     "end": 44.193
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Believers say the wound never healed... and that he is still walking, even today.",
+   "start": 44.679,
+   "end": 49.599,
+   "words": [
+    {
+     "text": "Believers",
+     "start": 44.679,
+     "end": 45.079
+    },
+    {
+     "text": "say",
+     "start": 45.079,
+     "end": 45.299
+    },
+    {
+     "text": "the",
+     "start": 45.299,
+     "end": 45.459
+    },
+    {
+     "text": "wound",
+     "start": 45.459,
+     "end": 45.699
+    },
+    {
+     "text": "never",
+     "start": 45.699,
+     "end": 46.079
+    },
+    {
+     "text": "healed",
+     "start": 46.079,
+     "end": 46.459
+    },
+    {
+     "text": "and",
+     "start": 46.459,
+     "end": 47.279
+    },
+    {
+     "text": "that",
+     "start": 47.279,
+     "end": 47.479
+    },
+    {
+     "text": "he",
+     "start": 47.479,
+     "end": 47.719
+    },
+    {
+     "text": "is",
+     "start": 47.719,
+     "end": 47.839
+    },
+    {
+     "text": "still",
+     "start": 47.839,
+     "end": 48.079
+    },
+    {
+     "text": "walking",
+     "start": 48.079,
+     "end": 48.599
+    },
+    {
+     "text": "even",
+     "start": 48.599,
+     "end": 49.219
+    },
+    {
+     "text": "today",
+     "start": 49.219,
+     "end": 49.599
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "He wasn't born a monster. One night of rage did this.",
+   "start": 50.453,
+   "end": 53.693,
+   "words": [
+    {
+     "text": "He",
+     "start": 50.453,
+     "end": 50.593
+    },
+    {
+     "text": "wasn't",
+     "start": 50.593,
+     "end": 50.933
+    },
+    {
+     "text": "born",
+     "start": 50.933,
+     "end": 51.133
+    },
+    {
+     "text": "a",
+     "start": 51.133,
+     "end": 51.353
+    },
+    {
+     "text": "monster",
+     "start": 51.353,
+     "end": 51.793
+    },
+    {
+     "text": "One",
+     "start": 52.293,
+     "end": 52.553
+    },
+    {
+     "text": "night",
+     "start": 52.553,
+     "end": 52.813
+    },
+    {
+     "text": "of",
+     "start": 52.813,
+     "end": 52.993
+    },
+    {
+     "text": "rage",
+     "start": 52.993,
+     "end": 53.173
+    },
+    {
+     "text": "did",
+     "start": 53.173,
+     "end": 53.433
+    },
+    {
+     "text": "this",
+     "start": 53.433,
+     "end": 53.693
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Krishna names three gates to hell: lust, anger, and greed.",
+   "start": 54.302,
+   "end": 57.862,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 54.302,
+     "end": 54.682
+    },
+    {
+     "text": "names",
+     "start": 54.682,
+     "end": 54.982
+    },
+    {
+     "text": "three",
+     "start": 54.982,
+     "end": 55.342
+    },
+    {
+     "text": "gates",
+     "start": 55.342,
+     "end": 55.682
+    },
+    {
+     "text": "to",
+     "start": 55.682,
+     "end": 55.882
+    },
+    {
+     "text": "hell",
+     "start": 55.882,
+     "end": 56.102
+    },
+    {
+     "text": "lust",
+     "start": 56.862,
+     "end": 56.862
+    },
+    {
+     "text": "anger",
+     "start": 57.162,
+     "end": 57.342
+    },
+    {
+     "text": "and",
+     "start": 57.342,
+     "end": 57.622
+    },
+    {
+     "text": "greed",
+     "start": 57.622,
+     "end": 57.862
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "So no... Krishna didn't kill him.",
+   "start": 59.377,
+   "end": 61.157,
+   "words": [
+    {
+     "text": "So",
+     "start": 59.377,
+     "end": 59.577
+    },
+    {
+     "text": "no",
+     "start": 59.577,
+     "end": 59.857
+    },
+    {
+     "text": "Krishna",
+     "start": 60.297,
+     "end": 60.417
+    },
+    {
+     "text": "didn't",
+     "start": 60.417,
+     "end": 60.897
+    },
+    {
+     "text": "kill",
+     "start": 60.897,
+     "end": 60.977
+    },
+    {
+     "text": "him",
+     "start": 60.977,
+     "end": 61.157
+    }
+   ]
+  }
+ ]
+}
