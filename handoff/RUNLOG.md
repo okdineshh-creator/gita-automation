@@ -51,3 +51,4 @@
 - 2026-12-12 20:13 IST nightly producer: built NOTHING (ids s046-s051 not started).
 - Reason: plan/BUILDER_BRIEF.md on main still has no p25 engine (last change 10 Dec), and the 11 Dec 14:25 TOTAL handoff binds: p25 + old-look cast only, verify real YouTube status first, fix cast (Krishna jaw, thin bodies) before building. ElevenLabs credits not re-checked.
 - To resume: update the brief to p25 (merge preview-s900-s901 tools), fix the cast, top up ElevenLabs; next ids s040/s042/s044 (voice only), then s046+.
+- 2026-12-12 render worker 1: no unrendered READY episodes for my slots after 100 min wait; nothing rendered.
