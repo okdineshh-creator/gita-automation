@@ -611,7 +611,7 @@
   {
     "id": "s030",
     "slot_ist": "2026-12-12T20:00",
-    "status": "partial",
+    "status": "posted",
     "youtube": {
       "video_id": "00hOGlyEGFQ",
       "url": "https://youtube.com/shorts/00hOGlyEGFQ",
@@ -622,8 +622,14 @@
     "notes": [
       "Instagram only via slot poster",
       "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again"
-    ]
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 20:04 IST; YouTube left as recorded (private, not uploaded again)"
+    ],
+    "instagram": {
+      "media_id": "18142581103781978",
+      "permalink": "https://www.instagram.com/reel/Dg2hyFkK5GZ/",
+      "at": "2026-12-12T14:34:15Z"
+    }
   },
   {
     "id": "s031",
