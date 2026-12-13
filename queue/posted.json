@@ -702,7 +702,7 @@
   {
     "id": "s034",
     "slot_ist": "2026-12-13T13:00",
-    "status": "partial",
+    "status": "in_progress",
     "notes": [
       "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
       "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again"
@@ -713,7 +713,8 @@
       "at": "2026-12-11T06:34:55Z",
       "via": "YouTube Studio upload (Claude built-in browser), English version",
       "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)"
-    }
+    },
+    "claimed_at": "2026-12-13T07:33:00Z"
   },
   {
     "id": "s035",
