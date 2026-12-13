@@ -54,3 +54,6 @@
 - 2026-12-12 render worker 1: no unrendered READY episodes for my slots after 100 min wait; nothing rendered.
 - 2026-12-12 17:34Z render worker 2: no unrendered READY episode for my slot after 100 min wait; nothing rendered.
 - 2026-12-12T17:38Z render worker 3/3: no unrendered READY episodes at my positions (3,6,9…) after 100 min wait; nothing rendered.
+- 2026-12-13 20:20 IST nightly producer: built NOTHING (ids s046-s051 not started; SERIES_PLAN also lacks a s051 row).
+- Reason unchanged for the 3rd night: plan/BUILDER_BRIEF.md (last change 10 Dec) still describes the old engine, while Dinesh's 11 Dec decision is p25 animation + old-look cast "only from now", with the cast fixes (Krishna jaw, thin bodies, guests) first. ElevenLabs credits not re-checked.
+- To resume: merge the p25 tools from preview-s900-s901 into main, fix the cast, rewrite the brief for p25, top up ElevenLabs; next ids s040/s042/s044 (voice only), then s046+.
