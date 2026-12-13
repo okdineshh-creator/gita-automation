@@ -58,3 +58,4 @@
 - Reason unchanged for the 3rd night: plan/BUILDER_BRIEF.md (last change 10 Dec) still describes the old engine, while Dinesh's 11 Dec decision is p25 animation + old-look cast "only from now", with the cast fixes (Krishna jaw, thin bodies, guests) first. ElevenLabs credits not re-checked.
 - To resume: merge the p25 tools from preview-s900-s901 into main, fix the cast, rewrite the brief for p25, top up ElevenLabs; next ids s040/s042/s044 (voice only), then s046+.
 - 2026-12-13 22:58 UTC render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered.
+- 2026-12-13T17:36Z render worker 2: no READY unrendered episode at my positions (2,5,8...) after 100 min wait; nothing rendered
