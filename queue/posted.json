@@ -871,7 +871,17 @@
   {
     "id": "s043",
     "slot_ist": "2026-12-14T22:00",
-    "status": "in_progress",
-    "claimed_at": "2026-12-14T16:32:30Z"
+    "status": "posted",
+    "youtube": {
+      "video_id": "yRW6bl1Srms",
+      "url": "https://youtu.be/yRW6bl1Srms",
+      "at": "2026-12-14T16:32:36Z"
+    },
+    "instagram": {
+      "media_id": "17995089428890240",
+      "permalink": "https://www.instagram.com/reel/Dg75F5NgJTE/",
+      "at": "2026-12-14T16:34:16Z"
+    },
+    "notes": []
   }
 ]
