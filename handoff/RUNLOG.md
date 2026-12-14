@@ -65,3 +65,4 @@
 - Fix: Dinesh to pause or delete this nightly scheduled task (and the 3 render workers), or rewrite it for the one-Short p25 system.
 - 2026-12-14 22:58 IST render worker 2: no unrendered READY episodes after 100 min of polling; nothing rendered.
 - 2026-12-14 23:00 IST render worker 3: no unrendered READY episodes after 100 min wait (nightly producer built nothing; all READY already on media); nothing rendered.
+- 2026-12-14 23:04 IST render worker 1: no unrendered READY episodes after 100 min wait (s043-s045 already on media; s040/s042/s044 no READY); rendered nothing.
