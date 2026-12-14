@@ -852,7 +852,20 @@
   {
     "id": "s041",
     "slot_ist": "2026-12-14T17:30",
-    "status": "in_progress",
-    "claimed_at": "2026-12-14T12:02:41Z"
+    "status": "posted",
+    "youtube": {
+      "video_id": "IcmamNiifX8",
+      "url": "https://youtu.be/IcmamNiifX8",
+      "at": "2026-12-14T12:03:05Z",
+      "channel": "BhagavadGita Chronicles"
+    },
+    "instagram": {
+      "media_id": "17903017665398998",
+      "permalink": "https://www.instagram.com/reel/Dg7aNNrB4t9/",
+      "at": "2026-12-14T12:04:32Z"
+    },
+    "notes": [
+      "unused IG container 18089135309352202 was created with a placeholder caption and never published"
+    ]
   }
 ]
