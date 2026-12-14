@@ -60,3 +60,6 @@
 - 2026-12-13 22:58 UTC render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered.
 - 2026-12-13T17:36Z render worker 2: no READY unrendered episode at my positions (2,5,8...) after 100 min wait; nothing rendered
 - 2026-12-13 23:13 IST render worker 3: no unrendered READY episodes for me after 100 min wait (all READY s002–s045 already on media); nothing rendered.
+- 2026-12-14 20:15 IST nightly producer: built NOTHING (s046-s051 not started), 4th night running.
+- Reason: Dinesh's 13 Dec 03:35 system (handoff/DAILY_SHORT_SYSTEM.md on branch preview-s900-s901) replaces this run: ONE Short a day in two chats on the p25 kit, voice from VoiceStudio on his Mac, ElevenLabs out of credits, never Higgsfield. This 6-a-day ElevenLabs job contradicts it; BUILDER_BRIEF.md is still the old engine (last change 10 Dec). Also s040/s042/s044 still have no READY.
+- Fix: Dinesh to pause or delete this nightly scheduled task (and the 3 render workers), or rewrite it for the one-Short p25 system.
