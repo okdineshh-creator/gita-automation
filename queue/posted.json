@@ -848,5 +848,11 @@
     "notes": [
       "IG container creation failed 3x: Instagram API error 500 unknown error (incl. fresh s3key); no container created"
     ]
+  },
+  {
+    "id": "s041",
+    "slot_ist": "2026-12-14T17:30",
+    "status": "in_progress",
+    "claimed_at": "2026-12-14T12:02:41Z"
   }
 ]
