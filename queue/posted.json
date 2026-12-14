@@ -867,5 +867,11 @@
     "notes": [
       "unused IG container 18089135309352202 was created with a placeholder caption and never published"
     ]
+  },
+  {
+    "id": "s043",
+    "slot_ist": "2026-12-14T22:00",
+    "status": "in_progress",
+    "claimed_at": "2026-12-14T16:32:30Z"
   }
 ]
