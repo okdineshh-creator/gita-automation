@@ -834,7 +834,19 @@
   {
     "id": "s039",
     "slot_ist": "2026-12-14T10:30",
-    "status": "in_progress",
-    "claimed_at": "2026-12-14T05:02:00Z"
+    "status": "partial",
+    "youtube": {
+      "video_id": "bcz02x2jyVI",
+      "url": "https://youtu.be/bcz02x2jyVI",
+      "at": "2026-12-14T05:02:52Z"
+    },
+    "instagram": {
+      "media_id": null,
+      "permalink": null,
+      "at": null
+    },
+    "notes": [
+      "IG container creation failed 3x: Instagram API error 500 unknown error (incl. fresh s3key); no container created"
+    ]
   }
 ]
