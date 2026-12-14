@@ -64,3 +64,4 @@
 - Reason: Dinesh's 13 Dec 03:35 system (handoff/DAILY_SHORT_SYSTEM.md on branch preview-s900-s901) replaces this run: ONE Short a day in two chats on the p25 kit, voice from VoiceStudio on his Mac, ElevenLabs out of credits, never Higgsfield. This 6-a-day ElevenLabs job contradicts it; BUILDER_BRIEF.md is still the old engine (last change 10 Dec). Also s040/s042/s044 still have no READY.
 - Fix: Dinesh to pause or delete this nightly scheduled task (and the 3 render workers), or rewrite it for the one-Short p25 system.
 - 2026-12-14 22:58 IST render worker 2: no unrendered READY episodes after 100 min of polling; nothing rendered.
+- 2026-12-14 23:00 IST render worker 3: no unrendered READY episodes after 100 min wait (nightly producer built nothing; all READY already on media); nothing rendered.
