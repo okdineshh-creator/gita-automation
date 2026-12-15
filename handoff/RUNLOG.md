@@ -66,3 +66,6 @@
 - 2026-12-14 22:58 IST render worker 2: no unrendered READY episodes after 100 min of polling; nothing rendered.
 - 2026-12-14 23:00 IST render worker 3: no unrendered READY episodes after 100 min wait (nightly producer built nothing; all READY already on media); nothing rendered.
 - 2026-12-14 23:04 IST render worker 1: no unrendered READY episodes after 100 min wait (s043-s045 already on media; s040/s042/s044 no READY); rendered nothing.
+- 2026-12-15 20:15 IST nightly producer: built NOTHING (s046-s051 not started), 5th night running.
+- Reason unchanged: handoff/DAILY_SHORT_SYSTEM.md (13 Dec, branch preview-s900-s901) says one Short a day on p25, voice from VoiceStudio, and lists any ElevenLabs asset as a blocker; this task's 6-a-day ElevenLabs build contradicts it, and BUILDER_BRIEF.md is still the old engine (last change 10 Dec).
+- Fix: Dinesh to pause/delete this nightly scheduled task and the 3 render workers, or rewrite it for the one-Short p25 system.
