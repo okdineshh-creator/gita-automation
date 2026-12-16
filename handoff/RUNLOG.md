@@ -72,3 +72,6 @@
 - 2026-12-15 23:00 IST render worker 1: no unrendered READY episodes after 100 min of polling (all 40 READY already on media; producer built nothing tonight). Nothing rendered.
 - 2026-12-15T17:33Z render worker 3: no unrendered READY episodes at positions 3,6,9… after 100 min wait; nothing rendered
 - 2026-12-15 render worker 2: no unrendered READY episodes for position 2,5,8… after 100 min wait; nothing rendered.
+- 2026-12-16 20:15 IST nightly producer: built NOTHING (s046-s051 not started), 6th night running.
+- Reason: elevenlabs.key is not in the borrowedlight41 Drive (FIND_FILE "name = 'elevenlabs.key' and trashed = false" returned 0 files), so voice_first.py cannot run and no Short can be timed or built; ElevenLabs was also reported out of credits on 12 Dec, and handoff/DAILY_SHORT_SYSTEM.md (13 Dec, branch preview-s900-s901) still bans ElevenLabs assets.
+- Fix: Dinesh to put a working, funded elevenlabs.key back in borrowedlight41 Drive and confirm this 6-a-day ElevenLabs job overrides the 13 Dec one-Short VoiceStudio system, or pause this task and the 3 render workers.
