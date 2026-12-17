@@ -1,0 +1,391 @@
+{
+ "id": "s904",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "title": "Why Did Krishna Break His Own Promise?",
+ "hook_onscreen": "Why did Krishna break his own promise?",
+ "caption_keywords": [
+  "krishna",
+  "promise",
+  "war",
+  "fight",
+  "weapons",
+  "chariot",
+  "bhishma",
+  "army",
+  "arjuna",
+  "holding",
+  "back",
+  "discus",
+  "bowed",
+  "slain",
+  "fortune",
+  "tenth",
+  "step",
+  "swear",
+  "withdraw",
+  "word",
+  "keep",
+  "arrow",
+  "weakness",
+  "stand",
+  "up"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Why did Krishna break his own promise?",
+   "en": "Why did Krishna break his own promise?",
+   "source": "hook question; Udyoga Parva 7 + Bhishma Parva 59. Opens: what promise, and why?",
+   "cap": [],
+   "tts": "Why did Krishna break his own promise?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Before the war, he gave his word: he would not fight.",
+   "en": "Before the war, he gave his word: he would not fight.",
+   "source": "Udyoga Parva 7: 'resolved not to fight on the field, and laying down my arms'",
+   "cap": [
+    [
+     "Before the war,",
+     0
+    ],
+    [
+     "he gave his word:",
+     3
+    ],
+    [
+     "he would not fight.",
+     7
+    ]
+   ],
+   "tts": "Before the war, he gave his word: he would not fight.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "No weapons. He would only drive Arjuna's chariot.",
+   "en": "No weapons. He would only drive Arjuna's chariot.",
+   "source": "Udyoga Parva 7: 'I will act as thy charioteer'",
+   "cap": [
+    [
+     "No weapons.",
+     0
+    ],
+    [
+     "He would only drive",
+     2
+    ],
+    [
+     "Arjuna's chariot.",
+     6
+    ]
+   ],
+   "tts": "No weapons. He would only drive Arjuna's chariot.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Then Bhishma began tearing their army apart.",
+   "en": "Then Bhishma began tearing their army apart.",
+   "source": "Bhishma Parva 59: Bhishma routs the Pandava host (day 3 by tradition)",
+   "cap": [
+    [
+     "Then Bhishma began",
+     0
+    ],
+    [
+     "tearing their army",
+     3
+    ],
+    [
+     "apart.",
+     6
+    ]
+   ],
+   "tts": "Then Bhishma began tearing their army apart.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "And Arjuna... was holding back against his own grandfather.",
+   "en": "And Arjuna... was holding back against his own grandfather.",
+   "source": "Bhishma Parva 59: Arjuna fights mildly out of regard for Bhishma",
+   "cap": [
+    [
+     "And Arjuna...",
+     0
+    ],
+    [
+     "was holding back",
+     2
+    ],
+    [
+     "against his own grandfather.",
+     5
+    ]
+   ],
+   "tts": "And Arjuna... was holding back against his own grandfather.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Krishna saw it. He dropped the reins,",
+   "en": "Krishna saw it. He dropped the reins,",
+   "source": "Bhishma Parva 59",
+   "cap": [
+    [
+     "Krishna saw it.",
+     0
+    ],
+    [
+     "He dropped the reins,",
+     3
+    ]
+   ],
+   "tts": "Krishna saw it. He dropped the reins,",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "jumped down, and ran at Bhishma, whirling his discus.",
+   "en": "jumped down, and ran at Bhishma, whirling his discus.",
+   "source": "Bhishma Parva 59: whirling 'his discus of beautiful nave' (day 3 = discus, not whip or wheel)",
+   "cap": [
+    [
+     "jumped down,",
+     0
+    ],
+    [
+     "and ran at Bhishma,",
+     2
+    ],
+    [
+     "whirling his discus.",
+     6
+    ]
+   ],
+   "tts": "jumped down, and ran at Bhishma, whirling his discus.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Bhishma did not run. He bowed.",
+   "en": "Bhishma did not run. He bowed.",
+   "source": "Bhishma Parva 59: Bhishma bows, stays on his chariot",
+   "cap": [
+    [
+     "Bhishma did not run.",
+     0
+    ],
+    [
+     "He bowed.",
+     4
+    ]
+   ],
+   "tts": "Bhishma did not run. He bowed.",
+   "gap": 0.5
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "\"Come, Lord of the gods. To be slain by you is my good fortune.\"",
+   "en": "\"Come, Lord of the gods. To be slain by you is my good fortune.\"",
+   "source": "Bhishma Parva 59: 'Come, come, O Lord of the gods... Slain here by thee, O Krishna, great will be my good fortune'",
+   "cap": [
+    [
+     "\"Come,",
+     0
+    ],
+    [
+     "Lord of the gods.",
+     1
+    ],
+    [
+     "To be slain by you",
+     5
+    ],
+    [
+     "is my good fortune.\"",
+     10
+    ]
+   ],
+   "tts": "\"Come, Lord of the gods. To be slain by you is my good fortune.\"",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Arjuna leapt down, grabbed his hands, then his legs...",
+   "en": "Arjuna leapt down, grabbed his hands, then his legs...",
+   "source": "Bhishma Parva 59: seizes him by his two hands, then his legs",
+   "cap": [
+    [
+     "Arjuna leapt down,",
+     0
+    ],
+    [
+     "grabbed his hands,",
+     3
+    ],
+    [
+     "then his legs...",
+     6
+    ]
+   ],
+   "tts": "Arjuna leapt down, grabbed his hands, then his legs...",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "and stopped him only at the tenth step.",
+   "en": "and stopped him only at the tenth step.",
+   "source": "Bhishma Parva 59: 'with difficulty at the tenth step'",
+   "cap": [
+    [
+     "and stopped him",
+     0
+    ],
+    [
+     "only at the tenth step.",
+     3
+    ]
+   ],
+   "tts": "and stopped him only at the tenth step.",
+   "gap": 1.0
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "\"I swear,\" Arjuna said. \"I will not withdraw.\"",
+   "en": "\"I swear,\" Arjuna said. \"I will not withdraw.\"",
+   "source": "Bhishma Parva 59: 'I swear, O Kesava... I will not withdraw from the acts to which I have pledged myself'",
+   "cap": [
+    [
+     "\"I swear,\"",
+     0
+    ],
+    [
+     "Arjuna said.",
+     2
+    ],
+    [
+     "\"I will not withdraw.\"",
+     4
+    ]
+   ],
+   "tts": "\"I swear,\" Arjuna said. \"I will not withdraw.\"",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Before the first arrow, Krishna had told him:",
+   "en": "Before the first arrow, Krishna had told him:",
+   "source": "the Gita is spoken before the battle begins (Gita 1.20-2.3)",
+   "cap": [
+    [
+     "Before the first arrow,",
+     0
+    ],
+    [
+     "Krishna had told him:",
+     4
+    ]
+   ],
+   "tts": "Before the first arrow, Krishna had told him:",
+   "gap": 0.35
+  },
+  {
+   "id": "l14",
+   "who": "K",
+   "text": "Do not yield to weakness, Partha. It does not suit you. Shake off this small faint-heartedness. Stand up, scorcher of foes!",
+   "en": "Do not yield to weakness, Partha. It does not suit you. Shake off this small faint-heartedness. Stand up, scorcher of foes!",
+   "source": "Gita 2.3, plain paraphrase of Besant 1905: 'Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!'",
+   "cap": [
+    [
+     "Do not yield",
+     0
+    ],
+    [
+     "to weakness, Partha.",
+     3
+    ],
+    [
+     "It does not suit you.",
+     6
+    ],
+    [
+     "Shake off this small",
+     11
+    ],
+    [
+     "faint-heartedness.",
+     15
+    ],
+    [
+     "Stand up,",
+     16
+    ],
+    [
+     "scorcher of foes!",
+     18
+    ]
+   ],
+   "tts": "Do not yield to weakness, Partha. It does not suit you. Shake off this small faint-heartedness. Stand up, scorcher of foes!",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.3",
+    "sa": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।\nक्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥",
+    "en": "Yield not to impotence, O Pārtha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!",
+    "end_before": "l15"
+   }
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "source": "narrator's reading; loop line, runs straight back into line 1",
+   "gap": 0.2,
+   "text": "Days later, Arjuna held back. So Krishna broke his word... so Arjuna would keep his.",
+   "en": "Days later, Arjuna held back. So Krishna broke his word... so Arjuna would keep his.",
+   "tts": "Days later, Arjuna held back. So Krishna broke his word... so Arjuna would keep his.",
+   "cap": [
+    [
+     "Days later,",
+     0
+    ],
+    [
+     "Arjuna held back.",
+     2
+    ],
+    [
+     "So Krishna",
+     5
+    ],
+    [
+     "broke his word...",
+     7
+    ],
+    [
+     "so Arjuna",
+     10
+    ],
+    [
+     "would keep his.",
+     12
+    ]
+   ]
+  }
+ ]
+}
