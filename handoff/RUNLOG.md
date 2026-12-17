@@ -78,3 +78,6 @@
 - 2026-12-16 render worker 2: no unrendered READY episodes for me after 100 min wait (all READY ids s001-s045 already on media); nothing rendered.
 - 2026-12-16 23:03 IST render worker 1: no work — no unrendered READY episode after 100 min of polling (s041/s043/s045 already on media; producer built nothing tonight). Nothing rendered or queued.
 - 2026-12-16 23:10 IST render worker 3: nothing to render after 100 min (all 40 READY episodes already on media; producer still blocked).
+- 2026-12-17 20:15 IST nightly producer: built NOTHING (s046-s051 not started), 7th night running.
+- Reason: elevenlabs.key still not in the borrowedlight41 Drive (FIND_FILE "name = 'elevenlabs.key' and trashed = false" on googledrive_primus-buran returned 0 files); a wider search in the okdineshh Drive was blocked by the session's permission check. Without the key voice_first.py cannot run, so no Short can be timed or built. Also: SERIES_PLAN has no s051 row yet; BUILDER_BRIEF is still the pre-p25 engine (last change 11 Dec).
+- Fix: Dinesh to upload a funded elevenlabs.key to borrowedlight41 Drive (any folder, exact name elevenlabs.key); next run then builds s046-s051.
