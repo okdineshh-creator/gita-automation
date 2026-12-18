@@ -89,3 +89,4 @@
 - Reason: elevenlabs.key still not in the borrowedlight41 Drive (FIND_FILE "name = 'elevenlabs.key' and trashed = false" on googledrive_primus-buran returned 0 files) and no local key, so voice_first.py cannot run. Also unchanged: SERIES_PLAN has no s051 row; BUILDER_BRIEF is pre-p25; s904 on preview-s900-s901 is waiting for the Mac (VoiceStudio).
 - Fix: Dinesh to upload a funded elevenlabs.key to borrowedlight41 Drive (exact name), or pause this task and the 3 render workers if the one-Short p25 system replaces it.
 - 2026-12-18 22:55 UTC render worker 1: no unrendered READY episodes for my slots after 100 min of polling; nothing rendered.
+- 2026-12-18 23:00 UTC render worker 2: no unrendered READY episodes for me after 100 min wait; nothing rendered.
