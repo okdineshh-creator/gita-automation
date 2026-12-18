@@ -90,3 +90,4 @@
 - Fix: Dinesh to upload a funded elevenlabs.key to borrowedlight41 Drive (exact name), or pause this task and the 3 render workers if the one-Short p25 system replaces it.
 - 2026-12-18 22:55 UTC render worker 1: no unrendered READY episodes for my slots after 100 min of polling; nothing rendered.
 - 2026-12-18 23:00 UTC render worker 2: no unrendered READY episodes for me after 100 min wait; nothing rendered.
+- 2026-12-18 render worker 3: no unrendered READY episodes after 100 min wait (s041/s043/s045 already on media; producer blocked); nothing rendered.
