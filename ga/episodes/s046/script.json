@@ -1,0 +1,365 @@
+{
+ "id": "s046",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Episode six, and you still want seven?",
+ "caption_keywords": [
+  "episode",
+  "want",
+  "seven",
+  "started",
+  "lunch",
+  "it's",
+  "three",
+  "o'clock",
+  "work",
+  "waiting",
+  "each",
+  "should",
+  "fill",
+  "instead",
+  "makes",
+  "hungrier",
+  "krishna",
+  "described",
+  "wanting",
+  "exactly"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Episode six, and you still want seven?",
+   "en": "Episode six, and you still want seven?",
+   "source": "modern illustration, not a Mahabharata event; hook (hookscore 84)",
+   "cap": [
+    [
+     "Episode six,",
+     0
+    ],
+    [
+     "and you still",
+     2
+    ],
+    [
+     "want seven?",
+     5
+    ]
+   ],
+   "tts": "[curious] Episode six, and you still want seven?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "It started with one, at lunch.",
+   "en": "It started with one, at lunch.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "It started",
+     0
+    ],
+    [
+     "with one, at lunch.",
+     2
+    ]
+   ],
+   "tts": "[sighs] It started with one, at lunch.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Now it's three o'clock, and work is waiting.",
+   "en": "Now it's three o'clock, and work is waiting.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Now it's three",
+     0
+    ],
+    [
+     "o'clock, and work",
+     3
+    ],
+    [
+     "is waiting.",
+     6
+    ]
+   ],
+   "tts": "[worried] Now it's three o'clock, and work is waiting.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Each episode should fill you up.",
+   "en": "Each episode should fill you up.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Each episode should",
+     0
+    ],
+    [
+     "fill you up.",
+     3
+    ]
+   ],
+   "tts": "[curious] Each episode should fill you up.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Instead, it only makes you hungrier.",
+   "en": "Instead, it only makes you hungrier.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Instead, it only",
+     0
+    ],
+    [
+     "makes you hungrier.",
+     3
+    ]
+   ],
+   "tts": "[sighs] Instead, it only makes you hungrier.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Krishna described this wanting exactly.",
+   "en": "Krishna described this wanting exactly.",
+   "source": "narrator's bridge to Gita 3.39",
+   "cap": [
+    [
+     "Krishna described",
+     0
+    ],
+    [
+     "this wanting exactly.",
+     2
+    ]
+   ],
+   "tts": "[curious] Krishna described this wanting exactly.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "Kaunteya, wisdom is covered",
+   "en": "Kaunteya, wisdom is covered",
+   "source": "Gita 3.39a (paraphrase)",
+   "cap": [
+    [
+     "Kaunteya, wisdom is covered",
+     0
+    ]
+   ],
+   "tts": "[calm] Kaunteya, wisdom is covered",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "by this constant enemy of the wise.",
+   "en": "by this constant enemy of the wise.",
+   "source": "Gita 3.39b (paraphrase)",
+   "cap": [
+    [
+     "by this constant",
+     0
+    ],
+    [
+     "enemy of the wise.",
+     3
+    ]
+   ],
+   "tts": "[calm] by this constant enemy of the wise.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "It takes the form of desire,",
+   "en": "It takes the form of desire,",
+   "source": "Gita 3.39c (paraphrase)",
+   "cap": [
+    [
+     "It takes the form",
+     0
+    ],
+    [
+     "of desire,",
+     4
+    ]
+   ],
+   "tts": "[calm] It takes the form of desire,",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "krishna",
+   "text": "and like fire, it is never satisfied.",
+   "en": "and like fire, it is never satisfied.",
+   "source": "Gita 3.39d (paraphrase)",
+   "cap": [
+    [
+     "and like fire,",
+     0
+    ],
+    [
+     "it is never satisfied.",
+     3
+    ]
+   ],
+   "tts": "[warmly] and like fire, it is never satisfied.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "A fire does not get full. It gets bigger.",
+   "en": "A fire does not get full. It gets bigger.",
+   "source": "narrator's reading of the verse's fire image",
+   "cap": [
+    [
+     "A fire",
+     0
+    ],
+    [
+     "does not get",
+     2
+    ],
+    [
+     "full. It gets bigger.",
+     5
+    ]
+   ],
+   "tts": "[warmly] A fire does not get full. It gets bigger.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "The verse doesn't say never watch anything.",
+   "en": "The verse doesn't say never watch anything.",
+   "source": "narrator's honesty line: 3.39 does not forbid watching",
+   "cap": [
+    [
+     "The verse doesn't say",
+     0
+    ],
+    [
+     "never watch anything.",
+     4
+    ]
+   ],
+   "tts": "[reassuring] The verse doesn't say never watch anything.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "It says desire covers wisdom, and is never full.",
+   "en": "It says desire covers wisdom, and is never full.",
+   "source": "narrator's summary of Gita 3.39",
+   "cap": [
+    [
+     "It says desire",
+     0
+    ],
+    [
+     "covers wisdom,",
+     3
+    ],
+    [
+     "and is never full.",
+     5
+    ]
+   ],
+   "tts": "[calm] It says desire covers wisdom, and is never full.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Next time, choose your last episode before you start.",
+   "en": "Next time, choose your last episode before you start.",
+   "source": "narrator's own practical step, his reading of 3.39",
+   "cap": [
+    [
+     "Next time, choose",
+     0
+    ],
+    [
+     "your last episode",
+     3
+    ],
+    [
+     "before you start.",
+     6
+    ]
+   ],
+   "tts": "[determined] Next time, choose your last episode before you start.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "Then close the screen, and let the fire sink.",
+   "en": "Then close the screen, and let the fire sink.",
+   "source": "narrator's own practical step",
+   "cap": [
+    [
+     "Then close the screen,",
+     0
+    ],
+    [
+     "and let",
+     4
+    ],
+    [
+     "the fire sink.",
+     6
+    ]
+   ],
+   "tts": "[calm] Then close the screen, and let the fire sink.",
+   "gap": 0.2
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Gita, chapter three, verse thirty-nine. So, just one more?",
+   "en": "Gita, chapter three, verse thirty-nine. So, just one more?",
+   "source": "verse card + loop line back to frame 1",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "So, just one more?",
+     5
+    ]
+   ],
+   "tts": "[calm] Gita, chapter three, verse thirty-nine. [playful] So, just one more?",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 3.39",
+    "sa": "आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा ।\nकामरूपेण कौन्तेय दुष्पूरेणानलेन च ॥",
+    "en": "Enveloped is wisdom by this constant enemy of the wise in the form of desire, which is insatiable as a flame."
+   }
+  }
+ ]
+}
