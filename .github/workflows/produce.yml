@@ -28,20 +28,22 @@ jobs:
       - name: Pick next episode
         id: j
         run: python3 ga/tools/pick_next.py | tee -a "$GITHUB_OUTPUT"
-      - name: Check secret
+      - name: Check secret (quiet skip until the key is added)
+        id: k
         if: steps.j.outputs.id != ''
         env:
           EL: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: test -n "$EL" || { echo "::error::MISSING SECRET ELEVENLABS_API_KEY"; exit 1; }
+        run: |
+          if [ -n "$EL" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ok=0" >> "$GITHUB_OUTPUT"; echo "::warning::ELEVENLABS_API_KEY secret not set yet - nothing produced"; fi
       - name: Setup engine
-        if: steps.j.outputs.id != ''
+        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
         run: |
           mkdir -p ga/jobs/logs
           sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libegl1 libfontconfig1 libglib2.0-0 ffmpeg > ga/jobs/logs/apt.log 2>&1 || true
           set -o pipefail
           bash -x ga/tools/setup_session.sh 2>&1 | tee ga/jobs/logs/setup.log
       - name: Voice and word check
-        if: steps.j.outputs.id != ''
+        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
         id: v
         env:
           EL: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -55,7 +57,7 @@ jobs:
           rm -f tools/elevenlabs.key
           echo "bad=$BAD" >> "$GITHUB_OUTPUT"
       - name: Build on the real voice timing
-        if: steps.j.outputs.id != ''
+        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
         env:
           ID: ${{ steps.j.outputs.id }}
         run: |
@@ -65,14 +67,14 @@ jobs:
           .venv/bin/python tools/short_shots.py "$ID"
           .venv/bin/python "tools/cues_$ID.py"
       - name: Render and finish
-        if: steps.j.outputs.id != ''
+        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
         env:
           ID: ${{ steps.j.outputs.id }}
         run: |
           cd ga
           timeout -k 30 12000 bash tools/finish_ep.sh "$ID" || { tail -n 40 "episodes/$ID/render_full.log" "episodes/$ID/finish.log" 2>/dev/null; exit 1; }
       - name: QC, variety, ship
-        if: steps.j.outputs.id != ''
+        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
         env:
           ID: ${{ steps.j.outputs.id }}
           BAD: ${{ steps.v.outputs.bad }}
