@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]; REPO = Path(os.environ.get("GA_REPO"
 def git(d, *a): r = subprocess.run(["git", "-C", str(d), "-c", "user.email=bot@gita-automation", "-c", "user.name=Gita Automation", *a], capture_output=True, text=True); \
     (r.returncode and sys.exit(f"git {a} failed: {r.stderr[-400:]}")); return r.stdout
 eid, slot = sys.argv[1], sys.argv[2]; checked = "--checked" in sys.argv
+_pp = REPO / "queue/posted.json"
+if _pp.exists() and any(x.get("id") == eid and x.get("status") == "posted" for x in json.loads(_pp.read_text())): print(eid, "already posted - not queued"); sys.exit(0)
 ep = ROOT / "episodes" / eid; mp4 = ep / "out" / f"{eid}_post.mp4"; meta = json.loads((ep / "meta.json").read_text(encoding="utf-8"))
 assert mp4.exists() and mp4.stat().st_size < 95e6, ("post file missing or too big", mp4)
 # media branch (append-only)

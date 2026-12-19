@@ -1,5 +1,5 @@
 # Cloud render for one Short: build, render, finish, QC, then ship to the media branch + queue.
-# Trigger: change ga/jobs/render.txt ("s046 hold" = queue it held for review, "s046 auto" = queue it checked if QC passes)
+# Trigger: change ga/jobs/render.txt ("s046 test" = only check the cloud engine installs, no render; "s046 hold" = queue it held for review, "s046 auto" = queue it checked if QC passes)
 # or run manually. No keys needed. The runner disk is wiped when the job ends.
 name: render
 on:
@@ -39,14 +39,24 @@ jobs:
           ID="$IN_ID"; MODE="$IN_MODE"
           if [ -z "$ID" ]; then read -r ID MODE _ < ga/jobs/render.txt; fi
           [[ "$ID" =~ ^s[0-9]{3}$ ]] || { echo "::error::bad episode id"; exit 1; }
-          [ "$MODE" = auto ] || MODE=hold
+          [ "$MODE" = auto ] || [ "$MODE" = test ] || MODE=hold
           for f in script.json timeline.json voice.wav captions.json; do
             [ -f "ga/episodes/$ID/$f" ] || { echo "::error::missing ga/episodes/$ID/$f (run the voice job first)"; exit 1; }
           done
           echo "id=$ID" >> "$GITHUB_OUTPUT"; echo "mode=$MODE" >> "$GITHUB_OUTPUT"
       - name: Setup engine
-        run: bash ga/tools/setup_session.sh
+        run: |
+          mkdir -p ga/jobs/logs
+          sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libegl1 libfontconfig1 libglib2.0-0 ffmpeg > ga/jobs/logs/apt.log 2>&1 || true
+          set -o pipefail
+          bash -x ga/tools/setup_session.sh 2>&1 | tee ga/jobs/logs/setup.log
+      - name: Save error log to repo
+        if: failure()
+        run: |
+          git config user.name "gita-engine"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f ga/jobs/logs/*.log && git commit -qm "ci log (failure)" && git pull -q --rebase origin main && git push -q origin HEAD:main || true
       - name: Build and check shot lengths
+        if: steps.j.outputs.mode != 'test'
         env:
           ID: ${{ steps.j.outputs.id }}
         run: |
@@ -55,12 +65,14 @@ jobs:
           .venv/bin/python tools/card_fix.py "$ID"
           .venv/bin/python tools/short_shots.py "$ID"
       - name: Render and finish
+        if: steps.j.outputs.mode != 'test'
         env:
           ID: ${{ steps.j.outputs.id }}
         run: |
           cd ga
           timeout -k 30 9000 bash tools/finish_ep.sh "$ID" || { tail -n 40 "episodes/$ID/render_full.log" "episodes/$ID/finish.log" 2>/dev/null; exit 1; }
       - name: QC and ship
+        if: steps.j.outputs.mode != 'test'
         env:
           ID: ${{ steps.j.outputs.id }}
           MODE: ${{ steps.j.outputs.mode }}
