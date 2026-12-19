@@ -1,0 +1,11 @@
++ set -e
++ cd ga
++ command -v uv
++ pip install --break-system-packages -q uv
++ uv venv --python 3.12 .venv -q
++ uv pip install --python .venv/bin/python -q skia-python numpy pillow soundfile scipy pyloudnorm opencv-python-headless faster-whisper 'av<16'
++ .venv/bin/python -c 'import skia, numpy, cv2; print('\''engine deps ok'\'')'
+engine deps ok
++ command -v ffmpeg
++ echo 'ffmpeg ok'
+ffmpeg ok
