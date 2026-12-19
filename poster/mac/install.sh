@@ -18,8 +18,8 @@ if [ ! -x "$D/venv/bin/python" ]; then
 fi
 if command -v uv >/dev/null 2>&1; then uv pip install -q --python "$D/venv/bin/python" "composio==0.35.1"
 else "$D/venv/bin/python" -m pip install -q --disable-pip-version-check "composio==0.35.1"; fi
-curl -fsSL "$RAW/mac/mac_run.sh" -o "$D/mac_run.sh"; chmod +x "$D/mac_run.sh"
-curl -fsSL "$RAW/post.py" -o "$D/post.py"
+curl -fsSL "$RAW/mac/mac_run.sh?t=$(date +%s)" -o "$D/mac_run.sh"; chmod +x "$D/mac_run.sh"
+curl -fsSL "$RAW/post.py?t=$(date +%s)" -o "$D/post.py"
 if ! security find-generic-password -a "$USER" -s gita-composio >/dev/null 2>&1; then
   printf "Paste your Composio API key (it stays hidden), then press Enter: "; read -rs KEY; echo
   [ -n "$KEY" ] || { echo "No key entered."; exit 1; }
