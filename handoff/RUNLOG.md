@@ -96,3 +96,4 @@
 - Fix: Dinesh to add repo secret ELEVENLABS_API_KEY (funded), then write "s046" to ga/jobs/voice.txt (one id at a time); after each voice, rerun build_sNNN.py, short_shots.py, cues_sNNN.py, rm VOICE_PENDING, touch READY.
 - 2026-12-19 17:27Z render worker 1: no unrendered READY episodes for this worker after 100 min wait; stopped.
 - 2026-12-19 23:00 UTC render worker 2: no unrendered READY episodes for me after 100 min wait; nothing rendered.
+- 2026-12-19 23:01 IST render worker 3: no unrendered READY episode at position 3/6/9 after 100 min (all 40 READY already on media; s046-s051 still VOICE_PENDING). Nothing rendered.
