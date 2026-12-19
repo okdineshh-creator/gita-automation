@@ -905,8 +905,8 @@
   "slot_ist": "2026-12-19T22:15",
   "status": "posted",
   "youtube": {
-   "video_id": "xj6veX-rdwE",
-   "by": "assistant"
+   "manual": true,
+   "note": "API upload xj6veX-rdwE was removed by YouTube after processing; user uploads by hand"
   },
   "instagram": {
    "manual": true
