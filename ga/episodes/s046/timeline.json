@@ -1,720 +1,711 @@
 {
- "duration": 62.53333333333333,
+ "duration": 56.0,
  "lines": [
   {
    "id": "l01",
    "who": "N",
-   "text": "Episode six, and you still want seven?",
-   "start": 0.3,
-   "end": 3.57,
+   "text": "One episode, but you're already on six?",
+   "start": 0.08,
+   "end": 3.47,
    "words": [
     {
-     "text": "Episode",
-     "start": 0.3,
-     "end": 0.815
+     "text": "One",
+     "start": 0.08,
+     "end": 0.27
+    },
+    {
+     "text": "episode",
+     "start": 0.27,
+     "end": 0.71
+    },
+    {
+     "text": "but",
+     "start": 1.31,
+     "end": 1.55
+    },
+    {
+     "text": "youre",
+     "start": 1.55,
+     "end": 2.07
+    },
+    {
+     "text": "already",
+     "start": 2.07,
+     "end": 2.37
+    },
+    {
+     "text": "on",
+     "start": 2.37,
+     "end": 2.63
     },
     {
      "text": "six",
-     "start": 0.865,
-     "end": 1.2
-    },
-    {
-     "text": "and",
-     "start": 1.47,
-     "end": 1.805
-    },
-    {
-     "text": "you",
-     "start": 1.855,
-     "end": 2.19
-    },
-    {
-     "text": "still",
-     "start": 2.24,
-     "end": 2.665
-    },
-    {
-     "text": "want",
-     "start": 2.715,
-     "end": 3.095
-    },
-    {
-     "text": "seven",
-     "start": 3.145,
-     "end": 3.57
+     "start": 2.63,
+     "end": 2.93
     }
    ]
   },
   {
    "id": "l02",
    "who": "N",
-   "text": "It started with one, at lunch.",
-   "start": 4.04,
-   "end": 6.745,
+   "text": "It was one with lunch. Now it's three o'clock, and lunch is cold.",
+   "start": 3.67,
+   "end": 9.776,
    "words": [
     {
      "text": "It",
-     "start": 4.04,
-     "end": 4.33
+     "start": 3.67,
+     "end": 3.955
     },
     {
-     "text": "started",
-     "start": 4.38,
-     "end": 4.895
-    },
-    {
-     "text": "with",
-     "start": 4.945,
-     "end": 5.325
+     "text": "was",
+     "start": 3.955,
+     "end": 4.575
     },
     {
      "text": "one",
-     "start": 5.375,
-     "end": 5.71
+     "start": 4.575,
+     "end": 4.875
     },
     {
-     "text": "at",
-     "start": 5.98,
-     "end": 6.27
+     "text": "with",
+     "start": 4.875,
+     "end": 5.055
     },
     {
      "text": "lunch",
-     "start": 6.32,
-     "end": 6.745
+     "start": 5.055,
+     "end": 5.415
+    },
+    {
+     "text": "Now",
+     "start": 6.395,
+     "end": 6.445
+    },
+    {
+     "text": "its",
+     "start": 6.445,
+     "end": 6.655
+    },
+    {
+     "text": "three",
+     "start": 6.655,
+     "end": 6.915
+    },
+    {
+     "text": "oclock",
+     "start": 6.915,
+     "end": 7.395
+    },
+    {
+     "text": "and",
+     "start": 7.395,
+     "end": 8.355
+    },
+    {
+     "text": "lunch",
+     "start": 8.355,
+     "end": 8.655
+    },
+    {
+     "text": "is",
+     "start": 8.655,
+     "end": 8.895
+    },
+    {
+     "text": "cold",
+     "start": 8.895,
+     "end": 9.275
     }
    ]
   },
   {
    "id": "l03",
    "who": "N",
-   "text": "Now it's three o'clock, and work is waiting.",
-   "start": 6.995,
-   "end": 10.65,
+   "text": "Just one more… and then, just one more.",
+   "start": 9.976,
+   "end": 13.588,
    "words": [
     {
-     "text": "Now",
-     "start": 6.995,
-     "end": 7.33
+     "text": "Just",
+     "start": 9.976,
+     "end": 10.311
     },
     {
-     "text": "its",
-     "start": 7.38,
-     "end": 7.715
+     "text": "one",
+     "start": 10.311,
+     "end": 10.651
     },
     {
-     "text": "three",
-     "start": 7.765,
-     "end": 8.19
-    },
-    {
-     "text": "oclock",
-     "start": 8.24,
-     "end": 8.71
+     "text": "more",
+     "start": 10.651,
+     "end": 10.99
     },
     {
      "text": "and",
-     "start": 8.98,
-     "end": 9.315
+     "start": 11.471,
+     "end": 11.711
     },
     {
-     "text": "work",
-     "start": 9.365,
-     "end": 9.745
+     "text": "then",
+     "start": 11.711,
+     "end": 12.051
     },
     {
-     "text": "is",
-     "start": 9.795,
-     "end": 10.085
+     "text": "just",
+     "start": 12.051,
+     "end": 12.631
     },
     {
-     "text": "waiting",
-     "start": 10.135,
-     "end": 10.65
+     "text": "one",
+     "start": 12.631,
+     "end": 12.99
+    },
+    {
+     "text": "more",
+     "start": 12.99,
+     "end": 13.25
     }
    ]
   },
   {
    "id": "l04",
    "who": "N",
-   "text": "Each episode should fill you up.",
-   "start": 10.9,
-   "end": 13.52,
+   "text": "Krishna compared this kind of wanting to a fire.",
+   "start": 13.788,
+   "end": 17.206,
    "words": [
     {
-     "text": "Each",
-     "start": 10.9,
-     "end": 11.28
+     "text": "Krishna",
+     "start": 13.788,
+     "end": 14.0
     },
     {
-     "text": "episode",
-     "start": 11.33,
-     "end": 11.845
+     "text": "compared",
+     "start": 14.0,
+     "end": 14.48
     },
     {
-     "text": "should",
-     "start": 11.895,
-     "end": 12.365
+     "text": "this",
+     "start": 14.48,
+     "end": 14.84
     },
     {
-     "text": "fill",
-     "start": 12.415,
-     "end": 12.795
+     "text": "kind",
+     "start": 14.84,
+     "end": 15.14
     },
     {
-     "text": "you",
-     "start": 12.845,
-     "end": 13.18
+     "text": "of",
+     "start": 15.14,
+     "end": 15.3
     },
     {
-     "text": "up",
-     "start": 13.23,
-     "end": 13.52
+     "text": "wanting",
+     "start": 15.3,
+     "end": 15.66
+    },
+    {
+     "text": "to",
+     "start": 15.66,
+     "end": 16.24
+    },
+    {
+     "text": "a",
+     "start": 16.24,
+     "end": 16.38
+    },
+    {
+     "text": "fire",
+     "start": 16.38,
+     "end": 16.78
     }
    ]
   },
   {
    "id": "l05",
-   "who": "N",
-   "text": "Instead, it only makes you hungrier.",
-   "start": 13.77,
-   "end": 16.745,
+   "who": "krishna",
+   "text": "Kaunteya, wisdom is covered",
+   "start": 17.406,
+   "end": 20.122,
    "words": [
     {
-     "text": "Instead",
-     "start": 13.77,
-     "end": 14.285
+     "text": "Kaunteya",
+     "start": 17.406,
+     "end": 19.007
     },
     {
-     "text": "it",
-     "start": 14.555,
-     "end": 14.845
+     "text": "wisdom",
+     "start": 19.007,
+     "end": 19.057
     },
     {
-     "text": "only",
-     "start": 14.895,
-     "end": 15.275
+     "text": "is",
+     "start": 19.057,
+     "end": 19.247
     },
     {
-     "text": "makes",
-     "start": 15.325,
-     "end": 15.75
-    },
-    {
-     "text": "you",
-     "start": 15.8,
-     "end": 16.135
-    },
-    {
-     "text": "hungrier",
-     "start": 16.185,
-     "end": 16.745
+     "text": "covered",
+     "start": 19.247,
+     "end": 19.687
     }
    ]
   },
   {
    "id": "l06",
-   "who": "N",
-   "text": "Krishna described this wanting exactly.",
-   "start": 16.995,
-   "end": 19.725,
+   "who": "krishna",
+   "text": "by this constant enemy of the wise.",
+   "start": 20.322,
+   "end": 23.154,
    "words": [
     {
-     "text": "Krishna",
-     "start": 16.995,
-     "end": 17.51
-    },
-    {
-     "text": "described",
-     "start": 17.56,
-     "end": 18.165
+     "text": "by",
+     "start": 20.322,
+     "end": 20.413
     },
     {
      "text": "this",
-     "start": 18.215,
-     "end": 18.595
+     "start": 20.413,
+     "end": 20.633
     },
     {
-     "text": "wanting",
-     "start": 18.645,
-     "end": 19.16
+     "text": "constant",
+     "start": 20.633,
+     "end": 21.193
     },
     {
-     "text": "exactly",
-     "start": 19.21,
-     "end": 19.725
+     "text": "enemy",
+     "start": 21.193,
+     "end": 21.833
+    },
+    {
+     "text": "of",
+     "start": 21.833,
+     "end": 22.173
+    },
+    {
+     "text": "the",
+     "start": 22.173,
+     "end": 22.313
+    },
+    {
+     "text": "wise",
+     "start": 22.313,
+     "end": 22.613
     }
    ]
   },
   {
    "id": "l07",
    "who": "krishna",
-   "text": "Kaunteya, wisdom is covered",
-   "start": 19.975,
-   "end": 22.18,
+   "text": "It takes the form of desire…",
+   "start": 23.354,
+   "end": 25.726,
    "words": [
     {
-     "text": "Kaunteya",
-     "start": 19.975,
-     "end": 20.535
+     "text": "It",
+     "start": 23.354,
+     "end": 23.419
     },
     {
-     "text": "wisdom",
-     "start": 20.805,
-     "end": 21.275
+     "text": "takes",
+     "start": 23.419,
+     "end": 23.659
     },
     {
-     "text": "is",
-     "start": 21.325,
-     "end": 21.615
+     "text": "the",
+     "start": 23.659,
+     "end": 23.919
     },
     {
-     "text": "covered",
-     "start": 21.665,
-     "end": 22.18
+     "text": "form",
+     "start": 23.919,
+     "end": 24.259
+    },
+    {
+     "text": "of",
+     "start": 24.259,
+     "end": 24.559
+    },
+    {
+     "text": "desire",
+     "start": 24.559,
+     "end": 25.079
     }
    ]
   },
   {
    "id": "l08",
    "who": "krishna",
-   "text": "by this constant enemy of the wise.",
-   "start": 22.43,
-   "end": 25.39,
+   "text": "and like fire, it is never satisfied.",
+   "start": 25.926,
+   "end": 29.191,
    "words": [
     {
-     "text": "by",
-     "start": 22.43,
-     "end": 22.72
+     "text": "and",
+     "start": 25.926,
+     "end": 26.031
     },
     {
-     "text": "this",
-     "start": 22.77,
-     "end": 23.15
+     "text": "like",
+     "start": 26.031,
+     "end": 26.211
     },
     {
-     "text": "constant",
-     "start": 23.2,
-     "end": 23.76
+     "text": "fire",
+     "start": 26.211,
+     "end": 26.771
     },
     {
-     "text": "enemy",
-     "start": 23.81,
-     "end": 24.235
+     "text": "it",
+     "start": 27.291,
+     "end": 27.511
     },
     {
-     "text": "of",
-     "start": 24.285,
-     "end": 24.575
+     "text": "is",
+     "start": 27.511,
+     "end": 27.611
     },
     {
-     "text": "the",
-     "start": 24.625,
-     "end": 24.96
+     "text": "never",
+     "start": 27.611,
+     "end": 27.971
     },
     {
-     "text": "wise",
-     "start": 25.01,
-     "end": 25.39
+     "text": "satisfied",
+     "start": 27.971,
+     "end": 28.751
     }
    ]
   },
   {
    "id": "l09",
-   "who": "krishna",
-   "text": "It takes the form of desire,",
-   "start": 25.64,
-   "end": 28.08,
+   "who": "N",
+   "text": "The verse doesn't say never watch anything.",
+   "start": 29.391,
+   "end": 32.381,
    "words": [
     {
-     "text": "It",
-     "start": 25.64,
-     "end": 25.93
+     "text": "The",
+     "start": 29.391,
+     "end": 29.516
     },
     {
-     "text": "takes",
-     "start": 25.98,
-     "end": 26.405
+     "text": "verse",
+     "start": 29.516,
+     "end": 29.756
     },
     {
-     "text": "the",
-     "start": 26.455,
-     "end": 26.79
+     "text": "doesnt",
+     "start": 29.756,
+     "end": 30.276
     },
     {
-     "text": "form",
-     "start": 26.84,
-     "end": 27.22
+     "text": "say",
+     "start": 30.276,
+     "end": 30.556
     },
     {
-     "text": "of",
-     "start": 27.27,
-     "end": 27.56
+     "text": "never",
+     "start": 30.556,
+     "end": 31.176
     },
     {
-     "text": "desire",
-     "start": 27.61,
-     "end": 28.08
+     "text": "watch",
+     "start": 31.176,
+     "end": 31.556
+    },
+    {
+     "text": "anything",
+     "start": 31.556,
+     "end": 32.016
     }
    ]
   },
   {
    "id": "l10",
-   "who": "krishna",
-   "text": "and like fire, it is never satisfied.",
-   "start": 28.55,
-   "end": 31.775,
+   "who": "N",
+   "text": "It says wanting itself is never full.",
+   "start": 32.581,
+   "end": 35.796,
    "words": [
     {
-     "text": "and",
-     "start": 28.55,
-     "end": 28.885
+     "text": "It",
+     "start": 32.581,
+     "end": 32.643
     },
     {
-     "text": "like",
-     "start": 28.935,
-     "end": 29.315
+     "text": "says",
+     "start": 32.643,
+     "end": 32.943
     },
     {
-     "text": "fire",
-     "start": 29.365,
-     "end": 29.745
+     "text": "wanting",
+     "start": 33.403,
+     "end": 33.743
     },
     {
-     "text": "it",
-     "start": 30.015,
-     "end": 30.305
+     "text": "itself",
+     "start": 33.743,
+     "end": 34.263
     },
     {
      "text": "is",
-     "start": 30.355,
-     "end": 30.645
+     "start": 34.263,
+     "end": 34.783
     },
     {
      "text": "never",
-     "start": 30.695,
-     "end": 31.12
+     "start": 34.783,
+     "end": 35.143
     },
     {
-     "text": "satisfied",
-     "start": 31.17,
-     "end": 31.775
+     "text": "full",
+     "start": 35.143,
+     "end": 35.523
     }
    ]
   },
   {
    "id": "l11",
    "who": "N",
-   "text": "A fire does not get full. It gets bigger.",
-   "start": 32.025,
-   "end": 35.62,
+   "text": "My reading: each yes you feed it makes it taller.",
+   "start": 35.996,
+   "end": 40.126,
    "words": [
     {
-     "text": "A",
-     "start": 32.025,
-     "end": 32.27
+     "text": "My",
+     "start": 35.996,
+     "end": 36.194
     },
     {
-     "text": "fire",
-     "start": 32.32,
-     "end": 32.7
+     "text": "reading",
+     "start": 36.194,
+     "end": 36.534
     },
     {
-     "text": "does",
-     "start": 32.75,
-     "end": 33.13
+     "text": "each",
+     "start": 37.214,
+     "end": 37.374
     },
     {
-     "text": "not",
-     "start": 33.18,
-     "end": 33.515
+     "text": "yes",
+     "start": 37.374,
+     "end": 37.794
     },
     {
-     "text": "get",
-     "start": 33.565,
-     "end": 33.9
+     "text": "you",
+     "start": 37.794,
+     "end": 38.094
     },
     {
-     "text": "full",
-     "start": 33.95,
-     "end": 34.33
+     "text": "feed",
+     "start": 38.094,
+     "end": 38.374
     },
     {
-     "text": "It",
-     "start": 34.38,
-     "end": 34.67
+     "text": "it",
+     "start": 38.834,
+     "end": 38.914
     },
     {
-     "text": "gets",
-     "start": 34.72,
-     "end": 35.1
+     "text": "makes",
+     "start": 38.914,
+     "end": 39.114
     },
     {
-     "text": "bigger",
-     "start": 35.15,
-     "end": 35.62
+     "text": "it",
+     "start": 39.114,
+     "end": 39.334
+    },
+    {
+     "text": "taller",
+     "start": 39.334,
+     "end": 39.654
     }
    ]
   },
   {
    "id": "l12",
    "who": "N",
-   "text": "The verse doesn't say never watch anything.",
-   "start": 35.87,
-   "end": 39.145,
+   "text": "When the next one counts down, close your hand.",
+   "start": 40.326,
+   "end": 43.162,
    "words": [
     {
-     "text": "The",
-     "start": 35.87,
-     "end": 36.205
+     "text": "When",
+     "start": 40.326,
+     "end": 40.423
     },
     {
-     "text": "verse",
-     "start": 36.255,
-     "end": 36.68
+     "text": "the",
+     "start": 40.423,
+     "end": 40.543
     },
     {
-     "text": "doesnt",
-     "start": 36.73,
-     "end": 37.2
+     "text": "next",
+     "start": 40.543,
+     "end": 40.843
     },
     {
-     "text": "say",
-     "start": 37.25,
-     "end": 37.585
+     "text": "one",
+     "start": 40.843,
+     "end": 41.043
     },
     {
-     "text": "never",
-     "start": 37.635,
-     "end": 38.06
+     "text": "counts",
+     "start": 41.043,
+     "end": 41.323
     },
     {
-     "text": "watch",
-     "start": 38.11,
-     "end": 38.535
+     "text": "down",
+     "start": 41.323,
+     "end": 41.703
     },
     {
-     "text": "anything",
-     "start": 38.585,
-     "end": 39.145
+     "text": "close",
+     "start": 42.043,
+     "end": 42.283
+    },
+    {
+     "text": "your",
+     "start": 42.283,
+     "end": 42.543
+    },
+    {
+     "text": "hand",
+     "start": 42.543,
+     "end": 42.803
     }
    ]
   },
   {
    "id": "l13",
    "who": "N",
-   "text": "It says desire covers wisdom, and is never full.",
-   "start": 39.395,
-   "end": 43.525,
+   "text": "Feed it nothing.",
+   "start": 43.362,
+   "end": 44.759,
    "words": [
     {
-     "text": "It",
-     "start": 39.395,
-     "end": 39.685
+     "text": "Feed",
+     "start": 43.362,
+     "end": 43.609
     },
     {
-     "text": "says",
-     "start": 39.735,
-     "end": 40.115
+     "text": "it",
+     "start": 43.609,
+     "end": 43.769
     },
     {
-     "text": "desire",
-     "start": 40.165,
-     "end": 40.635
-    },
-    {
-     "text": "covers",
-     "start": 40.685,
-     "end": 41.155
-    },
-    {
-     "text": "wisdom",
-     "start": 41.205,
-     "end": 41.675
-    },
-    {
-     "text": "and",
-     "start": 41.945,
-     "end": 42.28
-    },
-    {
-     "text": "is",
-     "start": 42.33,
-     "end": 42.62
-    },
-    {
-     "text": "never",
-     "start": 42.67,
-     "end": 43.095
-    },
-    {
-     "text": "full",
-     "start": 43.145,
-     "end": 43.525
+     "text": "nothing",
+     "start": 43.769,
+     "end": 44.169
     }
    ]
   },
   {
    "id": "l14",
    "who": "N",
-   "text": "Next time, choose your last episode before you start.",
-   "start": 43.775,
-   "end": 48.13,
+   "text": "It sinks back to a small, steady flame.",
+   "start": 44.959,
+   "end": 47.879,
    "words": [
     {
-     "text": "Next",
-     "start": 43.775,
-     "end": 44.155
+     "text": "It",
+     "start": 44.959,
+     "end": 45.023
     },
     {
-     "text": "time",
-     "start": 44.205,
-     "end": 44.585
+     "text": "sinks",
+     "start": 45.023,
+     "end": 45.223
     },
     {
-     "text": "choose",
-     "start": 44.855,
-     "end": 45.325
+     "text": "back",
+     "start": 45.223,
+     "end": 45.623
     },
     {
-     "text": "your",
-     "start": 45.375,
-     "end": 45.755
+     "text": "to",
+     "start": 45.623,
+     "end": 45.843
     },
     {
-     "text": "last",
-     "start": 45.805,
-     "end": 46.185
+     "text": "a",
+     "start": 45.843,
+     "end": 45.963
     },
     {
-     "text": "episode",
-     "start": 46.235,
-     "end": 46.75
+     "text": "small",
+     "start": 45.963,
+     "end": 46.363
     },
     {
-     "text": "before",
-     "start": 46.8,
-     "end": 47.27
+     "text": "steady",
+     "start": 46.363,
+     "end": 47.003
     },
     {
-     "text": "you",
-     "start": 47.32,
-     "end": 47.655
-    },
-    {
-     "text": "start",
-     "start": 47.705,
-     "end": 48.13
+     "text": "flame",
+     "start": 47.003,
+     "end": 47.403
     }
    ]
   },
   {
    "id": "l15",
    "who": "N",
-   "text": "Then close the screen, and let the fire sink.",
-   "start": 48.38,
-   "end": 52.375,
-   "words": [
-    {
-     "text": "Then",
-     "start": 48.38,
-     "end": 48.76
-    },
-    {
-     "text": "close",
-     "start": 48.81,
-     "end": 49.235
-    },
-    {
-     "text": "the",
-     "start": 49.285,
-     "end": 49.62
-    },
-    {
-     "text": "screen",
-     "start": 49.67,
-     "end": 50.14
-    },
-    {
-     "text": "and",
-     "start": 50.41,
-     "end": 50.745
-    },
-    {
-     "text": "let",
-     "start": 50.795,
-     "end": 51.13
-    },
-    {
-     "text": "the",
-     "start": 51.18,
-     "end": 51.515
-    },
-    {
-     "text": "fire",
-     "start": 51.565,
-     "end": 51.945
-    },
-    {
-     "text": "sink",
-     "start": 51.995,
-     "end": 52.375
-    }
-   ]
-  },
-  {
-   "id": "l16",
-   "who": "N",
-   "text": "Gita, chapter three, verse thirty-nine. So, just one more?",
-   "start": 52.625,
-   "end": 57.465,
+   "text": "Gita, chapter three, verse thirty-nine. Just one episode tonight?",
+   "start": 48.079,
+   "end": 53.259,
    "words": [
     {
      "text": "Gita",
-     "start": 52.625,
-     "end": 53.005
+     "start": 48.079,
+     "end": 48.419
     },
     {
      "text": "chapter",
-     "start": 53.275,
-     "end": 53.79
+     "start": 48.899,
+     "end": 49.059
     },
     {
      "text": "three",
-     "start": 53.84,
-     "end": 54.265
+     "start": 49.059,
+     "end": 49.559
     },
     {
      "text": "verse",
-     "start": 54.535,
-     "end": 54.96
+     "start": 49.559,
+     "end": 50.179
     },
     {
      "text": "thirtynine",
-     "start": 55.01,
-     "end": 55.66
+     "start": 50.179,
+     "end": 51.279
     },
     {
-     "text": "So",
-     "start": 55.71,
-     "end": 56.0
-    },
-    {
-     "text": "just",
-     "start": 56.27,
-     "end": 56.65
+     "text": "Just",
+     "start": 51.279,
+     "end": 51.659
     },
     {
      "text": "one",
-     "start": 56.7,
-     "end": 57.035
+     "start": 51.659,
+     "end": 52.019
     },
     {
-     "text": "more",
-     "start": 57.085,
-     "end": 57.465
+     "text": "episode",
+     "start": 52.019,
+     "end": 52.319
+    },
+    {
+     "text": "tonight",
+     "start": 52.319,
+     "end": 52.879
     }
    ]
   }
  ],
- "note": "DRAFT timing"
+ "note": "Real word times (ElevenLabs alignment), voice recorded first."
 }
