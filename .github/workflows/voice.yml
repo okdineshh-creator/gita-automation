@@ -1,0 +1,71 @@
+# Cloud voice step for one Short. Trigger: change ga/jobs/voice.txt (first word = episode id, e.g. "s046 2026-12-19T20:30")
+# or run manually with an id. Needs repo secret ELEVENLABS_API_KEY. Writes voice.wav, timeline.json, captions.json, takes/ and commits them.
+name: voice
+on:
+  push:
+    branches: [main]
+    paths: ["ga/jobs/voice.txt"]
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Episode id, e.g. s046"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: gita-voice
+  cancel-in-progress: false
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read job
+        id: j
+        env:
+          IN_ID: ${{ github.event.inputs.id }}
+        run: |
+          ID="$IN_ID"
+          [ -z "$ID" ] && read -r ID _ < ga/jobs/voice.txt
+          [[ "$ID" =~ ^s[0-9]{3}$ ]] || { echo "::error::bad episode id"; exit 1; }
+          [ -f "ga/episodes/$ID/script.json" ] || { echo "::error::no script.json for $ID"; exit 1; }
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+      - name: Check secret
+        env:
+          EL: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: test -n "$EL" || { echo "::error::MISSING SECRET ELEVENLABS_API_KEY"; exit 1; }
+      - name: Setup engine
+        run: bash ga/tools/setup_session.sh
+      - name: Voice and word check
+        id: v
+        env:
+          EL: ${{ secrets.ELEVENLABS_API_KEY }}
+          ID: ${{ steps.j.outputs.id }}
+        run: |
+          cd ga
+          printf '%s' "$EL" > tools/elevenlabs.key
+          .venv/bin/python tools/voice_first.py "episodes/$ID"
+          BAD=0
+          .venv/bin/python tools/verify_voice.py "episodes/$ID" || BAD=1
+          rm -f tools/elevenlabs.key
+          echo "bad=$BAD" >> "$GITHUB_OUTPUT"
+      - name: Commit voice files
+        env:
+          ID: ${{ steps.j.outputs.id }}
+        run: |
+          git config user.name "gita-engine"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f "ga/episodes/$ID/voice.wav" "ga/episodes/$ID/timeline.json" "ga/episodes/$ID/captions.json" \
+            "ga/episodes/$ID/voice_check.txt" "ga/episodes/$ID/takes"
+          git commit -m "voice $ID" || echo "nothing to commit"
+          git pull -q --rebase origin main
+          git push origin HEAD:main
+      - name: Fail if a line needs a re-take
+        if: steps.v.outputs.bad == '1'
+        run: echo "::error::voice check flagged lines, see ga/episodes/${{ steps.j.outputs.id }}/voice_check.txt"; exit 1
