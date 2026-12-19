@@ -25,7 +25,7 @@ if git(TX, "status", "--porcelain").strip(): git(TX, "commit", "-qm", f"media {e
 git(REPO, "pull", "-q", "--rebase", "--autostash", "origin", "main")
 q = json.loads((REPO / "queue/queue.json").read_text()); q = [x for x in q if x["id"] != eid]
 q.append({"id": eid, "slot_ist": slot, "media_path": f"posts/{mp4.name}", "yt_title": meta["yt_title"], "yt_description": meta["yt_description"],
-          "yt_tags": meta["yt_tags"], "ig_caption": meta["ig_caption"], "approved": checked, "checked": checked})
+          "yt_tags": meta["yt_tags"], "ig_caption": meta["ig_caption"], "sha256": __import__("hashlib").sha256(mp4.read_bytes()).hexdigest(), "approved": checked, "checked": checked})
 q.sort(key=lambda x: x["slot_ist"]); (REPO / "queue/queue.json").write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n")
 git(REPO, "add", "queue/queue.json")
 if not git(REPO, "status", "--porcelain", "queue/queue.json").strip(): print("queued", eid, slot, "(unchanged)"); sys.exit(0)

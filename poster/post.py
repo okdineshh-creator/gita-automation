@@ -32,13 +32,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "queue", "queue.json")
 POSTED = os.path.join(ROOT, "queue", "posted.json")
 
+# ---- Mac mode (set by poster/mac/mac_run.sh): state lives in a tiny local folder, the queue is read from GitHub,
+# ---- the video is streamed from the 'media' branch into Composio storage IN MEMORY (nothing is written to disk).
+STATE_DIR = os.environ.get("GITA_STATE_DIR")
+REPO_RAW = os.environ.get("GITA_REPO_RAW", "https://raw.githubusercontent.com/okdineshh-creator/gita-automation")
+MEDIA_BASE = os.environ.get("GITA_MEDIA_BASE", REPO_RAW + "/media/")
+PLATFORMS = {p.strip() for p in os.environ.get("POST_PLATFORMS", "youtube,instagram").split(",") if p.strip()}
+if STATE_DIR:
+    os.makedirs(STATE_DIR, exist_ok=True)
+    POSTED = os.path.join(STATE_DIR, "posted.json")
+
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UTC = dt.timezone.utc
 
 # Composio connected accounts (word ids as shown by the Composio MCP) and identity checks
 ACCOUNTS = {
-    "youtube": os.environ.get("CA_YOUTUBE", "youtube_agname-didna"),
-    "instagram": os.environ.get("CA_INSTAGRAM", "instagram_thuan-over"),
+    "youtube": os.environ.get("CA_YOUTUBE", "youtube_buriti-kayo"),
+    "instagram": os.environ.get("CA_INSTAGRAM", "instagram_kruman-lane"),
     "googledrive": os.environ.get("CA_DRIVE", "googledrive_gail-lusory"),
 }
 EXPECT_YT_CHANNEL_ID = "UCs1Nq_I62sP3B7MsMzjUE7A"
@@ -48,7 +58,7 @@ EXPECT_DRIVE_EMAIL = "okdineshh@gmail.com"
 YT_UPLOADS_PLAYLIST = "UU" + EXPECT_YT_CHANNEL_ID[2:]
 YT_API = "https://www.googleapis.com/youtube/v3"
 
-LATE_WINDOW = dt.timedelta(hours=3)      # publish only if slot <= now <= slot + 3h
+LATE_WINDOW = dt.timedelta(hours=float(os.environ.get("GITA_LATE_HOURS", "3")))  # publish only if slot <= now <= slot + window
 YT_MIN_LEAD = dt.timedelta(minutes=10)   # publishAt must be at least this far ahead
 YT_HORIZON = dt.timedelta(hours=48)      # pre-upload items whose slot is within 48h
 IG_PREP_HORIZON = dt.timedelta(hours=3)  # create IG container up to 3h before slot (containers expire in 24h)
@@ -60,6 +70,12 @@ def log(*a):
 
 # ---------------------------------------------------------------- state files
 def load(path):
+    if path.startswith("http"):
+        req = urllib.request.Request(path + ("&" if "?" in path else "?") + f"t={int(time.time())}", headers={"User-Agent": "gita-poster"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode("utf-8"))
+    if not os.path.exists(path):
+        return []
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
@@ -102,7 +118,7 @@ def slot_utc(item):
 
 
 def eligible(item):
-    return item.get("approved") is True and item.get("checked") is True and item.get("drive_file_id")
+    return item.get("approved") is True and item.get("checked") is True and bool(item.get("drive_file_id") or item.get("media_path"))
 
 
 def validate(item):
@@ -207,8 +223,29 @@ class Engine:
             log("Drive reachable; newest video sample:", [(f.get("id"), f.get("name")) for f in files[:1]])
 
     # -------- file staging
-    def stage(self, item):
-        """Download from okdineshh Drive into Composio storage; returns {name,mimetype,s3key}."""
+    def stage_media(self, item, toolkit, tool):
+        """Stream the finished Short from the GitHub 'media' branch into Composio storage, IN MEMORY (no file on disk)."""
+        cache = self.__dict__.setdefault("_mem", {})
+        data = cache.get(item["id"])
+        if data is None:
+            req = urllib.request.Request(MEDIA_BASE + item["media_path"], headers={"User-Agent": "gita-poster"})
+            with urllib.request.urlopen(req, timeout=300) as resp:
+                data = resp.read()
+            if len(data) < 100_000:
+                raise RuntimeError(f"media file for {item['id']} looks too small ({len(data)} bytes)")
+            if item.get("sha256") and hashlib.sha256(data).hexdigest().lower() != item["sha256"].lower():
+                raise RuntimeError(f"sha256 mismatch for {item['id']}")
+            cache.clear()
+            cache[item["id"]] = data
+        from composio.core.models import _files as F
+        name = f"{item['id']}.mp4"
+        key = F._upload_bytes_to_s3(client=self.c._client, filename=name, content=data, mimetype="video/mp4", tool=tool, toolkit=toolkit)
+        return {"name": name, "mimetype": "video/mp4", "s3key": key}
+
+    def stage(self, item, toolkit="youtube", tool="YOUTUBE_UPLOAD_VIDEO"):
+        """Drive file (old path) or media branch (new path); returns {name,mimetype,s3key}."""
+        if not item.get("drive_file_id"):
+            return self.stage_media(item, toolkit, tool)
         d = self.run("googledrive", "GOOGLEDRIVE_DOWNLOAD_FILE", {"fileId": item["drive_file_id"]})
         fc = d.get("downloaded_file_content") or {}
         url = fc.get("s3url")
@@ -270,7 +307,7 @@ def yt_set_status(eng, vid, privacy, publish_at=None):
 
 
 def yt_upload(eng, item, privacy):
-    f = eng.stage(item)
+    f = eng.stage(item, "youtube", "YOUTUBE_UPLOAD_VIDEO")
     d = eng.run("youtube", "YOUTUBE_UPLOAD_VIDEO", {
         "title": item["yt_title"], "description": item.get("yt_description", ""),
         "tags": item.get("yt_tags", []), "categoryId": str(item.get("yt_category", "27")),
@@ -361,7 +398,7 @@ def ig_recent_dupe(eng, caption, since):
 
 
 def ig_container(eng, item):
-    f = eng.stage(item)
+    f = eng.stage(item, "instagram", "INSTAGRAM_POST_IG_USER_MEDIA")
     d = eng.run("instagram", "INSTAGRAM_POST_IG_USER_MEDIA", {
         "ig_user_id": IG_USER_ID, "media_type": "REELS", "share_to_feed": True,
         "video_file": f, "caption": item.get("ig_caption", "")})
@@ -434,14 +471,28 @@ def main():
     dry = a.dry_run
     now = dt.datetime.fromisoformat(a.now).astimezone(UTC) if a.now else dt.datetime.now(UTC)
 
-    queue, posted = load(QUEUE), load(POSTED)
+    if STATE_DIR:
+        queue = load(REPO_RAW + "/main/queue/queue.json")
+        posted = load(POSTED)
+        have = {p.get("id") for p in posted}
+        try:  # ids already posted by hand or by another poster are never touched again
+            for p in load(REPO_RAW + "/main/queue/posted.json"):
+                if p.get("id") not in have and p.get("status") == "posted":
+                    posted.append({"id": p["id"], "status": "posted", "youtube": {"state": "public"}, "instagram": {"state": "published"}, "from": "repo"})
+        except Exception as e:
+            log("WARN could not read repo posted.json:", e)
+    else:
+        queue, posted = load(QUEUE), load(POSTED)
     log(f"mode={a.mode} dry={dry} now={now.astimezone(IST):%Y-%m-%d %H:%M} IST, queue={len(queue)} items")
 
     eng = Engine(dry)
     if dry:
-        eng.check_youtube()
-        eng.check_instagram()
-        eng.check_drive(queue)
+        if "youtube" in PLATFORMS:
+            eng.check_youtube()
+        if "instagram" in PLATFORMS:
+            eng.check_instagram()
+        if any(i.get("drive_file_id") for i in queue):
+            eng.check_drive(queue)
 
     failures = 0
     for item in sorted(queue, key=lambda i: i.get("slot_ist", "")):
@@ -456,6 +507,8 @@ def main():
         if slot > now + YT_HORIZON or now - slot > LATE_WINDOW:
             continue  # too far ahead, or missed window (never post stale)
         r = next((p for p in posted if p.get("id") == iid), None)
+        if r is not None and r.get("status") == "posted":
+            continue  # done (by hand or earlier)
         if r is None:
             r = {"id": iid, "slot_ist": item["slot_ist"]}
         due = slot <= now <= slot + LATE_WINDOW
@@ -464,6 +517,7 @@ def main():
             steps += [("yt-prep", do_youtube_prep), ("ig-prep", do_instagram_prep)]
         if a.mode in ("publish", "all") and due:
             steps += [("ig-publish", do_instagram_publish), ("yt-publish", do_youtube_publish)]
+        steps = [(n, f) for n, f in steps if n.split("-")[0] == "yt" and "youtube" in PLATFORMS or n.split("-")[0] == "ig" and "instagram" in PLATFORMS]
         for name, fn in steps:
             before = json.dumps(r, sort_keys=True)
             try:
