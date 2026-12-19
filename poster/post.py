@@ -25,8 +25,17 @@ import os
 import subprocess
 import sys
 import time
+import ssl
 import urllib.parse
 import urllib.request
+
+# python.org builds of Python on macOS ship without CA certificates: use certifi's bundle (Composio installs it) for every download
+try:
+    import certifi
+    os.environ.setdefault("SSL_CERT_FILE", certifi.where())
+    _SSL = ssl.create_default_context(cafile=certifi.where())
+except Exception:
+    _SSL = ssl.create_default_context()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "queue", "queue.json")
@@ -72,7 +81,7 @@ def log(*a):
 def load(path):
     if path.startswith("http"):
         req = urllib.request.Request(path + ("&" if "?" in path else "?") + f"t={int(time.time())}", headers={"User-Agent": "gita-poster"})
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=60, context=_SSL) as r:
             return json.loads(r.read().decode("utf-8"))
     if not os.path.exists(path):
         return []
@@ -229,7 +238,7 @@ class Engine:
         data = cache.get(item["id"])
         if data is None:
             req = urllib.request.Request(MEDIA_BASE + item["media_path"], headers={"User-Agent": "gita-poster"})
-            with urllib.request.urlopen(req, timeout=300) as resp:
+            with urllib.request.urlopen(req, timeout=300, context=_SSL) as resp:
                 data = resp.read()
             if len(data) < 100_000:
                 raise RuntimeError(f"media file for {item['id']} looks too small ({len(data)} bytes)")
@@ -253,7 +262,7 @@ class Engine:
             raise RuntimeError(f"Drive download gave no s3url: {json.dumps(d)[:400]}")
         if item.get("sha256"):
             h = hashlib.sha256()
-            with urllib.request.urlopen(url, timeout=300) as resp:
+            with urllib.request.urlopen(url, timeout=300, context=_SSL) as resp:
                 for chunk in iter(lambda: resp.read(1 << 20), b""):
                     h.update(chunk)
             if h.hexdigest().lower() != item["sha256"].lower():
