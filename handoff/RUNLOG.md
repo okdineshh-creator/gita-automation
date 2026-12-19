@@ -95,3 +95,4 @@
 - Wrong: elevenlabs.key still not in borrowedlight41 Drive, and the new cloud voice workflow failed with MISSING SECRET ELEVENLABS_API_KEY (repo secret not set). s050 moved off the plan's three sun sets (fog-ball vanished in the sun) to bedchamber/forest_clearing/palace_night/cosmic.
 - Fix: Dinesh to add repo secret ELEVENLABS_API_KEY (funded), then write "s046" to ga/jobs/voice.txt (one id at a time); after each voice, rerun build_sNNN.py, short_shots.py, cues_sNNN.py, rm VOICE_PENDING, touch READY.
 - 2026-12-19 17:27Z render worker 1: no unrendered READY episodes for this worker after 100 min wait; stopped.
+- 2026-12-19 23:00 UTC render worker 2: no unrendered READY episodes for me after 100 min wait; nothing rendered.
