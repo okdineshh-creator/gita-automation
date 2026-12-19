@@ -1,0 +1,6 @@
+No voice yet (19 Dec 2026 nightly producer): elevenlabs.key is not in the borrowedlight41 Drive, and the cloud voice workflow
+failed with MISSING SECRET ELEVENLABS_API_KEY (run on commit 5ad1070). timeline.json is a DRAFT (timeline_draft.py);
+shots, stills and sfx_master.wav were built on it. Not READY.
+To finish: .venv/bin/python tools/voice_first.py episodes/s051 (or set the repo secret and write "s051" to ga/jobs/voice.txt),
+tools/verify_voice.py episodes/s051, then tools/build_s051.py, tools/short_shots.py s051, stills check,
+tools/cues_s051.py, rm VOICE_PENDING, touch READY.

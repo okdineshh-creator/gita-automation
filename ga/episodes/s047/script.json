@@ -1,0 +1,346 @@
+{
+ "id": "s047",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Two hours later, and you're still fuming?",
+ "caption_keywords": [
+  "hours",
+  "later",
+  "you're",
+  "fuming",
+  "cancelled",
+  "wifi",
+  "dropped",
+  "someone",
+  "queue",
+  "evening's",
+  "gone",
+  "good",
+  "thing",
+  "lifts",
+  "high",
+  "krishna",
+  "described",
+  "mind",
+  "neither",
+  "jumps"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Two hours later, and you're still fuming?",
+   "en": "Two hours later, and you're still fuming?",
+   "source": "modern illustration, not a Mahabharata event; hook (hookscore 81)",
+   "cap": [
+    [
+     "Two hours later,",
+     0
+    ],
+    [
+     "and you're still fuming?",
+     3
+    ]
+   ],
+   "tts": "[curious] Two hours later, and you're still fuming?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "The cab was cancelled. Then the wifi dropped.",
+   "en": "The cab was cancelled. Then the wifi dropped.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "The cab was",
+     0
+    ],
+    [
+     "cancelled. Then the wifi dropped.",
+     3
+    ]
+   ],
+   "tts": "[sighs] The cab was cancelled. Then the wifi dropped.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Someone cut the queue. And the evening's gone.",
+   "en": "Someone cut the queue. And the evening's gone.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "Someone cut the queue.",
+     0
+    ],
+    [
+     "And the evening's gone.",
+     4
+    ]
+   ],
+   "tts": "[worried] Someone cut the queue. And the evening's gone.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "But one good thing lifts you just as high.",
+   "en": "But one good thing lifts you just as high.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "But one good",
+     0
+    ],
+    [
+     "thing lifts you just",
+     3
+    ],
+    [
+     "as high.",
+     7
+    ]
+   ],
+   "tts": "[curious] But one good thing lifts you just as high.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Krishna described a mind that neither jumps nor sinks.",
+   "en": "Krishna described a mind that neither jumps nor sinks.",
+   "source": "narrator's bridge to Gita 5.20",
+   "cap": [
+    [
+     "Krishna described a mind",
+     0
+    ],
+    [
+     "that neither jumps",
+     4
+    ],
+    [
+     "nor sinks.",
+     7
+    ]
+   ],
+   "tts": "[curious] Krishna described a mind that neither jumps nor sinks.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "One whose understanding is firm and undeluded,",
+   "en": "One whose understanding is firm and undeluded,",
+   "source": "Gita 5.20c (paraphrase)",
+   "cap": [
+    [
+     "One whose understanding",
+     0
+    ],
+    [
+     "is firm and undeluded,",
+     3
+    ]
+   ],
+   "tts": "[calm] One whose understanding is firm and undeluded,",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "a knower of Brahman, resting in Brahman,",
+   "en": "a knower of Brahman, resting in Brahman,",
+   "source": "Gita 5.20d (paraphrase)",
+   "cap": [
+    [
+     "a knower of Brahman,",
+     0
+    ],
+    [
+     "resting in Brahman,",
+     4
+    ]
+   ],
+   "tts": "[calm] a knower of Brahman, resting in Brahman,",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "does not rejoice on getting the pleasant,",
+   "en": "does not rejoice on getting the pleasant,",
+   "source": "Gita 5.20a (paraphrase)",
+   "cap": [
+    [
+     "does not rejoice",
+     0
+    ],
+    [
+     "on getting the pleasant,",
+     3
+    ]
+   ],
+   "tts": "[calm] does not rejoice on getting the pleasant,",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "and does not grieve on getting the unpleasant.",
+   "en": "and does not grieve on getting the unpleasant.",
+   "source": "Gita 5.20b (paraphrase)",
+   "cap": [
+    [
+     "and does not grieve",
+     0
+    ],
+    [
+     "on getting the unpleasant.",
+     4
+    ]
+   ],
+   "tts": "[warmly] and does not grieve on getting the unpleasant.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He doesn't say feel nothing.",
+   "en": "He doesn't say feel nothing.",
+   "source": "narrator's honesty line: 5.20 is a direction, not 'feel nothing'",
+   "cap": [
+    [
+     "He doesn't say",
+     0
+    ],
+    [
+     "feel nothing.",
+     3
+    ]
+   ],
+   "tts": "[reassuring] He doesn't say feel nothing.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "He describes a direction: steady, not shaken.",
+   "en": "He describes a direction: steady, not shaken.",
+   "source": "narrator's summary of Gita 5.20",
+   "cap": [
+    [
+     "He describes a direction:",
+     0
+    ],
+    [
+     "steady, not shaken.",
+     4
+    ]
+   ],
+   "tts": "[calm] He describes a direction: steady, not shaken.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "My reading: notice the cab, then let it slide off.",
+   "en": "My reading: notice the cab, then let it slide off.",
+   "source": "narrator's own reading of 5.20",
+   "cap": [
+    [
+     "My reading: notice",
+     0
+    ],
+    [
+     "the cab, then let",
+     3
+    ],
+    [
+     "it slide off.",
+     7
+    ]
+   ],
+   "tts": "[warmly] My reading: notice the cab, then let it slide off.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Next small thing, take one breath before you react.",
+   "en": "Next small thing, take one breath before you react.",
+   "source": "narrator's own practical step",
+   "cap": [
+    [
+     "Next small thing,",
+     0
+    ],
+    [
+     "take one breath",
+     3
+    ],
+    [
+     "before you react.",
+     6
+    ]
+   ],
+   "tts": "[determined] Next small thing, take one breath before you react.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Then decide if it deserves your evening.",
+   "en": "Then decide if it deserves your evening.",
+   "source": "narrator's own practical step",
+   "cap": [
+    [
+     "Then decide",
+     0
+    ],
+    [
+     "if it deserves",
+     2
+    ],
+    [
+     "your evening.",
+     5
+    ]
+   ],
+   "tts": "[calm] Then decide if it deserves your evening.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "Gita, chapter five, verse twenty. So, still fuming?",
+   "en": "Gita, chapter five, verse twenty. So, still fuming?",
+   "source": "verse card + loop line back to frame 1",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "So, still fuming?",
+     5
+    ]
+   ],
+   "tts": "[calm] Gita, chapter five, verse twenty. [playful] So, still fuming?",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 5.20",
+    "sa": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् ।\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद्ब्रह्मणि स्थितः ॥",
+    "en": "With Reason firm, unperplexed, the knower of the Eternal established in the Eternal, neither rejoiceth on obtaining what is pleasant, nor sorroweth on obtaining what is unpleasant."
+   }
+  }
+ ]
+}

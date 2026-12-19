@@ -1,0 +1,700 @@
+{
+ "duration": 60.1,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Five bad headlines before your morning tea?",
+   "start": 0.3,
+   "end": 3.62,
+   "words": [
+    {
+     "text": "Five",
+     "start": 0.3,
+     "end": 0.68
+    },
+    {
+     "text": "bad",
+     "start": 0.73,
+     "end": 1.065
+    },
+    {
+     "text": "headlines",
+     "start": 1.115,
+     "end": 1.72
+    },
+    {
+     "text": "before",
+     "start": 1.77,
+     "end": 2.24
+    },
+    {
+     "text": "your",
+     "start": 2.29,
+     "end": 2.67
+    },
+    {
+     "text": "morning",
+     "start": 2.72,
+     "end": 3.235
+    },
+    {
+     "text": "tea",
+     "start": 3.285,
+     "end": 3.62
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Floods. Scams. Fights. And that's just the top.",
+   "start": 4.09,
+   "end": 7.615,
+   "words": [
+    {
+     "text": "Floods",
+     "start": 4.09,
+     "end": 4.56
+    },
+    {
+     "text": "Scams",
+     "start": 4.61,
+     "end": 5.035
+    },
+    {
+     "text": "Fights",
+     "start": 5.085,
+     "end": 5.555
+    },
+    {
+     "text": "And",
+     "start": 5.605,
+     "end": 5.94
+    },
+    {
+     "text": "thats",
+     "start": 5.99,
+     "end": 6.415
+    },
+    {
+     "text": "just",
+     "start": 6.465,
+     "end": 6.845
+    },
+    {
+     "text": "the",
+     "start": 6.895,
+     "end": 7.23
+    },
+    {
+     "text": "top",
+     "start": 7.28,
+     "end": 7.615
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "It feels like everything good is falling.",
+   "start": 7.865,
+   "end": 11.095,
+   "words": [
+    {
+     "text": "It",
+     "start": 7.865,
+     "end": 8.155
+    },
+    {
+     "text": "feels",
+     "start": 8.205,
+     "end": 8.63
+    },
+    {
+     "text": "like",
+     "start": 8.68,
+     "end": 9.06
+    },
+    {
+     "text": "everything",
+     "start": 9.11,
+     "end": 9.76
+    },
+    {
+     "text": "good",
+     "start": 9.81,
+     "end": 10.19
+    },
+    {
+     "text": "is",
+     "start": 10.24,
+     "end": 10.53
+    },
+    {
+     "text": "falling",
+     "start": 10.58,
+     "end": 11.095
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "And right seems to be losing.",
+   "start": 11.345,
+   "end": 13.83,
+   "words": [
+    {
+     "text": "And",
+     "start": 11.345,
+     "end": 11.68
+    },
+    {
+     "text": "right",
+     "start": 11.73,
+     "end": 12.155
+    },
+    {
+     "text": "seems",
+     "start": 12.205,
+     "end": 12.63
+    },
+    {
+     "text": "to",
+     "start": 12.68,
+     "end": 12.97
+    },
+    {
+     "text": "be",
+     "start": 13.02,
+     "end": 13.31
+    },
+    {
+     "text": "losing",
+     "start": 13.36,
+     "end": 13.83
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Krishna made one promise for exactly these times.",
+   "start": 14.08,
+   "end": 17.875,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 14.08,
+     "end": 14.595
+    },
+    {
+     "text": "made",
+     "start": 14.645,
+     "end": 15.025
+    },
+    {
+     "text": "one",
+     "start": 15.075,
+     "end": 15.41
+    },
+    {
+     "text": "promise",
+     "start": 15.46,
+     "end": 15.975
+    },
+    {
+     "text": "for",
+     "start": 16.025,
+     "end": 16.36
+    },
+    {
+     "text": "exactly",
+     "start": 16.41,
+     "end": 16.925
+    },
+    {
+     "text": "these",
+     "start": 16.975,
+     "end": 17.4
+    },
+    {
+     "text": "times",
+     "start": 17.45,
+     "end": 17.875
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "Bharata, whenever righteousness declines,",
+   "start": 18.125,
+   "end": 20.915,
+   "words": [
+    {
+     "text": "Bharata",
+     "start": 18.125,
+     "end": 18.64
+    },
+    {
+     "text": "whenever",
+     "start": 18.91,
+     "end": 19.47
+    },
+    {
+     "text": "righteousness",
+     "start": 19.52,
+     "end": 20.305
+    },
+    {
+     "text": "declines",
+     "start": 20.355,
+     "end": 20.915
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "and unrighteousness rises,",
+   "start": 21.385,
+   "end": 23.12,
+   "words": [
+    {
+     "text": "and",
+     "start": 21.385,
+     "end": 21.72
+    },
+    {
+     "text": "unrighteousness",
+     "start": 21.77,
+     "end": 22.645
+    },
+    {
+     "text": "rises",
+     "start": 22.695,
+     "end": 23.12
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "then I bring myself forth.",
+   "start": 23.59,
+   "end": 25.735,
+   "words": [
+    {
+     "text": "then",
+     "start": 23.59,
+     "end": 23.97
+    },
+    {
+     "text": "I",
+     "start": 24.02,
+     "end": 24.265
+    },
+    {
+     "text": "bring",
+     "start": 24.315,
+     "end": 24.74
+    },
+    {
+     "text": "myself",
+     "start": 24.79,
+     "end": 25.26
+    },
+    {
+     "text": "forth",
+     "start": 25.31,
+     "end": 25.735
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "To protect the good, to destroy the evil-doers,",
+   "start": 25.985,
+   "end": 29.82,
+   "words": [
+    {
+     "text": "To",
+     "start": 25.985,
+     "end": 26.275
+    },
+    {
+     "text": "protect",
+     "start": 26.325,
+     "end": 26.84
+    },
+    {
+     "text": "the",
+     "start": 26.89,
+     "end": 27.225
+    },
+    {
+     "text": "good",
+     "start": 27.275,
+     "end": 27.655
+    },
+    {
+     "text": "to",
+     "start": 27.925,
+     "end": 28.215
+    },
+    {
+     "text": "destroy",
+     "start": 28.265,
+     "end": 28.78
+    },
+    {
+     "text": "the",
+     "start": 28.83,
+     "end": 29.165
+    },
+    {
+     "text": "evildoers",
+     "start": 29.215,
+     "end": 29.82
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "krishna",
+   "text": "and to set righteousness firmly in place,",
+   "start": 30.29,
+   "end": 33.52,
+   "words": [
+    {
+     "text": "and",
+     "start": 30.29,
+     "end": 30.625
+    },
+    {
+     "text": "to",
+     "start": 30.675,
+     "end": 30.965
+    },
+    {
+     "text": "set",
+     "start": 31.015,
+     "end": 31.35
+    },
+    {
+     "text": "righteousness",
+     "start": 31.4,
+     "end": 32.185
+    },
+    {
+     "text": "firmly",
+     "start": 32.235,
+     "end": 32.705
+    },
+    {
+     "text": "in",
+     "start": 32.755,
+     "end": 33.045
+    },
+    {
+     "text": "place",
+     "start": 33.095,
+     "end": 33.52
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "krishna",
+   "text": "I am born, age after age.",
+   "start": 33.99,
+   "end": 36.47,
+   "words": [
+    {
+     "text": "I",
+     "start": 33.99,
+     "end": 34.235
+    },
+    {
+     "text": "am",
+     "start": 34.285,
+     "end": 34.575
+    },
+    {
+     "text": "born",
+     "start": 34.625,
+     "end": 35.005
+    },
+    {
+     "text": "age",
+     "start": 35.275,
+     "end": 35.61
+    },
+    {
+     "text": "after",
+     "start": 35.66,
+     "end": 36.085
+    },
+    {
+     "text": "age",
+     "start": 36.135,
+     "end": 36.47
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "That is his promise.",
+   "start": 36.72,
+   "end": 38.39,
+   "words": [
+    {
+     "text": "That",
+     "start": 36.72,
+     "end": 37.1
+    },
+    {
+     "text": "is",
+     "start": 37.15,
+     "end": 37.44
+    },
+    {
+     "text": "his",
+     "start": 37.49,
+     "end": 37.825
+    },
+    {
+     "text": "promise",
+     "start": 37.875,
+     "end": 38.39
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "It's not a reason to sit and do nothing.",
+   "start": 38.64,
+   "end": 42.19,
+   "words": [
+    {
+     "text": "Its",
+     "start": 38.64,
+     "end": 38.975
+    },
+    {
+     "text": "not",
+     "start": 39.025,
+     "end": 39.36
+    },
+    {
+     "text": "a",
+     "start": 39.41,
+     "end": 39.655
+    },
+    {
+     "text": "reason",
+     "start": 39.705,
+     "end": 40.175
+    },
+    {
+     "text": "to",
+     "start": 40.225,
+     "end": 40.515
+    },
+    {
+     "text": "sit",
+     "start": 40.565,
+     "end": 40.9
+    },
+    {
+     "text": "and",
+     "start": 40.95,
+     "end": 41.285
+    },
+    {
+     "text": "do",
+     "start": 41.335,
+     "end": 41.625
+    },
+    {
+     "text": "nothing",
+     "start": 41.675,
+     "end": 42.19
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "The falling is not the whole story.",
+   "start": 42.44,
+   "end": 45.4,
+   "words": [
+    {
+     "text": "The",
+     "start": 42.44,
+     "end": 42.775
+    },
+    {
+     "text": "falling",
+     "start": 42.825,
+     "end": 43.34
+    },
+    {
+     "text": "is",
+     "start": 43.39,
+     "end": 43.68
+    },
+    {
+     "text": "not",
+     "start": 43.73,
+     "end": 44.065
+    },
+    {
+     "text": "the",
+     "start": 44.115,
+     "end": 44.45
+    },
+    {
+     "text": "whole",
+     "start": 44.5,
+     "end": 44.925
+    },
+    {
+     "text": "story",
+     "start": 44.975,
+     "end": 45.4
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "So read the news, then do one good thing today.",
+   "start": 45.65,
+   "end": 49.94,
+   "words": [
+    {
+     "text": "So",
+     "start": 45.65,
+     "end": 45.94
+    },
+    {
+     "text": "read",
+     "start": 45.99,
+     "end": 46.37
+    },
+    {
+     "text": "the",
+     "start": 46.42,
+     "end": 46.755
+    },
+    {
+     "text": "news",
+     "start": 46.805,
+     "end": 47.185
+    },
+    {
+     "text": "then",
+     "start": 47.455,
+     "end": 47.835
+    },
+    {
+     "text": "do",
+     "start": 47.885,
+     "end": 48.175
+    },
+    {
+     "text": "one",
+     "start": 48.225,
+     "end": 48.56
+    },
+    {
+     "text": "good",
+     "start": 48.61,
+     "end": 48.99
+    },
+    {
+     "text": "thing",
+     "start": 49.04,
+     "end": 49.465
+    },
+    {
+     "text": "today",
+     "start": 49.515,
+     "end": 49.94
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Gita, chapter four, verses seven and eight. So, five more headlines?",
+   "start": 50.19,
+   "end": 55.935,
+   "words": [
+    {
+     "text": "Gita",
+     "start": 50.19,
+     "end": 50.57
+    },
+    {
+     "text": "chapter",
+     "start": 50.84,
+     "end": 51.355
+    },
+    {
+     "text": "four",
+     "start": 51.405,
+     "end": 51.785
+    },
+    {
+     "text": "verses",
+     "start": 52.055,
+     "end": 52.525
+    },
+    {
+     "text": "seven",
+     "start": 52.575,
+     "end": 53.0
+    },
+    {
+     "text": "and",
+     "start": 53.05,
+     "end": 53.385
+    },
+    {
+     "text": "eight",
+     "start": 53.435,
+     "end": 53.86
+    },
+    {
+     "text": "So",
+     "start": 53.91,
+     "end": 54.2
+    },
+    {
+     "text": "five",
+     "start": 54.47,
+     "end": 54.85
+    },
+    {
+     "text": "more",
+     "start": 54.9,
+     "end": 55.28
+    },
+    {
+     "text": "headlines",
+     "start": 55.33,
+     "end": 55.935
+    }
+   ]
+  }
+ ],
+ "note": "DRAFT timing"
+}

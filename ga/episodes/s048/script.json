@@ -1,0 +1,345 @@
+{
+ "id": "s048",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "voices": {
+  "N": "PiugkJEYUcLFTilZkV22",
+  "krishna": "m5qndnI7u4OAdXhH0Mr5",
+  "arjuna": "3Wxdd5OOkNks1q9m8yFK"
+ },
+ "title": "Five bad headlines before your morning tea?",
+ "caption_keywords": [
+  "five",
+  "headlines",
+  "morning",
+  "floods",
+  "scams",
+  "fights",
+  "that's",
+  "feels",
+  "everything",
+  "good",
+  "falling",
+  "right",
+  "seems",
+  "losing",
+  "krishna",
+  "made",
+  "promise",
+  "exactly",
+  "these",
+  "times"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Five bad headlines before your morning tea?",
+   "en": "Five bad headlines before your morning tea?",
+   "source": "modern illustration, not a Mahabharata event; hook (hookscore 81)",
+   "cap": [
+    [
+     "Five bad headlines",
+     0
+    ],
+    [
+     "before your morning tea?",
+     3
+    ]
+   ],
+   "tts": "[worried] Five bad headlines before your morning tea?",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Floods. Scams. Fights. And that's just the top.",
+   "en": "Floods. Scams. Fights. And that's just the top.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture); no country, party, leader or event is named",
+   "cap": [
+    [
+     "Floods. Scams. Fights.",
+     0
+    ],
+    [
+     "And that's just",
+     3
+    ],
+    [
+     "the top.",
+     6
+    ]
+   ],
+   "tts": "[sighs] Floods. Scams. Fights. And that's just the top.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "It feels like everything good is falling.",
+   "en": "It feels like everything good is falling.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "It feels like",
+     0
+    ],
+    [
+     "everything good is falling.",
+     3
+    ]
+   ],
+   "tts": "[worried] It feels like everything good is falling.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "And right seems to be losing.",
+   "en": "And right seems to be losing.",
+   "source": "modern illustration, not a Mahabharata event (the narrator's picture)",
+   "cap": [
+    [
+     "And right seems",
+     0
+    ],
+    [
+     "to be losing.",
+     3
+    ]
+   ],
+   "tts": "[sighs] And right seems to be losing.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Krishna made one promise for exactly these times.",
+   "en": "Krishna made one promise for exactly these times.",
+   "source": "narrator's bridge to Gita 4.7-4.8",
+   "cap": [
+    [
+     "Krishna made one promise",
+     0
+    ],
+    [
+     "for exactly these times.",
+     4
+    ]
+   ],
+   "tts": "[curious] Krishna made one promise for exactly these times.",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "krishna",
+   "text": "Bharata, whenever righteousness declines,",
+   "en": "Bharata, whenever righteousness declines,",
+   "source": "Gita 4.7a (paraphrase)",
+   "cap": [
+    [
+     "Bharata, whenever righteousness declines,",
+     0
+    ]
+   ],
+   "tts": "[calm] Bharata, whenever righteousness declines,",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "krishna",
+   "text": "and unrighteousness rises,",
+   "en": "and unrighteousness rises,",
+   "source": "Gita 4.7b (paraphrase)",
+   "cap": [
+    [
+     "and unrighteousness rises,",
+     0
+    ]
+   ],
+   "tts": "[calm] and unrighteousness rises,",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "krishna",
+   "text": "then I bring myself forth.",
+   "en": "then I bring myself forth.",
+   "source": "Gita 4.7c (paraphrase)",
+   "cap": [
+    [
+     "then I bring",
+     0
+    ],
+    [
+     "myself forth.",
+     3
+    ]
+   ],
+   "tts": "[determined] then I bring myself forth.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "krishna",
+   "text": "To protect the good, to destroy the evil-doers,",
+   "en": "To protect the good, to destroy the evil-doers,",
+   "source": "Gita 4.8a (paraphrase)",
+   "cap": [
+    [
+     "To protect the good,",
+     0
+    ],
+    [
+     "to destroy the evil-doers,",
+     4
+    ]
+   ],
+   "tts": "[calm] To protect the good, to destroy the evil-doers,",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "krishna",
+   "text": "and to set righteousness firmly in place,",
+   "en": "and to set righteousness firmly in place,",
+   "source": "Gita 4.8b (paraphrase)",
+   "cap": [
+    [
+     "and to set",
+     0
+    ],
+    [
+     "righteousness firmly in place,",
+     3
+    ]
+   ],
+   "tts": "[calm] and to set righteousness firmly in place,",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "krishna",
+   "text": "I am born, age after age.",
+   "en": "I am born, age after age.",
+   "source": "Gita 4.8c (paraphrase)",
+   "cap": [
+    [
+     "I am born,",
+     0
+    ],
+    [
+     "age after age.",
+     3
+    ]
+   ],
+   "tts": "[warmly] I am born, age after age.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "That is his promise.",
+   "en": "That is his promise.",
+   "source": "narrator: the promise is Krishna's own coming forth",
+   "cap": [
+    [
+     "That is his promise.",
+     0
+    ]
+   ],
+   "tts": "[reassuring] That is his promise.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "It's not a reason to sit and do nothing.",
+   "en": "It's not a reason to sit and do nothing.",
+   "source": "narrator's honesty line: 4.7-4.8 never means 'so do nothing'",
+   "cap": [
+    [
+     "It's not a reason",
+     0
+    ],
+    [
+     "to sit",
+     4
+    ],
+    [
+     "and do nothing.",
+     6
+    ]
+   ],
+   "tts": "[calm] It's not a reason to sit and do nothing.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "The falling is not the whole story.",
+   "en": "The falling is not the whole story.",
+   "source": "narrator's own reading of 4.7-4.8",
+   "cap": [
+    [
+     "The falling",
+     0
+    ],
+    [
+     "is not the whole story.",
+     2
+    ]
+   ],
+   "tts": "[warmly] The falling is not the whole story.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "So read the news, then do one good thing today.",
+   "en": "So read the news, then do one good thing today.",
+   "source": "narrator's own practical step",
+   "cap": [
+    [
+     "So read the news,",
+     0
+    ],
+    [
+     "then do one good",
+     4
+    ],
+    [
+     "thing today.",
+     8
+    ]
+   ],
+   "tts": "[determined] So read the news, then do one good thing today.",
+   "gap": 0.2
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Gita, chapter four, verses seven and eight. So, five more headlines?",
+   "en": "Gita, chapter four, verses seven and eight. So, five more headlines?",
+   "source": "verse card + loop line back to frame 1",
+   "cap": [
+    [
+     "​",
+     0
+    ],
+    [
+     "So, five more headlines?",
+     7
+    ]
+   ],
+   "tts": "[calm] Gita, chapter four, verses seven and eight. [playful] So, five more headlines?",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 4.7",
+    "sa": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥",
+    "en": "Whenever there is decay of righteousness, O Bharata, and there is exaltation of unrighteousness, then I Myself come forth"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1332 @@
+{
+ "shots": [
+  {
+   "name": "feed",
+   "at": 0,
+   "set": "forest_clearing",
+   "camera": [
+    [
+     460,
+     1300.0,
+     3.6
+    ],
+    [
+     456,
+     1298.0,
+     3.85
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.62,
+       0.25,
+       {
+        "arm_near": [
+         6,
+         10
+        ],
+        "hn": 1
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.12,
+       0.5,
+       {
+        "arm_near": [
+         70,
+         60
+        ],
+        "hn": 2
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.52,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.68,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "want seven",
+   "at": {
+    "line": "l01",
+    "word": 4,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     440,
+     1300.0,
+     5.0
+    ],
+    [
+     440,
+     1300.0,
+     5.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 3.0,
+      "eye": 0.0,
+      "nod": 10,
+      "lean": 4,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.5,
+       {
+        "arm_near": [
+         80,
+         70
+        ]
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "insert"
+  },
+  {
+   "name": "started with one",
+   "at": {
+    "line": "l02",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     500,
+     1259.1,
+     2.3
+    ],
+    [
+     510,
+     1259.9,
+     2.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 420,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       38,
+       92
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.8,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.9600000000000001,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "wide"
+  },
+  {
+   "name": "three oclock",
+   "at": {
+    "line": "l03",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     560,
+     1284.0,
+     2.5
+    ],
+    [
+     555,
+     1283.2,
+     2.6
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.9,
+       0.3,
+       {
+        "arm_near": [
+         6,
+         10
+        ],
+        "hn": 1
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "full"
+  },
+  {
+   "name": "work waiting",
+   "at": {
+    "line": "l03",
+    "word": 5,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     460,
+     1255.2,
+     5.8
+    ],
+    [
+     460,
+     1254.1,
+     6.2
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 3.0,
+      "eye": 0.0,
+      "nod": 10,
+      "lean": 4,
+      "arm_near": [
+       6,
+       10
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.5,
+       {
+        "nod": 4,
+        "brow": 2.0
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.9,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.06,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "fill you up",
+   "at": {
+    "line": "l04",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     500,
+     1270.0,
+     3.0
+    ],
+    [
+     504,
+     1268.0,
+     3.3
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 420,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       1.57,
+       0.25,
+       {
+        "arm_near": [
+         6,
+         10
+        ],
+        "hn": 1
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       2.0700000000000003,
+       0.4,
+       {
+        "arm_near": [
+         70,
+         60
+        ],
+        "hn": 2
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "hungrier",
+   "at": {
+    "line": "l05",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     500,
+     1249.5,
+     2.2
+    ],
+    [
+     510,
+     1251.1,
+     2.3000000000000003
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 380,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "arm_near": [
+       6,
+       10
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "walk",
+       0.0,
+       1.0,
+       {
+        "from": 410,
+        "to": 380
+       }
+      ],
+      [
+       "pose",
+       1.3,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.46,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "wide"
+  },
+  {
+   "name": "hungrier face",
+   "at": {
+    "line": "l05",
+    "word": 4,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     440,
+     1254.7,
+     6.0
+    ],
+    [
+     440,
+     1253.6,
+     6.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3
+     },
+     "actions": [
+      [
+       "pose",
+       0.3,
+       0.6,
+       {
+        "nod": 16
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "krishna described",
+   "at": {
+    "line": "l06",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     590,
+     1215.0,
+     3.3
+    ],
+    [
+     594,
+     1213.0,
+     3.5999999999999996
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 600,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       80,
+       16
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       1.0,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.16,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ],
+      [
+       "pose",
+       0.5,
+       0.5,
+       {
+        "nod": 4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "kaunteya",
+   "at": {
+    "line": "l07",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1271.2,
+     2.6
+    ],
+    [
+     535,
+     1269.8,
+     2.7
+    ]
+   ],
+   "cast": [
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 540,
+     "face": -1,
+     "pose": "stand",
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "open_palms",
+       0.2,
+       0.8,
+       {},
+       "soft"
+      ],
+      [
+       "pose",
+       1.4,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.5599999999999998,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "full"
+  },
+  {
+   "name": "enemy of the wise",
+   "at": {
+    "line": "l08",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     470,
+     1239.1,
+     2.3
+    ],
+    [
+     480,
+     1239.9,
+     2.4
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 3.0,
+      "eye": 0.0,
+      "nod": 10,
+      "lean": 4,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       0.83,
+       0.6,
+       {
+        "nod": 10,
+        "brow": 2.4
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "wide"
+  },
+  {
+   "name": "form of desire",
+   "at": {
+    "line": "l09",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     420,
+     1300.0,
+     3.6
+    ],
+    [
+     420,
+     1300.0,
+     4.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     }
+    }
+   ],
+   "size": "insert"
+  },
+  {
+   "name": "never satisfied",
+   "at": {
+    "line": "l10",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     500,
+     1276.2,
+     2.4
+    ],
+    [
+     495,
+     1279.6,
+     2.55
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 400,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8,
+      "arm_near": [
+       70,
+       60
+      ],
+      "hn": 2
+     },
+     "actions": [
+      [
+       "pose",
+       2.1,
+       0.25,
+       {
+        "arm_near": [
+         6,
+         10
+        ],
+        "hn": 1
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       2.6,
+       0.6,
+       {
+        "nod": -14,
+        "brow": 2.6
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "full",
+   "after": [
+    [
+     "bloom",
+     2.2,
+     1.4,
+     600,
+     900,
+     560,
+     0.24
+    ]
+   ]
+  },
+  {
+   "name": "does not get full",
+   "at": {
+    "line": "l11",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     470,
+     1249.5,
+     2.2
+    ],
+    [
+     480,
+     1251.1,
+     2.3000000000000003
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 360,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": -1.0,
+      "smile": -1.0,
+      "nod": 13,
+      "lean": 3,
+      "arm_near": [
+       6,
+       10
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.7,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.86,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "wide"
+  },
+  {
+   "name": "gets bigger",
+   "at": {
+    "line": "l11",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "bedchamber",
+   "camera": [
+    [
+     440,
+     1255.9,
+     5.6
+    ],
+    [
+     440,
+     1254.7,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 440,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "brow": 1.0,
+      "nod": 8
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.6,
+       {
+        "nod": -10,
+        "brow": 2.0
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       1.0,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.16,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "doesnt say",
+   "at": {
+    "line": "l12",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     520,
+     1252.1,
+     2.35
+    ],
+    [
+     515,
+     1252.2,
+     2.45
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 400,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       6,
+       10
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       1.1,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       1.26,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    },
+    {
+     "character": "krishna",
+     "scale": 2.0,
+     "x": 640,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       80,
+       16
+      ],
+      "hn": 1
+     }
+    }
+   ],
+   "size": "full"
+  },
+  {
+   "name": "covers wisdom",
+   "at": {
+    "line": "l13",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1215.0,
+     3.4
+    ],
+    [
+     544,
+     1213.0,
+     3.6999999999999997
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "pose",
+       1.35,
+       0.6,
+       {
+        "nod": -6,
+        "smile": 0.5
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "choose last",
+   "at": {
+    "line": "l14",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     480,
+     1235.0,
+     3.5
+    ],
+    [
+     484,
+     1233.0,
+     3.8
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       38,
+       92
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       2.09,
+       0.4,
+       {
+        "nod": 10
+       },
+       "soft"
+      ],
+      [
+       "pose",
+       0.5,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.66,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "medium"
+  },
+  {
+   "name": "close hand",
+   "at": {
+    "line": "l14",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "palace_night",
+   "camera": [
+    [
+     500,
+     1230.0,
+     6.4
+    ],
+    [
+     500,
+     1230.0,
+     6.800000000000001
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 460,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       38,
+       92
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       0.97,
+       0.3,
+       {
+        "hn": 0
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "insert"
+  },
+  {
+   "name": "fire sinks",
+   "at": {
+    "line": "l15",
+    "word": 0,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     470,
+     1234.4,
+     2.25
+    ],
+    [
+     480,
+     1235.6,
+     2.35
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 560,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7,
+      "arm_near": [
+       6,
+       10
+      ],
+      "hn": 1
+     },
+     "actions": [
+      [
+       "pose",
+       2.48,
+       0.8,
+       {
+        "nod": -4,
+        "smile": 0.8
+       },
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "size": "wide"
+  },
+  {
+   "name": "small steady",
+   "at": {
+    "line": "l15",
+    "word": 6,
+    "lead": 0.06
+   },
+   "set": "forest_clearing",
+   "camera": [
+    [
+     540,
+     1235.9,
+     5.6
+    ],
+    [
+     540,
+     1234.7,
+     6.0
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "face": -1,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 1.0,
+      "nod": -3,
+      "brow": 0.3
+     },
+     "actions": [
+      [
+       "pose",
+       0.4,
+       0.14,
+       {
+        "eye": 0.0
+       }
+      ],
+      [
+       "pose",
+       0.56,
+       0.16,
+       {
+        "eye": 1.0
+       }
+      ]
+     ]
+    }
+   ],
+   "size": "closeup"
+  },
+  {
+   "name": "card",
+   "at": {
+    "line": "l15",
+    "word": 8,
+    "lead": 0.3
+   },
+   "set": "cosmic",
+   "camera": [
+    [
+     540,
+     1026.7,
+     1.5
+    ],
+    [
+     540,
+     1058.0,
+     1.62
+    ]
+   ],
+   "cast": [
+    {
+     "character": "arjuna",
+     "scale": 2.0,
+     "x": 540,
+     "pose": "stand",
+     "speech": false,
+     "adjust": {
+      "smile": 0.7
+     },
+     "actions": [
+      [
+       "namaste",
+       0.6,
+       1.0,
+       {},
+       "soft"
+      ]
+     ]
+    }
+   ],
+   "verse_card": "l16",
+   "after": [
+    [
+     "bloom",
+     0.0,
+     3.2,
+     540,
+     1100,
+     520,
+     0.14
+    ]
+   ]
+  },
+  {
+   "name": "loop",
+   "at": 61.13333333333333,
+   "loop": true
+  }
+ ]
+}
