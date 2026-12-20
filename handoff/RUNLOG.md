@@ -102,3 +102,4 @@
 - Fix: Dinesh to replace secret ELEVENLABS_API_KEY with the full sk_... key (same ElevenLabs account as "Best Dinesh"); produce.yml then voices s047-s051. Also decide if this old nightly routine should be switched off (new chat's handoff asks for that).
 - 2026-12-20T17:31Z render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered
 - 2026-12-20 23:05 render worker 2: no unrendered READY episodes for me after 100 min wait (all READY already on media) — nothing rendered
+- 2026-12-20 23:19 render worker 3: no unrendered READY episodes after 100 min wait (all READY ids already on media); nothing rendered
