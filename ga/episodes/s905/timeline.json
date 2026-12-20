@@ -1,0 +1,736 @@
+{
+ "duration": 56.22,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He knew how to get in. Nobody taught him how to get out.",
+   "start": 0.12,
+   "end": 4.79,
+   "words": [
+    {
+     "text": "He",
+     "start": 0.12,
+     "end": 0.39
+    },
+    {
+     "text": "knew",
+     "start": 0.39,
+     "end": 0.77
+    },
+    {
+     "text": "how",
+     "start": 0.77,
+     "end": 1.095
+    },
+    {
+     "text": "to",
+     "start": 1.095,
+     "end": 1.365
+    },
+    {
+     "text": "get",
+     "start": 1.365,
+     "end": 1.69
+    },
+    {
+     "text": "in",
+     "start": 1.69,
+     "end": 1.96
+    },
+    {
+     "text": "Nobody",
+     "start": 2.24,
+     "end": 2.73
+    },
+    {
+     "text": "taught",
+     "start": 2.73,
+     "end": 3.22
+    },
+    {
+     "text": "him",
+     "start": 3.22,
+     "end": 3.545
+    },
+    {
+     "text": "how",
+     "start": 3.545,
+     "end": 3.87
+    },
+    {
+     "text": "to",
+     "start": 3.87,
+     "end": 4.14
+    },
+    {
+     "text": "get",
+     "start": 4.14,
+     "end": 4.465
+    },
+    {
+     "text": "out",
+     "start": 4.465,
+     "end": 4.79
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "He was sixteen. Arjuna's son, Abhimanyu.",
+   "start": 5.27,
+   "end": 8.43,
+   "words": [
+    {
+     "text": "He",
+     "start": 5.27,
+     "end": 5.54
+    },
+    {
+     "text": "was",
+     "start": 5.54,
+     "end": 5.865
+    },
+    {
+     "text": "sixteen",
+     "start": 5.865,
+     "end": 6.41
+    },
+    {
+     "text": "Arjuna's",
+     "start": 6.69,
+     "end": 7.29
+    },
+    {
+     "text": "son",
+     "start": 7.29,
+     "end": 7.615
+    },
+    {
+     "text": "Abhimanyu",
+     "start": 7.775,
+     "end": 8.43
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "On the thirteenth day, Drona built a trap.",
+   "start": 8.91,
+   "end": 12.165,
+   "words": [
+    {
+     "text": "On",
+     "start": 8.91,
+     "end": 9.18
+    },
+    {
+     "text": "the",
+     "start": 9.18,
+     "end": 9.505
+    },
+    {
+     "text": "thirteenth",
+     "start": 9.505,
+     "end": 10.215
+    },
+    {
+     "text": "day",
+     "start": 10.215,
+     "end": 10.54
+    },
+    {
+     "text": "Drona",
+     "start": 10.7,
+     "end": 11.135
+    },
+    {
+     "text": "built",
+     "start": 11.135,
+     "end": 11.57
+    },
+    {
+     "text": "a",
+     "start": 11.57,
+     "end": 11.785
+    },
+    {
+     "text": "trap",
+     "start": 11.785,
+     "end": 12.165
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Soldiers in rings. Ring inside ring inside ring.",
+   "start": 12.645,
+   "end": 16.35,
+   "words": [
+    {
+     "text": "Soldiers",
+     "start": 12.645,
+     "end": 13.245
+    },
+    {
+     "text": "in",
+     "start": 13.245,
+     "end": 13.515
+    },
+    {
+     "text": "rings",
+     "start": 13.515,
+     "end": 13.95
+    },
+    {
+     "text": "Ring",
+     "start": 14.23,
+     "end": 14.61
+    },
+    {
+     "text": "inside",
+     "start": 14.61,
+     "end": 15.1
+    },
+    {
+     "text": "ring",
+     "start": 15.1,
+     "end": 15.48
+    },
+    {
+     "text": "inside",
+     "start": 15.48,
+     "end": 15.97
+    },
+    {
+     "text": "ring",
+     "start": 15.97,
+     "end": 16.35
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Only Arjuna could break it. And Arjuna was far away.",
+   "start": 16.83,
+   "end": 20.965,
+   "words": [
+    {
+     "text": "Only",
+     "start": 16.83,
+     "end": 17.21
+    },
+    {
+     "text": "Arjuna",
+     "start": 17.21,
+     "end": 17.7
+    },
+    {
+     "text": "could",
+     "start": 17.7,
+     "end": 18.135
+    },
+    {
+     "text": "break",
+     "start": 18.135,
+     "end": 18.57
+    },
+    {
+     "text": "it",
+     "start": 18.57,
+     "end": 18.84
+    },
+    {
+     "text": "And",
+     "start": 19.12,
+     "end": 19.445
+    },
+    {
+     "text": "Arjuna",
+     "start": 19.445,
+     "end": 19.935
+    },
+    {
+     "text": "was",
+     "start": 19.935,
+     "end": 20.26
+    },
+    {
+     "text": "far",
+     "start": 20.26,
+     "end": 20.585
+    },
+    {
+     "text": "away",
+     "start": 20.585,
+     "end": 20.965
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Believers say Abhimanyu heard the secret in his mother's womb...",
+   "start": 21.445,
+   "end": 25.905,
+   "words": [
+    {
+     "text": "Believers",
+     "start": 21.445,
+     "end": 22.1
+    },
+    {
+     "text": "say",
+     "start": 22.1,
+     "end": 22.425
+    },
+    {
+     "text": "Abhimanyu",
+     "start": 22.425,
+     "end": 23.08
+    },
+    {
+     "text": "heard",
+     "start": 23.08,
+     "end": 23.515
+    },
+    {
+     "text": "the",
+     "start": 23.515,
+     "end": 23.84
+    },
+    {
+     "text": "secret",
+     "start": 23.84,
+     "end": 24.33
+    },
+    {
+     "text": "in",
+     "start": 24.33,
+     "end": 24.6
+    },
+    {
+     "text": "his",
+     "start": 24.6,
+     "end": 24.925
+    },
+    {
+     "text": "mother's",
+     "start": 24.925,
+     "end": 25.525
+    },
+    {
+     "text": "womb",
+     "start": 25.525,
+     "end": 25.905
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "but she fell asleep before the way out.",
+   "start": 26.385,
+   "end": 29.37,
+   "words": [
+    {
+     "text": "but",
+     "start": 26.385,
+     "end": 26.71
+    },
+    {
+     "text": "she",
+     "start": 26.71,
+     "end": 27.035
+    },
+    {
+     "text": "fell",
+     "start": 27.035,
+     "end": 27.415
+    },
+    {
+     "text": "asleep",
+     "start": 27.415,
+     "end": 27.905
+    },
+    {
+     "text": "before",
+     "start": 27.905,
+     "end": 28.395
+    },
+    {
+     "text": "the",
+     "start": 28.395,
+     "end": 28.72
+    },
+    {
+     "text": "way",
+     "start": 28.72,
+     "end": 29.045
+    },
+    {
+     "text": "out",
+     "start": 29.045,
+     "end": 29.37
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He broke through every ring.",
+   "start": 29.85,
+   "end": 31.915,
+   "words": [
+    {
+     "text": "He",
+     "start": 29.85,
+     "end": 30.12
+    },
+    {
+     "text": "broke",
+     "start": 30.12,
+     "end": 30.555
+    },
+    {
+     "text": "through",
+     "start": 30.555,
+     "end": 31.1
+    },
+    {
+     "text": "every",
+     "start": 31.1,
+     "end": 31.535
+    },
+    {
+     "text": "ring",
+     "start": 31.535,
+     "end": 31.915
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Then the wall closed behind him.",
+   "start": 32.395,
+   "end": 34.785,
+   "words": [
+    {
+     "text": "Then",
+     "start": 32.395,
+     "end": 32.775
+    },
+    {
+     "text": "the",
+     "start": 32.775,
+     "end": 33.1
+    },
+    {
+     "text": "wall",
+     "start": 33.1,
+     "end": 33.48
+    },
+    {
+     "text": "closed",
+     "start": 33.48,
+     "end": 33.97
+    },
+    {
+     "text": "behind",
+     "start": 33.97,
+     "end": 34.46
+    },
+    {
+     "text": "him",
+     "start": 34.46,
+     "end": 34.785
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Six great warriors. One boy.",
+   "start": 35.265,
+   "end": 37.555,
+   "words": [
+    {
+     "text": "Six",
+     "start": 35.265,
+     "end": 35.59
+    },
+    {
+     "text": "great",
+     "start": 35.59,
+     "end": 36.025
+    },
+    {
+     "text": "warriors",
+     "start": 36.025,
+     "end": 36.625
+    },
+    {
+     "text": "One",
+     "start": 36.905,
+     "end": 37.23
+    },
+    {
+     "text": "boy",
+     "start": 37.23,
+     "end": 37.555
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "They cut his bow. His horses. His sword.",
+   "start": 38.035,
+   "end": 41.525,
+   "words": [
+    {
+     "text": "They",
+     "start": 38.035,
+     "end": 38.415
+    },
+    {
+     "text": "cut",
+     "start": 38.415,
+     "end": 38.74
+    },
+    {
+     "text": "his",
+     "start": 38.74,
+     "end": 39.065
+    },
+    {
+     "text": "bow",
+     "start": 39.065,
+     "end": 39.39
+    },
+    {
+     "text": "His",
+     "start": 39.67,
+     "end": 39.995
+    },
+    {
+     "text": "horses",
+     "start": 39.995,
+     "end": 40.485
+    },
+    {
+     "text": "His",
+     "start": 40.765,
+     "end": 41.09
+    },
+    {
+     "text": "sword",
+     "start": 41.09,
+     "end": 41.525
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "So he lifted a chariot wheel... and kept fighting.",
+   "start": 42.005,
+   "end": 45.815,
+   "words": [
+    {
+     "text": "So",
+     "start": 42.005,
+     "end": 42.275
+    },
+    {
+     "text": "he",
+     "start": 42.275,
+     "end": 42.545
+    },
+    {
+     "text": "lifted",
+     "start": 42.545,
+     "end": 43.035
+    },
+    {
+     "text": "a",
+     "start": 43.035,
+     "end": 43.25
+    },
+    {
+     "text": "chariot",
+     "start": 43.25,
+     "end": 43.795
+    },
+    {
+     "text": "wheel",
+     "start": 43.795,
+     "end": 44.23
+    },
+    {
+     "text": "and",
+     "start": 44.51,
+     "end": 44.835
+    },
+    {
+     "text": "kept",
+     "start": 44.835,
+     "end": 45.215
+    },
+    {
+     "text": "fighting",
+     "start": 45.215,
+     "end": 45.815
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Not one of them beat him alone.",
+   "start": 46.295,
+   "end": 48.735,
+   "words": [
+    {
+     "text": "Not",
+     "start": 46.295,
+     "end": 46.62
+    },
+    {
+     "text": "one",
+     "start": 46.62,
+     "end": 46.945
+    },
+    {
+     "text": "of",
+     "start": 46.945,
+     "end": 47.215
+    },
+    {
+     "text": "them",
+     "start": 47.215,
+     "end": 47.595
+    },
+    {
+     "text": "beat",
+     "start": 47.595,
+     "end": 47.975
+    },
+    {
+     "text": "him",
+     "start": 47.975,
+     "end": 48.3
+    },
+    {
+     "text": "alone",
+     "start": 48.3,
+     "end": 48.735
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Krishna says: no effort on this path is ever lost.",
+   "start": 49.215,
+   "end": 53.12,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 49.215,
+     "end": 49.76
+    },
+    {
+     "text": "says",
+     "start": 49.76,
+     "end": 50.14
+    },
+    {
+     "text": "no",
+     "start": 50.3,
+     "end": 50.57
+    },
+    {
+     "text": "effort",
+     "start": 50.57,
+     "end": 51.06
+    },
+    {
+     "text": "on",
+     "start": 51.06,
+     "end": 51.33
+    },
+    {
+     "text": "this",
+     "start": 51.33,
+     "end": 51.71
+    },
+    {
+     "text": "path",
+     "start": 51.71,
+     "end": 52.09
+    },
+    {
+     "text": "is",
+     "start": 52.09,
+     "end": 52.36
+    },
+    {
+     "text": "ever",
+     "start": 52.36,
+     "end": 52.74
+    },
+    {
+     "text": "lost",
+     "start": 52.74,
+     "end": 53.12
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "He knew how to get in.",
+   "start": 53.6,
+   "end": 55.44,
+   "words": [
+    {
+     "text": "He",
+     "start": 53.6,
+     "end": 53.87
+    },
+    {
+     "text": "knew",
+     "start": 53.87,
+     "end": 54.25
+    },
+    {
+     "text": "how",
+     "start": 54.25,
+     "end": 54.575
+    },
+    {
+     "text": "to",
+     "start": 54.575,
+     "end": 54.845
+    },
+    {
+     "text": "get",
+     "start": 54.845,
+     "end": 55.17
+    },
+    {
+     "text": "in",
+     "start": 55.17,
+     "end": 55.44
+    }
+   ]
+  }
+ ],
+ "estimated": true
+}

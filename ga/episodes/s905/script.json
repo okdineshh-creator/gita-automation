@@ -1,0 +1,361 @@
+{
+ "id": "s905",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "He Knew How To Get In. Nobody Taught Him How To Get Out.",
+ "story": "Abhimanyu and the Chakravyuha, Drona Parva (Abhimanyu-vadha). Womb-learning is the popular tradition, framed as 'Believers say'. Verse: Gita 2.40.",
+ "verse": {
+  "ref": "2.40",
+  "card": "Herein there is no wasted effort.",
+  "translation": "Annie Besant 1905 (check wording before final)"
+ },
+ "caption_keywords": [
+  "get",
+  "in",
+  "out",
+  "sixteen",
+  "abhimanyu",
+  "drona",
+  "trap",
+  "ring",
+  "arjuna",
+  "far",
+  "womb",
+  "asleep",
+  "broke",
+  "every",
+  "closed",
+  "six",
+  "one",
+  "boy",
+  "bow",
+  "horses",
+  "sword",
+  "wheel",
+  "fighting",
+  "alone",
+  "krishna",
+  "effort",
+  "lost"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He knew how to get in. Nobody taught him how to get out.",
+   "source": "hook: Abhimanyu knew the way in, not out (Drona Parva). Opens: who, and what happened?",
+   "cap": [
+    [
+     "He knew how",
+     0
+    ],
+    [
+     "to get in.",
+     3
+    ],
+    [
+     "Nobody taught him",
+     6
+    ],
+    [
+     "how to get",
+     9
+    ],
+    [
+     "out.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "He was sixteen. Arjuna's son, Abhimanyu.",
+   "source": "Abhimanyu, son of Arjuna and Subhadra, sixteen at his death",
+   "cap": [
+    [
+     "He was sixteen.",
+     0
+    ],
+    [
+     "Arjuna's son,",
+     3
+    ],
+    [
+     "Abhimanyu.",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "On the thirteenth day, Drona built a trap.",
+   "source": "Drona Parva: day 13, the Chakravyuha",
+   "cap": [
+    [
+     "On the thirteenth",
+     0
+    ],
+    [
+     "day,",
+     3
+    ],
+    [
+     "Drona built a",
+     4
+    ],
+    [
+     "trap.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Soldiers in rings. Ring inside ring inside ring.",
+   "source": "the circular array",
+   "cap": [
+    [
+     "Soldiers in rings.",
+     0
+    ],
+    [
+     "Ring inside ring",
+     3
+    ],
+    [
+     "inside ring.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Only Arjuna could break it. And Arjuna was far away.",
+   "source": "Arjuna was drawn away by the Samshaptakas",
+   "cap": [
+    [
+     "Only Arjuna could",
+     0
+    ],
+    [
+     "break it.",
+     3
+    ],
+    [
+     "And Arjuna was",
+     5
+    ],
+    [
+     "far away.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Believers say Abhimanyu heard the secret in his mother's womb...",
+   "source": "popular tradition (not in the critical text), framed as belief",
+   "cap": [
+    [
+     "Believers say Abhimanyu",
+     0
+    ],
+    [
+     "heard the secret",
+     3
+    ],
+    [
+     "in his mother's",
+     6
+    ],
+    [
+     "womb...",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "but she fell asleep before the way out.",
+   "source": "same tradition",
+   "cap": [
+    [
+     "but she fell",
+     0
+    ],
+    [
+     "asleep before the",
+     3
+    ],
+    [
+     "way out.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He broke through every ring.",
+   "source": "Abhimanyu pierces the array",
+   "cap": [
+    [
+     "He broke through",
+     0
+    ],
+    [
+     "every ring.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Then the wall closed behind him.",
+   "source": "Jayadratha holds the breach shut",
+   "cap": [
+    [
+     "Then the wall",
+     0
+    ],
+    [
+     "closed behind him.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Six great warriors. One boy.",
+   "source": "six maharathas attack together",
+   "cap": [
+    [
+     "Six great warriors.",
+     0
+    ],
+    [
+     "One boy.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "They cut his bow. His horses. His sword.",
+   "source": "bow cut from behind, horses and charioteer killed, sword broken",
+   "cap": [
+    [
+     "They cut his",
+     0
+    ],
+    [
+     "bow.",
+     3
+    ],
+    [
+     "His horses.",
+     4
+    ],
+    [
+     "His sword.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "So he lifted a chariot wheel... and kept fighting.",
+   "source": "he fights with a chariot wheel, then a mace",
+   "cap": [
+    [
+     "So he lifted",
+     0
+    ],
+    [
+     "a chariot wheel...",
+     3
+    ],
+    [
+     "and kept fighting.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Not one of them beat him alone.",
+   "source": "they could only defeat him together",
+   "cap": [
+    [
+     "Not one of",
+     0
+    ],
+    [
+     "them beat him",
+     3
+    ],
+    [
+     "alone.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Krishna says: no effort on this path is ever lost.",
+   "source": "Gita 2.40",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "no effort on",
+     2
+    ],
+    [
+     "this path is",
+     5
+    ],
+    [
+     "ever lost.",
+     8
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.40",
+    "en": "Herein there is no wasted effort.",
+    "end_before": "l15"
+   }
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "He knew how to get in.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "He knew how",
+     0
+    ],
+    [
+     "to get in.",
+     3
+    ]
+   ]
+  }
+ ]
+}
