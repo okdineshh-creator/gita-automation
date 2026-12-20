@@ -914,5 +914,24 @@
   "notes": [
    "posted by hand by Dinesh on 19 Dec 2026 (rough preview file), do not post again"
   ]
+ },
+ {
+  "id": "s903",
+  "yt_id": "eBXzq0u3MMs",
+  "state": "scheduled",
+  "slot_ist": "2026-12-21T07:30",
+  "by": "own OAuth, pro account"
+ },
+ {
+  "id": "grey_part",
+  "yt_id": "TlPbZu-QSQ8",
+  "state": "public",
+  "note": "already posted before 20 Dec handoff"
+ },
+ {
+  "id": "rat_bucket",
+  "yt_id": "yWoY2Xq1Gfo",
+  "state": "public",
+  "note": "already posted before 20 Dec handoff"
  }
 ]
