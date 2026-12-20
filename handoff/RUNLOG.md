@@ -100,3 +100,4 @@
 - 2026-12-20 20:15 IST nightly producer: built NOTHING new. N by READY rule = s046, but s046 is posted (manual) and s047-s051 are already built (VOICE_PENDING); rebuilding would overwrite them, and more unvoiced drafts add no value.
 - Wrong: elevenlabs.key still not in borrowedlight41 Drive (0 files). Repo secret ELEVENLABS_API_KEY now exists but holds the key ID, not the key: produce.yml voice.log says "API key ID used as API key - keys start with sk_".
 - Fix: Dinesh to replace secret ELEVENLABS_API_KEY with the full sk_... key (same ElevenLabs account as "Best Dinesh"); produce.yml then voices s047-s051. Also decide if this old nightly routine should be switched off (new chat's handoff asks for that).
+- 2026-12-20T17:31Z render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered
