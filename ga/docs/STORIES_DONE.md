@@ -5,4 +5,4 @@
 - Karna gives away his armor and earrings to Indra (s906, 22 Dec 2026 07:30)
 - Ekalavya and the thumb (s907, 22 Dec 2026 13:00)
 - Bhishma on the bed of arrows (s908, 22 Dec 2026 17:30)
-- Jayadratha and his father's boon (s909, 22 Dec 2026 20:00)
+- Jayadratha and his father's boon (s909, made 21 Dec 2026; upload for 22 Dec 20:00 pending, mp4 on branch media)
