@@ -167,17 +167,17 @@ def fbm(h,w,sc,seed=0,oct=5,ax=1.,warp=0.):
     if warp:
         yy,xx=np.mgrid[0:h,0:w].astype(np.float32); a=cv2.remap(a,xx+warp*(fbm(h,w,3,seed+9,3)-.5)*w,yy+warp*(fbm(h,w,3,seed+17,3)-.5)*h,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     return a
-def sky(h,w,stops,seed=1,cloud=.5,ccol=None,glow=None,brush=.5,stars=0,ax=.35):
+def sky(h,w,stops,seed=1,cloud=.5,ccol=None,glow=None,brush=.5,stars=0,ax=.35,calm=None):
     """stops: [(v0..1 from top,colour)], glow: list of (x,y,r,colour,strength) in 0..1"""
-    import cv2; yy,xx=np.mgrid[0:h,0:w].astype(np.float32); n=fbm(h,w,2.2,seed,6,ax,.10); v=np.clip(yy/h+(n-.5)*.34*cloud,0,1); P=[s[0] for s in stops]; C=np.array([lin(s[1]) for s in stops],np.float32)
+    import cv2; yy,xx=np.mgrid[0:h,0:w].astype(np.float32); n=fbm(h,w,2.2,seed,6,ax,.10); v=np.clip(yy/h+(n-.5)*.34*cloud*(1 if calm is None else np.clip((np.abs(yy/h-calm)-.012)/.20,0,1)),0,1); P=[s[0] for s in stops]; C=np.array([lin(s[1]) for s in stops],np.float32)
     a=np.stack([np.interp(v,P,C[:,i]) for i in range(3)],-1).astype(np.float32)
-    if ccol: m=np.clip((fbm(h,w,3,seed+4,6,ax,.16)-.5)*4,0,1)[...,None]*cloud; a=a*(1-m*.8)+np.array(lin(ccol),np.float32)*m*.8
+    if ccol: m=np.clip((fbm(h,w,3,seed+4,6,ax,.16)-.5)*4,0,1)[...,None]*cloud*(1 if calm is None else np.clip((calm-.03-yy/h)/.10,0,1)[...,None]); a=a*(1-m*.8)+np.array(lin(ccol),np.float32)*m*.8
     for gx,gy,r,c,s in (glow or []): d=np.sqrt((xx/w-gx)**2+((yy/h-gy)*h/w)**2)/r; a+=np.array(lin(c),np.float32)*(s*np.exp(-d*d*2.2)+s*.35*np.exp(-d*1.6))[...,None]
-    if stars:
-        R=np.random.RandomState(seed+3)
-        for _ in range(stars): x,y=R.randint(2,w-3),R.randint(2,h-3); b=R.rand()**6*3+.15; a[y,x]+=b; a[y-1:y+2,x-1:x+2]+=b*.18
     if brush:   # oil-paint strokes: smear along a flowing direction
         ang=fbm(h,w,2.5,seed+30,3)*5.2-1.2; acc=a.copy(); L=int(h/90*brush*2)+2; dx,dy=np.cos(ang),np.sin(ang)*.55; nz=fbm(h,w,150,seed+31,2)[...,None]*.36+.82; b=a*nz; acc[:]=0
         for i in range(-L,L+1): acc+=cv2.remap(b,(xx+dx*i*1.5).astype(np.float32),(yy+dy*i*1.5).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
         a=acc/(2*L+1)
+    if stars:
+        R=np.random.RandomState(seed+3)
+        for _ in range(stars): x,y=R.randint(2,w-3),R.randint(2,h-3); b=R.rand()**6*3+.15; a[y,x]+=b; a[y-1:y+2,x-1:x+2]+=b*.18
     return np.maximum(a,0)

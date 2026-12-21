@@ -24,8 +24,10 @@ def toon(light,dark,L,st=1.,lo=-.25,hi=.85,ns=3.,na=.25,rim=None,rs=0.,rp=4.,idv
         lw=g.n('LayerWeight'); lw.inputs['Blend'].default_value=.5; e2=g.n('Emission'); e2.inputs[0].default_value=(*lin(rim),1); g.ln(g.m('MULTIPLY',g.m('MULTIPLY',g.m('POWER',lw.outputs['Facing'],rp),rs),g.m('ADD',g.m('MULTIPLY',mr.outputs[0],.8),.2)),e2.inputs[1]); ad=g.n('AddShader'); g.ln(sh,ad.inputs[0]); g.ln(e2.outputs[0],ad.inputs[1]); sh=ad.outputs[0]
     import look; look._out(g,sh,idv,fg); return m
 def noshadow(o): o.visible_shadow=False; o.visible_diffuse=False; return o
-def backdrop(a,st=1.,y=30.,w=None,z=0.,lens=40,x=0.):
-    h=y*2*18/lens*1.55; w=h*a.shape[1]/a.shape[0]; return noshadow(plane(w,h,tex_emit(img('sky',a),st),(x,y,z),(math.pi/2,0,0)))
+def backdrop(a,st=1.,y=30.,w=None,z=0.,lens=40,x=0.,haze=None):
+    h=y*2*18/lens*1.55; w=h*a.shape[1]/a.shape[0]; o=dict(FOG)
+    if haze: FOG.update(z0=haze[0],H=haze[1])
+    m=tex_emit(img('sky',a),st,fog=bool(haze)); FOG.update(o); return noshadow(plane(w,h,m,(x,y,z),(math.pi/2,0,0)))
 def arr(me): a=np.empty(len(me.vertices)*3,np.float32); me.vertices.foreach_get('co',a); return a.reshape(-1,3)
 def setarr(me,a): me.vertices.foreach_set('co',a.astype(np.float32).ravel()); me.update()
 def npnoise(p,sc,seed=0,oct=4):
@@ -141,3 +143,61 @@ def jali(x0,z0,x1,z1,s=.115,t=.80):
         z+=s*.87; j+=1
     return H
 def sun(d,st,col,ang=.6): l=bpy.data.lights.new('s','SUN'); l.energy=st; l.color=lin(col); l.angle=math.radians(ang); o=bpy.data.objects.new('s',l); bpy.context.scene.collection.objects.link(o); o.rotation_euler=V(d).to_track_quat('-Z','Y').to_euler(); return o
+
+def cosmos(h,w,seed=1,a='#04050f',b='#1a1450',c='#7a3a7a',ang=.9,stars=900,band=.9):
+    import cv2; yy,xx=np.mgrid[0:h,0:w].astype(np.float32); n=fbm(h,w,3,seed,6,1.,.18); u=(xx/w-.5)*math.cos(ang)*w/h+(yy/h-.5)*math.sin(ang)+(n-.5)*.34; g=np.exp(-(u/.17)**2)*band; d=np.clip((fbm(h,w,5,seed+3,6,1.,.2)-.42)*4,0,1); A=np.array(lin(a),np.float32)[None,None]*np.ones((h,w,1),np.float32)
+    A=A+(np.array(lin(b),np.float32)*(g*(.4+d))[...,None]*1.3+np.array(lin(c),np.float32)*(g**2.2*d*.9)[...,None]); A*=(1-.65*g*np.clip((fbm(h,w,7,seed+8,5,1.,.1)-.5)*5,0,1))[...,None]; R=np.random.RandomState(seed+5); S=np.zeros((h,w,3),np.float32)
+    for _ in range(stars):
+        x,y=R.randint(2,w-3),R.randint(2,h-3)
+        if R.rand()>.35+g[y,x]*.9: continue
+        q=R.rand()**7*4+.25; col=np.array([(1,.95,.85),(.75,.86,1),(1,.8,.6)][R.choice(3,p=[.6,.28,.12])],np.float32); S[y,x]+=q*col; 
+        if q>1.6: S[y-1:y+2,x]+=q*.3*col; S[y,x-1:x+2]+=q*.3*col
+    return A+S+.35*cv2.GaussianBlur(S,(0,0),1.4)
+def earthmap(seed=2,H=512,W=1024):
+    import cv2; n=fbm(H,W,2.6,seed,7,1.,.10); n=(n+np.roll(n[:,::-1],0,1))*.0+n; l=np.clip((n-.53)*14,0,1)[...,None]; y=np.abs(np.linspace(-1,1,H))[:,None,None]; dry=np.clip((fbm(H,W,4,seed+2,5)-.45)*5,0,1)[...,None]; o=np.array(lin('#0a3f8f'),np.float32)*(1-.35*n[...,None])+np.array(lin('#1f8fc0'),np.float32)*np.clip((n-.44)*7,0,1)[...,None]*.6
+    g=np.array(lin('#3a8a3c'),np.float32)*(1-dry)+np.array(lin('#c89a52'),np.float32)*dry; A=o*(1-l)+g*l; ice=np.clip((y-.80)*9,0,1); A=A*(1-ice)+ice*.9; c=np.clip((fbm(H,W,4,seed+7,7,.5,.22)-.50)*6.5,0,1)[...,None]*.92; return A*(1-c)+c*np.array([1,.97,.94],np.float32)
+def globe(r,loc,L,seed=2,st=1.,atm='#58b8ff',ast=2.4,rot=(0,0,0),night=.03,hi=False,ap=3.2):
+    m,g=_newm('earth'); m.cycles.emission_sampling='NONE'; me=bm_(lambda b:bmesh.ops.create_uvsphere(b,u_segments=128,v_segments=64,radius=r,calc_uvs=True)); t=g.n('TexImage'); t.image=img('earth',earthmap_hi(seed) if hi else earthmap(seed)); tc=g.n('TexCoord'); sx=g.n('SeparateXYZ'); g.ln(tc.outputs['Object'],sx.inputs[0]); cm=g.n('CombineXYZ'); g.ln(g.m('ADD',g.m('DIVIDE',g.m('ARCTAN2',sx.outputs[1],sx.outputs[0]),6.28319),.5),cm.inputs[0]); g.ln(g.m('ADD',g.m('DIVIDE',g.m('ARCSINE',g.m('DIVIDE',sx.outputs[2],r)),3.14159),.5),cm.inputs[1]); g.ln(cm.outputs[0],t.inputs[0])
+    geo=g.n('NewGeometry'); vm=g.n('VectorMath',operation='DOT_PRODUCT'); g.ln(geo.outputs['Normal'],vm.inputs[0]); vm.inputs[1].default_value=V(L).normalized(); mr=g.n('MapRange',interpolation_type='SMOOTHSTEP'); g.ln(vm.outputs['Value'],mr.inputs[0]); mr.inputs[1].default_value=-.18; mr.inputs[2].default_value=.75; e=g.n('Emission'); g.ln(t.outputs[0],e.inputs[0]); g.ln(g.m('MULTIPLY',g.m('ADD',mr.outputs[0],night),st),e.inputs[1])
+    
+    if hi: t2_=g.n('TexImage'); t2_.image=img('cities',LIGHTS); g.ln(cm.outputs[0],t2_.inputs[0]); el=g.n('Emission'); g.ln(t2_.outputs[0],el.inputs[0]); g.ln(g.m('MULTIPLY',g.m('SUBTRACT',1.,g.m('MULTIPLY',mr.outputs[0],5.,cl=True)),2.2),el.inputs[1]); ad=g.n('AddShader'); g.ln(e.outputs[0],ad.inputs[0]); g.ln(el.outputs[0],ad.inputs[1]); e=ad
+    lw=g.n('LayerWeight'); lw.inputs['Blend'].default_value=.5; e2=g.n('Emission'); e2.inputs[0].default_value=(*lin(atm),1); g.ln(g.m('MULTIPLY',g.m('MULTIPLY',g.m('POWER',lw.outputs['Facing'],ap),g.m('ADD',mr.outputs[0],.10)),ast),e2.inputs[1]); a=g.n('AddShader'); g.ln(e.outputs[0],a.inputs[0]); g.ln(e2.outputs[0],a.inputs[1]); o=g.n('OutputMaterial'); g.ln(a.outputs[0],o.inputs[0]); q=noshadow(obj(me,m,loc,rot,smooth=True,name='earth'))
+    m2,g=_newm('atm'); m2.cycles.emission_sampling='NONE'; lw=g.n('LayerWeight'); lw.inputs['Blend'].default_value=.5; geo=g.n('NewGeometry'); vm=g.n('VectorMath',operation='DOT_PRODUCT'); g.ln(geo.outputs['Normal'],vm.inputs[0]); vm.inputs[1].default_value=V(L).normalized(); f=g.m('SUBTRACT',1.,lw.outputs['Facing']); e=g.n('Emission'); e.inputs[0].default_value=(*lin(atm),1); x_=g.m('DIVIDE',f,.29); fx=g.m('MULTIPLY',g.m('POWER',g.m('MINIMUM',x_,1.),2.4),g.m('EXPONENT',g.m('MULTIPLY',g.m('MAXIMUM',g.m('SUBTRACT',x_,1.),0.),-2.4))) if hi else g.m('POWER',f,2.6); g.ln(g.m('MULTIPLY',g.m('MULTIPLY',fx,g.m('ADD',g.m('MULTIPLY',vm.outputs['Value'],.8,cl=True),.12)),ast*(.75 if hi else 2.2)),e.inputs[1]); tr=g.n('BsdfTransparent'); a=g.n('AddShader'); g.ln(e.outputs[0],a.inputs[0]); g.ln(tr.outputs[0],a.inputs[1]); bf=g.n('MixShader'); g.ln(geo.outputs['Backfacing'],bf.inputs[0]); g.ln(a.outputs[0],bf.inputs[1]); t2=g.n('BsdfTransparent'); g.ln(t2.outputs[0],bf.inputs[2]); o=g.n('OutputMaterial'); g.ln(bf.outputs[0],o.inputs[0]); noshadow(ball(r*1.045,m2,loc,1,6)); return q
+def pool(col,rad,st=1.,parent=None,loc=(0,0,.01)):
+    """soft pool of light on the ground"""
+    m,g=_newm('pool'); m.cycles.emission_sampling='NONE'; tc=g.n('TexCoord'); ln_=g.n('VectorMath',operation='LENGTH'); g.ln(tc.outputs['Object'],ln_.inputs[0]); v=g.n('Value'); v.outputs[0].default_value=st; q=g.m('DIVIDE',ln_.outputs['Value'],rad); f=g.m('MAXIMUM',g.m('SUBTRACT',g.m('EXPONENT',g.m('MULTIPLY',g.m('MULTIPLY',q,q),-3.2)),.04),0.); e=g.n('Emission'); e.inputs[0].default_value=(*lin(col),1); g.ln(g.m('MULTIPLY',f,v.outputs[0]),e.inputs[1]); tr=g.n('BsdfTransparent'); a=g.n('AddShader'); g.ln(e.outputs[0],a.inputs[0]); g.ln(tr.outputs[0],a.inputs[1]); o=g.n('OutputMaterial'); g.ln(a.outputs[0],o.inputs[0]); return m,(lambda x:setattr(v.outputs[0],'default_value',x))
+def birds(n,seed,m,s=1.):
+    R=random.Random(seed); o=[]
+    for i in range(n): me=bpy.data.meshes.new('bd'); me.from_pydata([(0,-.35,0),(0,.30,0),(-1,0,.2),(1,0,.2)],[],[(0,1,2),(0,3,1)]); o.append((obj(me,m,sc=s*R.uniform(.7,1.2)),R.uniform(-1,1),R.uniform(-1,1),R.uniform(-.5,.5),R.uniform(0,6)))
+    return o
+def flap(bs,c,v,t,sp):
+    for o,a,b,z,p in bs: q=.75*math.sin(t*9+p); me=o.data; me.vertices[2].co.z=q; me.vertices[3].co.z=q; me.update(); o.location=V(c)+V(v)*t+V((a*sp,b*sp,z*sp*.5+.2*math.sin(t*2+p))); o.rotation_euler=(0,0,math.atan2(v[1],v[0])-math.pi/2)
+def mountains(m,pk,ext=70,n=300,seed=3,base=0.,oy=0.):
+    """pk: (x,y,height,radius)"""
+    u,v=np.meshgrid(np.linspace(-1,1,n),np.linspace(-1,1,n),indexing='ij'); X=u*ext; Y=v*ext+oy; Z=np.full_like(X,base-6.); f1=fbm(n,n,6,seed,6)-.5; f2=fbm(n,n,16,seed+1,6)-.5; wx=(fbm(n,n,4,seed+5,4)-.5)*9; wy=(fbm(n,n,4,seed+6,4)-.5)*9
+    for i,(x,y,h,r) in enumerate(pk):
+        dx,dy=X+wx*.55-x,Y+wy*.55-y; d=np.hypot(X-x,Y-y); a=np.arctan2(dy,dx); rg=1-np.abs(np.sin(a*2.5+i*1.3+f1*3.2)); rg2=1-np.abs(np.sin(a*6.+i*2.1+f2*4)); q=np.clip(1-d/r*(1.10-.26*rg-.10*rg2),0,1); z=h*(q**1.32)+(rg*.09+rg2*.045)*h*q*(1-q)*2.2; Z=np.maximum(Z,z+(f1*.16+f2*.10)*h*np.clip(q*(1-q)*3.2,0,1))
+    P=np.stack([X,Y,Z],-1).reshape(-1,3).astype(np.float32); me=bpy.data.meshes.new('mt'); i=np.arange(n*n).reshape(n,n); f=np.stack([i[:-1,:-1],i[1:,:-1],i[1:,1:],i[:-1,1:]],-1).reshape(-1,4); me.vertices.add(len(P)); setarr(me,P); me.loops.add(len(f)*4); me.loops.foreach_set('vertex_index',f.astype(np.int32).ravel()); me.polygons.add(len(f)); me.polygons.foreach_set('loop_start',np.arange(0,len(f)*4,4,dtype=np.int32)); me.update(calc_edges=True); return obj(me,m,name='mount')
+
+def puffmat(col='#fff0d0',dark='#8a4a5a',L=(0,-1,.4),st=1.,a=.6,pw=1.7):
+    """soft-edged smoke puff: solid in the middle, fades out at the rim"""
+    m,g=_newm('puff'); m.cycles.emission_sampling='NONE'; geo=g.n('NewGeometry'); vm=g.n('VectorMath',operation='DOT_PRODUCT'); g.ln(geo.outputs['Normal'],vm.inputs[0]); vm.inputs[1].default_value=V(L).normalized(); mr=g.n('MapRange',interpolation_type='SMOOTHSTEP'); g.ln(vm.outputs['Value'],mr.inputs[0]); mr.inputs[1].default_value=-.7; mr.inputs[2].default_value=.9
+    mx=g.n('MixRGB'); g.ln(mr.outputs[0],mx.inputs[0]); mx.inputs[1].default_value=(*lin(dark),1); mx.inputs[2].default_value=(*lin(col),1); e=g.n('Emission'); g.ln(mx.outputs[0],e.inputs[0]); e.inputs[1].default_value=st
+    lw=g.n('LayerWeight'); lw.inputs['Blend'].default_value=.5; v=g.n('Value'); v.outputs[0].default_value=a; al=g.m('MULTIPLY',g.m('POWER',g.m('SUBTRACT',1.,lw.outputs['Facing']),pw),v.outputs[0],cl=True); al=g.m('MULTIPLY',al,g.m('SUBTRACT',1.,geo.outputs['Backfacing'])); tr=g.n('BsdfTransparent'); q=g.n('MixShader'); g.ln(al,q.inputs[0]); g.ln(tr.outputs[0],q.inputs[1]); g.ln(e.outputs[0],q.inputs[2]); o=g.n('OutputMaterial'); g.ln(q.outputs[0],o.inputs[0]); return m,(lambda x:setattr(v.outputs[0],'default_value',x))
+def puffs(n,m,seed=1,k=4):
+    B=[]
+    for j in range(k): b=ball(1,m,(0,0,0),1,3); A=arr(b.data); setarr(b.data,A*(1+.42*npnoise(A,1.6,seed+j,4))[:,None]); B.append(b.data); bpy.data.objects.remove(b)
+    return [noshadow(obj(B[i%k],None,rot=(i*1.7%6.28,i*2.9%6.28,i*.7%6.28))) for i in range(n)]
+def ground(o):
+    from mathutils.bvhtree import BVHTree
+    bpy.context.view_layer.update(); b=BVHTree.FromObject(o,bpy.context.evaluated_depsgraph_get()); M=o.matrix_world; I=M.inverted()
+    def h(x,y,z0=50):
+        p,n,_,_=b.ray_cast(I@V((x,y,z0)),(I.to_3x3()@V((0,0,-1))).normalized()); return ((M@p),(M.to_3x3()@n).normalized()) if p else (V((x,y,0)),V((0,0,1)))
+    return h
+
+def earthmap_hi(seed=2,H=2048,W=4096):
+    """close view of the Earth: coasts, forests, deserts, snow, swirling cloud bands"""
+    import cv2; y=np.linspace(-1,1,H,dtype=np.float32)[:,None]; w1=fbm(H,W,5,seed+40,4)-.5; w2=fbm(H,W,5,seed+41,4)-.5; yy,xx=np.mgrid[0:H,0:W].astype(np.float32); W_=lambda a,k: cv2.remap(a,xx+w1*W*k,yy+w2*H*k,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+    n=W_(fbm(H,W,9,seed,9,1.,.10),.05); l=np.clip((n-.515)*30,0,1)[...,None]; sh=np.clip((n-.455)*11,0,1)[...,None]; dry=np.clip((W_(fbm(H,W,8,seed+2,7),.04)-.44)*5,0,1)[...,None]; tx=(fbm(H,W,60,seed+5,5)-.5)[...,None]; c_=lambda q: np.array(lin(q),np.float32)
+    o=c_('#06296e')*(1-sh)+c_('#1c8fc4')*sh; g=c_('#2f7a34')*(1-dry)+c_('#c79a5a')*dry; g=g*(1+tx*1.5); mt=np.clip((W_(fbm(H,W,22,seed+9,6),.03)-.56)*9,0,1)[...,None]*l; A=o*(1-l)+g*l; A=A*(1-mt*.7)+c_('#efe6dc')*mt*.7
+    c=np.clip((W_(fbm(H,W,7,seed+7,8,.45,.16),.10)-.50)*5.2,0,1); c=np.maximum(c,np.clip((W_(fbm(H,W,26,seed+17,6,.6,.1),.06)-.58)*8,0,1)*.8)[...,None]; global LIGHTS; R=np.random.RandomState(seed+3); pr=l[...,0]*np.clip((fbm(H,W,16,seed+21,5,1.,.2)-.47)*5,0,1)**1.5; N=420000; px,py=R.randint(2,W-2,N),R.randint(2,H-2,N); k=R.rand(N)<pr[py,px]; L_=np.zeros((H,W),np.float32); np.add.at(L_,(py[k],px[k]),R.rand(k.sum()).astype(np.float32)**4*3+.25); L_=L_+cv2.GaussianBlur(L_,(0,0),1.1)*1.6+cv2.GaussianBlur(L_,(0,0),5)*1.2; LIGHTS=(L_*(1-.85*c[...,0]))[...,None]*c_('#ffbe62'); s_=np.roll(c,(6,10),(0,1)); A=A*(1-.45*s_); return A*(1-c*.94)+c*.94*np.array([1,.97,.94],np.float32)
