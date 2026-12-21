@@ -933,5 +933,37 @@
   "yt_id": "yWoY2Xq1Gfo",
   "state": "public",
   "note": "already posted before 20 Dec handoff"
+ },
+ {
+  "id": "s906",
+  "yt_id": "xd5S-Jdynmo",
+  "state": "scheduled",
+  "slot_ist": "2026-12-22T07:30",
+  "title": "He Cut The Armor Off His Own Skin. And Gave It To His Enemy.",
+  "by": "own OAuth, yt_up.py"
+ },
+ {
+  "id": "s907",
+  "yt_id": "9Xz7vUiGpFE",
+  "state": "scheduled",
+  "slot_ist": "2026-12-22T13:00",
+  "title": "He Cut Off His Own Thumb. For A Teacher Who Never Taught Him.",
+  "by": "own OAuth, yt_up.py"
+ },
+ {
+  "id": "s908",
+  "yt_id": "pVqCcOWcTnc",
+  "state": "scheduled",
+  "slot_ist": "2026-12-22T17:30",
+  "title": "He Lay On A Bed Of Arrows For Fifty-Eight Nights. By Choice.",
+  "by": "own OAuth, yt_up.py"
+ },
+ {
+  "id": "s909",
+  "yt_id": null,
+  "state": "pending_upload",
+  "slot_ist": "2026-12-22T20:00",
+  "title": "His Father's Blessing Was Meant To Save Him. It Killed The Father.",
+  "note": "Mac went offline before upload; mp4 on branch media shorts/s909.mp4"
  }
 ]
