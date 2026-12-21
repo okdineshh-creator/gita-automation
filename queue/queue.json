@@ -980,8 +980,9 @@
     ],
     "ig_caption": "The cab cancelled. The wifi dropped. Someone cut the queue. One small thing, and the evening is gone.\nKrishna described a mind that neither jumps nor sinks.\nSend this to your short-fuse friend (kindly).\n#bhagavadgita #mood #krishna #patience #peaceofmind",
     "sha256": "99998675c81e3a12108aeadbd26c4e66ca29f1d62809c498d3a9343c8d0499c7",
-    "approved": true,
-    "checked": true
+    "approved": false,
+    "checked": true,
+    "hold": "old animation style - Dinesh wants only the s903/s905 style (22 Dec)"
   },
   {
     "id": "s048",
@@ -1004,7 +1005,8 @@
     ],
     "ig_caption": "Wars, scams, floods, and that is before breakfast.\nKrishna made one promise for the times when right seems to be losing.\nSend this to someone who has stopped reading the news.\n#bhagavadgita #hope #krishna #yadayadahidharmasya #faith",
     "sha256": "f1cee611c56775ebd6ac9b5a82b91a562375de267b81438449bd79cc64550d33",
-    "approved": true,
-    "checked": true
+    "approved": false,
+    "checked": true,
+    "hold": "old animation style - Dinesh wants only the s903/s905 style (22 Dec)"
   }
 ]
