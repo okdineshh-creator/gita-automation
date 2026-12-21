@@ -1,0 +1,747 @@
+{
+ "duration": 50.26,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "His father's blessing was meant to save him. It killed the father.",
+   "start": 0,
+   "end": 4.4,
+   "words": [
+    {
+     "text": "His",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "father's",
+     "start": 0.32,
+     "end": 0.72
+    },
+    {
+     "text": "blessing",
+     "start": 0.8,
+     "end": 1.28
+    },
+    {
+     "text": "was",
+     "start": 1.36,
+     "end": 1.52
+    },
+    {
+     "text": "meant",
+     "start": 1.6,
+     "end": 1.76
+    },
+    {
+     "text": "to",
+     "start": 1.84,
+     "end": 2
+    },
+    {
+     "text": "save",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "text": "him",
+     "start": 2.4,
+     "end": 2.64
+    },
+    {
+     "text": "It",
+     "start": 3.12,
+     "end": 3.28
+    },
+    {
+     "text": "killed",
+     "start": 3.44,
+     "end": 3.76
+    },
+    {
+     "text": "the",
+     "start": 3.8,
+     "end": 3.84
+    },
+    {
+     "text": "father",
+     "start": 3.92,
+     "end": 4.4
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Jayadratha sealed the trap that killed Abhimanyu.",
+   "start": 4.88,
+   "end": 7.76,
+   "words": [
+    {
+     "text": "Jayadratha",
+     "start": 4.88,
+     "end": 5.52
+    },
+    {
+     "text": "sealed",
+     "start": 5.68,
+     "end": 6
+    },
+    {
+     "text": "the",
+     "start": 6.04,
+     "end": 6.08
+    },
+    {
+     "text": "trap",
+     "start": 6.16,
+     "end": 6.48
+    },
+    {
+     "text": "that",
+     "start": 6.56,
+     "end": 6.72
+    },
+    {
+     "text": "killed",
+     "start": 6.8,
+     "end": 7.04
+    },
+    {
+     "text": "Abhimanyu",
+     "start": 7.12,
+     "end": 7.76
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Arjuna swore to kill him by sunset. Or walk into fire.",
+   "start": 8.16,
+   "end": 12.4,
+   "words": [
+    {
+     "text": "Arjuna",
+     "start": 8.16,
+     "end": 8.64
+    },
+    {
+     "text": "swore",
+     "start": 8.8,
+     "end": 9.12
+    },
+    {
+     "text": "to",
+     "start": 9.2,
+     "end": 9.28
+    },
+    {
+     "text": "kill",
+     "start": 9.36,
+     "end": 9.52
+    },
+    {
+     "text": "him",
+     "start": 9.6,
+     "end": 9.76
+    },
+    {
+     "text": "by",
+     "start": 9.84,
+     "end": 10
+    },
+    {
+     "text": "sunset",
+     "start": 10.08,
+     "end": 10.8
+    },
+    {
+     "text": "Or",
+     "start": 10.96,
+     "end": 11.2
+    },
+    {
+     "text": "walk",
+     "start": 11.36,
+     "end": 11.6
+    },
+    {
+     "text": "into",
+     "start": 11.72,
+     "end": 11.84
+    },
+    {
+     "text": "fire",
+     "start": 11.92,
+     "end": 12.4
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "But his father had blessed him.",
+   "start": 12.8,
+   "end": 14.76,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.8,
+     "end": 12.88
+    },
+    {
+     "text": "his",
+     "start": 12.96,
+     "end": 13.12
+    },
+    {
+     "text": "father",
+     "start": 13.2,
+     "end": 13.6
+    },
+    {
+     "text": "had",
+     "start": 13.68,
+     "end": 13.84
+    },
+    {
+     "text": "blessed",
+     "start": 13.92,
+     "end": 14.32
+    },
+    {
+     "text": "him",
+     "start": 14.44,
+     "end": 14.76
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Whoever made his head fall to the ground, that man's own head would burst.",
+   "start": 14.96,
+   "end": 19.84,
+   "words": [
+    {
+     "text": "Whoever",
+     "start": 14.96,
+     "end": 15.36
+    },
+    {
+     "text": "made",
+     "start": 15.44,
+     "end": 15.6
+    },
+    {
+     "text": "his",
+     "start": 15.68,
+     "end": 15.84
+    },
+    {
+     "text": "head",
+     "start": 15.96,
+     "end": 16.08
+    },
+    {
+     "text": "fall",
+     "start": 16.16,
+     "end": 16.4
+    },
+    {
+     "text": "to",
+     "start": 16.48,
+     "end": 16.56
+    },
+    {
+     "text": "the",
+     "start": 16.6,
+     "end": 16.64
+    },
+    {
+     "text": "ground",
+     "start": 16.72,
+     "end": 17.44
+    },
+    {
+     "text": "that",
+     "start": 17.52,
+     "end": 17.68
+    },
+    {
+     "text": "man's",
+     "start": 17.76,
+     "end": 18.16
+    },
+    {
+     "text": "own",
+     "start": 18.24,
+     "end": 18.48
+    },
+    {
+     "text": "head",
+     "start": 18.64,
+     "end": 18.8
+    },
+    {
+     "text": "would",
+     "start": 18.92,
+     "end": 19.04
+    },
+    {
+     "text": "burst",
+     "start": 19.12,
+     "end": 19.84
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "All day, the Kauravas hid him. The sun went down.",
+   "start": 20.08,
+   "end": 23.8,
+   "words": [
+    {
+     "text": "All",
+     "start": 20.08,
+     "end": 20.32
+    },
+    {
+     "text": "day",
+     "start": 20.4,
+     "end": 20.8
+    },
+    {
+     "text": "the",
+     "start": 20.84,
+     "end": 20.88
+    },
+    {
+     "text": "Kauravas",
+     "start": 20.96,
+     "end": 21.52
+    },
+    {
+     "text": "hid",
+     "start": 21.6,
+     "end": 21.76
+    },
+    {
+     "text": "him",
+     "start": 21.84,
+     "end": 22.08
+    },
+    {
+     "text": "The",
+     "start": 22.48,
+     "end": 22.56
+    },
+    {
+     "text": "sun",
+     "start": 22.64,
+     "end": 22.88
+    },
+    {
+     "text": "went",
+     "start": 22.96,
+     "end": 23.2
+    },
+    {
+     "text": "down",
+     "start": 23.28,
+     "end": 23.8
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Believers say Krishna covered the sun.",
+   "start": 24,
+   "end": 26.32,
+   "words": [
+    {
+     "text": "Believers",
+     "start": 24,
+     "end": 24.48
+    },
+    {
+     "text": "say",
+     "start": 24.56,
+     "end": 24.8
+    },
+    {
+     "text": "Krishna",
+     "start": 25.04,
+     "end": 25.44
+    },
+    {
+     "text": "covered",
+     "start": 25.52,
+     "end": 25.76
+    },
+    {
+     "text": "the",
+     "start": 25.84,
+     "end": 25.92
+    },
+    {
+     "text": "sun",
+     "start": 26,
+     "end": 26.32
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Jayadratha stepped out to watch Arjuna burn.",
+   "start": 26.72,
+   "end": 29.72,
+   "words": [
+    {
+     "text": "Jayadratha",
+     "start": 26.72,
+     "end": 27.36
+    },
+    {
+     "text": "stepped",
+     "start": 27.48,
+     "end": 27.76
+    },
+    {
+     "text": "out",
+     "start": 27.84,
+     "end": 28.08
+    },
+    {
+     "text": "to",
+     "start": 28.12,
+     "end": 28.16
+    },
+    {
+     "text": "watch",
+     "start": 28.24,
+     "end": 28.48
+    },
+    {
+     "text": "Arjuna",
+     "start": 28.56,
+     "end": 29.04
+    },
+    {
+     "text": "burn",
+     "start": 29.12,
+     "end": 29.72
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Then the sun came back.",
+   "start": 29.92,
+   "end": 31.68,
+   "words": [
+    {
+     "text": "Then",
+     "start": 29.92,
+     "end": 30.16
+    },
+    {
+     "text": "the",
+     "start": 30.4,
+     "end": 30.48
+    },
+    {
+     "text": "sun",
+     "start": 30.56,
+     "end": 30.8
+    },
+    {
+     "text": "came",
+     "start": 30.88,
+     "end": 31.12
+    },
+    {
+     "text": "back",
+     "start": 31.28,
+     "end": 31.68
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "One arrow. The head flew for miles, into his old father's lap.",
+   "start": 31.92,
+   "end": 36.96,
+   "words": [
+    {
+     "text": "One",
+     "start": 31.92,
+     "end": 32.16
+    },
+    {
+     "text": "arrow",
+     "start": 32.24,
+     "end": 32.88
+    },
+    {
+     "text": "The",
+     "start": 33.04,
+     "end": 33.12
+    },
+    {
+     "text": "head",
+     "start": 33.2,
+     "end": 33.44
+    },
+    {
+     "text": "flew",
+     "start": 33.6,
+     "end": 33.92
+    },
+    {
+     "text": "for",
+     "start": 34,
+     "end": 34.08
+    },
+    {
+     "text": "miles",
+     "start": 34.16,
+     "end": 34.88
+    },
+    {
+     "text": "into",
+     "start": 35.04,
+     "end": 35.28
+    },
+    {
+     "text": "his",
+     "start": 35.4,
+     "end": 35.52
+    },
+    {
+     "text": "old",
+     "start": 35.6,
+     "end": 35.84
+    },
+    {
+     "text": "father's",
+     "start": 35.92,
+     "end": 36.4
+    },
+    {
+     "text": "lap",
+     "start": 36.48,
+     "end": 36.96
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "The father stood up. The head rolled to the ground. And his own head burst.",
+   "start": 37.12,
+   "end": 42.16,
+   "words": [
+    {
+     "text": "The",
+     "start": 37.12,
+     "end": 37.2
+    },
+    {
+     "text": "father",
+     "start": 37.28,
+     "end": 37.6
+    },
+    {
+     "text": "stood",
+     "start": 37.68,
+     "end": 37.92
+    },
+    {
+     "text": "up",
+     "start": 38,
+     "end": 38.24
+    },
+    {
+     "text": "The",
+     "start": 38.56,
+     "end": 38.64
+    },
+    {
+     "text": "head",
+     "start": 38.72,
+     "end": 38.96
+    },
+    {
+     "text": "rolled",
+     "start": 39.04,
+     "end": 39.36
+    },
+    {
+     "text": "to",
+     "start": 39.44,
+     "end": 39.52
+    },
+    {
+     "text": "the",
+     "start": 39.56,
+     "end": 39.6
+    },
+    {
+     "text": "ground",
+     "start": 39.68,
+     "end": 40.24
+    },
+    {
+     "text": "And",
+     "start": 40.4,
+     "end": 40.48
+    },
+    {
+     "text": "his",
+     "start": 40.56,
+     "end": 40.8
+    },
+    {
+     "text": "own",
+     "start": 40.88,
+     "end": 41.04
+    },
+    {
+     "text": "head",
+     "start": 41.12,
+     "end": 41.36
+    },
+    {
+     "text": "burst",
+     "start": 41.52,
+     "end": 42.16
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: your own self is your friend, and your own enemy.",
+   "start": 42.32,
+   "end": 46.88,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 42.32,
+     "end": 42.72
+    },
+    {
+     "text": "says",
+     "start": 42.8,
+     "end": 43.2
+    },
+    {
+     "text": "your",
+     "start": 43.44,
+     "end": 43.68
+    },
+    {
+     "text": "own",
+     "start": 43.76,
+     "end": 43.92
+    },
+    {
+     "text": "self",
+     "start": 44.08,
+     "end": 44.4
+    },
+    {
+     "text": "is",
+     "start": 44.48,
+     "end": 44.56
+    },
+    {
+     "text": "your",
+     "start": 44.64,
+     "end": 44.8
+    },
+    {
+     "text": "friend",
+     "start": 44.88,
+     "end": 45.52
+    },
+    {
+     "text": "and",
+     "start": 45.6,
+     "end": 45.68
+    },
+    {
+     "text": "your",
+     "start": 45.76,
+     "end": 45.92
+    },
+    {
+     "text": "own",
+     "start": 46,
+     "end": 46.24
+    },
+    {
+     "text": "enemy",
+     "start": 46.32,
+     "end": 46.88
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "His father's blessing was meant to save him.",
+   "start": 47.04,
+   "end": 49.84,
+   "words": [
+    {
+     "text": "His",
+     "start": 47.04,
+     "end": 47.28
+    },
+    {
+     "text": "father's",
+     "start": 47.36,
+     "end": 47.76
+    },
+    {
+     "text": "blessing",
+     "start": 47.84,
+     "end": 48.32
+    },
+    {
+     "text": "was",
+     "start": 48.4,
+     "end": 48.56
+    },
+    {
+     "text": "meant",
+     "start": 48.64,
+     "end": 48.88
+    },
+    {
+     "text": "to",
+     "start": 48.96,
+     "end": 49.04
+    },
+    {
+     "text": "save",
+     "start": 49.12,
+     "end": 49.36
+    },
+    {
+     "text": "him",
+     "start": 49.44,
+     "end": 49.84
+    }
+   ]
+  }
+ ]
+}

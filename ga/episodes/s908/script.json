@@ -1,0 +1,329 @@
+{
+ "id": "s908",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "He Lay On A Bed Of Arrows For Fifty-Eight Nights. By Choice.",
+ "story": "Bhishma's fall (Bhishma Parva) behind Shikhandi, the bed of arrows, the arrow pillow and the water Arjuna draws from the earth; he waits for the sun's northern course (Anushasana Parva). Verse: Gita 2.22.",
+ "verse": {
+  "ref": "2.22",
+  "card": "As a man, casting off worn-out garments, taketh new ones, so the dweller in the body… entereth into others that are new.",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "arrows",
+  "fifty",
+  "eight",
+  "nights",
+  "choice",
+  "bhishma",
+  "boon",
+  "ten",
+  "days",
+  "shikhandi",
+  "bow",
+  "ground",
+  "pillow",
+  "thirsty",
+  "water",
+  "die",
+  "waiting",
+  "sun",
+  "north",
+  "chose",
+  "worn",
+  "clothes"
+ ],
+ "description": "Nobody could kill Bhishma. So he chose the day himself, and waited on a bed of arrows. #mahabharata #bhishma #bhagavadgita #krishna #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He lay on a bed of arrows for fifty eight nights. By choice.",
+   "source": "hook: Bhishma's bed of arrows",
+   "cap": [
+    [
+     "He lay on",
+     0
+    ],
+    [
+     "a bed of",
+     3
+    ],
+    [
+     "arrows for fifty",
+     6
+    ],
+    [
+     "eight nights.",
+     9
+    ],
+    [
+     "By choice.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Bhishma could die only when he allowed it. His father's boon.",
+   "source": "Shantanu's boon of chosen death",
+   "cap": [
+    [
+     "Bhishma could die",
+     0
+    ],
+    [
+     "only when he",
+     3
+    ],
+    [
+     "allowed it.",
+     6
+    ],
+    [
+     "His father's boon.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "For ten days of war, nobody could bring him down.",
+   "source": "days 1-10",
+   "cap": [
+    [
+     "For ten days",
+     0
+    ],
+    [
+     "of war,",
+     3
+    ],
+    [
+     "nobody could bring",
+     5
+    ],
+    [
+     "him down.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Then Arjuna fought from behind Shikhandi. And Bhishma lowered his bow.",
+   "source": "Bhishma will not fight Shikhandi",
+   "cap": [
+    [
+     "Then Arjuna fought",
+     0
+    ],
+    [
+     "from behind Shikhandi.",
+     3
+    ],
+    [
+     "And Bhishma lowered",
+     6
+    ],
+    [
+     "his bow.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "So many arrows hit him, his body never touched the ground.",
+   "source": "the bed of arrows",
+   "cap": [
+    [
+     "So many arrows",
+     0
+    ],
+    [
+     "hit him,",
+     3
+    ],
+    [
+     "his body never",
+     5
+    ],
+    [
+     "touched the ground.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "His head hung. Arjuna gave him three arrows as a pillow.",
+   "source": "the arrow pillow",
+   "cap": [
+    [
+     "His head hung.",
+     0
+    ],
+    [
+     "Arjuna gave him",
+     3
+    ],
+    [
+     "three arrows as",
+     6
+    ],
+    [
+     "a pillow.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "He was thirsty. Arjuna shot the earth, and water rose.",
+   "source": "water from the earth",
+   "cap": [
+    [
+     "He was thirsty.",
+     0
+    ],
+    [
+     "Arjuna shot the",
+     3
+    ],
+    [
+     "earth,",
+     6
+    ],
+    [
+     "and water rose.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Still, Bhishma would not die.",
+   "source": "he holds on",
+   "cap": [
+    [
+     "Still,",
+     0
+    ],
+    [
+     "Bhishma would",
+     1
+    ],
+    [
+     "not die.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "He was waiting. For the sun to turn north.",
+   "source": "uttarayana",
+   "cap": [
+    [
+     "He was waiting.",
+     0
+    ],
+    [
+     "For the sun",
+     3
+    ],
+    [
+     "to turn north.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Then, on the day he chose, he let go.",
+   "source": "his death",
+   "cap": [
+    [
+     "Then,",
+     0
+    ],
+    [
+     "on the day",
+     1
+    ],
+    [
+     "he chose,",
+     4
+    ],
+    [
+     "he let go.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Krishna says: the soul drops the body like worn out clothes.",
+   "source": "Gita 2.22",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "the soul drops",
+     2
+    ],
+    [
+     "the body like",
+     5
+    ],
+    [
+     "worn out clothes.",
+     8
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.22",
+    "en": "As a man, casting off worn-out garments, taketh new ones, so the dweller in the body… entereth into others that are new.",
+    "end_before": "l12"
+   }
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "He lay on a bed of arrows for fifty eight nights.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "He lay on",
+     0
+    ],
+    [
+     "a bed of",
+     3
+    ],
+    [
+     "arrows for fifty",
+     6
+    ],
+    [
+     "eight nights.",
+     9
+    ]
+   ]
+  }
+ ]
+}

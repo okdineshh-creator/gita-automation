@@ -44,3 +44,13 @@ Build 4 NEW Shorts, voice them, render, and upload them to YouTube as private wi
 
 ## Cost target
 About 40-60k tokens per Short. Do not read build_s903.py whole; grep for the function you need.
+
+## Notes from the 21 Dec 2026 run
+- Script spec -> script.json: `tools/mk_script.py episodes/specs/sNNN.json` (caps + verse_card). Avoid hyphenated words in narration
+  ("fifty eight", "worn out"): el_timeline counts "fifty-eight" as two words and ElevenLabs as one.
+- Voice: the connector result (creative_get_flow_run_status, saved to file) holds `media[0].words` (-> el_words.json) and a
+  `generation_links[0].download_url` that curl can fetch from the cloud shell.
+- New props/sets: build_s906.py (armor, sun_disc, priest, arrow_shot, drops, spear_light, cover, hero), build_s907.py (forest set,
+  dog, clay idol, bow_in), build_s908.py (arrow_bed, spring), build_s909.py (pyre, comet, seated father). Later Shorts can import them.
+- Getting the mp4 to the Mac: device_commit_files refuses a plain stagedPath; SendUserFile the mp4 first and commit by its fileUuid.
+- The folder grant can arrive late: if device_bash says no folder is connected, render first and retry device_bash before giving up.

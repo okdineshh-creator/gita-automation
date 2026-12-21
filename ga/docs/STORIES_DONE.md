@@ -2,3 +2,7 @@
 - Ashwatthama's curse (s903)
 - Abhimanyu and the Chakravyuha (s905)
 - Plus every title on the channel (check uploads list)
+- Karna gives away his armor and earrings to Indra (s906, 22 Dec 2026 07:30)
+- Ekalavya and the thumb (s907, 22 Dec 2026 13:00)
+- Bhishma on the bed of arrows (s908, 22 Dec 2026 17:30)
+- Jayadratha and his father's boon (s909, 22 Dec 2026 20:00)
