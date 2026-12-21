@@ -103,3 +103,4 @@
 - 2026-12-20T17:31Z render worker 1: no unrendered READY episodes after 100 min wait; nothing rendered
 - 2026-12-20 23:05 render worker 2: no unrendered READY episodes for me after 100 min wait (all READY already on media) — nothing rendered
 - 2026-12-20 23:19 render worker 3: no unrendered READY episodes after 100 min wait (all READY ids already on media); nothing rendered
+- 2026-12-21 17:34Z render worker 2: no unrendered READY episodes for me after 100 min wait (all 40 READY already on media); nothing rendered.
