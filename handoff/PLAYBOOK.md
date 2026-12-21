@@ -6,6 +6,16 @@
 3. One run can wait behind the running one (a third dispatch replaces the waiting one). So: dispatch, dispatch again, then top up.
 4. GitHub's cron is unreliable (3 runs on 21 Dec instead of 48). Do not count on it.
 
+## Posting (fixed 22 Dec 2026)
+- poster/yt_own.py on the Mac (launchd, every 5 min) uploads each checked queue item PRIVATE + publishAt with Dinesh's own Google sign-in. YouTube publishes it. The Mac only needs to be awake for a few minutes some time before the slot.
+- It skips titles already on the channel and moves to the next free slot if one is taken. Log: ~/.gita-poster/poster.log
+- Do not upload through Composio: shared daily quota runs out, and the Mac's old key was the wrong type.
+- ALWAYS look at posted.json AND the channel's scheduled videos before giving slot times; other chats schedule there too (s906-s909).
+
+## Pipeline behaviour (fixed 22 Dec 2026)
+- A finished run starts the next one by itself until no built script is left. Pushing a new cues_sNNN.py also starts it, so push that file last.
+- Failed voice stops the run at once. A Short is held only if a spoken line is really wrong or missing (score under 0.6).
+
 ## Voices (the ElevenLabs key must be from the account that has them)
 - Narrator N: dinesh2007 = XDHME09fRHRrwyhbMON6 (since 22 Dec 2026). Old PiugkJEYUcLFTilZkV22 is not in this account.
 - Krishna: m5qndnI7u4OAdXhH0Mr5 (library voice).

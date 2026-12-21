@@ -6,6 +6,8 @@ from pathlib import Path
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30)); SL = ["07:30", "13:00", "17:30", "20:00"]
 q = Path(__file__).resolve().parents[2] / "queue" / "queue.json"
 used = {x["slot_ist"] for x in json.loads(q.read_text())} if q.exists() else set()
+p = q.with_name("posted.json")   # slots of videos scheduled outside the queue
+used |= {x["slot_ist"] for x in json.loads(p.read_text()) if x.get("slot_ist") and x.get("state") in ("scheduled", "pending_upload")} if p.exists() else set()
 now = dt.datetime.now(IST).replace(tzinfo=None) + dt.timedelta(minutes=int(sys.argv[1]) if len(sys.argv) > 1 else 20)
 for d in range(40):
     day = now.date() + dt.timedelta(days=d)

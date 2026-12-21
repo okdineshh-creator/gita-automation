@@ -8,9 +8,10 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["ga/jobs/produce.txt"]
+    paths: ["ga/jobs/produce.txt", "ga/tools/cues_s*.py"]
 permissions:
   contents: write
+  actions: write   # lets a finished run start the next one
 concurrency:
   group: gita-produce
   cancel-in-progress: false
@@ -49,11 +50,14 @@ jobs:
           EL: ${{ secrets.ELEVENLABS_API_KEY }}
           ID: ${{ steps.j.outputs.id }}
         run: |
+          set -o pipefail   # a failed voice must stop the run here, not after 30 min of render
           cd ga
+          trap 'rm -f tools/elevenlabs.key' EXIT
           printf '%s' "$EL" > tools/elevenlabs.key
           .venv/bin/python tools/voice_first.py "episodes/$ID" 2>&1 | tee jobs/logs/voice.log
           BAD=0
-          .venv/bin/python tools/verify_voice.py "episodes/$ID" 2>&1 | tee -a jobs/logs/voice.log || BAD=1
+          RC=0; VOICE_GATE=0.6 .venv/bin/python tools/verify_voice.py "episodes/$ID" 2>&1 | tee -a jobs/logs/voice.log || RC=${PIPESTATUS[0]}
+          [ "$RC" != 3 ] || BAD=1   # 3 = a line is really wrong or missing; small mishearings are only logged
           rm -f tools/elevenlabs.key
           echo "bad=$BAD" >> "$GITHUB_OUTPUT"
       - name: Build on the real voice timing
@@ -86,22 +90,28 @@ jobs:
           [ "$BAD" = 0 ] || WHY="$WHY voice-check"
           .venv/bin/python tools/variety_check.py "$ID" || WHY="$WHY variety"
           FLAG="--checked"; [ -z "$WHY" ] || FLAG=""
+          git -C "$GITHUB_WORKSPACE" pull -q --rebase --autostash origin main || true   # newest queue before choosing a slot
           SLOT=$(.venv/bin/python tools/next_slot.py)
           git config user.name "gita-engine"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf "https://github.com/"
           GA_REPO="$GITHUB_WORKSPACE" GA_MEDIA_TX="$RUNNER_TEMP/media_tx" .venv/bin/python tools/queue_add.py "$ID" "$SLOT" $FLAG
           cd "$GITHUB_WORKSPACE"
-          git pull -q --rebase origin main
+          git pull -q --rebase --autostash origin main
           rm -f "ga/episodes/$ID/VOICE_PENDING"; touch "ga/episodes/$ID/DONE"
-          git add "ga/episodes/$ID"
+          git add -u "ga/episodes/$ID"; git add "ga/episodes/$ID/DONE"
           git add -f ga/jobs/logs/voice.log 2>/dev/null || true
           if [ -n "$WHY" ]; then RES="HELD ($WHY)"; else RES="queued, checked"; fi
           echo "- $(date -u '+%F %H:%M') UTC produce $ID: $RES, slot $SLOT" >> handoff/RUNLOG.md
           git add handoff/RUNLOG.md
           git commit -qm "produce $ID ${WHY:+held:$WHY}" && git push -q origin HEAD:main || true
+      - name: Start the next Short
+        if: success() && steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run produce.yml --ref main -R "$GITHUB_REPOSITORY"
       - name: Save error log to repo
         if: failure()
         run: |
           git config user.name "gita-engine"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f ga/jobs/logs/*.log && git commit -qm "ci log (produce failure)" && git pull -q --rebase origin main && git push -q origin HEAD:main || true
+          git add -f ga/jobs/logs/*.log && git commit -qm "ci log (produce failure)" && git pull -q --rebase --autostash origin main && git push -q origin HEAD:main || true

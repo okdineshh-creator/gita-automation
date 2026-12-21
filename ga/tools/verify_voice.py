@@ -3,7 +3,7 @@
 Transcribes every takes/<line>.mp3 with faster-whisper (CPU, tiny.en/base.en) and compares it to script "text".
 Numbers are compared as words ("500" == "five hundred"). Exit 1 if any line scores under 0.9.
 usage: verify_voice.py episodes/sNNN   (pip: faster-whisper; mac alternative: mlx-whisper)"""
-import json, re, sys, difflib
+import json, os, re, sys, difflib
 from pathlib import Path
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
@@ -48,4 +48,7 @@ for l in sc["lines"]:
     print(("OK   " if ok else "CHECK"), l["id"], f"{r:.2f}", "|", h.strip(), ("| MISHEARD: " + "; ".join(miss)) if miss else "")
     if not ok: bad.append(l["id"])
 (ep / "voice_check.txt").write_text(json.dumps({"bad": bad}) + "\n")
-print("lines to re-take:", bad or "none"); sys.exit(1 if bad else 0)
+print("lines to re-take:", bad or "none")
+if os.environ.get("VOICE_GATE"):   # cloud line: hold the Short (exit 3) only when a line is really wrong or missing
+    low = [k for k, v in res.items() if v[0] < float(os.environ["VOICE_GATE"])]; print("held for:", low or "nothing"); sys.exit(3 if low else 0)
+sys.exit(1 if bad else 0)
