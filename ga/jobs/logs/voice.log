@@ -1,5 +1,5 @@
-HTTP 400 l01 b'{"detail":{"type":"authentication_error","code":"invalid_api_key","message":"API key ID used as API key - only valid API keys can be used. API keys start with \'sk_\' and are shown when the key is created or rotated.","status":"api_key_id_used_as_api_key","request_id":"b3823264b85d3e0be612b1d279ae56e6'
-TTS failed l01: 400
+HTTP 401 l01 b'{"detail":{"type":"authentication_error","code":"unauthorized","message":"Invalid API key","status":"invalid_api_key","request_id":"b127b8e58ab9fc21b8da281596cc292c"}}'
+TTS failed l01: 401
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 Traceback (most recent call last):
   File "/home/runner/work/gita-automation/gita-automation/ga/tools/verify_voice.py", line 26, in transcribe
