@@ -1,0 +1,53 @@
+# Test lab for the 3D version of the story style. Renders in 20 slices, joins them, puts the picture on branch lab-3d-out. Posts nothing.
+name: lab3d
+on:
+  push:
+    branches: [lab-3d]
+permissions:
+  contents: write
+concurrency:
+  group: lab3d
+  cancel-in-progress: true
+jobs:
+  slice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: lab3d/requirements.txt
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libgl1 libegl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0 libgomp1 > /dev/null
+          pip install -q -r lab3d/requirements.txt
+          cd lab3d && gcc -O3 -march=native -ffast-math -fopenmp -shared -fPIC sdf.c -o sdf.so -lm
+          read W H S A B < job.txt
+          python chunk.py ${{ matrix.i }} 20 $W $H $S $A $B "$RUNNER_TEMP/s$(printf %02d ${{ matrix.i }}).mp4" 2>&1 | grep -E "FRAME|DONE|Error|error|File|line" | awk 'NR%8==1 || !/FRAME/'
+          test "${PIPESTATUS[0]}" = 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s${{ matrix.i }}
+          path: ${{ runner.temp }}/s*.mp4
+          if-no-files-found: ignore
+          retention-days: 3
+  join:
+    needs: slice
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          merge-multiple: true
+      - run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          ls parts/*.mp4 | sort | sed "s/^/file '/;s/$/'/" > list.txt
+          mkdir out && ffmpeg -v error -f concat -safe 0 -i list.txt -c copy out/picture.mp4 && ls -la out && cp lab3d/job.txt out/
+          cd out && git init -q -b lab-3d-out && git config user.name bot && git config user.email bot@gita-automation && echo "${{ github.sha }}" > sha.txt && git add -A && git commit -qm "lab picture ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" lab-3d-out
