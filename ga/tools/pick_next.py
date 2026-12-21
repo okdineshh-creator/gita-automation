@@ -8,7 +8,7 @@ R = Path(__file__).resolve().parents[2]
 HORIZON = int(os.environ.get("QUEUE_HORIZON", "12"))
 posted = json.loads((R / "queue/posted.json").read_text()); queue = json.loads((R / "queue/queue.json").read_text())
 done = {p["id"] for p in posted}; qids = {q["id"] for q in queue}
-floor = max(done) if done else "s000"
+floor = max([i for i in done if i[:2] == "s0"], default="s000")
 skip = set((R / "ga/jobs/skip.txt").read_text().split()) if (R / "ga/jobs/skip.txt").exists() else set()
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30)); now = dt.datetime.now(IST)
 def ready(q):
