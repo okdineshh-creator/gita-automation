@@ -12,7 +12,7 @@ Read first (once): plan/SERIES_PLAN.md row for your id (at /home/claude/gita/pla
 
 ## Steps
 1. ENGLISH RECIPE (from s033, Dinesh 9 Dec 2026). episodes/sNNN/script.json, same keys as episodes/s033/script.json (copy it as the
-   template) incl. "lang": "en" and "voices": {"N": "PiugkJEYUcLFTilZkV22" (Dinesh (English), his own cloned voice),
+   template) incl. "lang": "en" and "voices": {"N": "XDHME09fRHRrwyhbMON6" (Dinesh (English), his own cloned voice),
    "krishna": "m5qndnI7u4OAdXhH0Mr5", "arjuna": "3Wxdd5OOkNks1q9m8yFK"}. EVERY line is English: narrator "N" speaks about the
    viewer's life; Krishna/Arjuna lines are ONLY faithful plain-English paraphrases of the cited verses (field "source"): keep the
    verse's own nouns and verbs (e.g. 9.26 says "water", not "a little water"; "offering", not "gift"); never put the modern

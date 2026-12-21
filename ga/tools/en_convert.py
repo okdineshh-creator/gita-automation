@@ -16,7 +16,7 @@ English word index = position among whitespace tokens of "text" (after "…" -> 
 import json, re, shutil, sys, unicodedata
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-VOICES = {"N": "PiugkJEYUcLFTilZkV22", "krishna": "m5qndnI7u4OAdXhH0Mr5", "arjuna": "3Wxdd5OOkNks1q9m8yFK"}
+VOICES = {"N": "XDHME09fRHRrwyhbMON6", "krishna": "m5qndnI7u4OAdXhH0Mr5", "arjuna": "3Wxdd5OOkNks1q9m8yFK"}
 CONNECT = {"a", "an", "and", "the", "to", "of", "your", "so", "but", "what", "that", "in", "with", "for", "on", "my", "his",
            "her", "their", "our", "is", "was", "are", "at", "by", "or", "if", "as", "from", "who", "whoever", "this", "its", "it's"}
 R_AT = re.compile(r'\bat\(\s*"(l\d\d)"\s*,\s*(\d+)')
