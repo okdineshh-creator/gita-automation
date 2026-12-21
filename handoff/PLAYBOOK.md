@@ -3,7 +3,8 @@ Every Short must be in the s903 / s905 style (Ashwatthama, Abhimanyu "He knew ho
 painted sky, epic story hook. NEVER make or post the old silhouette cut-out style.
 s047-s051 are old style: on hold, do not render, queue or post them.
 The GitHub produce.yml line below (build_sNNN.py + ga engine) makes the OLD style. Do not use it for new Shorts unless it has been moved to the new engine.
-New-style finished Shorts: put the mp4 on branch media and add a queue item (approved + checked); poster/yt_own.py schedules it.
+How new Shorts are made: the daily Claude task "Gita daily: build 4 Shorts" (07:12 IST) on branch story-kit, method ga/docs/DAILY_BATCH.md, model Short ga/tools/build_s905.py. Do not start a second batch by hand for a day it covers.
+New-style finished Shorts that could not be uploaded: put the mp4 on branch media and add a queue item (approved + checked); poster/yt_own.py schedules it.
 
 # PLAYBOOK - Gita Shorts production (read this first, skip rediscovery)
 
