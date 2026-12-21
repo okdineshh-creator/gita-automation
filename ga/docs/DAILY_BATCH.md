@@ -54,3 +54,9 @@ About 40-60k tokens per Short. Do not read build_s903.py whole; grep for the fun
   dog, clay idol, bow_in), build_s908.py (arrow_bed, spring), build_s909.py (pyre, comet, seated father). Later Shorts can import them.
 - Getting the mp4 to the Mac: device_commit_files refuses a plain stagedPath; SendUserFile the mp4 first and commit by its fileUuid.
 - The folder grant can arrive late: if device_bash says no folder is connected, render first and retry device_bash before giving up.
+
+## 22 Dec 2026: this is now THE engine
+- `main` holds only this story style. Keep working on branch `story-kit` as before; `.github/workflows/sync-main.yml` copies each push to `main`.
+- If the Mac is offline at upload time: put the mp4 on branch `media` and add an approved + checked item (with sha256) to `queue/queue.json`
+  on main. `poster/yt_own.py` on the Mac then schedules it by itself. Do not ALSO upload it with yt_up.py.
+- The old cut-out style lives only on branch `archive/old-style`. Never build from it.

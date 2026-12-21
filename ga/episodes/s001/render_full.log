@@ -1,6 +1,0 @@
-22 shots, 4 to render, 18 reused
-shot 20 card b                         88 fr 0.608s/fr black=0 pops=0 still=0
-shot 19 card a                        176 fr 0.607s/fr black=0 pops=0 still=0
-shot 22 loop                           84 fr 0.775s/fr black=0 pops=1 still=0  <-- CHECK
-shot 21 card c                        250 fr 0.61s/fr black=0 pops=0 still=0
-joined -> /home/claude/ga/episodes/s001/picture3.mp4 | shots needing a look: [22]

@@ -1,2 +1,0 @@
-    I:         -14.7 LUFS
-    Peak:       -0.9 dBFS

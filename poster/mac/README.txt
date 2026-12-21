@@ -1,9 +1,6 @@
-Mac poster for BhagavadGita Chronicles (no AI tokens, no stored videos)
-- install.sh      one-time setup (python env, Keychain key, launchd job every 5 min)
-- mac_run.sh      what launchd runs; refreshes post.py from the repo, reads queue/queue.json from GitHub
-- state lives in ~/.gita-poster/state/posted.json (a few KB). Videos are streamed from the 'media' branch into
-  Composio storage in memory and are never written to disk.
-Stop:      launchctl bootout gui/$(id -u)/com.gita.poster
-Remove:    stop it, then rm -rf ~/.gita-poster ~/Library/LaunchAgents/com.gita.poster.plist
-           and  security delete-generic-password -a "$USER" -s gita-composio
-Only items with approved=true and checked=true in queue/queue.json are ever posted.
+Mac poster for BhagavadGita Chronicles (no AI tokens, no Composio key, no stored videos)
+- install.sh   one-time setup (python env, launchd job every 5 min). Needs the Google sign-in at ~/.gita_yt/token.json
+- mac_run.sh   what launchd runs; refreshes yt_own.py from the repo, then runs it
+- Reads queue/queue.json from GitHub and schedules approved + checked Shorts on YouTube. State: ~/.gita-poster/state/yt_own.json
+Log:   ~/.gita-poster/poster.log
+Stop:  launchctl bootout gui/$(id -u)/com.gita.poster

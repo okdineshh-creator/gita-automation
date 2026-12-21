@@ -1,24 +1,30 @@
-# Zero-token production line. Every 30 minutes: if the queue holds fewer than 12 ready Shorts, take the next built episode
-# (script.json + build_sNNN.py + cues_sNNN.py) and run voice -> build -> render -> QC -> queue. No Claude is involved.
-# Needs repo secret ELEVENLABS_API_KEY. Held (not posted) when the voice check or QC or the variety check fails.
+# Cloud builder for ONE Short in the story style (s903/s905). Started by hand only, so it can never clash with the daily batch.
+# Needs ga/episodes/sNNN/script.json and ga/tools/build_sNNN.py on main.
+#   test = build + pictures + small render, no voice, no credits, nothing queued
+#   full = voice (about 800 credits) -> render -> QC -> queue; the Mac poster then schedules it on YouTube
 name: produce
 on:
-  schedule:
-    - cron: "17,47 * * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["ga/jobs/produce.txt", "ga/tools/cues_s*.py"]
+    inputs:
+      id:
+        description: "Episode id, e.g. s910"
+        required: true
+      mode:
+        type: choice
+        options: [test, full]
+        default: test
 permissions:
   contents: write
-  actions: write   # lets a finished run start the next one
 concurrency:
   group: gita-produce
   cancel-in-progress: false
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 180
+    env:
+      ID: ${{ inputs.id }}
+      MODE: ${{ inputs.mode }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,92 +32,60 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Pick next episode
-        id: j
-        run: python3 ga/tools/pick_next.py | tee -a "$GITHUB_OUTPUT"
-      - name: Check secret (quiet skip until the key is added)
-        id: k
-        if: steps.j.outputs.id != ''
-        env:
-          EL: ${{ secrets.ELEVENLABS_API_KEY }}
+      - name: Check the job
         run: |
-          if [ -n "$EL" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ok=0" >> "$GITHUB_OUTPUT"; echo "::warning::ELEVENLABS_API_KEY secret not set yet - nothing produced"; fi
+          [[ "$ID" =~ ^s9[0-9]{2}$ ]] || { echo "::error::story Shorts are s9NN; the old style is archived"; exit 1; }
+          [ -f "ga/episodes/$ID/script.json" ] && [ -f "ga/tools/build_$ID.py" ] || { echo "::error::script.json or build_$ID.py is missing"; exit 1; }
+          if [ "$MODE" = full ]; then python3 ga/tools/story_meta.py "ga/episodes/$ID" --check-new; fi
       - name: Setup engine
-        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
         run: |
-          mkdir -p ga/jobs/logs
-          sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libegl1 libfontconfig1 libglib2.0-0 ffmpeg > ga/jobs/logs/apt.log 2>&1 || true
-          set -o pipefail
-          bash -x ga/tools/setup_session.sh 2>&1 | tee ga/jobs/logs/setup.log
-      - name: Voice and word check
-        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
-        id: v
+          sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libegl1 libfontconfig1 libglib2.0-0 ffmpeg > /dev/null
+          bash ga/tools/setup_session.sh
+      - name: Voice (stops here if it fails)
+        if: env.MODE == 'full'
         env:
           EL: ${{ secrets.ELEVENLABS_API_KEY }}
-          ID: ${{ steps.j.outputs.id }}
-        run: |
-          set -o pipefail   # a failed voice must stop the run here, not after 30 min of render
-          cd ga
-          trap 'rm -f tools/elevenlabs.key' EXIT
-          printf '%s' "$EL" > tools/elevenlabs.key
-          .venv/bin/python tools/voice_first.py "episodes/$ID" 2>&1 | tee jobs/logs/voice.log
-          BAD=0
-          RC=0; VOICE_GATE=0.6 .venv/bin/python tools/verify_voice.py "episodes/$ID" 2>&1 | tee -a jobs/logs/voice.log || RC=${PIPESTATUS[0]}
-          [ "$RC" != 3 ] || BAD=1   # 3 = a line is really wrong or missing; small mishearings are only logged
-          rm -f tools/elevenlabs.key
-          echo "bad=$BAD" >> "$GITHUB_OUTPUT"
-      - name: Build on the real voice timing
-        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
-        env:
-          ID: ${{ steps.j.outputs.id }}
         run: |
           cd ga
-          .venv/bin/python "tools/build_$ID.py"
-          .venv/bin/python tools/card_fix.py "$ID" || true
-          .venv/bin/python tools/short_shots.py "$ID"
-          .venv/bin/python "tools/cues_$ID.py"
-      - name: Render and finish
-        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
-        env:
-          ID: ${{ steps.j.outputs.id }}
+          .venv/bin/python tools/voice_story.py "episodes/$ID"
+          .venv/bin/python tools/el_timeline.py "episodes/$ID"
+      - name: Build, render, finish
         run: |
-          cd ga
-          timeout -k 30 12000 bash tools/finish_ep.sh "$ID" || { tail -n 40 "episodes/$ID/render_full.log" "episodes/$ID/finish.log" 2>/dev/null; exit 1; }
-      - name: QC, variety, ship
-        if: steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
+          cd ga; E="episodes/$ID"; mkdir -p "$E/out"
+          [ -f "$E/timeline.json" ] || .venv/bin/python tools/est_timeline.py "$E"
+          .venv/bin/python "tools/build_$ID.py" "$E" --contact
+          .venv/bin/python "tools/build_$ID.py" "$E" --cues
+          D=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['duration'])" "$E/timeline.json")
+          .venv/bin/python tools/sfx.py "$E/sfx_cues.json" "$E/sfx_master.wav" --duration "$D"
+          if [ "$MODE" = full ]; then
+            .venv/bin/python "tools/build_$ID.py" "$E" --fps 30 --jobs 4 --out "$E/picture.mp4"
+            .venv/bin/python tools/finish25.py "$E" --pic picture.mp4 --voice voice.wav --name "${ID}_post.mp4"
+          else
+            .venv/bin/python "tools/build_$ID.py" "$E" --fps 10 --scale 0.25 --jobs 4 --out "$E/picture.mp4"
+            .venv/bin/python tools/finish25.py "$E" --pic picture.mp4 --name "${ID}_test.mp4"
+          fi
+      - name: Keep the preview for 7 days
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.id }}-${{ inputs.mode }}
+          path: |
+            ga/episodes/${{ inputs.id }}/contact.png
+            ga/episodes/${{ inputs.id }}/out/*.mp4
+          retention-days: 7
+      - name: QC and queue
+        if: env.MODE == 'full'
         env:
-          ID: ${{ steps.j.outputs.id }}
-          BAD: ${{ steps.v.outputs.bad }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          cd ga
-          WHY=""
-          .venv/bin/python tools/qc_gate.py "$ID" || WHY="$WHY qc"
-          [ "$BAD" = 0 ] || WHY="$WHY voice-check"
-          .venv/bin/python tools/variety_check.py "$ID" || WHY="$WHY variety"
-          FLAG="--checked"; [ -z "$WHY" ] || FLAG=""
-          git -C "$GITHUB_WORKSPACE" pull -q --rebase --autostash origin main || true   # newest queue before choosing a slot
-          SLOT=$(.venv/bin/python tools/next_slot.py)
-          git config user.name "gita-engine"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cd ga; FLAG="--checked"
+          .venv/bin/python tools/qc_story.py "episodes/$ID" || FLAG=""     # QC fail = queued but HELD, never posted
+          python3 tools/story_meta.py "episodes/$ID"
+          git config --global user.name "gita-engine"; git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --global url."https://x-access-token:${GH_TOKEN}@github.com/".insteadOf "https://github.com/"
-          GA_REPO="$GITHUB_WORKSPACE" GA_MEDIA_TX="$RUNNER_TEMP/media_tx" .venv/bin/python tools/queue_add.py "$ID" "$SLOT" $FLAG
+          git -C "$GITHUB_WORKSPACE" pull -q --rebase --autostash origin main
+          SLOT=$(python3 tools/next_slot.py)
+          GA_REPO="$GITHUB_WORKSPACE" GA_MEDIA_TX="$RUNNER_TEMP/media_tx" python3 tools/queue_add.py "$ID" "$SLOT" $FLAG
           cd "$GITHUB_WORKSPACE"
-          git pull -q --rebase --autostash origin main
-          rm -f "ga/episodes/$ID/VOICE_PENDING"; touch "ga/episodes/$ID/DONE"
-          git add -u "ga/episodes/$ID"; git add "ga/episodes/$ID/DONE"
-          git add -f ga/jobs/logs/voice.log 2>/dev/null || true
-          if [ -n "$WHY" ]; then RES="HELD ($WHY)"; else RES="queued, checked"; fi
-          echo "- $(date -u '+%F %H:%M') UTC produce $ID: $RES, slot $SLOT" >> handoff/RUNLOG.md
-          git add handoff/RUNLOG.md
-          git commit -qm "produce $ID ${WHY:+held:$WHY}" && git push -q origin HEAD:main || true
-      - name: Start the next Short
-        if: success() && steps.j.outputs.id != '' && steps.k.outputs.ok == '1'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run produce.yml --ref main -R "$GITHUB_REPOSITORY"
-      - name: Save error log to repo
-        if: failure()
-        run: |
-          git config user.name "gita-engine"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f ga/jobs/logs/*.log && git commit -qm "ci log (produce failure)" && git pull -q --rebase --autostash origin main && git push -q origin HEAD:main || true
+          git add "ga/episodes/$ID"/{timeline,el_words,sfx_cues,shots_v4,meta}.json "ga/episodes/$ID/contact.png"
+          echo "- $(date -u '+%F %H:%M') UTC produce $ID: ${FLAG:-HELD (QC)}, slot $SLOT" >> handoff/RUNLOG.md; git add handoff/RUNLOG.md
+          git commit -qm "produce $ID ${FLAG:-held}"; git pull -q --rebase --autostash origin main; git push -q origin HEAD:main

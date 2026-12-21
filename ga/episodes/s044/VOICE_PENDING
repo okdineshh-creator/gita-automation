@@ -1,4 +1,0 @@
-ElevenLabs quota ran out (31 credits left) during voice_first on 10 Dec night: takes l01-l09 recorded, l10-l13 missing.
-timeline.json is a DRAFT (timeline_draft.py), sfx_master.wav was mixed on it. Not READY.
-To finish: .venv/bin/python tools/voice_first.py episodes/s044 (records only l10-l13), tools/verify_voice.py episodes/s044,
-then tools/build_s044.py, tools/short_shots.py s044, stills check, tools/cues_s044.py, rm VOICE_PENDING, touch READY.

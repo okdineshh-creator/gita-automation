@@ -1,0 +1,22 @@
+# The daily batch works on branch story-kit. This copies each push there into main, so main always has the newest engine and stories.
+name: sync-main
+on:
+  push:
+    branches: [story-kit]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-main
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: |
+          git config user.name "gita-engine"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit origin/story-kit || { echo "::error::story-kit and main changed the same lines; merge by hand"; exit 1; }
+          git push origin HEAD:main || { git pull --no-rebase --no-edit origin main && git push origin HEAD:main; }

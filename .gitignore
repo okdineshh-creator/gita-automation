@@ -11,8 +11,7 @@ __pycache__/
 poster/.yt_oauth.json
 poster/.yt_client_secret.json
 poster/.yt_*.json
-ga/episodes/s905/out/
-ga/episodes/s906/out/
-ga/episodes/s907/out/
-ga/episodes/s908/out/
-ga/episodes/s909/out/
+
+# rendered output
+ga/episodes/*/out/
+ga/jobs/logs/

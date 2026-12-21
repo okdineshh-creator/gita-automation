@@ -1,15 +1,23 @@
-# gita-automation (private)
+# gita-automation
 
-Posting engine for BhagavadGita Chronicles (YouTube + Instagram).
+The engine behind the YouTube channel BhagavadGita Chronicles: animated Mahabharata and Gita story Shorts.
 
-- `queue/queue.json` — items to post (filled by the main chat). Only items with `"approved": true` AND `"checked": true` are ever posted.
-- `queue/posted.json` — log of what was posted (never edit by hand unless fixing a mistake).
-- Live posting now: Claude scheduled tasks via Composio MCP (see plan/POST_TASK_PROMPT.md in the main chat).
-- `poster/post.py` + `.github/workflows/post.yml` — GitHub Actions poster, DORMANT until the `COMPOSIO_API_KEY` secret exists.
+**Style:** big outlined characters with glowing eyes, painted skies, a story hook in line 1, one Gita verse at the end.
+Model Shorts: `s903` (Ashwatthama) and `s905` (Abhimanyu).
 
-Queue item:
-```json
-{"id": "g0012", "slot_ist": "2026-12-08T07:30", "drive_file_id": "<okdineshh Drive file id>",
- "yt_title": "...", "yt_description": "...", "yt_tags": ["BhagavadGita", "Gita"],
- "ig_caption": "...", "approved": true, "checked": true, "sha256": "optional"}
-```
+| Where | What |
+|---|---|
+| `ga/docs/DAILY_BATCH.md` | How a Short is made. Read this first |
+| `ga/docs/STORIES_DONE.md` | Stories already used. Never repeat one |
+| `ga/tools/p25*.py`, `well25.py` | The drawing engine: characters, sets, light, camera |
+| `ga/tools/build_s903.py` ... | One file per Short; new ones reuse the older ones' characters and sets |
+| `ga/episodes/s9NN/` | Script, word timing and sound cues of each Short |
+| `queue/` | What is waiting (`queue.json`) and what is on YouTube (`posted.json`) |
+| `poster/yt_own.py` | Runs on the Mac and schedules finished Shorts on YouTube |
+| `handoff/PLAYBOOK.md` | Rules and known problems |
+
+**Slots (IST):** 07:30, 13:00, 17:30, 20:00.
+
+**GitHub jobs:** `produce` builds one Short by hand (`test` is free, `full` uses voice credits). `sync-main` copies the daily batch from `story-kit` to `main`.
+
+**Branches:** `main` (current), `story-kit` (daily batch works here), `media` (finished videos), `archive/old-style` (the retired first style).

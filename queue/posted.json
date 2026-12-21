@@ -1,969 +1,976 @@
 [
- {
-  "id": "s002",
-  "slot_ist": "2026-12-08T07:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "Kq8OG0ZpSjc",
-   "url": "https://youtu.be/Kq8OG0ZpSjc",
-   "at": "2026-12-08T02:09:40Z",
-   "note": "API upload exists but YouTube hides it (videos.list returns nothing); not visible on the channel. s002 real upload = A5tn3SqRfGU by Dinesh."
+  {
+    "id": "s002",
+    "slot_ist": "2026-12-08T07:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "Kq8OG0ZpSjc",
+      "url": "https://youtu.be/Kq8OG0ZpSjc",
+      "at": "2026-12-08T02:09:40Z",
+      "note": "API upload exists but YouTube hides it (videos.list returns nothing); not visible on the channel. s002 real upload = A5tn3SqRfGU by Dinesh."
+    },
+    "instagram": {
+      "media_id": "18034402232689920",
+      "permalink": "https://www.instagram.com/reel/Dgq5f2CxwVl/",
+      "at": "2026-12-08T02:10:31Z"
+    },
+    "notes": [
+      "posted manually by main chat at 07:39 IST after the 07:31 run stopped on a quotaExceeded channel check; kids flag not set (proxy quota)"
+    ]
   },
-  "instagram": {
-   "media_id": "18034402232689920",
-   "permalink": "https://www.instagram.com/reel/Dgq5f2CxwVl/",
-   "at": "2026-12-08T02:10:31Z"
+  {
+    "id": "s003",
+    "slot_ist": "2026-12-08T10:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "CiYtEMtDAXw",
+      "url": "https://youtube.com/shorts/CiYtEMtDAXw",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "state": "published 2026-12-09T21:14 IST (public)",
+      "previous_broken_composio_upload": "7ivylRBhkXA"
+    },
+    "instagram": {
+      "media_id": "18132337825640023",
+      "permalink": "https://www.instagram.com/reel/DgrNThEB931/",
+      "at": "2026-12-08T05:03:51Z"
+    },
+    "notes": [
+      "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' (not retried; daily limit). Instagram posted.",
+      "YouTube uploaded manually by main chat 12:45 IST after 429 burst limit cleared on retry",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "notes": [
-   "posted manually by main chat at 07:39 IST after the 07:31 run stopped on a quotaExceeded channel check; kids flag not set (proxy quota)"
-  ]
- },
- {
-  "id": "s003",
-  "slot_ist": "2026-12-08T10:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "CiYtEMtDAXw",
-   "url": "https://youtube.com/shorts/CiYtEMtDAXw",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "state": "published 2026-12-09T21:14 IST (public)",
-   "previous_broken_composio_upload": "7ivylRBhkXA"
+  {
+    "id": "s004",
+    "slot_ist": "2026-12-08T13:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "rcAcetNgjcA",
+      "url": "https://youtube.com/shorts/rcAcetNgjcA",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-09T22:15",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "instagram": {
+      "media_id": "18150096874574507",
+      "permalink": "https://www.instagram.com/reel/Dgre1ytMkgV/",
+      "at": "2026-12-08T07:36:53Z"
+    },
+    "notes": [
+      "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on all 3 attempts (45s apart); no video created. Instagram posted.",
+      "YouTube handed to Dinesh for manual upload (13:20 IST)",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "instagram": {
-   "media_id": "18132337825640023",
-   "permalink": "https://www.instagram.com/reel/DgrNThEB931/",
-   "at": "2026-12-08T05:03:51Z"
+  {
+    "id": "s005",
+    "slot_ist": "2026-12-08T17:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "EAxC0ooR_5o",
+      "url": "https://youtube.com/shorts/EAxC0ooR_5o",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-09T23:15",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "instagram": {
+      "media_id": "18084395756755901",
+      "permalink": "https://www.instagram.com/reel/Dgr9ZpghjCs/",
+      "at": "2026-12-08T12:03:54Z"
+    },
+    "notes": [
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
+      "Instagram posted by scheduled run 17:34 IST; YouTube left to Dinesh's manual upload (not confirmed here)",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "notes": [
-   "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' (not retried; daily limit). Instagram posted.",
-   "YouTube uploaded manually by main chat 12:45 IST after 429 burst limit cleared on retry",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s004",
-  "slot_ist": "2026-12-08T13:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "rcAcetNgjcA",
-   "url": "https://youtube.com/shorts/rcAcetNgjcA",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-09T22:15",
-   "state": "scheduled natively on YouTube (private until then)"
+  {
+    "id": "s006",
+    "slot_ist": "2026-12-08T20:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "PuKLQRsjgZQ",
+      "url": "https://youtube.com/shorts/PuKLQRsjgZQ",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T06:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "instagram": {
+      "media_id": "18144121561622168",
+      "permalink": "https://www.instagram.com/reel/DgsOkGbtkKP/",
+      "at": "2026-12-08T14:34:04Z"
+    },
+    "notes": [
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
+      "Instagram posted by scheduled run 20:03 IST; YouTube left to Dinesh's manual upload (not confirmed here)",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "instagram": {
-   "media_id": "18150096874574507",
-   "permalink": "https://www.instagram.com/reel/Dgre1ytMkgV/",
-   "at": "2026-12-08T07:36:53Z"
+  {
+    "id": "s007",
+    "slot_ist": "2026-12-08T22:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "cxs2MKFWKJQ",
+      "url": "https://youtube.com/shorts/cxs2MKFWKJQ",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T07:45",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "instagram": {
+      "media_id": "17911895922334606",
+      "permalink": "https://www.instagram.com/reel/DgscSoQzOUr/",
+      "at": "2026-12-08T16:33:48Z"
+    },
+    "notes": [
+      "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
+      "Instagram posted by scheduled run 22:03 IST; YouTube left to Dinesh's manual upload (not confirmed here)",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "notes": [
-   "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on all 3 attempts (45s apart); no video created. Instagram posted.",
-   "YouTube handed to Dinesh for manual upload (13:20 IST)",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s005",
-  "slot_ist": "2026-12-08T17:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "EAxC0ooR_5o",
-   "url": "https://youtube.com/shorts/EAxC0ooR_5o",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-09T23:15",
-   "state": "scheduled natively on YouTube (private until then)"
+  {
+    "id": "s008",
+    "slot_ist": "2026-12-09T07:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "18Wjh2XTg3k",
+      "url": "https://youtube.com/shorts/18Wjh2XTg3k",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T09:00",
+      "state": "scheduled natively on YouTube (private until then)",
+      "previous_broken_composio_upload": "BEGjVcAnwuw"
+    },
+    "instagram": {
+      "media_id": "18164978371565018",
+      "permalink": "https://www.instagram.com/reel/DgtdfO7B_aQ/",
+      "at": "2026-12-09T02:03:36Z"
+    },
+    "notes": [
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "instagram": {
-   "media_id": "18084395756755901",
-   "permalink": "https://www.instagram.com/reel/Dgr9ZpghjCs/",
-   "at": "2026-12-08T12:03:54Z"
+  {
+    "id": "s009",
+    "slot_ist": "2026-12-09T10:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "h3qNS1JqK4I",
+      "url": "https://youtube.com/shorts/h3qNS1JqK4I",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T10:15",
+      "state": "scheduled natively on YouTube (private until then)",
+      "previous_broken_composio_upload": "FhZl2Fm5G3M"
+    },
+    "instagram": {
+      "media_id": "18137017207845222",
+      "permalink": "https://www.instagram.com/reel/DgtyaJpiqJR/",
+      "at": "2026-12-09T05:06:33Z"
+    },
+    "notes": [
+      "YT 429 burst on attempts 1-2; succeeded on attempt 3",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "notes": [
-   "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
-   "Instagram posted by scheduled run 17:34 IST; YouTube left to Dinesh's manual upload (not confirmed here)",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s006",
-  "slot_ist": "2026-12-08T20:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "PuKLQRsjgZQ",
-   "url": "https://youtube.com/shorts/PuKLQRsjgZQ",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T06:30",
-   "state": "scheduled natively on YouTube (private until then)"
+  {
+    "id": "s010",
+    "slot_ist": "2026-12-09T13:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "A8fjypv2U0o",
+      "url": "https://youtube.com/shorts/A8fjypv2U0o",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T11:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "instagram": {
+      "media_id": "17908201725672386",
+      "permalink": "https://www.instagram.com/reel/DguDs3aoJh0/",
+      "at": "2026-12-09T07:37:35Z"
+    },
+    "notes": [
+      "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on 3 attempts; no video created. Instagram posted.",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "instagram": {
-   "media_id": "18144121561622168",
-   "permalink": "https://www.instagram.com/reel/DgsOkGbtkKP/",
-   "at": "2026-12-08T14:34:04Z"
+  {
+    "id": "s011",
+    "slot_ist": "2026-12-09T17:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "j_rYyoOZeh0",
+      "url": "https://youtube.com/shorts/j_rYyoOZeh0",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T12:45",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "Instagram posted by slot poster; YouTube left for Dinesh's own-project poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ],
+    "instagram": {
+      "media_id": "18086238644355815",
+      "permalink": "https://www.instagram.com/reel/DguiIpfNJwO/",
+      "at": "2026-12-09T12:03:28Z"
+    }
   },
-  "notes": [
-   "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
-   "Instagram posted by scheduled run 20:03 IST; YouTube left to Dinesh's manual upload (not confirmed here)",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s007",
-  "slot_ist": "2026-12-08T22:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "cxs2MKFWKJQ",
-   "url": "https://youtube.com/shorts/cxs2MKFWKJQ",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T07:45",
-   "state": "scheduled natively on YouTube (private until then)"
+  {
+    "id": "s012",
+    "slot_ist": "2026-12-09T20:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "oqr9c_VYhUs",
+      "url": "https://youtube.com/shorts/oqr9c_VYhUs",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T14:00",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "Instagram posted by slot poster 20:03 IST; YouTube left for Dinesh's own-project poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ],
+    "instagram": {
+      "media_id": "18174072661477602",
+      "permalink": "https://www.instagram.com/reel/DguzT02hl5n/",
+      "at": "2026-12-09T14:33:22Z"
+    }
   },
-  "instagram": {
-   "media_id": "17911895922334606",
-   "permalink": "https://www.instagram.com/reel/DgscSoQzOUr/",
-   "at": "2026-12-08T16:33:48Z"
+  {
+    "id": "s013",
+    "slot_ist": "2026-12-09T22:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "Ky_sI_Z5cAk",
+      "url": "https://youtube.com/shorts/Ky_sI_Z5cAk",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T15:15",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster 22:03 IST; YouTube already scheduled via Studio"
+    ],
+    "instagram": {
+      "media_id": "18140381794782086",
+      "permalink": "https://www.instagram.com/reel/DgvBCF9JEZP/",
+      "at": "2026-12-09T16:33:20Z"
+    }
   },
-  "notes": [
-   "YouTube done manually by Dinesh today; scheduled run posts Instagram only",
-   "Instagram posted by scheduled run 22:03 IST; YouTube left to Dinesh's manual upload (not confirmed here)",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s008",
-  "slot_ist": "2026-12-09T07:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "18Wjh2XTg3k",
-   "url": "https://youtube.com/shorts/18Wjh2XTg3k",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T09:00",
-   "state": "scheduled natively on YouTube (private until then)",
-   "previous_broken_composio_upload": "BEGjVcAnwuw"
+  {
+    "id": "s014",
+    "slot_ist": "2026-12-10T07:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "SBgYZsSzabA",
+      "url": "https://youtube.com/shorts/SBgYZsSzabA",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T16:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "instagram": {
-   "media_id": "18164978371565018",
-   "permalink": "https://www.instagram.com/reel/DgtdfO7B_aQ/",
-   "at": "2026-12-09T02:03:36Z"
+  {
+    "id": "s015",
+    "slot_ist": "2026-12-10T10:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "ZgAw3TrOJzc",
+      "url": "https://youtube.com/shorts/ZgAw3TrOJzc",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T17:45",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "notes": [
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s009",
-  "slot_ist": "2026-12-09T10:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "h3qNS1JqK4I",
-   "url": "https://youtube.com/shorts/h3qNS1JqK4I",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T10:15",
-   "state": "scheduled natively on YouTube (private until then)",
-   "previous_broken_composio_upload": "FhZl2Fm5G3M"
+  {
+    "id": "s016",
+    "slot_ist": "2026-12-10T13:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "DS1EKf-pImQ",
+      "url": "https://youtube.com/shorts/DS1EKf-pImQ",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T19:00",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
+    ]
   },
-  "instagram": {
-   "media_id": "18137017207845222",
-   "permalink": "https://www.instagram.com/reel/DgtyaJpiqJR/",
-   "at": "2026-12-09T05:06:33Z"
+  {
+    "id": "s017",
+    "slot_ist": "2026-12-10T17:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "9TQBOydhOa4",
+      "url": "https://youtube.com/shorts/9TQBOydhOa4",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T20:15",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster"
+    ],
+    "instagram": {
+      "media_id": "18137304697813586",
+      "permalink": "https://www.instagram.com/reel/DgxHySKT0dA/",
+      "at": "2026-12-10T12:11:05Z"
+    }
   },
-  "notes": [
-   "YT 429 burst on attempts 1-2; succeeded on attempt 3",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s010",
-  "slot_ist": "2026-12-09T13:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "A8fjypv2U0o",
-   "url": "https://youtube.com/shorts/A8fjypv2U0o",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T11:30",
-   "state": "scheduled natively on YouTube (private until then)"
+  {
+    "id": "s018",
+    "slot_ist": "2026-12-10T20:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "53HAgeaUy74",
+      "url": "https://youtube.com/shorts/53HAgeaUy74",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T21:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster 20:02 IST; YouTube already scheduled via Studio"
+    ],
+    "instagram": {
+      "media_id": "18119422430109742",
+      "permalink": "https://www.instagram.com/reel/DgxYD6Wuk35/",
+      "at": "2026-12-10T14:32:55Z"
+    }
   },
-  "instagram": {
-   "media_id": "17908201725672386",
-   "permalink": "https://www.instagram.com/reel/DguDs3aoJh0/",
-   "at": "2026-12-09T07:37:35Z"
+  {
+    "id": "s019",
+    "slot_ist": "2026-12-10T22:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "e6ykjJ_f70E",
+      "url": "https://youtube.com/shorts/e6ykjJ_f70E",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-10T22:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster 2026-12-10 22:03 IST"
+    ],
+    "instagram": {
+      "media_id": "18007421439037891",
+      "permalink": "https://www.instagram.com/reel/Dgxlz7XB5zK/",
+      "at": "2026-12-10T16:33:12Z"
+    }
   },
-  "notes": [
-   "YouTube upload failed: 429 quotaExceeded 'Video Uploads per day' on 3 attempts; no video created. Instagram posted.",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s011",
-  "slot_ist": "2026-12-09T17:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "j_rYyoOZeh0",
-   "url": "https://youtube.com/shorts/j_rYyoOZeh0",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T12:45",
-   "state": "scheduled natively on YouTube (private until then)"
+  {
+    "id": "s020",
+    "slot_ist": "2026-12-11T07:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "thNEqZ4VXYM",
+      "url": "https://youtube.com/shorts/thNEqZ4VXYM",
+      "at": "2026-12-09T16:22:30Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-11T07:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster 2026-12-11 07:33 IST"
+    ],
+    "instagram": {
+      "media_id": "18108640364014404",
+      "permalink": "https://www.instagram.com/reel/DgynEKFByww/",
+      "at": "2026-12-11T02:03:36Z"
+    }
   },
-  "notes": [
-   "Instagram only via slot poster",
-   "Instagram posted by slot poster; YouTube left for Dinesh's own-project poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ],
-  "instagram": {
-   "media_id": "18086238644355815",
-   "permalink": "https://www.instagram.com/reel/DguiIpfNJwO/",
-   "at": "2026-12-09T12:03:28Z"
+  {
+    "id": "s021",
+    "slot_ist": "2026-12-11T10:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "lzoEx322gHM",
+      "url": "https://youtube.com/shorts/lzoEx322gHM",
+      "at": "2026-12-09T16:27:53Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-11T10:30",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster 2026-12-11 10:33 IST"
+    ],
+    "instagram": {
+      "media_id": "18131451508803926",
+      "permalink": "https://www.instagram.com/reel/Dgy7qD8hleX/",
+      "at": "2026-12-11T05:03:36Z"
+    }
+  },
+  {
+    "id": "s022",
+    "slot_ist": "2026-12-11T13:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "Q4eIPB30Wb8",
+      "url": "https://youtube.com/shorts/Q4eIPB30Wb8",
+      "at": "2026-12-09T16:27:53Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "scheduled_public_ist": "2026-12-11T13:00",
+      "state": "scheduled natively on YouTube (private until then)"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
+      "Instagram posted by slot poster 13:03 IST (YouTube already scheduled in Studio)"
+    ],
+    "instagram": {
+      "media_id": "18196793845358214",
+      "permalink": "https://www.instagram.com/reel/DgzM1ykz7Vj/",
+      "at": "2026-12-11T07:33:43Z"
+    }
+  },
+  {
+    "id": "s023",
+    "slot_ist": "2026-12-11T17:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "ZyH3tA3rroM",
+      "url": "https://youtube.com/shorts/ZyH3tA3rroM",
+      "at": "2026-12-11T06:23:34Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-14T09:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-14T09:00 IST. Slot posters must not upload this id to YouTube again."
+    ]
+  },
+  {
+    "id": "s024",
+    "slot_ist": "2026-12-11T20:00",
+    "status": "partial",
+    "youtube": {
+      "video_id": "CTxXKgoyYIs",
+      "url": "https://youtube.com/shorts/CTxXKgoyYIs",
+      "at": "2026-12-11T06:23:34Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-14T15:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-14T15:00 IST. Slot posters must not upload this id to YouTube again."
+    ]
+  },
+  {
+    "id": "s025",
+    "slot_ist": "2026-12-11T22:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "rlOXBaA5JWk",
+      "url": "https://youtube.com/shorts/rlOXBaA5JWk",
+      "at": "2026-12-11T06:23:34Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-14T19:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-11 22:03 IST",
+      "Unused IG container 18088477547352202 created with a placeholder caption by mistake; never published",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-14T19:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18040854437664579",
+      "permalink": "https://www.instagram.com/reel/Dg0KnZJR6WE/",
+      "at": "2026-12-11T16:33:18Z"
+    }
+  },
+  {
+    "id": "s026",
+    "slot_ist": "2026-12-12T07:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "vLn_WVWtwjM",
+      "url": "https://youtube.com/shorts/vLn_WVWtwjM",
+      "at": "2026-12-11T06:29:43Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-15T09:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 07:33 IST; YouTube left as recorded (private upload, not touched)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-15T09:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18145521346722287",
+      "permalink": "https://www.instagram.com/reel/Dg1L7sjupS6/",
+      "at": "2026-12-12T02:03:50Z"
+    }
+  },
+  {
+    "id": "s027",
+    "slot_ist": "2026-12-12T10:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "D8Za-8aRxAI",
+      "url": "https://youtube.com/shorts/D8Za-8aRxAI",
+      "at": "2026-12-11T06:29:43Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-15T15:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 10:34 IST; YouTube left as recorded (private upload, not touched)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-15T15:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18112100237366458",
+      "permalink": "https://www.instagram.com/reel/Dg1giEVzI3c/",
+      "at": "2026-12-12T05:04:02Z"
+    }
+  },
+  {
+    "id": "s028",
+    "slot_ist": "2026-12-12T13:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "zFB5pQ9lCis",
+      "url": "https://youtube.com/shorts/zFB5pQ9lCis",
+      "at": "2026-12-11T06:29:43Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-15T19:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 13:03 IST; YouTube left as recorded (private upload, not touched)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-15T19:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18127452599517056",
+      "permalink": "https://www.instagram.com/reel/Dg1xrtEvEgN/",
+      "at": "2026-12-12T07:33:54Z"
+    }
+  },
+  {
+    "id": "s029",
+    "slot_ist": "2026-12-12T17:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "Wv6XbiuxPg4",
+      "url": "https://youtube.com/shorts/Wv6XbiuxPg4",
+      "at": "2026-12-11T06:29:43Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-16T09:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 17:33 IST; YouTube left as recorded (private upload, not touched)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-16T09:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "17926391799454778",
+      "permalink": "https://www.instagram.com/reel/Dg2Qkc0QP2n/",
+      "at": "2026-12-12T12:03:48Z"
+    }
+  },
+  {
+    "id": "s030",
+    "slot_ist": "2026-12-12T20:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "3NLCIsOZ6vY",
+      "url": "https://youtube.com/shorts/3NLCIsOZ6vY",
+      "at": "2026-12-11T06:29:43Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-16T15:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 20:04 IST; YouTube left as recorded (private, not uploaded again)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-16T15:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18142581103781978",
+      "permalink": "https://www.instagram.com/reel/Dg2hyFkK5GZ/",
+      "at": "2026-12-12T14:34:15Z"
+    }
+  },
+  {
+    "id": "s031",
+    "slot_ist": "2026-12-12T22:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "b_z08vFpkqA",
+      "url": "https://youtube.com/shorts/b_z08vFpkqA",
+      "at": "2026-12-11T06:29:43Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-16T19:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-12 22:03 IST; YouTube left as recorded (private, not uploaded again)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-16T19:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18097969184193509",
+      "permalink": "https://www.instagram.com/reel/Dg2vdT2BRz-/",
+      "at": "2026-12-12T16:33:56Z"
+    }
+  },
+  {
+    "id": "s032",
+    "slot_ist": "2026-12-13T07:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "xhRDWcdop0Q",
+      "url": "https://youtube.com/shorts/xhRDWcdop0Q",
+      "at": "2026-12-11T06:34:55Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-17T09:00"
+    },
+    "notes": [
+      "Instagram only via slot poster",
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-13 07:34 IST; YouTube left as recorded (private, not uploaded again)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-17T09:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "instagram": {
+      "media_id": "18081552896439718",
+      "permalink": "https://www.instagram.com/reel/Dg3wu1lu5hn/",
+      "at": "2026-12-13T02:04:04Z"
+    }
+  },
+  {
+    "id": "s033",
+    "slot_ist": "2026-12-13T10:30",
+    "status": "posted",
+    "notes": [
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-13 10:33 IST; YouTube left as recorded (private, not uploaded again)"
+    ],
+    "youtube": {
+      "video_id": "qPb1Ck8Ot5k",
+      "url": "https://youtube.com/shorts/qPb1Ck8Ot5k",
+      "at": "2026-12-11T06:34:55Z",
+      "via": "YouTube Studio upload (Claude built-in browser), English version",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)"
+    },
+    "instagram": {
+      "media_id": "18112930376627419",
+      "permalink": "https://www.instagram.com/reel/Dg4FSvpz152/",
+      "at": "2026-12-13T05:03:32Z"
+    }
+  },
+  {
+    "id": "s034",
+    "slot_ist": "2026-12-13T13:00",
+    "status": "posted",
+    "notes": [
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-13 13:04 IST; YouTube left as recorded (private, not uploaded again)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-17T15:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "youtube": {
+      "video_id": "1Mf30OdF6nY",
+      "url": "https://youtube.com/shorts/1Mf30OdF6nY",
+      "at": "2026-12-11T06:34:55Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-17T15:00"
+    },
+    "instagram": {
+      "media_id": "18103912526431057",
+      "permalink": "https://www.instagram.com/reel/Dg4WhEShPA4/",
+      "at": "2026-12-13T07:34:15Z"
+    }
+  },
+  {
+    "id": "s035",
+    "slot_ist": "2026-12-13T17:30",
+    "status": "posted",
+    "notes": [
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "Instagram posted by slot poster 2026-12-13 17:33 IST; YouTube left as recorded (private, not uploaded again)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-17T19:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "youtube": {
+      "video_id": "ZUAeHEEQefM",
+      "url": "https://youtube.com/shorts/ZUAeHEEQefM",
+      "at": "2026-12-11T06:34:55Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-17T19:00"
+    },
+    "instagram": {
+      "media_id": "18134554288855637",
+      "permalink": "https://www.instagram.com/reel/Dg41V6fhBRx/",
+      "at": "2026-12-13T12:03:22Z"
+    }
+  },
+  {
+    "id": "s036",
+    "slot_ist": "2026-12-13T20:00",
+    "status": "posted",
+    "notes": [
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "2026-12-13 slot run: Instagram reel published; YouTube not touched (existing upload NNKHZUU-g2Y is still PRIVATE per earlier note, needs Dinesh to make public)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-18T09:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "youtube": {
+      "video_id": "jWUt0QUWigg",
+      "url": "https://youtube.com/shorts/jWUt0QUWigg",
+      "at": "2026-12-11T06:34:55Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-18T09:00"
+    },
+    "instagram": {
+      "media_id": "18040114343909235",
+      "permalink": "https://www.instagram.com/reel/Dg5GjivTRpb/",
+      "at": "2026-12-13T14:33:50Z"
+    }
+  },
+  {
+    "id": "s037",
+    "slot_ist": "2026-12-13T22:00",
+    "status": "posted",
+    "notes": [
+      "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
+      "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
+      "2026-12-13 22:03 IST slot run: Instagram reel published; YouTube not touched (existing upload C3ybPaOA7y8 is still PRIVATE per earlier note, needs Dinesh to make public)",
+      "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-18T15:00 IST. Slot posters must not upload this id to YouTube again."
+    ],
+    "youtube": {
+      "video_id": "FqV439H6BQ8",
+      "url": "https://youtube.com/shorts/FqV439H6BQ8",
+      "at": "2026-12-11T06:34:55Z",
+      "via": "Studio",
+      "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
+      "scheduled_ist": "2026-12-18T15:00"
+    },
+    "instagram": {
+      "media_id": "18071333366796521",
+      "permalink": "https://www.instagram.com/reel/Dg5UMyzSNcQ/",
+      "at": "2026-12-13T16:33:13Z"
+    }
+  },
+  {
+    "id": "s038",
+    "slot_ist": "2026-12-14T07:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "EgSR5HE7dVE",
+      "url": "https://youtu.be/EgSR5HE7dVE",
+      "at": "2026-12-14T02:02:59Z"
+    },
+    "instagram": {
+      "media_id": "17959259103305178",
+      "permalink": "https://www.instagram.com/reel/Dg6VgfIhRNp/",
+      "at": "2026-12-14T02:03:55+0000"
+    },
+    "notes": []
+  },
+  {
+    "id": "s039",
+    "slot_ist": "2026-12-14T10:30",
+    "status": "partial",
+    "youtube": {
+      "video_id": "bcz02x2jyVI",
+      "url": "https://youtu.be/bcz02x2jyVI",
+      "at": "2026-12-14T05:02:52Z"
+    },
+    "instagram": {
+      "media_id": null,
+      "permalink": null,
+      "at": null
+    },
+    "notes": [
+      "IG container creation failed 3x: Instagram API error 500 unknown error (incl. fresh s3key); no container created"
+    ]
+  },
+  {
+    "id": "s041",
+    "slot_ist": "2026-12-14T17:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "IcmamNiifX8",
+      "url": "https://youtu.be/IcmamNiifX8",
+      "at": "2026-12-14T12:03:05Z",
+      "channel": "BhagavadGita Chronicles"
+    },
+    "instagram": {
+      "media_id": "17903017665398998",
+      "permalink": "https://www.instagram.com/reel/Dg7aNNrB4t9/",
+      "at": "2026-12-14T12:04:32Z"
+    },
+    "notes": [
+      "unused IG container 18089135309352202 was created with a placeholder caption and never published"
+    ]
+  },
+  {
+    "id": "s043",
+    "slot_ist": "2026-12-14T22:00",
+    "status": "posted",
+    "youtube": {
+      "video_id": "yRW6bl1Srms",
+      "url": "https://youtu.be/yRW6bl1Srms",
+      "at": "2026-12-14T16:32:36Z"
+    },
+    "instagram": {
+      "media_id": "17995089428890240",
+      "permalink": "https://www.instagram.com/reel/Dg75F5NgJTE/",
+      "at": "2026-12-14T16:34:16Z"
+    },
+    "notes": []
+  },
+  {
+    "id": "s045",
+    "slot_ist": "2026-12-15T10:30",
+    "status": "posted",
+    "youtube": {
+      "video_id": "oOILDXA_FQE",
+      "url": "https://youtu.be/oOILDXA_FQE",
+      "at": "2026-12-15T05:02:49Z"
+    },
+    "instagram": {
+      "media_id": "18096301991207526",
+      "permalink": "https://www.instagram.com/reel/Dg9O4qChYU7/",
+      "at": "2026-12-15T05:03:59Z"
+    },
+    "notes": []
+  },
+  {
+    "id": "s046",
+    "slot_ist": "2026-12-19T22:15",
+    "status": "posted",
+    "youtube": {
+      "manual": true,
+      "note": "API upload xj6veX-rdwE was removed by YouTube after processing; user uploads by hand"
+    },
+    "instagram": {
+      "manual": true
+    },
+    "notes": [
+      "posted by hand by Dinesh on 19 Dec 2026 (rough preview file), do not post again"
+    ]
+  },
+  {
+    "id": "s903",
+    "yt_id": "eBXzq0u3MMs",
+    "state": "scheduled",
+    "slot_ist": "2026-12-21T07:30",
+    "by": "own OAuth, pro account"
+  },
+  {
+    "id": "grey_part",
+    "yt_id": "TlPbZu-QSQ8",
+    "state": "public",
+    "note": "already posted before 20 Dec handoff"
+  },
+  {
+    "id": "rat_bucket",
+    "yt_id": "yWoY2Xq1Gfo",
+    "state": "public",
+    "note": "already posted before 20 Dec handoff"
+  },
+  {
+    "id": "s906",
+    "yt_id": "xd5S-Jdynmo",
+    "state": "scheduled",
+    "slot_ist": "2026-12-22T07:30",
+    "title": "He Cut The Armor Off His Own Skin. And Gave It To His Enemy.",
+    "by": "own OAuth, yt_up.py"
+  },
+  {
+    "id": "s907",
+    "yt_id": "9Xz7vUiGpFE",
+    "state": "scheduled",
+    "slot_ist": "2026-12-22T13:00",
+    "title": "He Cut Off His Own Thumb. For A Teacher Who Never Taught Him.",
+    "by": "own OAuth, yt_up.py"
+  },
+  {
+    "id": "s908",
+    "yt_id": "pVqCcOWcTnc",
+    "state": "scheduled",
+    "slot_ist": "2026-12-22T17:30",
+    "title": "He Lay On A Bed Of Arrows For Fifty-Eight Nights. By Choice.",
+    "by": "own OAuth, yt_up.py"
+  },
+  {
+    "id": "s909",
+    "yt_id": "27Yfh9hM6u0",
+    "state": "scheduled",
+    "slot_ist": "2026-12-22T20:00",
+    "title": "His Father's Blessing Was Meant To Save Him. It Killed The Father.",
+    "by": "own OAuth, yt_own.py"
+  },
+  {
+    "id": "s905",
+    "yt_id": "FCdgxV-PQV8",
+    "state": "public",
+    "slot_ist": "2026-12-21T13:00",
+    "title": "He knew how to get in. Nobody taught him how to get out."
   }
- },
- {
-  "id": "s012",
-  "slot_ist": "2026-12-09T20:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "oqr9c_VYhUs",
-   "url": "https://youtube.com/shorts/oqr9c_VYhUs",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T14:00",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "Instagram posted by slot poster 20:03 IST; YouTube left for Dinesh's own-project poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ],
-  "instagram": {
-   "media_id": "18174072661477602",
-   "permalink": "https://www.instagram.com/reel/DguzT02hl5n/",
-   "at": "2026-12-09T14:33:22Z"
-  }
- },
- {
-  "id": "s013",
-  "slot_ist": "2026-12-09T22:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "Ky_sI_Z5cAk",
-   "url": "https://youtube.com/shorts/Ky_sI_Z5cAk",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T15:15",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster 22:03 IST; YouTube already scheduled via Studio"
-  ],
-  "instagram": {
-   "media_id": "18140381794782086",
-   "permalink": "https://www.instagram.com/reel/DgvBCF9JEZP/",
-   "at": "2026-12-09T16:33:20Z"
-  }
- },
- {
-  "id": "s014",
-  "slot_ist": "2026-12-10T07:30",
-  "status": "partial",
-  "youtube": {
-   "video_id": "SBgYZsSzabA",
-   "url": "https://youtube.com/shorts/SBgYZsSzabA",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T16:30",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s015",
-  "slot_ist": "2026-12-10T10:30",
-  "status": "partial",
-  "youtube": {
-   "video_id": "ZgAw3TrOJzc",
-   "url": "https://youtube.com/shorts/ZgAw3TrOJzc",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T17:45",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s016",
-  "slot_ist": "2026-12-10T13:00",
-  "status": "partial",
-  "youtube": {
-   "video_id": "DS1EKf-pImQ",
-   "url": "https://youtube.com/shorts/DS1EKf-pImQ",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T19:00",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again"
-  ]
- },
- {
-  "id": "s017",
-  "slot_ist": "2026-12-10T17:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "9TQBOydhOa4",
-   "url": "https://youtube.com/shorts/9TQBOydhOa4",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T20:15",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster"
-  ],
-  "instagram": {
-   "media_id": "18137304697813586",
-   "permalink": "https://www.instagram.com/reel/DgxHySKT0dA/",
-   "at": "2026-12-10T12:11:05Z"
-  }
- },
- {
-  "id": "s018",
-  "slot_ist": "2026-12-10T20:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "53HAgeaUy74",
-   "url": "https://youtube.com/shorts/53HAgeaUy74",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T21:30",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster 20:02 IST; YouTube already scheduled via Studio"
-  ],
-  "instagram": {
-   "media_id": "18119422430109742",
-   "permalink": "https://www.instagram.com/reel/DgxYD6Wuk35/",
-   "at": "2026-12-10T14:32:55Z"
-  }
- },
- {
-  "id": "s019",
-  "slot_ist": "2026-12-10T22:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "e6ykjJ_f70E",
-   "url": "https://youtube.com/shorts/e6ykjJ_f70E",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-10T22:30",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster 2026-12-10 22:03 IST"
-  ],
-  "instagram": {
-   "media_id": "18007421439037891",
-   "permalink": "https://www.instagram.com/reel/Dgxlz7XB5zK/",
-   "at": "2026-12-10T16:33:12Z"
-  }
- },
- {
-  "id": "s020",
-  "slot_ist": "2026-12-11T07:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "thNEqZ4VXYM",
-   "url": "https://youtube.com/shorts/thNEqZ4VXYM",
-   "at": "2026-12-09T16:22:30Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-11T07:30",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster 2026-12-11 07:33 IST"
-  ],
-  "instagram": {
-   "media_id": "18108640364014404",
-   "permalink": "https://www.instagram.com/reel/DgynEKFByww/",
-   "at": "2026-12-11T02:03:36Z"
-  }
- },
- {
-  "id": "s021",
-  "slot_ist": "2026-12-11T10:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "lzoEx322gHM",
-   "url": "https://youtube.com/shorts/lzoEx322gHM",
-   "at": "2026-12-09T16:27:53Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-11T10:30",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster 2026-12-11 10:33 IST"
-  ],
-  "instagram": {
-   "media_id": "18131451508803926",
-   "permalink": "https://www.instagram.com/reel/Dgy7qD8hleX/",
-   "at": "2026-12-11T05:03:36Z"
-  }
- },
- {
-  "id": "s022",
-  "slot_ist": "2026-12-11T13:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "Q4eIPB30Wb8",
-   "url": "https://youtube.com/shorts/Q4eIPB30Wb8",
-   "at": "2026-12-09T16:27:53Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "scheduled_public_ist": "2026-12-11T13:00",
-   "state": "scheduled natively on YouTube (private until then)"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: uploaded through Studio on 9 Dec 2026 (main chat); slot posters must not upload this id to YouTube again",
-   "Instagram posted by slot poster 13:03 IST (YouTube already scheduled in Studio)"
-  ],
-  "instagram": {
-   "media_id": "18196793845358214",
-   "permalink": "https://www.instagram.com/reel/DgzM1ykz7Vj/",
-   "at": "2026-12-11T07:33:43Z"
-  }
- },
- {
-  "id": "s023",
-  "slot_ist": "2026-12-11T17:30",
-  "status": "partial",
-  "youtube": {
-   "video_id": "ZyH3tA3rroM",
-   "url": "https://youtube.com/shorts/ZyH3tA3rroM",
-   "at": "2026-12-11T06:23:34Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-14T09:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-14T09:00 IST. Slot posters must not upload this id to YouTube again."
-  ]
- },
- {
-  "id": "s024",
-  "slot_ist": "2026-12-11T20:00",
-  "status": "partial",
-  "youtube": {
-   "video_id": "CTxXKgoyYIs",
-   "url": "https://youtube.com/shorts/CTxXKgoyYIs",
-   "at": "2026-12-11T06:23:34Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-14T15:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-14T15:00 IST. Slot posters must not upload this id to YouTube again."
-  ]
- },
- {
-  "id": "s025",
-  "slot_ist": "2026-12-11T22:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "rlOXBaA5JWk",
-   "url": "https://youtube.com/shorts/rlOXBaA5JWk",
-   "at": "2026-12-11T06:23:34Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-14T19:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-11 22:03 IST",
-   "Unused IG container 18088477547352202 created with a placeholder caption by mistake; never published",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-14T19:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18040854437664579",
-   "permalink": "https://www.instagram.com/reel/Dg0KnZJR6WE/",
-   "at": "2026-12-11T16:33:18Z"
-  }
- },
- {
-  "id": "s026",
-  "slot_ist": "2026-12-12T07:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "vLn_WVWtwjM",
-   "url": "https://youtube.com/shorts/vLn_WVWtwjM",
-   "at": "2026-12-11T06:29:43Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-15T09:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-12 07:33 IST; YouTube left as recorded (private upload, not touched)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-15T09:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18145521346722287",
-   "permalink": "https://www.instagram.com/reel/Dg1L7sjupS6/",
-   "at": "2026-12-12T02:03:50Z"
-  }
- },
- {
-  "id": "s027",
-  "slot_ist": "2026-12-12T10:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "D8Za-8aRxAI",
-   "url": "https://youtube.com/shorts/D8Za-8aRxAI",
-   "at": "2026-12-11T06:29:43Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-15T15:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-12 10:34 IST; YouTube left as recorded (private upload, not touched)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-15T15:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18112100237366458",
-   "permalink": "https://www.instagram.com/reel/Dg1giEVzI3c/",
-   "at": "2026-12-12T05:04:02Z"
-  }
- },
- {
-  "id": "s028",
-  "slot_ist": "2026-12-12T13:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "zFB5pQ9lCis",
-   "url": "https://youtube.com/shorts/zFB5pQ9lCis",
-   "at": "2026-12-11T06:29:43Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-15T19:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-12 13:03 IST; YouTube left as recorded (private upload, not touched)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-15T19:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18127452599517056",
-   "permalink": "https://www.instagram.com/reel/Dg1xrtEvEgN/",
-   "at": "2026-12-12T07:33:54Z"
-  }
- },
- {
-  "id": "s029",
-  "slot_ist": "2026-12-12T17:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "Wv6XbiuxPg4",
-   "url": "https://youtube.com/shorts/Wv6XbiuxPg4",
-   "at": "2026-12-11T06:29:43Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-16T09:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-12 17:33 IST; YouTube left as recorded (private upload, not touched)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-16T09:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "17926391799454778",
-   "permalink": "https://www.instagram.com/reel/Dg2Qkc0QP2n/",
-   "at": "2026-12-12T12:03:48Z"
-  }
- },
- {
-  "id": "s030",
-  "slot_ist": "2026-12-12T20:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "3NLCIsOZ6vY",
-   "url": "https://youtube.com/shorts/3NLCIsOZ6vY",
-   "at": "2026-12-11T06:29:43Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-16T15:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-12 20:04 IST; YouTube left as recorded (private, not uploaded again)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-16T15:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18142581103781978",
-   "permalink": "https://www.instagram.com/reel/Dg2hyFkK5GZ/",
-   "at": "2026-12-12T14:34:15Z"
-  }
- },
- {
-  "id": "s031",
-  "slot_ist": "2026-12-12T22:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "b_z08vFpkqA",
-   "url": "https://youtube.com/shorts/b_z08vFpkqA",
-   "at": "2026-12-11T06:29:43Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-16T19:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-12 22:03 IST; YouTube left as recorded (private, not uploaded again)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-16T19:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18097969184193509",
-   "permalink": "https://www.instagram.com/reel/Dg2vdT2BRz-/",
-   "at": "2026-12-12T16:33:56Z"
-  }
- },
- {
-  "id": "s032",
-  "slot_ist": "2026-12-13T07:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "xhRDWcdop0Q",
-   "url": "https://youtube.com/shorts/xhRDWcdop0Q",
-   "at": "2026-12-11T06:34:55Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-17T09:00"
-  },
-  "notes": [
-   "Instagram only via slot poster",
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-13 07:34 IST; YouTube left as recorded (private, not uploaded again)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-17T09:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "instagram": {
-   "media_id": "18081552896439718",
-   "permalink": "https://www.instagram.com/reel/Dg3wu1lu5hn/",
-   "at": "2026-12-13T02:04:04Z"
-  }
- },
- {
-  "id": "s033",
-  "slot_ist": "2026-12-13T10:30",
-  "status": "posted",
-  "notes": [
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-13 10:33 IST; YouTube left as recorded (private, not uploaded again)"
-  ],
-  "youtube": {
-   "video_id": "qPb1Ck8Ot5k",
-   "url": "https://youtube.com/shorts/qPb1Ck8Ot5k",
-   "at": "2026-12-11T06:34:55Z",
-   "via": "YouTube Studio upload (Claude built-in browser), English version",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)"
-  },
-  "instagram": {
-   "media_id": "18112930376627419",
-   "permalink": "https://www.instagram.com/reel/Dg4FSvpz152/",
-   "at": "2026-12-13T05:03:32Z"
-  }
- },
- {
-  "id": "s034",
-  "slot_ist": "2026-12-13T13:00",
-  "status": "posted",
-  "notes": [
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-13 13:04 IST; YouTube left as recorded (private, not uploaded again)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-17T15:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "youtube": {
-   "video_id": "1Mf30OdF6nY",
-   "url": "https://youtube.com/shorts/1Mf30OdF6nY",
-   "at": "2026-12-11T06:34:55Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-17T15:00"
-  },
-  "instagram": {
-   "media_id": "18103912526431057",
-   "permalink": "https://www.instagram.com/reel/Dg4WhEShPA4/",
-   "at": "2026-12-13T07:34:15Z"
-  }
- },
- {
-  "id": "s035",
-  "slot_ist": "2026-12-13T17:30",
-  "status": "posted",
-  "notes": [
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "Instagram posted by slot poster 2026-12-13 17:33 IST; YouTube left as recorded (private, not uploaded again)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-17T19:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "youtube": {
-   "video_id": "ZUAeHEEQefM",
-   "url": "https://youtube.com/shorts/ZUAeHEEQefM",
-   "at": "2026-12-11T06:34:55Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-17T19:00"
-  },
-  "instagram": {
-   "media_id": "18134554288855637",
-   "permalink": "https://www.instagram.com/reel/Dg41V6fhBRx/",
-   "at": "2026-12-13T12:03:22Z"
-  }
- },
- {
-  "id": "s036",
-  "slot_ist": "2026-12-13T20:00",
-  "status": "posted",
-  "notes": [
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "2026-12-13 slot run: Instagram reel published; YouTube not touched (existing upload NNKHZUU-g2Y is still PRIVATE per earlier note, needs Dinesh to make public)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-18T09:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "youtube": {
-   "video_id": "jWUt0QUWigg",
-   "url": "https://youtube.com/shorts/jWUt0QUWigg",
-   "at": "2026-12-11T06:34:55Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-18T09:00"
-  },
-  "instagram": {
-   "media_id": "18040114343909235",
-   "permalink": "https://www.instagram.com/reel/Dg5GjivTRpb/",
-   "at": "2026-12-13T14:33:50Z"
-  }
- },
- {
-  "id": "s037",
-  "slot_ist": "2026-12-13T22:00",
-  "status": "posted",
-  "notes": [
-   "YouTube: scheduled in Studio 11 Dec; slot posters must not upload this id to YouTube",
-   "YouTube: private upload only; do not schedule or publish without Dinesh's OK; do not upload this id again",
-   "2026-12-13 22:03 IST slot run: Instagram reel published; YouTube not touched (existing upload C3ybPaOA7y8 is still PRIVATE per earlier note, needs Dinesh to make public)",
-   "13 Dec 2026: Dinesh asked to resume YouTube; old private copy was removed 12 Dec; re-uploaded via Studio, scheduled public 2026-12-18T15:00 IST. Slot posters must not upload this id to YouTube again."
-  ],
-  "youtube": {
-   "video_id": "FqV439H6BQ8",
-   "url": "https://youtube.com/shorts/FqV439H6BQ8",
-   "at": "2026-12-11T06:34:55Z",
-   "via": "Studio",
-   "state": "uploaded, PRIVATE in Studio, NOT scheduled (unscheduled 11 Dec 12:25 IST: Dinesh said no posting until he approves a preview)",
-   "scheduled_ist": "2026-12-18T15:00"
-  },
-  "instagram": {
-   "media_id": "18071333366796521",
-   "permalink": "https://www.instagram.com/reel/Dg5UMyzSNcQ/",
-   "at": "2026-12-13T16:33:13Z"
-  }
- },
- {
-  "id": "s038",
-  "slot_ist": "2026-12-14T07:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "EgSR5HE7dVE",
-   "url": "https://youtu.be/EgSR5HE7dVE",
-   "at": "2026-12-14T02:02:59Z"
-  },
-  "instagram": {
-   "media_id": "17959259103305178",
-   "permalink": "https://www.instagram.com/reel/Dg6VgfIhRNp/",
-   "at": "2026-12-14T02:03:55+0000"
-  },
-  "notes": []
- },
- {
-  "id": "s039",
-  "slot_ist": "2026-12-14T10:30",
-  "status": "partial",
-  "youtube": {
-   "video_id": "bcz02x2jyVI",
-   "url": "https://youtu.be/bcz02x2jyVI",
-   "at": "2026-12-14T05:02:52Z"
-  },
-  "instagram": {
-   "media_id": null,
-   "permalink": null,
-   "at": null
-  },
-  "notes": [
-   "IG container creation failed 3x: Instagram API error 500 unknown error (incl. fresh s3key); no container created"
-  ]
- },
- {
-  "id": "s041",
-  "slot_ist": "2026-12-14T17:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "IcmamNiifX8",
-   "url": "https://youtu.be/IcmamNiifX8",
-   "at": "2026-12-14T12:03:05Z",
-   "channel": "BhagavadGita Chronicles"
-  },
-  "instagram": {
-   "media_id": "17903017665398998",
-   "permalink": "https://www.instagram.com/reel/Dg7aNNrB4t9/",
-   "at": "2026-12-14T12:04:32Z"
-  },
-  "notes": [
-   "unused IG container 18089135309352202 was created with a placeholder caption and never published"
-  ]
- },
- {
-  "id": "s043",
-  "slot_ist": "2026-12-14T22:00",
-  "status": "posted",
-  "youtube": {
-   "video_id": "yRW6bl1Srms",
-   "url": "https://youtu.be/yRW6bl1Srms",
-   "at": "2026-12-14T16:32:36Z"
-  },
-  "instagram": {
-   "media_id": "17995089428890240",
-   "permalink": "https://www.instagram.com/reel/Dg75F5NgJTE/",
-   "at": "2026-12-14T16:34:16Z"
-  },
-  "notes": []
- },
- {
-  "id": "s045",
-  "slot_ist": "2026-12-15T10:30",
-  "status": "posted",
-  "youtube": {
-   "video_id": "oOILDXA_FQE",
-   "url": "https://youtu.be/oOILDXA_FQE",
-   "at": "2026-12-15T05:02:49Z"
-  },
-  "instagram": {
-   "media_id": "18096301991207526",
-   "permalink": "https://www.instagram.com/reel/Dg9O4qChYU7/",
-   "at": "2026-12-15T05:03:59Z"
-  },
-  "notes": []
- },
- {
-  "id": "s046",
-  "slot_ist": "2026-12-19T22:15",
-  "status": "posted",
-  "youtube": {
-   "manual": true,
-   "note": "API upload xj6veX-rdwE was removed by YouTube after processing; user uploads by hand"
-  },
-  "instagram": {
-   "manual": true
-  },
-  "notes": [
-   "posted by hand by Dinesh on 19 Dec 2026 (rough preview file), do not post again"
-  ]
- },
- {
-  "id": "s903",
-  "yt_id": "eBXzq0u3MMs",
-  "state": "scheduled",
-  "slot_ist": "2026-12-21T07:30",
-  "by": "own OAuth, pro account"
- },
- {
-  "id": "grey_part",
-  "yt_id": "TlPbZu-QSQ8",
-  "state": "public",
-  "note": "already posted before 20 Dec handoff"
- },
- {
-  "id": "rat_bucket",
-  "yt_id": "yWoY2Xq1Gfo",
-  "state": "public",
-  "note": "already posted before 20 Dec handoff"
- },
- {
-  "id": "s906",
-  "yt_id": "xd5S-Jdynmo",
-  "state": "scheduled",
-  "slot_ist": "2026-12-22T07:30",
-  "title": "He Cut The Armor Off His Own Skin. And Gave It To His Enemy.",
-  "by": "own OAuth, yt_up.py"
- },
- {
-  "id": "s907",
-  "yt_id": "9Xz7vUiGpFE",
-  "state": "scheduled",
-  "slot_ist": "2026-12-22T13:00",
-  "title": "He Cut Off His Own Thumb. For A Teacher Who Never Taught Him.",
-  "by": "own OAuth, yt_up.py"
- },
- {
-  "id": "s908",
-  "yt_id": "pVqCcOWcTnc",
-  "state": "scheduled",
-  "slot_ist": "2026-12-22T17:30",
-  "title": "He Lay On A Bed Of Arrows For Fifty-Eight Nights. By Choice.",
-  "by": "own OAuth, yt_up.py"
- },
- {
-  "id": "s909",
-  "yt_id": null,
-  "state": "pending_upload",
-  "slot_ist": "2026-12-22T20:00",
-  "title": "His Father's Blessing Was Meant To Save Him. It Killed The Father.",
-  "note": "Mac went offline before upload; mp4 on branch media shorts/s909.mp4"
- }
 ]

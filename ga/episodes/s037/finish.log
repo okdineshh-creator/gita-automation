@@ -1,7 +1,0 @@
-clean mix LUFS -17.0
-bed under speech vs between lines: -14.4 dB
-main mix LUFS -14.024389057813769
-final: /home/claude/gita-automation/ga/episodes/s037/out/s037.mp4 
-clean: /home/claude/gita-automation/ga/episodes/s037/out/s037_clean.mp4
-
--> /home/claude/gita-automation/ga/episodes/s037/out/s037_FINAL.mp4 233.3 MB
