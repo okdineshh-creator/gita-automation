@@ -965,5 +965,29 @@
     "sha256": "99998675c81e3a12108aeadbd26c4e66ca29f1d62809c498d3a9343c8d0499c7",
     "approved": true,
     "checked": true
+  },
+  {
+    "id": "s048",
+    "slot_ist": "2026-12-22T13:00",
+    "media_path": "posts/s048_post.mp4",
+    "yt_title": "Five bad headlines before your morning tea?",
+    "yt_description": "Every headline says the world is finished.\nKrishna made one promise for exactly such times: whenever right declines, he comes forth, age after age. It is not a reason to do nothing.\nThe verse is on the card at the end.\n#BhagavadGita #Krishna #Hope #Faith #Shorts",
+    "yt_tags": [
+      "bhagavad gita",
+      "krishna",
+      "hope",
+      "faith",
+      "bad news",
+      "yada yada hi dharmasya",
+      "gita in english",
+      "krishna wisdom",
+      "bhagavad gita shorts",
+      "dharma",
+      "age after age"
+    ],
+    "ig_caption": "Wars, scams, floods, and that is before breakfast.\nKrishna made one promise for the times when right seems to be losing.\nSend this to someone who has stopped reading the news.\n#bhagavadgita #hope #krishna #yadayadahidharmasya #faith",
+    "sha256": "f1cee611c56775ebd6ac9b5a82b91a562375de267b81438449bd79cc64550d33",
+    "approved": true,
+    "checked": true
   }
 ]
