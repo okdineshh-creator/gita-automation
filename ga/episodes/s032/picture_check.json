@@ -1,0 +1,146 @@
+[
+ {
+  "shot": "hook",
+  "t0": 0,
+  "dur": 2.33,
+  "dark": 0.07,
+  "motion": 14.52,
+  "ok": true
+ },
+ {
+  "shot": "hate yourself",
+  "t0": 2.33,
+  "dur": 2.96,
+  "dark": 0.13,
+  "motion": 7.4,
+  "ok": true
+ },
+ {
+  "shot": "a grip",
+  "t0": 5.29,
+  "dur": 3.99,
+  "dark": 0.08,
+  "motion": 9.69,
+  "ok": true
+ },
+ {
+  "shot": "five more minutes",
+  "t0": 9.28,
+  "dur": 2.72,
+  "dark": 0.12,
+  "motion": 13.12,
+  "ok": true
+ },
+ {
+  "shot": "blanket back up",
+  "t0": 12.0,
+  "dur": 3.68,
+  "dark": 0.1,
+  "motion": 7.98,
+  "ok": true
+ },
+ {
+  "shot": "real rest",
+  "t0": 15.68,
+  "dur": 2.72,
+  "dark": 0.27,
+  "motion": 6.85,
+  "ok": true
+ },
+ {
+  "shot": "can't get up",
+  "t0": 18.4,
+  "dur": 3.84,
+  "dark": 0.16,
+  "motion": 9.66,
+  "ok": true
+ },
+ {
+  "shot": "krishna",
+  "t0": 22.24,
+  "dur": 3.01,
+  "dark": 0.08,
+  "motion": 9.92,
+  "ok": true
+ },
+ {
+  "shot": "five fingers",
+  "t0": 25.25,
+  "dur": 4.54,
+  "dark": 0.07,
+  "motion": 6.32,
+  "ok": true
+ },
+ {
+  "shot": "never let go",
+  "t0": 29.79,
+  "dur": 1.37,
+  "dark": 0.11,
+  "motion": 9.33,
+  "ok": true
+ },
+ {
+  "shot": "of darkness",
+  "t0": 31.16,
+  "dur": 2.86,
+  "dark": 0.21,
+  "motion": 9.24,
+  "ok": true
+ },
+ {
+  "shot": "the list",
+  "t0": 34.03,
+  "dur": 4.78,
+  "dark": 0.09,
+  "motion": 9.06,
+  "ok": true
+ },
+ {
+  "shot": "cursing yourself",
+  "t0": 38.81,
+  "dur": 2.69,
+  "dark": 0.13,
+  "motion": 9.35,
+  "ok": true
+ },
+ {
+  "shot": "let go",
+  "t0": 41.5,
+  "dur": 2.88,
+  "dark": 0.16,
+  "motion": 11.01,
+  "ok": true
+ },
+ {
+  "shot": "blanket slips off",
+  "t0": 44.38,
+  "dur": 3.36,
+  "dark": 0.12,
+  "motion": 6.6,
+  "ok": true
+ },
+ {
+  "shot": "let the light in",
+  "t0": 47.74,
+  "dur": 1.24,
+  "dark": 0.1,
+  "motion": 15.7,
+  "ok": true
+ },
+ {
+  "shot": "card",
+  "t0": 48.99,
+  "dur": 7.81,
+  "dark": 0.45,
+  "motion": 4.67,
+  "ok": true
+ },
+ {
+  "shot": "loop",
+  "t0": 56.8,
+  "dur": 1.4,
+  "dark": 0.06,
+  "motion": 14.9,
+  "ok": true
+ }
+]

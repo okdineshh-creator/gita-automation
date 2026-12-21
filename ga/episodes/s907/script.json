@@ -1,0 +1,329 @@
+{
+ "id": "s907",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "He Cut Off His Own Thumb. For A Teacher Who Never Taught Him.",
+ "story": "Ekalavya, the clay image of Drona, the dog's mouth filled with seven arrows, the thumb as guru-dakshina (Adi Parva). Relearning with fingers is later tradition, framed 'Believers say'. Verse: Gita 2.47.",
+ "verse": {
+  "ref": "2.47",
+  "card": "Thy business is with the action only, never with its fruits;",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "thumb",
+  "teacher",
+  "ekalavya",
+  "forest",
+  "drona",
+  "refused",
+  "clay",
+  "alone",
+  "years",
+  "dog",
+  "seven",
+  "arrows",
+  "arjuna",
+  "fee",
+  "cut",
+  "fingers",
+  "action",
+  "fruits"
+ ],
+ "description": "A forest boy was refused by the greatest teacher. So he built the teacher out of clay. #mahabharata #ekalavya #bhagavadgita #krishna #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He cut off his own thumb. For a teacher who never taught him.",
+   "source": "hook: Ekalavya's guru-dakshina (Adi Parva)",
+   "cap": [
+    [
+     "He cut off",
+     0
+    ],
+    [
+     "his own thumb.",
+     3
+    ],
+    [
+     "For a teacher",
+     6
+    ],
+    [
+     "who never",
+     9
+    ],
+    [
+     "taught him.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Ekalavya was a hunter's son from the forest.",
+   "source": "son of the Nishada chief",
+   "cap": [
+    [
+     "Ekalavya was a",
+     0
+    ],
+    [
+     "hunter's son from",
+     3
+    ],
+    [
+     "the forest.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "He asked Drona to teach him archery. Drona refused.",
+   "source": "Drona refuses him",
+   "cap": [
+    [
+     "He asked Drona",
+     0
+    ],
+    [
+     "to teach him",
+     3
+    ],
+    [
+     "archery.",
+     6
+    ],
+    [
+     "Drona refused.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "So he made Drona out of clay, and bowed to it every day.",
+   "source": "the clay image of Drona",
+   "cap": [
+    [
+     "So he made",
+     0
+    ],
+    [
+     "Drona out of",
+     3
+    ],
+    [
+     "clay,",
+     6
+    ],
+    [
+     "and bowed to",
+     7
+    ],
+    [
+     "it every day.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Then he practiced. Alone. For years.",
+   "source": "self-taught",
+   "cap": [
+    [
+     "Then he practiced.",
+     0
+    ],
+    [
+     "Alone.",
+     3
+    ],
+    [
+     "For years.",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "One day a dog barked at him. Seven arrows sealed its mouth, without a wound.",
+   "source": "seven arrows into the dog's mouth",
+   "cap": [
+    [
+     "One day a",
+     0
+    ],
+    [
+     "dog barked at",
+     3
+    ],
+    [
+     "him.",
+     6
+    ],
+    [
+     "Seven arrows sealed",
+     7
+    ],
+    [
+     "its mouth,",
+     10
+    ],
+    [
+     "without a wound.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Arjuna saw it. A forest boy had beaten Drona's best student.",
+   "source": "Arjuna sees and is troubled",
+   "cap": [
+    [
+     "Arjuna saw it.",
+     0
+    ],
+    [
+     "A forest boy",
+     3
+    ],
+    [
+     "had beaten Drona's",
+     6
+    ],
+    [
+     "best student.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "So Drona came, and asked for his fee. The right thumb.",
+   "source": "Drona asks the right thumb",
+   "cap": [
+    [
+     "So Drona came,",
+     0
+    ],
+    [
+     "and asked for",
+     3
+    ],
+    [
+     "his fee.",
+     6
+    ],
+    [
+     "The right thumb.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Ekalavya did not argue. One cut.",
+   "source": "he gives it at once",
+   "cap": [
+    [
+     "Ekalavya did not",
+     0
+    ],
+    [
+     "argue.",
+     3
+    ],
+    [
+     "One cut.",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Believers say he learned to shoot again, with four fingers.",
+   "source": "later tradition",
+   "cap": [
+    [
+     "Believers say he",
+     0
+    ],
+    [
+     "learned to shoot",
+     3
+    ],
+    [
+     "again,",
+     6
+    ],
+    [
+     "with four fingers.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Krishna says: your business is with the action, never with its fruits.",
+   "source": "Gita 2.47",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "your business is",
+     2
+    ],
+    [
+     "with the action,",
+     5
+    ],
+    [
+     "never with",
+     8
+    ],
+    [
+     "its fruits.",
+     10
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.47",
+    "en": "Thy business is with the action only, never with its fruits;",
+    "end_before": "l12"
+   }
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "He cut off his own thumb.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "He cut off",
+     0
+    ],
+    [
+     "his own thumb.",
+     3
+    ]
+   ]
+  }
+ ]
+}

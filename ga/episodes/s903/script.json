@@ -1,0 +1,467 @@
+{
+ "id": "s903",
+ "fps": 60,
+ "word_aligned_captions": true,
+ "lang": "en",
+ "title": "Krishna Didn't Kill Ashwatthama. He Did Something Worse.",
+ "caption_keywords": [
+  "krishna",
+  "ashwatthama",
+  "worse",
+  "war",
+  "lost",
+  "camp",
+  "slept",
+  "five",
+  "sons",
+  "dead",
+  "grass",
+  "weapon",
+  "gods",
+  "womb",
+  "child",
+  "live",
+  "three",
+  "thousand",
+  "alone",
+  "jewel",
+  "forehead",
+  "hunger",
+  "wound",
+  "never",
+  "walking",
+  "today",
+  "monster",
+  "rage",
+  "hell",
+  "lust",
+  "anger",
+  "greed",
+  "kill"
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Krishna didn't kill Ashwatthama. He did something worse.",
+   "en": "Krishna didn't kill Ashwatthama. He did something worse.",
+   "source": "hook (council 3 seats, 12 Dec: Advocate wanted the name in second 1, Skeptic wanted no 'immortal' claim; this form is strictly true: Krishna curses instead of killing, Sauptika Parva 16). Opens: what is worse?",
+   "cap": [
+    [
+     "Krishna didn't kill",
+     0
+    ],
+    [
+     "Ashwatthama.",
+     3
+    ],
+    [
+     "He did something",
+     4
+    ],
+    [
+     "worse.",
+     7
+    ]
+   ],
+   "tts": "Krishna didn't kill Ashwatthama. He did something worse.",
+   "gap": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "The war was over. His side had lost.",
+   "en": "The war was over. His side had lost.",
+   "source": "Sauptika Parva 1: the night after the eighteenth day. Opens: so what did he do?",
+   "cap": [
+    [
+     "The war was over.",
+     0
+    ],
+    [
+     "His side",
+     4
+    ],
+    [
+     "had lost.",
+     6
+    ]
+   ],
+   "tts": "The war was over. His side had lost.",
+   "gap": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "So that night, he walked into the enemy camp... while they slept.",
+   "en": "So that night, he walked into the enemy camp... while they slept.",
+   "source": "Sauptika Parva 8 (the night raid). Opens: and?",
+   "cap": [
+    [
+     "So that night,",
+     0
+    ],
+    [
+     "he walked into",
+     3
+    ],
+    [
+     "the enemy camp...",
+     6
+    ],
+    [
+     "while they slept.",
+     9
+    ]
+   ],
+   "tts": "So that night, he walked into the enemy camp... while they slept.",
+   "gap": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "By morning, the five sons of Draupadi were dead.",
+   "en": "By morning, the five sons of Draupadi were dead.",
+   "source": "Sauptika Parva 8-9. Opens: did he get away?",
+   "cap": [
+    [
+     "By morning,",
+     0
+    ],
+    [
+     "the five sons",
+     2
+    ],
+    [
+     "of Draupadi",
+     5
+    ],
+    [
+     "were dead.",
+     7
+    ]
+   ],
+   "tts": "By morning, the five sons of Draupadi were dead.",
+   "gap": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "The Pandavas hunted him down. Cornered, he picked up a blade of grass...",
+   "en": "The Pandavas hunted him down. Cornered, he picked up a blade of grass...",
+   "source": "Sauptika Parva 13 (blade of grass in his left hand). Opens: grass?",
+   "cap": [
+    [
+     "The Pandavas",
+     0
+    ],
+    [
+     "hunted him down.",
+     2
+    ],
+    [
+     "Cornered,",
+     5
+    ],
+    [
+     "he picked up",
+     6
+    ],
+    [
+     "a blade of grass...",
+     9
+    ]
+   ],
+   "tts": "The Pandavas hunted him down. Cornered, he picked up a blade of grass...",
+   "gap": 0.2
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "and turned it into a weapon of the gods.",
+   "en": "and turned it into a weapon of the gods.",
+   "source": "Sauptika Parva 13 (charged with mantras into a celestial weapon). Opens: aimed at whom?",
+   "cap": [
+    [
+     "and turned it into",
+     0
+    ],
+    [
+     "a weapon",
+     4
+    ],
+    [
+     "of the gods.",
+     6
+    ]
+   ],
+   "tts": "and turned it into a weapon of the gods.",
+   "gap": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Then he aimed it at a child still in the womb.",
+   "en": "Then he aimed it at a child still in the womb.",
+   "source": "Sauptika Parva 15-16 (the weapon falls on the foetus in the womb of Virata's daughter). Opens: did the child die?",
+   "cap": [
+    [
+     "Then he aimed it",
+     0
+    ],
+    [
+     "at a child",
+     4
+    ],
+    [
+     "still in the womb.",
+     7
+    ]
+   ],
+   "tts": "Then he aimed it at a child still in the womb.",
+   "gap": 0.2
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Krishna promised the child would live. Then he turned to Ashwatthama.",
+   "en": "Krishna promised the child would live. Then he turned to Ashwatthama.",
+   "source": "Sauptika Parva 16 ('I shall revive him'). Opens: and said what?",
+   "cap": [
+    [
+     "Krishna promised",
+     0
+    ],
+    [
+     "the child would live.",
+     2
+    ],
+    [
+     "Then he turned",
+     6
+    ],
+    [
+     "to Ashwatthama.",
+     9
+    ]
+   ],
+   "tts": "Krishna promised the child would live. Then he turned to Ashwatthama.",
+   "gap": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "For three thousand years, you will wander this earth. Alone. With no one to speak to.",
+   "en": "For three thousand years, you will wander this earth. Alone. With no one to speak to.",
+   "source": "Krishna's curse, faithful to Ganguli, Sauptika Parva 16: 'For 3,000 years thou shalt wander over this earth, without a companion and without being able to talk with anyone.' Narrator speaks it (one voice tonight). Opens: and the jewel in frame 1?",
+   "cap": [
+    [
+     "For three thousand years,",
+     0
+    ],
+    [
+     "you will wander",
+     4
+    ],
+    [
+     "this earth.",
+     7
+    ],
+    [
+     "Alone.",
+     9
+    ],
+    [
+     "With no one",
+     10
+    ],
+    [
+     "to speak to.",
+     13
+    ]
+   ],
+   "tts": "For three thousand years, you will wander this earth. Alone. With no one to speak to.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He was born with a jewel in his forehead. It kept away weapons, disease, and hunger.",
+   "en": "He was born with a jewel in his forehead. It kept away weapons, disease, and hunger.",
+   "source": "Sauptika Parva 11 (Draupadi: a gem on his head, born with him) and 15 (no fear from weapons, disease or hunger). Opens: where is it now?",
+   "cap": [
+    [
+     "He was born",
+     0
+    ],
+    [
+     "with a jewel",
+     3
+    ],
+    [
+     "in his forehead.",
+     6
+    ],
+    [
+     "It kept away weapons,",
+     9
+    ],
+    [
+     "disease,",
+     13
+    ],
+    [
+     "and hunger.",
+     14
+    ]
+   ],
+   "tts": "He was born with a jewel in his forehead. It kept away weapons, disease, and hunger.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "That night, he had to give it up.",
+   "en": "That night, he had to give it up.",
+   "source": "Sauptika Parva 16 (he made over his gem to the Pandavas). Opens: and after?",
+   "cap": [
+    [
+     "That night,",
+     0
+    ],
+    [
+     "he had to",
+     2
+    ],
+    [
+     "give it up.",
+     5
+    ]
+   ],
+   "tts": "That night, he had to give it up.",
+   "gap": 0.2
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Believers say the wound never healed... and that he is still walking, even today.",
+   "en": "Believers say the wound never healed... and that he is still walking, even today.",
+   "source": "LATER TRADITION, flagged as belief (the text only gives the 3,000 years, pus and blood). Opens: why did this happen to him?",
+   "cap": [
+    [
+     "Believers say",
+     0
+    ],
+    [
+     "the wound",
+     2
+    ],
+    [
+     "never healed...",
+     4
+    ],
+    [
+     "and that he is",
+     6
+    ],
+    [
+     "still walking,",
+     10
+    ],
+    [
+     "even today.",
+     12
+    ]
+   ],
+   "tts": "Believers say the wound never healed... and that he is still walking, even today.",
+   "gap": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "He wasn't born a monster. One night of rage did this.",
+   "en": "He wasn't born a monster. One night of rage did this.",
+   "source": "the lesson, narrator's reading. Opens: what does the Gita say?",
+   "cap": [
+    [
+     "He wasn't born",
+     0
+    ],
+    [
+     "a monster.",
+     3
+    ],
+    [
+     "One night of rage",
+     5
+    ],
+    [
+     "did this.",
+     9
+    ]
+   ],
+   "tts": "He wasn't born a monster. One night of rage did this.",
+   "gap": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Krishna names three gates to hell: lust, anger, and greed.",
+   "en": "Krishna names three gates to hell: lust, anger, and greed.",
+   "source": "plain paraphrase of Gita 16.21 (not Besant; her exact wording was not retrieved tonight)",
+   "cap": [
+    [
+     "Krishna names",
+     0
+    ],
+    [
+     "three gates to hell:",
+     2
+    ],
+    [
+     "lust,",
+     6
+    ],
+    [
+     "anger,",
+     7
+    ],
+    [
+     "and greed.",
+     8
+    ]
+   ],
+   "tts": "Krishna names three gates to hell: lust, anger, and greed.",
+   "gap": 0.2,
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 16.21",
+    "sa": "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः ।\nकामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत् ॥",
+    "en": "Three gates lead to hell and ruin the self: lust, anger and greed. Give up all three.",
+    "end_before": "l15"
+   }
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "So no... Krishna didn't kill him.",
+   "en": "So no... Krishna didn't kill him.",
+   "source": "loop line: runs straight back into line 1",
+   "cap": [
+    [
+     "So no...",
+     0
+    ],
+    [
+     "Krishna didn't",
+     2
+    ],
+    [
+     "kill him.",
+     4
+    ]
+   ],
+   "tts": "So no... Krishna didn't kill him.",
+   "gap": 0.2
+  }
+ ]
+}

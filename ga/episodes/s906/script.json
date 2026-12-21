@@ -1,0 +1,340 @@
+{
+ "id": "s906",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "He Cut The Armor Off His Own Skin. And Gave It To His Enemy.",
+ "story": "Karna gives his natural armor and earrings to Indra (Vana Parva, Kundala-harana). The Sun warns him in a dream; Indra gives the one-use Shakti in return. Verse: Gita 2.20.",
+ "verse": {
+  "ref": "2.20",
+  "card": "He is not slain when the body is slaughtered.",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "armor",
+  "skin",
+  "enemy",
+  "karna",
+  "golden",
+  "pierce",
+  "indra",
+  "priest",
+  "sun",
+  "trap",
+  "knew",
+  "anyway",
+  "blood",
+  "gold",
+  "once",
+  "word",
+  "slain"
+ ],
+ "description": "Karna was born with golden armor no weapon could pierce. Then a priest came asking for it. #mahabharata #karna #bhagavadgita #krishna #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He cut the armor off his own skin. And gave it to his enemy.",
+   "source": "hook: Karna gives away his kavacha (Vana Parva)",
+   "cap": [
+    [
+     "He cut the",
+     0
+    ],
+    [
+     "armor off his",
+     3
+    ],
+    [
+     "own skin.",
+     6
+    ],
+    [
+     "And gave it",
+     8
+    ],
+    [
+     "to his enemy.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Karna was born wearing it. Golden armor. Golden earrings.",
+   "source": "born with kavacha and kundala",
+   "cap": [
+    [
+     "Karna was born",
+     0
+    ],
+    [
+     "wearing it.",
+     3
+    ],
+    [
+     "Golden armor.",
+     5
+    ],
+    [
+     "Golden earrings.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "No weapon could pierce him. Not even Arjuna's arrows.",
+   "source": "the armor made him unkillable",
+   "cap": [
+    [
+     "No weapon could",
+     0
+    ],
+    [
+     "pierce him.",
+     3
+    ],
+    [
+     "Not even",
+     5
+    ],
+    [
+     "Arjuna's arrows.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "So Indra, Arjuna's father, came to him disguised as a priest.",
+   "source": "Indra comes as a brahmin",
+   "cap": [
+    [
+     "So Indra,",
+     0
+    ],
+    [
+     "Arjuna's father,",
+     2
+    ],
+    [
+     "came to him",
+     4
+    ],
+    [
+     "disguised as",
+     7
+    ],
+    [
+     "a priest.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "After his prayer to the sun, Karna refused no one.",
+   "source": "Karna's vow of giving at his sun worship",
+   "cap": [
+    [
+     "After his prayer",
+     0
+    ],
+    [
+     "to the sun,",
+     3
+    ],
+    [
+     "Karna refused",
+     6
+    ],
+    [
+     "no one.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "The Sun had warned him in a dream. It was a trap.",
+   "source": "Surya warns Karna in a dream",
+   "cap": [
+    [
+     "The Sun had",
+     0
+    ],
+    [
+     "warned him in",
+     3
+    ],
+    [
+     "a dream.",
+     6
+    ],
+    [
+     "It was",
+     8
+    ],
+    [
+     "a trap.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Karna knew. He gave it anyway.",
+   "source": "he gives knowing",
+   "cap": [
+    [
+     "Karna knew.",
+     0
+    ],
+    [
+     "He gave",
+     2
+    ],
+    [
+     "it anyway.",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He cut the armor from his body. Blood on gold.",
+   "source": "he cuts it from his body",
+   "cap": [
+    [
+     "He cut the",
+     0
+    ],
+    [
+     "armor from his",
+     3
+    ],
+    [
+     "body.",
+     6
+    ],
+    [
+     "Blood on gold.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Ashamed, Indra gave him one weapon. It would work only once.",
+   "source": "Indra gives the Shakti, one use",
+   "cap": [
+    [
+     "Ashamed,",
+     0
+    ],
+    [
+     "Indra gave him",
+     1
+    ],
+    [
+     "one weapon.",
+     4
+    ],
+    [
+     "It would work",
+     6
+    ],
+    [
+     "only once.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Karna traded his life to keep his word.",
+   "source": "meaning",
+   "cap": [
+    [
+     "Karna traded his",
+     0
+    ],
+    [
+     "life to keep",
+     3
+    ],
+    [
+     "his word.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Krishna says: what you truly are is never slain, even when the body is.",
+   "source": "Gita 2.20",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "what you truly",
+     2
+    ],
+    [
+     "are is never",
+     5
+    ],
+    [
+     "slain,",
+     8
+    ],
+    [
+     "even when the",
+     9
+    ],
+    [
+     "body is.",
+     12
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.20",
+    "en": "He is not slain when the body is slaughtered.",
+    "end_before": "l12"
+   }
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "He cut the armor off his own skin.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "He cut the",
+     0
+    ],
+    [
+     "armor off his",
+     3
+    ],
+    [
+     "own skin.",
+     6
+    ]
+   ]
+  }
+ ]
+}

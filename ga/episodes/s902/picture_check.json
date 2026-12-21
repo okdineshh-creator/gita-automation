@@ -1,0 +1,242 @@
+[
+ {
+  "shot": "hook",
+  "t0": 0,
+  "dur": 2.3,
+  "dark": 0.08,
+  "motion": 10.21,
+  "ok": true
+ },
+ {
+  "shot": "ten minutes",
+  "t0": 2.3,
+  "dur": 2.28,
+  "dark": 0.12,
+  "motion": 8.05,
+  "ok": true
+ },
+ {
+  "shot": "fell in",
+  "t0": 4.58,
+  "dur": 3.34,
+  "dark": 0.33,
+  "motion": 8.48,
+  "ok": true
+ },
+ {
+  "shot": "mom shouts",
+  "t0": 7.92,
+  "dur": 2.28,
+  "dark": 0.09,
+  "motion": 7.14,
+  "ok": true
+ },
+ {
+  "shot": "every day",
+  "t0": 10.2,
+  "dur": 3.02,
+  "dark": 0.14,
+  "motion": 8.81,
+  "ok": true
+ },
+ {
+  "shot": "let him sink",
+  "t0": 13.22,
+  "dur": 2.64,
+  "dark": 0.12,
+  "motion": 7.55,
+  "ok": true
+ },
+ {
+  "shot": "he sank",
+  "t0": 15.86,
+  "dur": 2.96,
+  "dark": 0.03,
+  "motion": 10.74,
+  "ok": true
+ },
+ {
+  "shot": "swam up",
+  "t0": 18.82,
+  "dur": 2.24,
+  "dark": 0.01,
+  "motion": 14.02,
+  "ok": true
+ },
+ {
+  "shot": "one more breath",
+  "t0": 21.06,
+  "dur": 3.04,
+  "dark": 0.09,
+  "motion": 12.52,
+  "ok": true
+ },
+ {
+  "shot": "again 2",
+  "t0": 24.1,
+  "dur": 1.08,
+  "dark": 0.19,
+  "motion": 17.73,
+  "ok": true
+ },
+ {
+  "shot": "again 3",
+  "t0": 25.18,
+  "dur": 1.5,
+  "dark": 0.08,
+  "motion": 22.75,
+  "ok": true
+ },
+ {
+  "shot": "waiting",
+  "t0": 26.68,
+  "dur": 3.38,
+  "dark": 0.1,
+  "motion": 7.85,
+  "ok": true
+ },
+ {
+  "shot": "never did",
+  "t0": 30.06,
+  "dur": 1.4,
+  "dark": 0.08,
+  "motion": 20.76,
+  "ok": true
+ },
+ {
+  "shot": "saw myself",
+  "t0": 31.46,
+  "dur": 1.86,
+  "dark": 0.08,
+  "motion": 12.59,
+  "ok": true
+ },
+ {
+  "shot": "my life is hard",
+  "t0": 33.32,
+  "dur": 3.44,
+  "dark": 0.09,
+  "motion": 10.88,
+  "ok": true
+ },
+ {
+  "shot": "picked up",
+  "t0": 36.76,
+  "dur": 2.14,
+  "dark": 0.14,
+  "motion": 9.79,
+  "ok": true
+ },
+ {
+  "shot": "carried out",
+  "t0": 38.9,
+  "dur": 0.98,
+  "dark": 0.17,
+  "motion": 9.24,
+  "ok": true
+ },
+ {
+  "shot": "tipped it",
+  "t0": 39.88,
+  "dur": 2.12,
+  "dark": 0.26,
+  "motion": 13.46,
+  "ok": true
+ },
+ {
+  "shot": "nothing",
+  "t0": 42.0,
+  "dur": 2.6,
+  "dark": 0.19,
+  "motion": 6.32,
+  "ok": true
+ },
+ {
+  "shot": "his whole life",
+  "t0": 44.6,
+  "dur": 3.76,
+  "dark": 0.17,
+  "motion": 9.22,
+  "ok": true
+ },
+ {
+  "shot": "god tests",
+  "t0": 48.36,
+  "dur": 5.16,
+  "dark": 0.05,
+  "motion": 10.01,
+  "ok": true
+ },
+ {
+  "shot": "see pain",
+  "t0": 53.52,
+  "dur": 1.88,
+  "dark": 0.32,
+  "motion": 8.69,
+  "ok": true
+ },
+ {
+  "shot": "responsible",
+  "t0": 55.4,
+  "dur": 1.5,
+  "dark": 0.2,
+  "motion": 14.31,
+  "ok": true
+ },
+ {
+  "shot": "daya",
+  "t0": 56.9,
+  "dur": 2.98,
+  "dark": 0.24,
+  "motion": 9.75,
+  "ok": true
+ },
+ {
+  "shot": "ahimsa",
+  "t0": 59.88,
+  "dur": 2.84,
+  "dark": 0.22,
+  "motion": 8.66,
+  "ok": true
+ },
+ {
+  "shot": "your dharma",
+  "t0": 62.72,
+  "dur": 2.22,
+  "dark": 0.09,
+  "motion": 9.94,
+  "ok": true
+ },
+ {
+  "shot": "krishna",
+  "t0": 64.94,
+  "dur": 7.02,
+  "dark": 0.38,
+  "motion": 4.89,
+  "ok": true
+ },
+ {
+  "shot": "sanatan dharma",
+  "t0": 71.96,
+  "dur": 1.78,
+  "dark": 0.33,
+  "motion": 6.44,
+  "ok": true
+ },
+ {
+  "shot": "proud hindu",
+  "t0": 73.74,
+  "dur": 1.32,
+  "dark": 0.39,
+  "motion": 11.74,
+  "ok": true
+ },
+ {
+  "shot": "loop",
+  "t0": 75.06,
+  "dur": 1.1,
+  "dark": 0.08,
+  "motion": 14.79,
+  "ok": true
+ }
+]

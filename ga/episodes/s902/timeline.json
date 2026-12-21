@@ -1,0 +1,933 @@
+{
+ "duration": 76.16,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "I watched a rat drowning... for ten minutes.",
+   "start": 0.12,
+   "end": 3.94,
+   "words": [
+    {
+     "text": "I",
+     "start": 0.12,
+     "end": 0.9
+    },
+    {
+     "text": "watched",
+     "start": 0.9,
+     "end": 1.18
+    },
+    {
+     "text": "a",
+     "start": 1.18,
+     "end": 1.44
+    },
+    {
+     "text": "rat",
+     "start": 1.44,
+     "end": 1.66
+    },
+    {
+     "text": "drowning",
+     "start": 1.66,
+     "end": 2.36
+    },
+    {
+     "text": "for",
+     "start": 2.36,
+     "end": 3.16
+    },
+    {
+     "text": "ten",
+     "start": 3.16,
+     "end": 3.46
+    },
+    {
+     "text": "minutes",
+     "start": 3.46,
+     "end": 3.94
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "He fell in our water bucket... at night.",
+   "start": 4.64,
+   "end": 7.28,
+   "words": [
+    {
+     "text": "He",
+     "start": 4.64,
+     "end": 4.94
+    },
+    {
+     "text": "fell",
+     "start": 4.94,
+     "end": 5.2
+    },
+    {
+     "text": "in",
+     "start": 5.2,
+     "end": 5.4
+    },
+    {
+     "text": "our",
+     "start": 5.4,
+     "end": 5.56
+    },
+    {
+     "text": "water",
+     "start": 5.56,
+     "end": 5.9
+    },
+    {
+     "text": "bucket",
+     "start": 5.9,
+     "end": 6.26
+    },
+    {
+     "text": "at",
+     "start": 6.26,
+     "end": 6.9
+    },
+    {
+     "text": "night",
+     "start": 6.9,
+     "end": 7.28
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "This rat... makes my mom shout. Every. Single. Day.",
+   "start": 7.98,
+   "end": 12.58,
+   "words": [
+    {
+     "text": "This",
+     "start": 7.98,
+     "end": 8.34
+    },
+    {
+     "text": "rat",
+     "start": 8.34,
+     "end": 8.72
+    },
+    {
+     "text": "makes",
+     "start": 8.72,
+     "end": 9.42
+    },
+    {
+     "text": "my",
+     "start": 9.42,
+     "end": 9.68
+    },
+    {
+     "text": "mom",
+     "start": 9.68,
+     "end": 9.82
+    },
+    {
+     "text": "shout",
+     "start": 9.82,
+     "end": 10.26
+    },
+    {
+     "text": "Every",
+     "start": 10.26,
+     "end": 11.18
+    },
+    {
+     "text": "Single",
+     "start": 11.18,
+     "end": 11.96
+    },
+    {
+     "text": "Day",
+     "start": 11.96,
+     "end": 12.58
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "So I thought... let him sink.",
+   "start": 13.28,
+   "end": 15.22,
+   "words": [
+    {
+     "text": "So",
+     "start": 13.28,
+     "end": 13.62
+    },
+    {
+     "text": "I",
+     "start": 13.62,
+     "end": 13.74
+    },
+    {
+     "text": "thought",
+     "start": 13.74,
+     "end": 13.96
+    },
+    {
+     "text": "let",
+     "start": 14.52,
+     "end": 14.66
+    },
+    {
+     "text": "him",
+     "start": 14.66,
+     "end": 14.86
+    },
+    {
+     "text": "sink",
+     "start": 14.86,
+     "end": 15.22
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "He sank. Bubbles came up.",
+   "start": 15.92,
+   "end": 18.38,
+   "words": [
+    {
+     "text": "He",
+     "start": 15.92,
+     "end": 16.28
+    },
+    {
+     "text": "sank",
+     "start": 16.28,
+     "end": 16.74
+    },
+    {
+     "text": "Bubbles",
+     "start": 17.44,
+     "end": 17.64
+    },
+    {
+     "text": "came",
+     "start": 17.64,
+     "end": 17.98
+    },
+    {
+     "text": "up",
+     "start": 17.98,
+     "end": 18.38
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "And then... he swam back up! For one more breath.",
+   "start": 18.88,
+   "end": 23.0,
+   "words": [
+    {
+     "text": "And",
+     "start": 18.88,
+     "end": 19.2
+    },
+    {
+     "text": "then",
+     "start": 19.2,
+     "end": 19.52
+    },
+    {
+     "text": "he",
+     "start": 19.52,
+     "end": 20.22
+    },
+    {
+     "text": "swam",
+     "start": 20.22,
+     "end": 20.52
+    },
+    {
+     "text": "back",
+     "start": 20.52,
+     "end": 20.78
+    },
+    {
+     "text": "up",
+     "start": 20.78,
+     "end": 21.12
+    },
+    {
+     "text": "For",
+     "start": 21.12,
+     "end": 21.88
+    },
+    {
+     "text": "one",
+     "start": 21.88,
+     "end": 22.28
+    },
+    {
+     "text": "more",
+     "start": 22.28,
+     "end": 22.56
+    },
+    {
+     "text": "breath",
+     "start": 22.56,
+     "end": 23.0
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Again. And again. And again...",
+   "start": 23.7,
+   "end": 26.04,
+   "words": [
+    {
+     "text": "Again",
+     "start": 23.7,
+     "end": 24.16
+    },
+    {
+     "text": "And",
+     "start": 24.16,
+     "end": 24.8
+    },
+    {
+     "text": "again",
+     "start": 24.8,
+     "end": 25.24
+    },
+    {
+     "text": "And",
+     "start": 25.24,
+     "end": 25.66
+    },
+    {
+     "text": "again",
+     "start": 25.66,
+     "end": 26.04
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "I kept waiting for him to give up. He never did.",
+   "start": 26.74,
+   "end": 30.82,
+   "words": [
+    {
+     "text": "I",
+     "start": 26.74,
+     "end": 27.38
+    },
+    {
+     "text": "kept",
+     "start": 27.38,
+     "end": 27.6
+    },
+    {
+     "text": "waiting",
+     "start": 27.6,
+     "end": 27.96
+    },
+    {
+     "text": "for",
+     "start": 27.96,
+     "end": 28.26
+    },
+    {
+     "text": "him",
+     "start": 28.26,
+     "end": 28.48
+    },
+    {
+     "text": "to",
+     "start": 28.48,
+     "end": 28.88
+    },
+    {
+     "text": "give",
+     "start": 28.88,
+     "end": 29.06
+    },
+    {
+     "text": "up",
+     "start": 29.06,
+     "end": 29.56
+    },
+    {
+     "text": "He",
+     "start": 30.12,
+     "end": 30.28
+    },
+    {
+     "text": "never",
+     "start": 30.28,
+     "end": 30.52
+    },
+    {
+     "text": "did",
+     "start": 30.52,
+     "end": 30.82
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "And I saw myself in him. Because my life... is hard right now too.",
+   "start": 31.52,
+   "end": 36.12,
+   "words": [
+    {
+     "text": "And",
+     "start": 31.52,
+     "end": 31.66
+    },
+    {
+     "text": "I",
+     "start": 31.66,
+     "end": 31.78
+    },
+    {
+     "text": "saw",
+     "start": 31.78,
+     "end": 31.98
+    },
+    {
+     "text": "myself",
+     "start": 31.98,
+     "end": 32.4
+    },
+    {
+     "text": "in",
+     "start": 32.4,
+     "end": 32.64
+    },
+    {
+     "text": "him",
+     "start": 32.64,
+     "end": 33.04
+    },
+    {
+     "text": "Because",
+     "start": 33.38,
+     "end": 33.78
+    },
+    {
+     "text": "my",
+     "start": 33.78,
+     "end": 34.02
+    },
+    {
+     "text": "life",
+     "start": 34.02,
+     "end": 34.4
+    },
+    {
+     "text": "is",
+     "start": 34.4,
+     "end": 35.08
+    },
+    {
+     "text": "hard",
+     "start": 35.08,
+     "end": 35.38
+    },
+    {
+     "text": "right",
+     "start": 35.38,
+     "end": 35.56
+    },
+    {
+     "text": "now",
+     "start": 35.56,
+     "end": 35.88
+    },
+    {
+     "text": "too",
+     "start": 35.88,
+     "end": 36.12
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "So I picked up the bucket... carried it outside... and tipped it.",
+   "start": 36.82,
+   "end": 41.56,
+   "words": [
+    {
+     "text": "So",
+     "start": 36.82,
+     "end": 37.12
+    },
+    {
+     "text": "I",
+     "start": 37.12,
+     "end": 37.28
+    },
+    {
+     "text": "picked",
+     "start": 37.28,
+     "end": 37.44
+    },
+    {
+     "text": "up",
+     "start": 37.44,
+     "end": 37.62
+    },
+    {
+     "text": "the",
+     "start": 37.62,
+     "end": 37.76
+    },
+    {
+     "text": "bucket",
+     "start": 37.76,
+     "end": 38.06
+    },
+    {
+     "text": "carried",
+     "start": 38.96,
+     "end": 39.28
+    },
+    {
+     "text": "it",
+     "start": 39.28,
+     "end": 39.52
+    },
+    {
+     "text": "outside",
+     "start": 39.52,
+     "end": 39.94
+    },
+    {
+     "text": "and",
+     "start": 39.94,
+     "end": 40.76
+    },
+    {
+     "text": "tipped",
+     "start": 40.76,
+     "end": 41.02
+    },
+    {
+     "text": "it",
+     "start": 41.02,
+     "end": 41.56
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "For me... it was nothing. But for him... it was his whole life.",
+   "start": 42.06,
+   "end": 47.72,
+   "words": [
+    {
+     "text": "For",
+     "start": 42.06,
+     "end": 42.44
+    },
+    {
+     "text": "me",
+     "start": 42.44,
+     "end": 42.72
+    },
+    {
+     "text": "it",
+     "start": 43.06,
+     "end": 43.28
+    },
+    {
+     "text": "was",
+     "start": 43.28,
+     "end": 43.54
+    },
+    {
+     "text": "nothing",
+     "start": 43.54,
+     "end": 44.08
+    },
+    {
+     "text": "But",
+     "start": 44.66,
+     "end": 44.88
+    },
+    {
+     "text": "for",
+     "start": 44.88,
+     "end": 45.04
+    },
+    {
+     "text": "him",
+     "start": 45.04,
+     "end": 45.42
+    },
+    {
+     "text": "it",
+     "start": 45.84,
+     "end": 46.24
+    },
+    {
+     "text": "was",
+     "start": 46.24,
+     "end": 46.52
+    },
+    {
+     "text": "his",
+     "start": 46.52,
+     "end": 46.8
+    },
+    {
+     "text": "whole",
+     "start": 46.8,
+     "end": 47.14
+    },
+    {
+     "text": "life",
+     "start": 47.14,
+     "end": 47.72
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Maybe God tests us like that? Watching us swim.",
+   "start": 48.42,
+   "end": 52.68,
+   "words": [
+    {
+     "text": "Maybe",
+     "start": 48.42,
+     "end": 48.66
+    },
+    {
+     "text": "God",
+     "start": 48.66,
+     "end": 49.08
+    },
+    {
+     "text": "tests",
+     "start": 49.08,
+     "end": 49.74
+    },
+    {
+     "text": "us",
+     "start": 49.74,
+     "end": 50.18
+    },
+    {
+     "text": "like",
+     "start": 50.18,
+     "end": 50.44
+    },
+    {
+     "text": "that",
+     "start": 50.44,
+     "end": 50.92
+    },
+    {
+     "text": "Watching",
+     "start": 51.74,
+     "end": 52.1
+    },
+    {
+     "text": "us",
+     "start": 52.1,
+     "end": 52.4
+    },
+    {
+     "text": "swim",
+     "start": 52.4,
+     "end": 52.68
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "If you see pain... you are responsible.",
+   "start": 53.58,
+   "end": 56.26,
+   "words": [
+    {
+     "text": "If",
+     "start": 53.58,
+     "end": 53.98
+    },
+    {
+     "text": "you",
+     "start": 53.98,
+     "end": 54.18
+    },
+    {
+     "text": "see",
+     "start": 54.18,
+     "end": 54.4
+    },
+    {
+     "text": "pain",
+     "start": 54.4,
+     "end": 54.78
+    },
+    {
+     "text": "you",
+     "start": 55.46,
+     "end": 55.52
+    },
+    {
+     "text": "are",
+     "start": 55.53,
+     "end": 55.66
+    },
+    {
+     "text": "responsible",
+     "start": 55.66,
+     "end": 56.26
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "N",
+   "text": "Daya... means be kind. Ahimsa... means do not hurt.",
+   "start": 56.96,
+   "end": 62.08,
+   "words": [
+    {
+     "text": "Daya",
+     "start": 56.96,
+     "end": 57.38
+    },
+    {
+     "text": "means",
+     "start": 57.38,
+     "end": 57.96
+    },
+    {
+     "text": "be",
+     "start": 57.96,
+     "end": 58.46
+    },
+    {
+     "text": "kind",
+     "start": 58.46,
+     "end": 58.98
+    },
+    {
+     "text": "Ahimsa",
+     "start": 59.94,
+     "end": 60.36
+    },
+    {
+     "text": "means",
+     "start": 60.36,
+     "end": 61.0
+    },
+    {
+     "text": "do",
+     "start": 61.0,
+     "end": 61.46
+    },
+    {
+     "text": "not",
+     "start": 61.46,
+     "end": 61.72
+    },
+    {
+     "text": "hurt",
+     "start": 61.72,
+     "end": 62.08
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "This... is your dharma.",
+   "start": 62.78,
+   "end": 64.2,
+   "words": [
+    {
+     "text": "This",
+     "start": 62.78,
+     "end": 62.78
+    },
+    {
+     "text": "is",
+     "start": 62.85,
+     "end": 63.58
+    },
+    {
+     "text": "your",
+     "start": 63.58,
+     "end": 63.76
+    },
+    {
+     "text": "dharma",
+     "start": 63.76,
+     "end": 64.2
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "who": "N",
+   "text": "Krishna says: one who hates no living being... and is kind to all... is dear to me.",
+   "start": 65.0,
+   "end": 71.32,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 65.0,
+     "end": 65.12
+    },
+    {
+     "text": "says",
+     "start": 65.12,
+     "end": 65.66
+    },
+    {
+     "text": "one",
+     "start": 66.24,
+     "end": 66.62
+    },
+    {
+     "text": "who",
+     "start": 66.62,
+     "end": 66.82
+    },
+    {
+     "text": "hates",
+     "start": 66.82,
+     "end": 67.04
+    },
+    {
+     "text": "no",
+     "start": 67.04,
+     "end": 67.34
+    },
+    {
+     "text": "living",
+     "start": 67.34,
+     "end": 67.56
+    },
+    {
+     "text": "being",
+     "start": 67.56,
+     "end": 67.88
+    },
+    {
+     "text": "and",
+     "start": 67.88,
+     "end": 68.64
+    },
+    {
+     "text": "is",
+     "start": 68.64,
+     "end": 68.86
+    },
+    {
+     "text": "kind",
+     "start": 68.86,
+     "end": 69.08
+    },
+    {
+     "text": "to",
+     "start": 69.08,
+     "end": 69.3
+    },
+    {
+     "text": "all",
+     "start": 69.3,
+     "end": 69.72
+    },
+    {
+     "text": "is",
+     "start": 69.72,
+     "end": 70.3
+    },
+    {
+     "text": "dear",
+     "start": 70.3,
+     "end": 70.62
+    },
+    {
+     "text": "to",
+     "start": 70.62,
+     "end": 70.82
+    },
+    {
+     "text": "me",
+     "start": 70.82,
+     "end": 71.32
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "who": "N",
+   "text": "This is Sanatan Dharma. Be a proud Hindu.",
+   "start": 72.02,
+   "end": 74.56,
+   "words": [
+    {
+     "text": "This",
+     "start": 72.02,
+     "end": 72.16
+    },
+    {
+     "text": "is",
+     "start": 72.16,
+     "end": 72.3
+    },
+    {
+     "text": "Sanatan",
+     "start": 72.3,
+     "end": 72.7
+    },
+    {
+     "text": "Dharma",
+     "start": 72.7,
+     "end": 73.14
+    },
+    {
+     "text": "Be",
+     "start": 73.8,
+     "end": 73.94
+    },
+    {
+     "text": "a",
+     "start": 73.94,
+     "end": 74.1
+    },
+    {
+     "text": "proud",
+     "start": 74.1,
+     "end": 74.28
+    },
+    {
+     "text": "Hindu",
+     "start": 74.28,
+     "end": 74.56
+    }
+   ]
+  }
+ ]
+}

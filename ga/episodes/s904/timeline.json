@@ -1,0 +1,876 @@
+{
+ "duration": 73.2,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Why did Krishna break his own promise?",
+   "start": 0.3,
+   "end": 3.395,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.3,
+     "end": 0.635
+    },
+    {
+     "text": "did",
+     "start": 0.685,
+     "end": 1.02
+    },
+    {
+     "text": "Krishna",
+     "start": 1.07,
+     "end": 1.585
+    },
+    {
+     "text": "break",
+     "start": 1.635,
+     "end": 2.06
+    },
+    {
+     "text": "his",
+     "start": 2.11,
+     "end": 2.445
+    },
+    {
+     "text": "own",
+     "start": 2.495,
+     "end": 2.83
+    },
+    {
+     "text": "promise",
+     "start": 2.88,
+     "end": 3.395
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Before the war, he gave his word: he would not fight.",
+   "start": 3.865,
+   "end": 8.585,
+   "words": [
+    {
+     "text": "Before",
+     "start": 3.865,
+     "end": 4.335
+    },
+    {
+     "text": "the",
+     "start": 4.385,
+     "end": 4.72
+    },
+    {
+     "text": "war",
+     "start": 4.77,
+     "end": 5.105
+    },
+    {
+     "text": "he",
+     "start": 5.375,
+     "end": 5.665
+    },
+    {
+     "text": "gave",
+     "start": 5.715,
+     "end": 6.095
+    },
+    {
+     "text": "his",
+     "start": 6.145,
+     "end": 6.48
+    },
+    {
+     "text": "word",
+     "start": 6.53,
+     "end": 6.91
+    },
+    {
+     "text": "he",
+     "start": 6.96,
+     "end": 7.25
+    },
+    {
+     "text": "would",
+     "start": 7.3,
+     "end": 7.725
+    },
+    {
+     "text": "not",
+     "start": 7.775,
+     "end": 8.11
+    },
+    {
+     "text": "fight",
+     "start": 8.16,
+     "end": 8.585
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "No weapons. He would only drive Arjuna's chariot.",
+   "start": 8.835,
+   "end": 12.54,
+   "words": [
+    {
+     "text": "No",
+     "start": 8.835,
+     "end": 9.125
+    },
+    {
+     "text": "weapons",
+     "start": 9.175,
+     "end": 9.69
+    },
+    {
+     "text": "He",
+     "start": 9.74,
+     "end": 10.03
+    },
+    {
+     "text": "would",
+     "start": 10.08,
+     "end": 10.505
+    },
+    {
+     "text": "only",
+     "start": 10.555,
+     "end": 10.935
+    },
+    {
+     "text": "drive",
+     "start": 10.985,
+     "end": 11.41
+    },
+    {
+     "text": "Arjunas",
+     "start": 11.46,
+     "end": 11.975
+    },
+    {
+     "text": "chariot",
+     "start": 12.025,
+     "end": 12.54
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Then Bhishma began tearing their army apart.",
+   "start": 12.79,
+   "end": 16.155,
+   "words": [
+    {
+     "text": "Then",
+     "start": 12.79,
+     "end": 13.17
+    },
+    {
+     "text": "Bhishma",
+     "start": 13.22,
+     "end": 13.735
+    },
+    {
+     "text": "began",
+     "start": 13.785,
+     "end": 14.21
+    },
+    {
+     "text": "tearing",
+     "start": 14.26,
+     "end": 14.775
+    },
+    {
+     "text": "their",
+     "start": 14.825,
+     "end": 15.25
+    },
+    {
+     "text": "army",
+     "start": 15.3,
+     "end": 15.68
+    },
+    {
+     "text": "apart",
+     "start": 15.73,
+     "end": 16.155
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "And Arjuna... was holding back against his own grandfather.",
+   "start": 16.405,
+   "end": 20.72,
+   "words": [
+    {
+     "text": "And",
+     "start": 16.405,
+     "end": 16.74
+    },
+    {
+     "text": "Arjuna",
+     "start": 16.79,
+     "end": 17.26
+    },
+    {
+     "text": "was",
+     "start": 17.31,
+     "end": 17.645
+    },
+    {
+     "text": "holding",
+     "start": 17.695,
+     "end": 18.21
+    },
+    {
+     "text": "back",
+     "start": 18.26,
+     "end": 18.64
+    },
+    {
+     "text": "against",
+     "start": 18.69,
+     "end": 19.205
+    },
+    {
+     "text": "his",
+     "start": 19.255,
+     "end": 19.59
+    },
+    {
+     "text": "own",
+     "start": 19.64,
+     "end": 19.975
+    },
+    {
+     "text": "grandfather",
+     "start": 20.025,
+     "end": 20.72
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Krishna saw it. He dropped the reins,",
+   "start": 20.97,
+   "end": 23.975,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 20.97,
+     "end": 21.485
+    },
+    {
+     "text": "saw",
+     "start": 21.535,
+     "end": 21.87
+    },
+    {
+     "text": "it",
+     "start": 21.92,
+     "end": 22.21
+    },
+    {
+     "text": "He",
+     "start": 22.26,
+     "end": 22.55
+    },
+    {
+     "text": "dropped",
+     "start": 22.6,
+     "end": 23.115
+    },
+    {
+     "text": "the",
+     "start": 23.165,
+     "end": 23.5
+    },
+    {
+     "text": "reins",
+     "start": 23.55,
+     "end": 23.975
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "jumped down, and ran at Bhishma, whirling his discus.",
+   "start": 24.445,
+   "end": 28.975,
+   "words": [
+    {
+     "text": "jumped",
+     "start": 24.445,
+     "end": 24.915
+    },
+    {
+     "text": "down",
+     "start": 24.965,
+     "end": 25.345
+    },
+    {
+     "text": "and",
+     "start": 25.615,
+     "end": 25.95
+    },
+    {
+     "text": "ran",
+     "start": 26.0,
+     "end": 26.335
+    },
+    {
+     "text": "at",
+     "start": 26.385,
+     "end": 26.675
+    },
+    {
+     "text": "Bhishma",
+     "start": 26.725,
+     "end": 27.24
+    },
+    {
+     "text": "whirling",
+     "start": 27.51,
+     "end": 28.07
+    },
+    {
+     "text": "his",
+     "start": 28.12,
+     "end": 28.455
+    },
+    {
+     "text": "discus",
+     "start": 28.505,
+     "end": 28.975
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Bhishma did not run. He bowed.",
+   "start": 29.225,
+   "end": 31.71,
+   "words": [
+    {
+     "text": "Bhishma",
+     "start": 29.225,
+     "end": 29.74
+    },
+    {
+     "text": "did",
+     "start": 29.79,
+     "end": 30.125
+    },
+    {
+     "text": "not",
+     "start": 30.175,
+     "end": 30.51
+    },
+    {
+     "text": "run",
+     "start": 30.56,
+     "end": 30.895
+    },
+    {
+     "text": "He",
+     "start": 30.945,
+     "end": 31.235
+    },
+    {
+     "text": "bowed",
+     "start": 31.285,
+     "end": 31.71
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "\"Come, Lord of the gods. To be slain by you is my good fortune.\"",
+   "start": 32.26,
+   "end": 38.0,
+   "words": [
+    {
+     "text": "Come",
+     "start": 32.26,
+     "end": 32.64
+    },
+    {
+     "text": "Lord",
+     "start": 32.91,
+     "end": 33.29
+    },
+    {
+     "text": "of",
+     "start": 33.34,
+     "end": 33.63
+    },
+    {
+     "text": "the",
+     "start": 33.68,
+     "end": 34.015
+    },
+    {
+     "text": "gods",
+     "start": 34.065,
+     "end": 34.445
+    },
+    {
+     "text": "To",
+     "start": 34.495,
+     "end": 34.785
+    },
+    {
+     "text": "be",
+     "start": 34.835,
+     "end": 35.125
+    },
+    {
+     "text": "slain",
+     "start": 35.175,
+     "end": 35.6
+    },
+    {
+     "text": "by",
+     "start": 35.65,
+     "end": 35.94
+    },
+    {
+     "text": "you",
+     "start": 35.99,
+     "end": 36.325
+    },
+    {
+     "text": "is",
+     "start": 36.375,
+     "end": 36.665
+    },
+    {
+     "text": "my",
+     "start": 36.715,
+     "end": 37.005
+    },
+    {
+     "text": "good",
+     "start": 37.055,
+     "end": 37.435
+    },
+    {
+     "text": "fortune",
+     "start": 37.485,
+     "end": 38.0
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Arjuna leapt down, grabbed his hands, then his legs...",
+   "start": 38.25,
+   "end": 42.735,
+   "words": [
+    {
+     "text": "Arjuna",
+     "start": 38.25,
+     "end": 38.72
+    },
+    {
+     "text": "leapt",
+     "start": 38.77,
+     "end": 39.195
+    },
+    {
+     "text": "down",
+     "start": 39.245,
+     "end": 39.625
+    },
+    {
+     "text": "grabbed",
+     "start": 39.895,
+     "end": 40.41
+    },
+    {
+     "text": "his",
+     "start": 40.46,
+     "end": 40.795
+    },
+    {
+     "text": "hands",
+     "start": 40.845,
+     "end": 41.27
+    },
+    {
+     "text": "then",
+     "start": 41.54,
+     "end": 41.92
+    },
+    {
+     "text": "his",
+     "start": 41.97,
+     "end": 42.305
+    },
+    {
+     "text": "legs",
+     "start": 42.355,
+     "end": 42.735
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "and stopped him only at the tenth step.",
+   "start": 42.985,
+   "end": 46.33,
+   "words": [
+    {
+     "text": "and",
+     "start": 42.985,
+     "end": 43.32
+    },
+    {
+     "text": "stopped",
+     "start": 43.37,
+     "end": 43.885
+    },
+    {
+     "text": "him",
+     "start": 43.935,
+     "end": 44.27
+    },
+    {
+     "text": "only",
+     "start": 44.32,
+     "end": 44.7
+    },
+    {
+     "text": "at",
+     "start": 44.75,
+     "end": 45.04
+    },
+    {
+     "text": "the",
+     "start": 45.09,
+     "end": 45.425
+    },
+    {
+     "text": "tenth",
+     "start": 45.475,
+     "end": 45.9
+    },
+    {
+     "text": "step",
+     "start": 45.95,
+     "end": 46.33
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "\"I swear,\" Arjuna said. \"I will not withdraw.\"",
+   "start": 47.38,
+   "end": 50.77,
+   "words": [
+    {
+     "text": "I",
+     "start": 47.38,
+     "end": 47.625
+    },
+    {
+     "text": "swear",
+     "start": 47.675,
+     "end": 48.1
+    },
+    {
+     "text": "Arjuna",
+     "start": 48.15,
+     "end": 48.62
+    },
+    {
+     "text": "said",
+     "start": 48.67,
+     "end": 49.05
+    },
+    {
+     "text": "I",
+     "start": 49.1,
+     "end": 49.345
+    },
+    {
+     "text": "will",
+     "start": 49.395,
+     "end": 49.775
+    },
+    {
+     "text": "not",
+     "start": 49.825,
+     "end": 50.16
+    },
+    {
+     "text": "withdraw",
+     "start": 50.21,
+     "end": 50.77
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Before the first arrow, Krishna had told him:",
+   "start": 51.02,
+   "end": 54.81,
+   "words": [
+    {
+     "text": "Before",
+     "start": 51.02,
+     "end": 51.49
+    },
+    {
+     "text": "the",
+     "start": 51.54,
+     "end": 51.875
+    },
+    {
+     "text": "first",
+     "start": 51.925,
+     "end": 52.35
+    },
+    {
+     "text": "arrow",
+     "start": 52.4,
+     "end": 52.825
+    },
+    {
+     "text": "Krishna",
+     "start": 53.095,
+     "end": 53.61
+    },
+    {
+     "text": "had",
+     "start": 53.66,
+     "end": 53.995
+    },
+    {
+     "text": "told",
+     "start": 54.045,
+     "end": 54.425
+    },
+    {
+     "text": "him",
+     "start": 54.475,
+     "end": 54.81
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "who": "K",
+   "text": "Do not yield to weakness, Partha. It does not suit you. Shake off this small faint-heartedness. Stand up, scorcher of foes!",
+   "start": 55.21,
+   "end": 65.17,
+   "words": [
+    {
+     "text": "Do",
+     "start": 55.21,
+     "end": 55.5
+    },
+    {
+     "text": "not",
+     "start": 55.55,
+     "end": 55.885
+    },
+    {
+     "text": "yield",
+     "start": 55.935,
+     "end": 56.36
+    },
+    {
+     "text": "to",
+     "start": 56.41,
+     "end": 56.7
+    },
+    {
+     "text": "weakness",
+     "start": 56.75,
+     "end": 57.31
+    },
+    {
+     "text": "Partha",
+     "start": 57.58,
+     "end": 58.05
+    },
+    {
+     "text": "It",
+     "start": 58.1,
+     "end": 58.39
+    },
+    {
+     "text": "does",
+     "start": 58.44,
+     "end": 58.82
+    },
+    {
+     "text": "not",
+     "start": 58.87,
+     "end": 59.205
+    },
+    {
+     "text": "suit",
+     "start": 59.255,
+     "end": 59.635
+    },
+    {
+     "text": "you",
+     "start": 59.685,
+     "end": 60.02
+    },
+    {
+     "text": "Shake",
+     "start": 60.07,
+     "end": 60.495
+    },
+    {
+     "text": "off",
+     "start": 60.545,
+     "end": 60.88
+    },
+    {
+     "text": "this",
+     "start": 60.93,
+     "end": 61.31
+    },
+    {
+     "text": "small",
+     "start": 61.36,
+     "end": 61.785
+    },
+    {
+     "text": "faintheartedness",
+     "start": 61.835,
+     "end": 62.755
+    },
+    {
+     "text": "Stand",
+     "start": 62.805,
+     "end": 63.23
+    },
+    {
+     "text": "up",
+     "start": 63.28,
+     "end": 63.57
+    },
+    {
+     "text": "scorcher",
+     "start": 63.84,
+     "end": 64.4
+    },
+    {
+     "text": "of",
+     "start": 64.45,
+     "end": 64.74
+    },
+    {
+     "text": "foes",
+     "start": 64.79,
+     "end": 65.17
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "who": "N",
+   "text": "Days later, Arjuna held back. So Krishna broke his word... so Arjuna would keep his.",
+   "start": 65.42,
+   "end": 72.22,
+   "words": [
+    {
+     "text": "Days",
+     "start": 65.42,
+     "end": 65.8
+    },
+    {
+     "text": "later",
+     "start": 65.85,
+     "end": 66.275
+    },
+    {
+     "text": "Arjuna",
+     "start": 66.545,
+     "end": 67.015
+    },
+    {
+     "text": "held",
+     "start": 67.065,
+     "end": 67.445
+    },
+    {
+     "text": "back",
+     "start": 67.495,
+     "end": 67.875
+    },
+    {
+     "text": "So",
+     "start": 67.925,
+     "end": 68.215
+    },
+    {
+     "text": "Krishna",
+     "start": 68.265,
+     "end": 68.78
+    },
+    {
+     "text": "broke",
+     "start": 68.83,
+     "end": 69.255
+    },
+    {
+     "text": "his",
+     "start": 69.305,
+     "end": 69.64
+    },
+    {
+     "text": "word",
+     "start": 69.69,
+     "end": 70.07
+    },
+    {
+     "text": "so",
+     "start": 70.12,
+     "end": 70.41
+    },
+    {
+     "text": "Arjuna",
+     "start": 70.46,
+     "end": 70.93
+    },
+    {
+     "text": "would",
+     "start": 70.98,
+     "end": 71.405
+    },
+    {
+     "text": "keep",
+     "start": 71.455,
+     "end": 71.835
+    },
+    {
+     "text": "his",
+     "start": 71.885,
+     "end": 72.22
+    }
+   ]
+  }
+ ],
+ "note": "DRAFT timing"
+}

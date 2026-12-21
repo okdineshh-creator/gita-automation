@@ -1,0 +1,351 @@
+{
+ "id": "s909",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "His Father's Blessing Was Meant To Save Him. It Killed The Father.",
+ "story": "Jayadratha-vadha (Drona Parva): Arjuna's vow to kill him by sunset or enter fire, the darkness before sunset (framed 'Believers say Krishna covered the sun'), the head sent into Vriddhakshatra's lap, whose own boon kills him. Verse: Gita 6.5.",
+ "verse": {
+  "ref": "6.5",
+  "card": "for verily is the Self the friend of the self, and also the Self the self's enemy;",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "blessing",
+  "father",
+  "killed",
+  "jayadratha",
+  "trap",
+  "abhimanyu",
+  "sunset",
+  "fire",
+  "head",
+  "ground",
+  "burst",
+  "hid",
+  "sun",
+  "believers",
+  "burn",
+  "back",
+  "arrow",
+  "lap",
+  "friend",
+  "enemy"
+ ],
+ "description": "A father blessed his son with a curse on anyone who killed him. He never thought about where the head would land. #mahabharata #arjuna #bhagavadgita #krishna #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "His father's blessing was meant to save him. It killed the father.",
+   "source": "hook: Vriddhakshatra's boon (Drona Parva)",
+   "cap": [
+    [
+     "His father's blessing",
+     0
+    ],
+    [
+     "was meant to",
+     3
+    ],
+    [
+     "save him.",
+     6
+    ],
+    [
+     "It killed",
+     8
+    ],
+    [
+     "the father.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Jayadratha sealed the trap that killed Abhimanyu.",
+   "source": "he held the breach of the Chakravyuha",
+   "cap": [
+    [
+     "Jayadratha sealed the",
+     0
+    ],
+    [
+     "trap that",
+     3
+    ],
+    [
+     "killed Abhimanyu.",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Arjuna swore to kill him by sunset. Or walk into fire.",
+   "source": "Arjuna's vow",
+   "cap": [
+    [
+     "Arjuna swore to",
+     0
+    ],
+    [
+     "kill him by",
+     3
+    ],
+    [
+     "sunset.",
+     6
+    ],
+    [
+     "Or walk",
+     7
+    ],
+    [
+     "into fire.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "But his father had blessed him.",
+   "source": "Vriddhakshatra's boon",
+   "cap": [
+    [
+     "But his father",
+     0
+    ],
+    [
+     "had blessed him.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Whoever made his head fall to the ground, that man's own head would burst.",
+   "source": "the boon's terms",
+   "cap": [
+    [
+     "Whoever made his",
+     0
+    ],
+    [
+     "head fall to",
+     3
+    ],
+    [
+     "the ground,",
+     6
+    ],
+    [
+     "that man's own",
+     8
+    ],
+    [
+     "head would burst.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "All day, the Kauravas hid him. The sun went down.",
+   "source": "day 14",
+   "cap": [
+    [
+     "All day,",
+     0
+    ],
+    [
+     "the Kauravas hid",
+     2
+    ],
+    [
+     "him.",
+     5
+    ],
+    [
+     "The sun",
+     6
+    ],
+    [
+     "went down.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Believers say Krishna covered the sun.",
+   "source": "the darkness, framed as belief",
+   "cap": [
+    [
+     "Believers say Krishna",
+     0
+    ],
+    [
+     "covered the sun.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Jayadratha stepped out to watch Arjuna burn.",
+   "source": "he shows himself",
+   "cap": [
+    [
+     "Jayadratha stepped out",
+     0
+    ],
+    [
+     "to watch",
+     3
+    ],
+    [
+     "Arjuna burn.",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Then the sun came back.",
+   "source": "the light returns",
+   "cap": [
+    [
+     "Then the sun",
+     0
+    ],
+    [
+     "came back.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "One arrow. The head flew for miles, into his old father's lap.",
+   "source": "the head carried to his father",
+   "cap": [
+    [
+     "One arrow.",
+     0
+    ],
+    [
+     "The head flew",
+     2
+    ],
+    [
+     "for miles,",
+     5
+    ],
+    [
+     "into his old",
+     7
+    ],
+    [
+     "father's lap.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "The father stood up. The head rolled to the ground. And his own head burst.",
+   "source": "the boon turns on its maker",
+   "cap": [
+    [
+     "The father stood",
+     0
+    ],
+    [
+     "up.",
+     3
+    ],
+    [
+     "The head rolled",
+     4
+    ],
+    [
+     "to the ground.",
+     7
+    ],
+    [
+     "And his own",
+     10
+    ],
+    [
+     "head burst.",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: your own self is your friend, and your own enemy.",
+   "source": "Gita 6.5",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "your own self",
+     2
+    ],
+    [
+     "is your friend,",
+     5
+    ],
+    [
+     "and your",
+     8
+    ],
+    [
+     "own enemy.",
+     10
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 6.5",
+    "en": "for verily is the Self the friend of the self, and also the Self the self's enemy;",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "His father's blessing was meant to save him.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "His father's blessing",
+     0
+    ],
+    [
+     "was meant to",
+     3
+    ],
+    [
+     "save him.",
+     6
+    ]
+   ]
+  }
+ ]
+}

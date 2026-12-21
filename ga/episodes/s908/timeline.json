@@ -1,0 +1,723 @@
+{
+ "duration": 47.38,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He lay on a bed of arrows for fifty eight nights. By choice.",
+   "start": 0,
+   "end": 4.8,
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "lay",
+     "start": 0.24,
+     "end": 0.4
+    },
+    {
+     "text": "on",
+     "start": 0.48,
+     "end": 0.56
+    },
+    {
+     "text": "a",
+     "start": 0.64,
+     "end": 0.72
+    },
+    {
+     "text": "bed",
+     "start": 0.8,
+     "end": 0.88
+    },
+    {
+     "text": "of",
+     "start": 0.96,
+     "end": 1.12
+    },
+    {
+     "text": "arrows",
+     "start": 1.24,
+     "end": 1.68
+    },
+    {
+     "text": "for",
+     "start": 1.76,
+     "end": 1.92
+    },
+    {
+     "text": "fifty",
+     "start": 2.08,
+     "end": 2.48
+    },
+    {
+     "text": "eight",
+     "start": 2.64,
+     "end": 2.88
+    },
+    {
+     "text": "nights",
+     "start": 3.04,
+     "end": 3.76
+    },
+    {
+     "text": "By",
+     "start": 4,
+     "end": 4.08
+    },
+    {
+     "text": "choice",
+     "start": 4.24,
+     "end": 4.8
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Bhishma could die only when he allowed it. His father's boon.",
+   "start": 5.2,
+   "end": 9.36,
+   "words": [
+    {
+     "text": "Bhishma",
+     "start": 5.2,
+     "end": 5.6
+    },
+    {
+     "text": "could",
+     "start": 5.72,
+     "end": 5.84
+    },
+    {
+     "text": "die",
+     "start": 6,
+     "end": 6.16
+    },
+    {
+     "text": "only",
+     "start": 6.32,
+     "end": 6.72
+    },
+    {
+     "text": "when",
+     "start": 6.8,
+     "end": 6.88
+    },
+    {
+     "text": "he",
+     "start": 6.96,
+     "end": 7.12
+    },
+    {
+     "text": "allowed",
+     "start": 7.32,
+     "end": 7.52
+    },
+    {
+     "text": "it",
+     "start": 7.64,
+     "end": 7.96
+    },
+    {
+     "text": "His",
+     "start": 8.16,
+     "end": 8.32
+    },
+    {
+     "text": "father's",
+     "start": 8.4,
+     "end": 8.88
+    },
+    {
+     "text": "boon",
+     "start": 8.96,
+     "end": 9.36
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "For ten days of war, nobody could bring him down.",
+   "start": 9.68,
+   "end": 12.96,
+   "words": [
+    {
+     "text": "For",
+     "start": 9.68,
+     "end": 9.92
+    },
+    {
+     "text": "ten",
+     "start": 10,
+     "end": 10.16
+    },
+    {
+     "text": "days",
+     "start": 10.24,
+     "end": 10.4
+    },
+    {
+     "text": "of",
+     "start": 10.48,
+     "end": 10.64
+    },
+    {
+     "text": "war",
+     "start": 10.72,
+     "end": 11.2
+    },
+    {
+     "text": "nobody",
+     "start": 11.36,
+     "end": 11.76
+    },
+    {
+     "text": "could",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "text": "bring",
+     "start": 12,
+     "end": 12.16
+    },
+    {
+     "text": "him",
+     "start": 12.28,
+     "end": 12.4
+    },
+    {
+     "text": "down",
+     "start": 12.56,
+     "end": 12.96
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "Then Arjuna fought from behind Shikhandi. And Bhishma lowered his bow.",
+   "start": 13.2,
+   "end": 18.08,
+   "words": [
+    {
+     "text": "Then",
+     "start": 13.2,
+     "end": 13.44
+    },
+    {
+     "text": "Arjuna",
+     "start": 13.76,
+     "end": 14.24
+    },
+    {
+     "text": "fought",
+     "start": 14.28,
+     "end": 14.48
+    },
+    {
+     "text": "from",
+     "start": 14.56,
+     "end": 14.72
+    },
+    {
+     "text": "behind",
+     "start": 14.8,
+     "end": 15.12
+    },
+    {
+     "text": "Shikhandi",
+     "start": 15.2,
+     "end": 15.92
+    },
+    {
+     "text": "And",
+     "start": 16.08,
+     "end": 16.16
+    },
+    {
+     "text": "Bhishma",
+     "start": 16.24,
+     "end": 16.8
+    },
+    {
+     "text": "lowered",
+     "start": 16.96,
+     "end": 17.28
+    },
+    {
+     "text": "his",
+     "start": 17.36,
+     "end": 17.44
+    },
+    {
+     "text": "bow",
+     "start": 17.52,
+     "end": 18.08
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "So many arrows hit him, his body never touched the ground.",
+   "start": 18.32,
+   "end": 21.92,
+   "words": [
+    {
+     "text": "So",
+     "start": 18.32,
+     "end": 18.48
+    },
+    {
+     "text": "many",
+     "start": 18.56,
+     "end": 18.72
+    },
+    {
+     "text": "arrows",
+     "start": 18.8,
+     "end": 19.2
+    },
+    {
+     "text": "hit",
+     "start": 19.28,
+     "end": 19.36
+    },
+    {
+     "text": "him",
+     "start": 19.44,
+     "end": 19.84
+    },
+    {
+     "text": "his",
+     "start": 19.92,
+     "end": 20.08
+    },
+    {
+     "text": "body",
+     "start": 20.16,
+     "end": 20.48
+    },
+    {
+     "text": "never",
+     "start": 20.64,
+     "end": 20.88
+    },
+    {
+     "text": "touched",
+     "start": 20.96,
+     "end": 21.2
+    },
+    {
+     "text": "the",
+     "start": 21.24,
+     "end": 21.28
+    },
+    {
+     "text": "ground",
+     "start": 21.36,
+     "end": 21.92
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "His head hung. Arjuna gave him three arrows as a pillow.",
+   "start": 22.08,
+   "end": 25.84,
+   "words": [
+    {
+     "text": "His",
+     "start": 22.08,
+     "end": 22.24
+    },
+    {
+     "text": "head",
+     "start": 22.32,
+     "end": 22.56
+    },
+    {
+     "text": "hung",
+     "start": 22.72,
+     "end": 23.12
+    },
+    {
+     "text": "Arjuna",
+     "start": 23.36,
+     "end": 23.84
+    },
+    {
+     "text": "gave",
+     "start": 23.88,
+     "end": 24.08
+    },
+    {
+     "text": "him",
+     "start": 24.2,
+     "end": 24.32
+    },
+    {
+     "text": "three",
+     "start": 24.4,
+     "end": 24.64
+    },
+    {
+     "text": "arrows",
+     "start": 24.72,
+     "end": 25.12
+    },
+    {
+     "text": "as",
+     "start": 25.2,
+     "end": 25.28
+    },
+    {
+     "text": "a",
+     "start": 25.36,
+     "end": 25.44
+    },
+    {
+     "text": "pillow",
+     "start": 25.52,
+     "end": 25.84
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "He was thirsty. Arjuna shot the earth, and water rose.",
+   "start": 26.16,
+   "end": 29.92,
+   "words": [
+    {
+     "text": "He",
+     "start": 26.16,
+     "end": 26.24
+    },
+    {
+     "text": "was",
+     "start": 26.36,
+     "end": 26.48
+    },
+    {
+     "text": "thirsty",
+     "start": 26.56,
+     "end": 27.36
+    },
+    {
+     "text": "Arjuna",
+     "start": 27.44,
+     "end": 27.84
+    },
+    {
+     "text": "shot",
+     "start": 27.92,
+     "end": 28.16
+    },
+    {
+     "text": "the",
+     "start": 28.24,
+     "end": 28.32
+    },
+    {
+     "text": "earth",
+     "start": 28.4,
+     "end": 28.8
+    },
+    {
+     "text": "and",
+     "start": 28.88,
+     "end": 28.96
+    },
+    {
+     "text": "water",
+     "start": 29.04,
+     "end": 29.36
+    },
+    {
+     "text": "rose",
+     "start": 29.44,
+     "end": 29.92
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Still, Bhishma would not die.",
+   "start": 30.32,
+   "end": 32.64,
+   "words": [
+    {
+     "text": "Still",
+     "start": 30.32,
+     "end": 30.96
+    },
+    {
+     "text": "Bhishma",
+     "start": 31.04,
+     "end": 31.52
+    },
+    {
+     "text": "would",
+     "start": 31.64,
+     "end": 31.76
+    },
+    {
+     "text": "not",
+     "start": 31.84,
+     "end": 32.08
+    },
+    {
+     "text": "die",
+     "start": 32.16,
+     "end": 32.64
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "He was waiting. For the sun to turn north.",
+   "start": 32.8,
+   "end": 35.68,
+   "words": [
+    {
+     "text": "He",
+     "start": 32.8,
+     "end": 32.88
+    },
+    {
+     "text": "was",
+     "start": 32.96,
+     "end": 33.12
+    },
+    {
+     "text": "waiting",
+     "start": 33.2,
+     "end": 33.8
+    },
+    {
+     "text": "For",
+     "start": 33.92,
+     "end": 34
+    },
+    {
+     "text": "the",
+     "start": 34.08,
+     "end": 34.16
+    },
+    {
+     "text": "sun",
+     "start": 34.24,
+     "end": 34.48
+    },
+    {
+     "text": "to",
+     "start": 34.56,
+     "end": 34.72
+    },
+    {
+     "text": "turn",
+     "start": 34.84,
+     "end": 34.96
+    },
+    {
+     "text": "north",
+     "start": 35.04,
+     "end": 35.68
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Then, on the day he chose, he let go.",
+   "start": 35.84,
+   "end": 38.76,
+   "words": [
+    {
+     "text": "Then",
+     "start": 35.84,
+     "end": 36.4
+    },
+    {
+     "text": "on",
+     "start": 36.48,
+     "end": 36.56
+    },
+    {
+     "text": "the",
+     "start": 36.6,
+     "end": 36.64
+    },
+    {
+     "text": "day",
+     "start": 36.72,
+     "end": 36.88
+    },
+    {
+     "text": "he",
+     "start": 37,
+     "end": 37.12
+    },
+    {
+     "text": "chose",
+     "start": 37.2,
+     "end": 37.84
+    },
+    {
+     "text": "he",
+     "start": 37.92,
+     "end": 38
+    },
+    {
+     "text": "let",
+     "start": 38.12,
+     "end": 38.24
+    },
+    {
+     "text": "go",
+     "start": 38.32,
+     "end": 38.76
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Krishna says: the soul drops the body like worn out clothes.",
+   "start": 38.96,
+   "end": 43.16,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 38.96,
+     "end": 39.28
+    },
+    {
+     "text": "says",
+     "start": 39.36,
+     "end": 39.92
+    },
+    {
+     "text": "the",
+     "start": 40.08,
+     "end": 40.24
+    },
+    {
+     "text": "soul",
+     "start": 40.28,
+     "end": 40.56
+    },
+    {
+     "text": "drops",
+     "start": 40.72,
+     "end": 41.04
+    },
+    {
+     "text": "the",
+     "start": 41.08,
+     "end": 41.12
+    },
+    {
+     "text": "body",
+     "start": 41.2,
+     "end": 41.52
+    },
+    {
+     "text": "like",
+     "start": 41.6,
+     "end": 41.84
+    },
+    {
+     "text": "worn",
+     "start": 41.92,
+     "end": 42.16
+    },
+    {
+     "text": "out",
+     "start": 42.24,
+     "end": 42.4
+    },
+    {
+     "text": "clothes",
+     "start": 42.48,
+     "end": 43.16
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "He lay on a bed of arrows for fifty eight nights.",
+   "start": 43.36,
+   "end": 46.96,
+   "words": [
+    {
+     "text": "He",
+     "start": 43.36,
+     "end": 43.52
+    },
+    {
+     "text": "lay",
+     "start": 43.6,
+     "end": 43.76
+    },
+    {
+     "text": "on",
+     "start": 43.84,
+     "end": 43.92
+    },
+    {
+     "text": "a",
+     "start": 44,
+     "end": 44.08
+    },
+    {
+     "text": "bed",
+     "start": 44.16,
+     "end": 44.24
+    },
+    {
+     "text": "of",
+     "start": 44.32,
+     "end": 44.48
+    },
+    {
+     "text": "arrows",
+     "start": 44.56,
+     "end": 45.04
+    },
+    {
+     "text": "for",
+     "start": 45.16,
+     "end": 45.28
+    },
+    {
+     "text": "fifty",
+     "start": 45.36,
+     "end": 45.76
+    },
+    {
+     "text": "eight",
+     "start": 45.92,
+     "end": 46.16
+    },
+    {
+     "text": "nights",
+     "start": 46.24,
+     "end": 46.96
+    }
+   ]
+  }
+ ]
+}

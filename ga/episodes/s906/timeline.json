@@ -1,0 +1,723 @@
+{
+ "duration": 48.42,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "He cut the armor off his own skin. And gave it to his enemy.",
+   "start": 0,
+   "end": 4.6,
+   "words": [
+    {
+     "text": "He",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "cut",
+     "start": 0.24,
+     "end": 0.48
+    },
+    {
+     "text": "the",
+     "start": 0.56,
+     "end": 0.64
+    },
+    {
+     "text": "armor",
+     "start": 0.72,
+     "end": 1.12
+    },
+    {
+     "text": "off",
+     "start": 1.28,
+     "end": 1.36
+    },
+    {
+     "text": "his",
+     "start": 1.52,
+     "end": 1.68
+    },
+    {
+     "text": "own",
+     "start": 1.76,
+     "end": 1.92
+    },
+    {
+     "text": "skin",
+     "start": 2.08,
+     "end": 2.56
+    },
+    {
+     "text": "And",
+     "start": 2.88,
+     "end": 3.04
+    },
+    {
+     "text": "gave",
+     "start": 3.12,
+     "end": 3.36
+    },
+    {
+     "text": "it",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "text": "to",
+     "start": 3.6,
+     "end": 3.68
+    },
+    {
+     "text": "his",
+     "start": 3.76,
+     "end": 3.84
+    },
+    {
+     "text": "enemy",
+     "start": 4,
+     "end": 4.6
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Karna was born wearing it. Golden armor. Golden earrings.",
+   "start": 4.8,
+   "end": 9.64,
+   "words": [
+    {
+     "text": "Karna",
+     "start": 4.8,
+     "end": 5.12
+    },
+    {
+     "text": "was",
+     "start": 5.2,
+     "end": 5.36
+    },
+    {
+     "text": "born",
+     "start": 5.52,
+     "end": 5.84
+    },
+    {
+     "text": "wearing",
+     "start": 5.92,
+     "end": 6.24
+    },
+    {
+     "text": "it",
+     "start": 6.36,
+     "end": 6.72
+    },
+    {
+     "text": "Golden",
+     "start": 6.96,
+     "end": 7.36
+    },
+    {
+     "text": "armor",
+     "start": 7.52,
+     "end": 8.12
+    },
+    {
+     "text": "Golden",
+     "start": 8.32,
+     "end": 8.72
+    },
+    {
+     "text": "earrings",
+     "start": 8.8,
+     "end": 9.64
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "No weapon could pierce him. Not even Arjuna's arrows.",
+   "start": 9.84,
+   "end": 13.48,
+   "words": [
+    {
+     "text": "No",
+     "start": 9.84,
+     "end": 10.08
+    },
+    {
+     "text": "weapon",
+     "start": 10.16,
+     "end": 10.48
+    },
+    {
+     "text": "could",
+     "start": 10.6,
+     "end": 10.72
+    },
+    {
+     "text": "pierce",
+     "start": 10.76,
+     "end": 11.04
+    },
+    {
+     "text": "him",
+     "start": 11.16,
+     "end": 11.44
+    },
+    {
+     "text": "Not",
+     "start": 11.6,
+     "end": 11.76
+    },
+    {
+     "text": "even",
+     "start": 11.84,
+     "end": 12
+    },
+    {
+     "text": "Arjuna's",
+     "start": 12.16,
+     "end": 12.72
+    },
+    {
+     "text": "arrows",
+     "start": 12.8,
+     "end": 13.48
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "So Indra, Arjuna's father, came to him disguised as a priest.",
+   "start": 13.68,
+   "end": 18.28,
+   "words": [
+    {
+     "text": "So",
+     "start": 13.68,
+     "end": 13.84
+    },
+    {
+     "text": "Indra",
+     "start": 13.92,
+     "end": 14.56
+    },
+    {
+     "text": "Arjuna's",
+     "start": 14.64,
+     "end": 15.12
+    },
+    {
+     "text": "father",
+     "start": 15.2,
+     "end": 15.84
+    },
+    {
+     "text": "came",
+     "start": 15.92,
+     "end": 16.16
+    },
+    {
+     "text": "to",
+     "start": 16.24,
+     "end": 16.32
+    },
+    {
+     "text": "him",
+     "start": 16.44,
+     "end": 16.56
+    },
+    {
+     "text": "disguised",
+     "start": 16.64,
+     "end": 17.2
+    },
+    {
+     "text": "as",
+     "start": 17.28,
+     "end": 17.36
+    },
+    {
+     "text": "a",
+     "start": 17.44,
+     "end": 17.52
+    },
+    {
+     "text": "priest",
+     "start": 17.6,
+     "end": 18.28
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "After his prayer to the sun, Karna refused no one.",
+   "start": 18.48,
+   "end": 22.32,
+   "words": [
+    {
+     "text": "After",
+     "start": 18.48,
+     "end": 18.8
+    },
+    {
+     "text": "his",
+     "start": 18.92,
+     "end": 19.04
+    },
+    {
+     "text": "prayer",
+     "start": 19.12,
+     "end": 19.36
+    },
+    {
+     "text": "to",
+     "start": 19.44,
+     "end": 19.52
+    },
+    {
+     "text": "the",
+     "start": 19.56,
+     "end": 19.6
+    },
+    {
+     "text": "sun",
+     "start": 19.76,
+     "end": 20.32
+    },
+    {
+     "text": "Karna",
+     "start": 20.4,
+     "end": 20.72
+    },
+    {
+     "text": "refused",
+     "start": 20.8,
+     "end": 21.36
+    },
+    {
+     "text": "no",
+     "start": 21.6,
+     "end": 21.76
+    },
+    {
+     "text": "one",
+     "start": 21.84,
+     "end": 22.32
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "The Sun had warned him in a dream. It was a trap.",
+   "start": 22.4,
+   "end": 25.76,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.4,
+     "end": 22.48
+    },
+    {
+     "text": "Sun",
+     "start": 22.56,
+     "end": 22.8
+    },
+    {
+     "text": "had",
+     "start": 22.88,
+     "end": 23.12
+    },
+    {
+     "text": "warned",
+     "start": 23.24,
+     "end": 23.44
+    },
+    {
+     "text": "him",
+     "start": 23.52,
+     "end": 23.6
+    },
+    {
+     "text": "in",
+     "start": 23.64,
+     "end": 23.68
+    },
+    {
+     "text": "a",
+     "start": 23.76,
+     "end": 23.84
+    },
+    {
+     "text": "dream",
+     "start": 24.04,
+     "end": 24.56
+    },
+    {
+     "text": "It",
+     "start": 24.64,
+     "end": 24.72
+    },
+    {
+     "text": "was",
+     "start": 24.8,
+     "end": 24.88
+    },
+    {
+     "text": "a",
+     "start": 24.96,
+     "end": 25.04
+    },
+    {
+     "text": "trap",
+     "start": 25.24,
+     "end": 25.76
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Karna knew. He gave it anyway.",
+   "start": 25.8,
+   "end": 28.24,
+   "words": [
+    {
+     "text": "Karna",
+     "start": 25.8,
+     "end": 26.16
+    },
+    {
+     "text": "knew",
+     "start": 26.24,
+     "end": 26.8
+    },
+    {
+     "text": "He",
+     "start": 26.88,
+     "end": 26.96
+    },
+    {
+     "text": "gave",
+     "start": 27.04,
+     "end": 27.2
+    },
+    {
+     "text": "it",
+     "start": 27.28,
+     "end": 27.44
+    },
+    {
+     "text": "anyway",
+     "start": 27.6,
+     "end": 28.24
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He cut the armor from his body. Blood on gold.",
+   "start": 28.36,
+   "end": 32,
+   "words": [
+    {
+     "text": "He",
+     "start": 28.36,
+     "end": 28.48
+    },
+    {
+     "text": "cut",
+     "start": 28.56,
+     "end": 28.72
+    },
+    {
+     "text": "the",
+     "start": 28.8,
+     "end": 28.96
+    },
+    {
+     "text": "armor",
+     "start": 29.12,
+     "end": 29.28
+    },
+    {
+     "text": "from",
+     "start": 29.36,
+     "end": 29.52
+    },
+    {
+     "text": "his",
+     "start": 29.64,
+     "end": 29.76
+    },
+    {
+     "text": "body",
+     "start": 29.92,
+     "end": 30.4
+    },
+    {
+     "text": "Blood",
+     "start": 30.48,
+     "end": 30.88
+    },
+    {
+     "text": "on",
+     "start": 30.96,
+     "end": 31.12
+    },
+    {
+     "text": "gold",
+     "start": 31.2,
+     "end": 32
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Ashamed, Indra gave him one weapon. It would work only once.",
+   "start": 32.16,
+   "end": 36.8,
+   "words": [
+    {
+     "text": "Ashamed",
+     "start": 32.16,
+     "end": 32.88
+    },
+    {
+     "text": "Indra",
+     "start": 32.96,
+     "end": 33.28
+    },
+    {
+     "text": "gave",
+     "start": 33.36,
+     "end": 33.52
+    },
+    {
+     "text": "him",
+     "start": 33.6,
+     "end": 33.84
+    },
+    {
+     "text": "one",
+     "start": 33.92,
+     "end": 34.08
+    },
+    {
+     "text": "weapon",
+     "start": 34.16,
+     "end": 34.8
+    },
+    {
+     "text": "It",
+     "start": 34.88,
+     "end": 34.96
+    },
+    {
+     "text": "would",
+     "start": 35.04,
+     "end": 35.12
+    },
+    {
+     "text": "work",
+     "start": 35.2,
+     "end": 35.52
+    },
+    {
+     "text": "only",
+     "start": 35.6,
+     "end": 35.92
+    },
+    {
+     "text": "once",
+     "start": 36,
+     "end": 36.8
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Karna traded his life to keep his word.",
+   "start": 36.84,
+   "end": 39.56,
+   "words": [
+    {
+     "text": "Karna",
+     "start": 36.84,
+     "end": 37.2
+    },
+    {
+     "text": "traded",
+     "start": 37.28,
+     "end": 37.68
+    },
+    {
+     "text": "his",
+     "start": 37.8,
+     "end": 37.92
+    },
+    {
+     "text": "life",
+     "start": 38,
+     "end": 38.4
+    },
+    {
+     "text": "to",
+     "start": 38.48,
+     "end": 38.56
+    },
+    {
+     "text": "keep",
+     "start": 38.64,
+     "end": 38.72
+    },
+    {
+     "text": "his",
+     "start": 38.8,
+     "end": 38.96
+    },
+    {
+     "text": "word",
+     "start": 39.04,
+     "end": 39.56
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Krishna says: what you truly are is never slain, even when the body is.",
+   "start": 39.76,
+   "end": 45.28,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 39.76,
+     "end": 40.08
+    },
+    {
+     "text": "says",
+     "start": 40.16,
+     "end": 40.72
+    },
+    {
+     "text": "what",
+     "start": 40.88,
+     "end": 41.04
+    },
+    {
+     "text": "you",
+     "start": 41.12,
+     "end": 41.28
+    },
+    {
+     "text": "truly",
+     "start": 41.36,
+     "end": 41.76
+    },
+    {
+     "text": "are",
+     "start": 41.84,
+     "end": 42.08
+    },
+    {
+     "text": "is",
+     "start": 42.16,
+     "end": 42.32
+    },
+    {
+     "text": "never",
+     "start": 42.48,
+     "end": 42.72
+    },
+    {
+     "text": "slain",
+     "start": 42.8,
+     "end": 43.52
+    },
+    {
+     "text": "even",
+     "start": 43.68,
+     "end": 43.84
+    },
+    {
+     "text": "when",
+     "start": 43.92,
+     "end": 44
+    },
+    {
+     "text": "the",
+     "start": 44.08,
+     "end": 44.12
+    },
+    {
+     "text": "body",
+     "start": 44.16,
+     "end": 44.48
+    },
+    {
+     "text": "is",
+     "start": 44.56,
+     "end": 45.28
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "He cut the armor off his own skin.",
+   "start": 45.4,
+   "end": 48,
+   "words": [
+    {
+     "text": "He",
+     "start": 45.4,
+     "end": 45.52
+    },
+    {
+     "text": "cut",
+     "start": 45.64,
+     "end": 45.76
+    },
+    {
+     "text": "the",
+     "start": 45.84,
+     "end": 45.92
+    },
+    {
+     "text": "armor",
+     "start": 46,
+     "end": 46.4
+    },
+    {
+     "text": "off",
+     "start": 46.48,
+     "end": 46.56
+    },
+    {
+     "text": "his",
+     "start": 46.64,
+     "end": 46.88
+    },
+    {
+     "text": "own",
+     "start": 46.96,
+     "end": 47.12
+    },
+    {
+     "text": "skin",
+     "start": 47.28,
+     "end": 48
+    }
+   ]
+  }
+ ]
+}
