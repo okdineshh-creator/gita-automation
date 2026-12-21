@@ -1,0 +1,5 @@
+s909 - not uploaded yet (the Mac went offline during the 21 Dec 2026 run).
+Slot: 2026-12-22T20:00 IST, private + publishAt.
+Title: His Father's Blessing Was Meant To Save Him. It Killed The Father.
+Description: A father blessed his son with a curse on anyone who killed him. He never thought about where the head would land. #mahabharata #arjuna #bhagavadgita #krishna #shorts
+Command on the Mac: python3 tools/yt_up.py upload_tmp/s909.mp4 2026-12-22T20:00 "<title>" "<description>"
