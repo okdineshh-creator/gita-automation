@@ -1,0 +1,19 @@
+name: listen
+on: {push: {branches: [lab-listen]}}
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null; pip install -q faster-whisper
+          python - <<'P'
+          from faster_whisper import WhisperModel
+          import subprocess,numpy as np
+          a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i','mix.m4a','-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32)
+          s,_=WhisperModel('small.en',device='cpu',compute_type='int8').transcribe(a,language='en',word_timestamps=True,condition_on_previous_text=False)
+          for x in s: print('SAID %6.2f  %s'%(x.start,x.text.strip()),' (sure %d%%)'%(100*sum(w.probability for w in x.words)/max(1,len(x.words))))
+          P
