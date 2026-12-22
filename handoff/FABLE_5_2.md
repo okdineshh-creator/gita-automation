@@ -25,12 +25,7 @@ The owner's goal for B: a Short far beyond the usual ones, that people stop for,
 
 **a) The 3D Short "One Paper to the Moon" (48 s, folder `s3d/moon`)**
 - A watchable preview with voice, music and captions went to the owner on 22 Dec, 06:09 IST. He has not answered yet. Ask what he thinks, then fix or finish.
-- Full size 1080x1920: look for `s3d/moon.mp4` on branch `media`. If it is there, it is finished and checked. If it is not, the frames are in GitHub run `50935966695` (kept until 25 Dec) and this finishes it:
-  ```bash
-  bash s3d/setup.sh; git show origin/media:s3d/moon_mix.m4a > /tmp/mix.m4a
-  s3d/fetch.sh /tmp/pic.mp4 50935966695        # must say 1080,1920,1440
-  cd s3d/moon && ../.v/bin/python final.py /tmp/pic.mp4 /tmp/mix.m4a /tmp/moon.mp4 1080 1920 20
-  ```
+- Full size 1080x1920: **finished and checked** (22 Dec, 07:06 IST): `s3d/moon.mp4` on branch `media`, 82 MB, 48.0 s, every line of the voice heard, first and last frame match. To change only captions or edit: `s3d/fetch.sh /tmp/pic.mp4 50935966695` gets the clean picture (kept until 25 Dec), then step 9 of section 4.
 - Voice take and final sound: `s3d/moon_voice.mp3` and `s3d/moon_mix.m4a` on branch `media`. Do not record the voice again.
 - **Not posted.** It needs his yes and a slot (section 9). Ready text:
   - Title: `One paper. 42 days. The Moon. 🌙`
@@ -87,7 +82,7 @@ P=../.v/bin/python
 6. **Sound.** Write `score.py` (section 6), run it, check with `../engine/meter.py` and `../engine/kw.py`.
 7. **Edit.** Captions, day counter, whips, flashes in `final.py` (section 7). Stills: `$P final.py pic.mp4 mix.wav out.png 432 768 17 1.0 20.5`. Every cut frame by frame: `$P ../engine/cuts.py pic.mp4 out.png 5 14.5 26`
 8. **Send him the preview video** (720x1280, under 25 MB). Do not wait for the big render.
-9. **Full size:** `s3d/render.sh NEW 1080 1920 8 0-1440 40` (30 to 50 min), fetch, `$P final.py pic.mp4 mix.wav NEW.mp4 1080 1920 20`
+9. **Full size:** `s3d/render.sh NEW 1080 1920 8 0-1440 40` (the Moon took about 1 hour), fetch, `$P final.py pic.mp4 mix.wav NEW.mp4 1080 1920 21` (keeps it under 95 MB)
 10. **Check:** 1080x1920, 30 fps, right length, voice heard (`s3d/listen.sh NEW.mp4`), first and last frame match, verse text correct.
 11. **Post** only after his yes (section 9).
 

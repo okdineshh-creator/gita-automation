@@ -68,7 +68,7 @@ def captions(fr,t):
             for k,(a,b,w) in enumerate(ws):
                 u=t-a+.03
                 if u<0: continue
-                q=1+1.5*math.exp(-u*17); sh=14*math.exp(-u*9); y=330+k*205; blit(fr,sp(w,205 if k<2 else 235,RED if k==2 else WHITE,'lil',glow=.5),540+sh*math.sin(u*71),y+sh*math.cos(u*83),q,(.04,-.035,.02)[k]*(1+math.exp(-u*8)),min(1,u*14)*out_)
+                q=1+1.5*math.exp(-u*17); sh=14*math.exp(-u*9); y=228+k*182; blit(fr,sp(w,190 if k<2 else 218,RED if k==2 else WHITE,'lil',glow=.5),540+sh*math.sin(u*71),y+sh*math.cos(u*83),q,(.04,-.035,.02)[k]*(1+math.exp(-u*8)),min(1,u*14)*out_)
             continue
         if c['st']=='boom': u=t-ws[0][0]+.03; q=.55+.55*eo(u/.12,2)+.10*u; sh=22*math.exp(-u*7); blit(fr,sp('BOOM!',262,GOLD,'lil',glow=.7),540+sh*math.sin(u*77),1290+sh*math.cos(u*91),q,-.05,min(1,u*20)*(1-ss((u-.55)/.12))); continue
         if c['st']=='hush':
