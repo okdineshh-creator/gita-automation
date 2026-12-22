@@ -109,9 +109,9 @@ class S_Bed:
         s.ph.location=(0,lerp(-.40,-.21,drop),lerp(1.42,1.10,drop)); s.ph.rotation_euler=(lerp(.12,.0,drop),0,0); on=1-ss(seg(t,2.10,2.30)); s.pg(2.4*on); s.pl.data.energy=1.5*on; s.pl.location=s.ph.location+V((0,.02,0))
         for o in s.b.root.children_recursive: o.hide_render=cov>.55
         for o,*_ in s.r.dust: o.hide_render=t<.75
-        fl=(ss(seg(t,3.05,3.18))*(.82+.18*math.sin(t*23)*math.sin(t*7))) if t>3 else 0; s.bg(1.9*fl*(1+.35*env(t)),(-.52,2.08,.86))
+        s.r.key.data.energy=lerp(2.7,.9,ss(seg(t,2.75,3.3))); fl=(ss(seg(t,3.05,3.18))*(.82+.18*math.sin(t*23)*math.sin(t*7))) if t>3 else 0; s.bg(1.9*fl*(1+.35*env(t)),(-.52,2.08,.86))
     def cam(s,t):
-        p=(eo(clamp(t/1.05),3)); y=lerp(6.6,-2.75,p); x=lerp(.42,-.02,p); z=lerp(2.05,1.42,p); d=ss(seg(t,.6,5)); y+=.62*d; x+=.10*d; z-=.10*d; l=V((x,y,z)); f=(M4-l).normalized().lerp((V((.10,3.0,1.50-.10*d))-l).normalized(),ss(seg(t,.0,.75))).normalized()
+        p=(eo(clamp(t/1.05),3)); y=lerp(6.6,-2.75,p); x=lerp(.42,-.02,p); z=lerp(2.05,1.42,p); d=ss(seg(t,.6,5)); y+=.62*d; x+=.10*d; z-=.10*d; q=ss(seg(t,2.80,3.42)); y+=.95*q+.22*seg(t,3.42,5.); x+=-.44*q; z-=.10*q; l=V((x,y,z)); tg=V((.10,3.0,1.31-.10*d)).lerp(V((-.36,2.4,.93)),q); f=(M4-l).normalized().lerp((tg-l).normalized(),ss(seg(t,.0,.75))).normalized()
         return dict(loc=l+hand(t,.35),tgt=l+f*4+hand(t+9,.25),lens=40,f=lerp(6,2.2,ss(seg(t,.2,.9))),focus=l+f*(lerp(30,(2.2-l.y)/max(.2,f.y),ss(seg(t,.15,.7)))))
     def post(s,t,cam): x,y,_=persp(cam,M4); return dict(ray=dict(c=(x,y),st=.20,th=.62,L=.48),exp=1.14,bl=.40,th=1.15,line=.10)
 NEU=dict(loc=(0,0,0),rz=0.,pel=(0,0,.856),prot=(0,0,0),chest=(0,0,0),head=(0,0,0),hL=(-.23,-.06,.74),hR=(.23,-.06,.74),cL=.3,cR=.3,eL=(-.6,.5,-.6),eR=(.6,.5,-.6),fL=(-.09,0,.05),fR=(.09,0,.05),kL=(-.1,-1,.1),kR=(.1,-1,.1),tL=(-.15,-1,0),tR=(.15,-1,0),lid=(.8,.8),look=(0,0),brow=0.,smile=0.,scarf_len=.62,scarf_dir=(.3,1,-.2),wind=0.)
@@ -122,7 +122,7 @@ def mp(a,b,u):
     return o
 def act(t,keys):
     """[(t0,dur,pose,ease)] -> blended pose; each key eases in from the one before"""
-    p=keys[0][2]
+    p=dict(keys[0][2])
     for q in keys[1:]:
         if t<q[0]: break
         u=clamp((t-q[0])/q[1]); p=mp(p,q[2],(q[3] if len(q)>3 else ss)(u))
@@ -185,20 +185,20 @@ class S_Paper:
         if t>13: p['chest']=(p['chest'][0]+.10*env(t),)+tuple(p['chest'][1:]); p['wind']=.5
         p['rz']=math.pi/2; s.b.pose(t=t,**p,**(talk(t) if 13<t<14.5 else {}))
     def cam(s,t):
-        L,T=_split(path(t,[(5.,(.20,-2.70,1.30,.16,1.2,1.20)),(7.3,(.16,-2.20,1.16,.12,.9,.92)),(8.95,(.10,-1.78,1.02,.10,.62,.74)),(9.02,(.06,-1.84,1.02,.08,.62,.74)),(12.9,(.20,-1.98,.98,.06,.62,.76)),(13.3,(.10,-2.70,1.06,-.06,.62,1.00)),(14.5,(.02,-2.84,1.08,-.10,.62,1.00))]))
+        L,T=_split(path(t,[(5.,(.14,-2.95,1.34,.08,1.2,1.10)),(7.3,(.10,-2.20,1.16,.06,.9,.76)),(8.95,(.08,-1.72,1.02,.08,.62,.58)),(9.02,(.04,-1.80,1.02,.06,.62,.58)),(12.9,(.18,-1.94,.98,.04,.62,.59)),(13.3,(.10,-2.70,1.06,-.06,.62,.84)),(14.5,(.02,-2.90,1.10,-.10,.62,.86))]))
         k=sum((shake(t,a,.010,.3) for a in (9.5,11.,12.5)),V())+shake(t,13.02,.03,.5); return dict(loc=V(L)+hand(t,.40)+k,tgt=V(T)+hand(t+9,.25)+k*.5,lens=40,f=2.4,focus=s.fly.location if 5.3<t<7.0 else (.0,.60,.55))
     def post(s,t,cam): x,y,_=persp(cam,s.r.moon.location if s.r.key.data.energy and s.sk.sun.hide_render else s.sk.sun.location); d=s.sk.mx.default_value; return dict(ray=dict(c=(x,y),st=.22+.16*d,th=.70,L=.50),exp=1.14,bl=.42,th=1.12,line=.12)
 def _split(v): return v[:3],v[3:6]
 class S_Book:
     t0,t1=14.5,17.5
     def build(s):
-        s.r=Room(leaf=(3,3,.1,.1)); s.sk=Sky(s.r); s.b=Boy(L=(.2,1,.55),rs=2.6,rim='#ffd08a',scarf='#b83a1c'); z=s.r.TZ; s.pc=V((s.r.TX-.10,s.r.TY-.10,z)); s.blk=box((.12,.155,.034),paper(2.3,stripes=260),s.pc+V((0,0,.017)),(0,0,.22),.0015); point(s.pc+V((0,-.02,.13)),4.2,'#ffb75e',.06)
+        s.r=Room(leaf=(3,3,.1,.1)); s.sk=Sky(s.r); s.b=Boy(L=(.2,1,.55),rs=2.6,rim='#ffd08a',scarf='#b83a1c'); z=s.r.TZ; s.pc=V((s.r.TX-.10,s.r.TY-.10,z)); s.blk=box((.12,.155,.034),paper(2.3,stripes=260),s.pc+V((0,0,.017)),(0,0,.22),.0015); s.sw=Swirl(24,(.10,.13,.0008),paper(.95),.22,14.50,.42,.034,.30,5,s.pc,1.4,.0); point(s.pc+V((0,-.02,.13)),4.2,'#ffb75e',.06)
         cv=ink('#4a0f14',rim='#ffc070',rs=1.8,L=(0,1,.6),rough=.45,idv=0); pg=ink('#a8835a',rim='#ffe0b0',rs=.8,L=(0,1,.4),rough=.9,idv=0,bump=.5); e=empty(s.pc+V((.215,.03,0))); e.rotation_euler=(0,0,-.30); gd=glow('#ffb54a',.9)
         box((.165,.225,.004),cv,(0,0,.002),bev=.0015,parent=e); box((.165,.225,.004),cv,(0,0,.032),bev=.0015,parent=e); box((.156,.215,.026),pg,(.002,0,.017),parent=e); cyl(.017,.225,cv,(-.082,0,.017),(math.pi/2,0,0),parent=e); shape([rect(-.066,-.098,.066,.098),rect(-.061,-.093,.061,.093)],gd,.0003,0,(0,0,.0345),(0,0,0),e); s.star=shape([[(math.cos(a/8*3.1416)*(.036 if a%2 else .018),math.sin(a/8*3.1416)*(.036 if a%2 else .018)) for a in range(16)]],gd,.0003,0,(0,.02,.0345),(0,0,0),e)
     def update(s,t):
         s.r.ambient(t); s.sk.at(.0); w=ss(seg(t,16.60,16.80))-ei(seg(t,17.08,17.26),2)
-        p=P(head=(-.12,.0,-.35),hL=(lerp(-.62,-.50,w),lerp(.16,-.34,w),lerp(1.12,1.22,w)),hR=(.12,-.17,1.00),cL=lerp(.35,.75,w),cR=.6,eL=(-1,.2,-.2),eR=(1,-.2,-.6),fL=(-.30,.10,.10),fR=(.12,.0,.06),kL=(-.6,-1,.1),lid=(0,0),scarf_dir=(-.8,.5,-.2),scarf_len=.7); p['loc']=(1.02,2.05,.640+.006*math.sin(t*2.2)); s.b.pose(t=t,quat=QL,**p)
-    def cam(s,t): u=ss(seg(t,14.3,17.7)); return dict(loc=V((lerp(.66,.40,u),lerp(-.72,-.90,u),lerp(.50,.60,u)))+hand(t,.10),tgt=V((lerp(.36,.28,u),.62,lerp(.49,.55,u)))+hand(t+9,.06),lens=40,f=lerp(1.9,1.6,u),focus=V((.36,.50,.36)).lerp(V((.0,2.0,.8)),ss(seg(t,16.35,16.70))))
+        p=P(head=(-.12,.0,-.35),hL=(lerp(-.62,-.50,w),lerp(.16,-.34,w),lerp(1.12,1.22,w)),hR=(.12,-.17,1.00),cL=lerp(.35,.75,w),cR=.6,eL=(-1,.2,-.2),eR=(1,-.2,-.6),fL=(-.30,.10,.10),fR=(.12,.0,.06),kL=(-.6,-1,.1),lid=(0,0),scarf_dir=(-.8,.5,-.2),scarf_len=.7); p['loc']=(1.02,2.05,.640+.006*math.sin(t*2.2)); s.b.pose(t=t,quat=QL,**p); g=lerp(.10,1.,back(seg(t,14.66,15.02),1.6)); s.blk.scale=(1,1,g); s.blk.location.z=s.pc.z+.017*g; s.sw.at(t)
+    def cam(s,t): u=ss(seg(t,14.3,17.7)); return dict(loc=V((lerp(.66,.40,u),lerp(-.72,-.90,u),lerp(.50,.60,u)))+hand(t,.12),tgt=V((lerp(.40,.31,u),.62,lerp(.455,.50,u)))+hand(t+9,.06),lens=lerp(50,45,u),f=lerp(1.9,1.6,u),focus=V((.36,.50,.36)).lerp(V((.0,2.0,.8)),ss(seg(t,16.35,16.70))))
     def post(s,t,cam): x,y,_=persp(cam,M4); return dict(ray=dict(c=(x,y),st=.20,th=.70,L=.5),exp=1.16,bl=.42,th=1.12,line=0)
 class S_Cup:
     t0,t1=21.5,23.5
@@ -285,7 +285,7 @@ class S_Fridge:
         p=act(t,[(0,1,E),(23.9+.25,.01,E),(24.50,.16,J,eo),(24.86,.30,G,ei),(25.16,.25,P(G,pel=(0,.18,.19),chest=(-.02,0,0),head=(-.30,0,0)))]); hop=.16*math.sin(3.14*seg(t,24.50,24.92)); bk=.42*eo(seg(t,24.50,25.16)); y=.22-bk; c=math.sin(t*9)*.004*(t<24.4); p['loc']=(.12,y,hop); p['rz']=math.pi+.30-.55*ss(seg(t,24.45,24.75)); p['hR']=tuple(a+b for a,b in zip(p['hR'],(0,c,c))); s.b.pose(t=t,**p,**(talk(t) if t>24.6 else {}))
         u=max(0,t-24.52); s.fd.hide_render=t<24.5; s.fd.location=(.05-.9*u,.10-1.0*u,1.45+2.4*u-4.9*u*u*.9); s.fd.rotation_euler=(u*9,u*7,0); s.fd.hide_render=t<24.5 or s.fd.location.z<.03
     def cam(s,t):
-        L,T=_split(path(t,[(23.4,(.30,-3.05,1.02,.02,.8,1.00)),(24.45,(.05,-3.15,1.05,.0,.8,1.02)),(25.0,(-.12,-3.45,1.02,-.02,.6,.92)),(26.,(-.30,-3.62,1.00,-.04,.6,.92))])); k=shake(t,24.50,.035,.4)+shake(t,25.16,.02,.3); return dict(loc=V(L)+hand(t,.45)+k,tgt=V(T)+hand(t+9,.3)+k*.4,lens=38,f=2.8,focus=(0,.4,1))
+        L,T=_split(path(t,[(23.4,(.30,-3.05,1.02,.02,.8,1.00)),(24.45,(.05,-3.15,1.05,.0,.8,1.02)),(25.0,(-.12,-3.45,1.00,-.02,.6,.74)),(26.,(-.30,-3.62,.98,-.04,.6,.58))])); k=shake(t,24.50,.035,.4)+shake(t,25.16,.02,.3); return dict(loc=V(L)+hand(t,.45)+k,tgt=V(T)+hand(t+9,.3)+k*.4,lens=38,f=2.8,focus=(0,.4,1))
     def post(s,t,cam): return dict(ray=dict(c=persp(cam,(.42,1.1,1.0))[:2],st=.26,th=.9,L=.5),exp=1.12,bl=.45,th=1.15,line=.14)
 WAVE=P(chest=(-.10,0,-.10),head=(-.05,.12,.15),hL=(-.30,-.10,.86),hR=(.36,-.16,1.52),cL=.3,cR=.02,eR=(1,.2,-.3),lid=(1,1),brow=.6,fL=(-.12,-.05,.05),fR=(.12,.06,.05),scarf_dir=(.5,1,.3),wind=.9)
 CROUCH=P(pel=(0,.10,.42),prot=(.35,0,0),chest=(.30,0,0),head=(-.25,0,0),hL=(-.26,-.34,.10),hR=(.27,-.30,.12),fL=(-.16,-.10,.05),fR=(.16,.02,.05),kL=(-.3,-1,.3),kR=(.3,-1,.3),lid=(1,1),brow=.7,scarf_dir=(.1,.3,-1),wind=1.)

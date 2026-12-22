@@ -100,6 +100,8 @@ def city(m,mt,n=11,sp=26,seed=4,hole=1,hmax=92):
             if abs(i)<hole and abs(j)<hole: continue
             for k in range(R.choice((1,1,2,3))):
                 w,d=R.uniform(8,18),R.uniform(8,18); D=math.hypot(i,j); h=R.uniform(14,34)+(hmax-34)*max(0,1-D/8)*R.random()**1.4+8*R.random(); x=i*sp+R.uniform(-4,4)+(k-.5)*5*(k>0); y=j*sp+R.uniform(-4,4)
+                cd=min((lambda ax,ay,bx_,by_:(lambda u:math.hypot(x-ax-(bx_-ax)*u,y-ay-(by_-ay)*u))(max(0,min(1,((x-ax)*(bx_-ax)+(y-ay)*(by_-ay))/((bx_-ax)**2+(by_-ay)**2)))))(*p,*q) for p,q in zip(((22,-80),(15,-46),(9,-27)),((15,-46),(9,-27),(0,0))))
+                if cd<19: h=4.5+4*R.random()       # low roofs where the camera flies
                 b=len(V_); 
                 for z in (0,h):
                     for a,c in ((-1,-1),(1,-1),(1,1),(-1,1)): V_.append((x+a*w/2,y+c*d/2,z))
