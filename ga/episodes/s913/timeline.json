@@ -1,0 +1,812 @@
+{
+ "duration": 54.58,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "A grieving mother cursed Krishna. And he accepted it.",
+   "start": 0,
+   "end": 4.12,
+   "words": [
+    {
+     "text": "A",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "grieving",
+     "start": 0.2,
+     "end": 0.56
+    },
+    {
+     "text": "mother",
+     "start": 0.72,
+     "end": 1.04
+    },
+    {
+     "text": "cursed",
+     "start": 1.28,
+     "end": 1.68
+    },
+    {
+     "text": "Krishna",
+     "start": 1.76,
+     "end": 2.48
+    },
+    {
+     "text": "And",
+     "start": 2.72,
+     "end": 2.88
+    },
+    {
+     "text": "he",
+     "start": 2.96,
+     "end": 3.04
+    },
+    {
+     "text": "accepted",
+     "start": 3.12,
+     "end": 3.6
+    },
+    {
+     "text": "it",
+     "start": 3.68,
+     "end": 4.12
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Gandhari had tied a cloth over her eyes for life. Her husband was blind, so she chose to be.",
+   "start": 4.4,
+   "end": 11.36,
+   "words": [
+    {
+     "text": "Gandhari",
+     "start": 4.4,
+     "end": 4.96
+    },
+    {
+     "text": "had",
+     "start": 5.08,
+     "end": 5.2
+    },
+    {
+     "text": "tied",
+     "start": 5.28,
+     "end": 5.44
+    },
+    {
+     "text": "a",
+     "start": 5.52,
+     "end": 5.6
+    },
+    {
+     "text": "cloth",
+     "start": 5.8,
+     "end": 6
+    },
+    {
+     "text": "over",
+     "start": 6.08,
+     "end": 6.32
+    },
+    {
+     "text": "her",
+     "start": 6.4,
+     "end": 6.48
+    },
+    {
+     "text": "eyes",
+     "start": 6.56,
+     "end": 6.88
+    },
+    {
+     "text": "for",
+     "start": 6.96,
+     "end": 7.12
+    },
+    {
+     "text": "life",
+     "start": 7.2,
+     "end": 8.08
+    },
+    {
+     "text": "Her",
+     "start": 8.16,
+     "end": 8.24
+    },
+    {
+     "text": "husband",
+     "start": 8.32,
+     "end": 8.64
+    },
+    {
+     "text": "was",
+     "start": 8.76,
+     "end": 8.88
+    },
+    {
+     "text": "blind",
+     "start": 9.12,
+     "end": 9.68
+    },
+    {
+     "text": "so",
+     "start": 9.76,
+     "end": 9.84
+    },
+    {
+     "text": "she",
+     "start": 10,
+     "end": 10.16
+    },
+    {
+     "text": "chose",
+     "start": 10.24,
+     "end": 10.48
+    },
+    {
+     "text": "to",
+     "start": 10.56,
+     "end": 10.64
+    },
+    {
+     "text": "be",
+     "start": 10.72,
+     "end": 11.36
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "She had a hundred sons.",
+   "start": 11.44,
+   "end": 13.36,
+   "words": [
+    {
+     "text": "She",
+     "start": 11.44,
+     "end": 11.52
+    },
+    {
+     "text": "had",
+     "start": 11.6,
+     "end": 11.68
+    },
+    {
+     "text": "a",
+     "start": 11.76,
+     "end": 11.92
+    },
+    {
+     "text": "hundred",
+     "start": 12,
+     "end": 12.4
+    },
+    {
+     "text": "sons",
+     "start": 12.48,
+     "end": 13.36
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "After eighteen days of war, not one was alive.",
+   "start": 13.56,
+   "end": 17.2,
+   "words": [
+    {
+     "text": "After",
+     "start": 13.56,
+     "end": 13.76
+    },
+    {
+     "text": "eighteen",
+     "start": 13.84,
+     "end": 14.24
+    },
+    {
+     "text": "days",
+     "start": 14.32,
+     "end": 14.56
+    },
+    {
+     "text": "of",
+     "start": 14.64,
+     "end": 14.72
+    },
+    {
+     "text": "war",
+     "start": 14.8,
+     "end": 15.36
+    },
+    {
+     "text": "not",
+     "start": 15.44,
+     "end": 15.68
+    },
+    {
+     "text": "one",
+     "start": 15.84,
+     "end": 16.08
+    },
+    {
+     "text": "was",
+     "start": 16.16,
+     "end": 16.32
+    },
+    {
+     "text": "alive",
+     "start": 16.56,
+     "end": 17.2
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "She walked the battlefield among the bodies.",
+   "start": 17.32,
+   "end": 20.08,
+   "words": [
+    {
+     "text": "She",
+     "start": 17.32,
+     "end": 17.44
+    },
+    {
+     "text": "walked",
+     "start": 17.56,
+     "end": 17.76
+    },
+    {
+     "text": "the",
+     "start": 17.84,
+     "end": 17.92
+    },
+    {
+     "text": "battlefield",
+     "start": 18.12,
+     "end": 18.64
+    },
+    {
+     "text": "among",
+     "start": 18.8,
+     "end": 18.96
+    },
+    {
+     "text": "the",
+     "start": 19.04,
+     "end": 19.12
+    },
+    {
+     "text": "bodies",
+     "start": 19.16,
+     "end": 20.08
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Then she turned to Krishna. He could have stopped this war. He did not.",
+   "start": 20.2,
+   "end": 24.88,
+   "words": [
+    {
+     "text": "Then",
+     "start": 20.2,
+     "end": 20.32
+    },
+    {
+     "text": "she",
+     "start": 20.48,
+     "end": 20.64
+    },
+    {
+     "text": "turned",
+     "start": 20.76,
+     "end": 20.88
+    },
+    {
+     "text": "to",
+     "start": 20.96,
+     "end": 21.04
+    },
+    {
+     "text": "Krishna",
+     "start": 21.08,
+     "end": 21.84
+    },
+    {
+     "text": "He",
+     "start": 21.92,
+     "end": 22.08
+    },
+    {
+     "text": "could",
+     "start": 22.16,
+     "end": 22.24
+    },
+    {
+     "text": "have",
+     "start": 22.36,
+     "end": 22.48
+    },
+    {
+     "text": "stopped",
+     "start": 22.68,
+     "end": 22.88
+    },
+    {
+     "text": "this",
+     "start": 23,
+     "end": 23.12
+    },
+    {
+     "text": "war",
+     "start": 23.2,
+     "end": 23.76
+    },
+    {
+     "text": "He",
+     "start": 23.84,
+     "end": 23.92
+    },
+    {
+     "text": "did",
+     "start": 24,
+     "end": 24.16
+    },
+    {
+     "text": "not",
+     "start": 24.32,
+     "end": 24.88
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "So she cursed him.",
+   "start": 25,
+   "end": 26.4,
+   "words": [
+    {
+     "text": "So",
+     "start": 25,
+     "end": 25.12
+    },
+    {
+     "text": "she",
+     "start": 25.28,
+     "end": 25.44
+    },
+    {
+     "text": "cursed",
+     "start": 25.52,
+     "end": 25.84
+    },
+    {
+     "text": "him",
+     "start": 25.96,
+     "end": 26.4
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "In thirty six years, your own family will kill each other. And you will die alone in a forest.",
+   "start": 26.48,
+   "end": 33.36,
+   "words": [
+    {
+     "text": "In",
+     "start": 26.48,
+     "end": 26.64
+    },
+    {
+     "text": "thirty",
+     "start": 26.72,
+     "end": 26.96
+    },
+    {
+     "text": "six",
+     "start": 27.12,
+     "end": 27.36
+    },
+    {
+     "text": "years",
+     "start": 27.44,
+     "end": 28.08
+    },
+    {
+     "text": "your",
+     "start": 28.16,
+     "end": 28.4
+    },
+    {
+     "text": "own",
+     "start": 28.48,
+     "end": 28.72
+    },
+    {
+     "text": "family",
+     "start": 28.88,
+     "end": 29.28
+    },
+    {
+     "text": "will",
+     "start": 29.36,
+     "end": 29.52
+    },
+    {
+     "text": "kill",
+     "start": 29.6,
+     "end": 29.76
+    },
+    {
+     "text": "each",
+     "start": 29.84,
+     "end": 29.92
+    },
+    {
+     "text": "other",
+     "start": 30,
+     "end": 30.56
+    },
+    {
+     "text": "And",
+     "start": 30.68,
+     "end": 30.8
+    },
+    {
+     "text": "you",
+     "start": 30.88,
+     "end": 31.04
+    },
+    {
+     "text": "will",
+     "start": 31.12,
+     "end": 31.28
+    },
+    {
+     "text": "die",
+     "start": 31.36,
+     "end": 31.6
+    },
+    {
+     "text": "alone",
+     "start": 31.84,
+     "end": 32.08
+    },
+    {
+     "text": "in",
+     "start": 32.16,
+     "end": 32.24
+    },
+    {
+     "text": "a",
+     "start": 32.32,
+     "end": 32.4
+    },
+    {
+     "text": "forest",
+     "start": 32.68,
+     "end": 33.36
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Krishna did not argue. He accepted the curse.",
+   "start": 33.4,
+   "end": 36.72,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 33.4,
+     "end": 33.76
+    },
+    {
+     "text": "did",
+     "start": 33.84,
+     "end": 34
+    },
+    {
+     "text": "not",
+     "start": 34.12,
+     "end": 34.24
+    },
+    {
+     "text": "argue",
+     "start": 34.32,
+     "end": 34.96
+    },
+    {
+     "text": "He",
+     "start": 35.04,
+     "end": 35.12
+    },
+    {
+     "text": "accepted",
+     "start": 35.2,
+     "end": 35.68
+    },
+    {
+     "text": "the",
+     "start": 35.76,
+     "end": 35.84
+    },
+    {
+     "text": "curse",
+     "start": 35.96,
+     "end": 36.72
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Thirty six years later, the Yadavas fought each other to the last man.",
+   "start": 36.88,
+   "end": 41.28,
+   "words": [
+    {
+     "text": "Thirty",
+     "start": 36.88,
+     "end": 37.04
+    },
+    {
+     "text": "six",
+     "start": 37.12,
+     "end": 37.36
+    },
+    {
+     "text": "years",
+     "start": 37.44,
+     "end": 37.68
+    },
+    {
+     "text": "later",
+     "start": 37.76,
+     "end": 38.32
+    },
+    {
+     "text": "the",
+     "start": 38.4,
+     "end": 38.48
+    },
+    {
+     "text": "Yadavas",
+     "start": 38.56,
+     "end": 39.12
+    },
+    {
+     "text": "fought",
+     "start": 39.2,
+     "end": 39.44
+    },
+    {
+     "text": "each",
+     "start": 39.52,
+     "end": 39.68
+    },
+    {
+     "text": "other",
+     "start": 39.8,
+     "end": 39.92
+    },
+    {
+     "text": "to",
+     "start": 40,
+     "end": 40.08
+    },
+    {
+     "text": "the",
+     "start": 40.12,
+     "end": 40.16
+    },
+    {
+     "text": "last",
+     "start": 40.32,
+     "end": 40.64
+    },
+    {
+     "text": "man",
+     "start": 40.72,
+     "end": 41.28
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "And a hunter's arrow found Krishna's foot, alone in the forest.",
+   "start": 41.32,
+   "end": 45.76,
+   "words": [
+    {
+     "text": "And",
+     "start": 41.32,
+     "end": 41.36
+    },
+    {
+     "text": "a",
+     "start": 41.44,
+     "end": 41.52
+    },
+    {
+     "text": "hunter's",
+     "start": 41.72,
+     "end": 42.08
+    },
+    {
+     "text": "arrow",
+     "start": 42.28,
+     "end": 42.48
+    },
+    {
+     "text": "found",
+     "start": 42.56,
+     "end": 42.8
+    },
+    {
+     "text": "Krishna's",
+     "start": 42.88,
+     "end": 43.36
+    },
+    {
+     "text": "foot",
+     "start": 43.44,
+     "end": 44
+    },
+    {
+     "text": "alone",
+     "start": 44.08,
+     "end": 44.56
+    },
+    {
+     "text": "in",
+     "start": 44.64,
+     "end": 44.72
+    },
+    {
+     "text": "the",
+     "start": 44.76,
+     "end": 44.8
+    },
+    {
+     "text": "forest",
+     "start": 44.88,
+     "end": 45.76
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: death is certain for the born. Do not grieve over what must happen.",
+   "start": 45.84,
+   "end": 51.44,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 45.84,
+     "end": 46.16
+    },
+    {
+     "text": "says",
+     "start": 46.24,
+     "end": 46.84
+    },
+    {
+     "text": "death",
+     "start": 47.04,
+     "end": 47.36
+    },
+    {
+     "text": "is",
+     "start": 47.44,
+     "end": 47.6
+    },
+    {
+     "text": "certain",
+     "start": 47.68,
+     "end": 48.08
+    },
+    {
+     "text": "for",
+     "start": 48.16,
+     "end": 48.24
+    },
+    {
+     "text": "the",
+     "start": 48.28,
+     "end": 48.32
+    },
+    {
+     "text": "born",
+     "start": 48.4,
+     "end": 49.04
+    },
+    {
+     "text": "Do",
+     "start": 49.12,
+     "end": 49.2
+    },
+    {
+     "text": "not",
+     "start": 49.28,
+     "end": 49.44
+    },
+    {
+     "text": "grieve",
+     "start": 49.52,
+     "end": 49.92
+    },
+    {
+     "text": "over",
+     "start": 50,
+     "end": 50.16
+    },
+    {
+     "text": "what",
+     "start": 50.24,
+     "end": 50.4
+    },
+    {
+     "text": "must",
+     "start": 50.56,
+     "end": 50.8
+    },
+    {
+     "text": "happen",
+     "start": 50.88,
+     "end": 51.44
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "A grieving mother cursed Krishna.",
+   "start": 51.68,
+   "end": 54.16,
+   "words": [
+    {
+     "text": "A",
+     "start": 51.68,
+     "end": 51.76
+    },
+    {
+     "text": "grieving",
+     "start": 51.84,
+     "end": 52.24
+    },
+    {
+     "text": "mother",
+     "start": 52.32,
+     "end": 52.72
+    },
+    {
+     "text": "cursed",
+     "start": 52.88,
+     "end": 53.28
+    },
+    {
+     "text": "Krishna",
+     "start": 53.36,
+     "end": 54.16
+    }
+   ]
+  }
+ ]
+}

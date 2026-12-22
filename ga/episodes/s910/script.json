@@ -1,0 +1,357 @@
+{
+ "id": "s910",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "Three Arrows Could End The War In One Minute. So Krishna Asked For His Head.",
+ "story": "Barbarika (folk tradition, Skanda Purana and Khatu Shyam belief; not in the critical epic, so framed 'Believers say'): Ghatotkacha's son, three arrows, the vow to fight for the losing side, Krishna as a brahmin asks for his head, the head watches the war from a hill and sees only Krishna's discus. Verse: Gita 11.32 (reference only on the card).",
+ "verse": {
+  "ref": "11.32",
+  "card": "",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "three",
+  "arrows",
+  "war",
+  "minute",
+  "head",
+  "believers",
+  "barbarika",
+  "grandson",
+  "losing",
+  "marked",
+  "destroyed",
+  "trap",
+  "switch",
+  "nobody",
+  "brahmin",
+  "gift",
+  "watch",
+  "hilltop",
+  "eighteen",
+  "discus",
+  "time",
+  "destroyer"
+ ],
+ "description": "Believers say one warrior could have ended the Mahabharata war in a minute. His own vow made him the most dangerous man on the field. #mahabharata #krishna #barbarika #bhagavadgita #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Three arrows could end the war in one minute. So Krishna asked for his head.",
+   "source": "hook: Barbarika (folk tradition)",
+   "cap": [
+    [
+     "Three arrows could",
+     0
+    ],
+    [
+     "end the war",
+     3
+    ],
+    [
+     "in one minute.",
+     6
+    ],
+    [
+     "So Krishna asked",
+     9
+    ],
+    [
+     "for his head.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Believers say his name was Barbarika, the grandson of Bhima.",
+   "source": "son of Ghatotkacha",
+   "cap": [
+    [
+     "Believers say his",
+     0
+    ],
+    [
+     "name was Barbarika,",
+     3
+    ],
+    [
+     "the grandson",
+     6
+    ],
+    [
+     "of Bhima.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "He came to Kurukshetra with one vow: fight for the losing side.",
+   "source": "his vow",
+   "cap": [
+    [
+     "He came to",
+     0
+    ],
+    [
+     "Kurukshetra with one",
+     3
+    ],
+    [
+     "vow:",
+     6
+    ],
+    [
+     "fight for the",
+     7
+    ],
+    [
+     "losing side.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "His first arrow marked every target. The next one destroyed them all.",
+   "source": "the three arrows",
+   "cap": [
+    [
+     "His first arrow",
+     0
+    ],
+    [
+     "marked every target.",
+     3
+    ],
+    [
+     "The next one",
+     6
+    ],
+    [
+     "destroyed them all.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "But the vow was a trap.",
+   "source": "the twist",
+   "cap": [
+    [
+     "But the vow",
+     0
+    ],
+    [
+     "was a trap.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Whichever side he joined would start losing. So he would switch. And switch again.",
+   "source": "the vow turns",
+   "cap": [
+    [
+     "Whichever side he",
+     0
+    ],
+    [
+     "joined would start",
+     3
+    ],
+    [
+     "losing.",
+     6
+    ],
+    [
+     "So he would",
+     7
+    ],
+    [
+     "switch.",
+     10
+    ],
+    [
+     "And switch again.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Until nobody was left but him.",
+   "source": "the end of both armies",
+   "cap": [
+    [
+     "Until nobody was",
+     0
+    ],
+    [
+     "left but him.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "So a brahmin stopped him on the road and asked for a gift.",
+   "source": "Krishna in disguise",
+   "cap": [
+    [
+     "So a brahmin",
+     0
+    ],
+    [
+     "stopped him on",
+     3
+    ],
+    [
+     "the road and",
+     6
+    ],
+    [
+     "asked for",
+     9
+    ],
+    [
+     "a gift.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "His head.",
+   "source": "the gift",
+   "cap": [
+    [
+     "His head.",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He gave it. His one wish was to watch the war.",
+   "source": "his wish",
+   "cap": [
+    [
+     "He gave it.",
+     0
+    ],
+    [
+     "His one wish",
+     3
+    ],
+    [
+     "was to watch",
+     6
+    ],
+    [
+     "the war.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "From a hilltop, the head saw eighteen days. It saw only one thing killing everyone: Krishna's discus.",
+   "source": "what the head saw",
+   "cap": [
+    [
+     "From a hilltop,",
+     0
+    ],
+    [
+     "the head saw",
+     3
+    ],
+    [
+     "eighteen days.",
+     6
+    ],
+    [
+     "It saw only",
+     8
+    ],
+    [
+     "one thing killing",
+     11
+    ],
+    [
+     "everyone:",
+     14
+    ],
+    [
+     "Krishna's discus.",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: I am Time, the destroyer of worlds.",
+   "source": "Gita 11.32",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "I am Time,",
+     2
+    ],
+    [
+     "the destroyer",
+     5
+    ],
+    [
+     "of worlds.",
+     7
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 11.32",
+    "en": "",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Three arrows could end the war in one minute.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "Three arrows could",
+     0
+    ],
+    [
+     "end the war",
+     3
+    ],
+    [
+     "in one minute.",
+     6
+    ]
+   ]
+  }
+ ]
+}

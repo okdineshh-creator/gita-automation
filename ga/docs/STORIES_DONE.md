@@ -6,3 +6,7 @@
 - Ekalavya and the thumb (s907, 22 Dec 2026 13:00)
 - Bhishma on the bed of arrows (s908, 22 Dec 2026 17:30)
 - Jayadratha and his father's boon (s909, 22 Dec 2026 20:00, scheduled)
+- Barbarika gives his head (s910, 23 Dec 2026 07:30, folk tradition framed 'Believers say')
+- The Yaksha's lake: Yudhishthira chooses Nakula (s911, 23 Dec 2026 13:00)
+- Kunti tells Karna the truth before the war (s912, 23 Dec 2026 17:30)
+- Gandhari curses Krishna (s913, 23 Dec 2026 20:00)
