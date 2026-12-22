@@ -4,6 +4,9 @@
 Only the story style of s903 / s905 (Ashwatthama, Abhimanyu). Never the old cut-out style: it is archived on branch `archive/old-style`,
 and s047-s051 are on hold.
 
+## 3D Shorts (new, 22 Dec 2026)
+Same look in real 3D, made by hand one at a time with `s3d/`. Everything is in `handoff/FABLE_5_2.md`. The daily 2D batch does not change.
+
 ## Who makes the Shorts
 The daily Claude task "Gita daily: build 4 Shorts" (07:12 IST), branch `story-kit`, method `ga/docs/DAILY_BATCH.md`. Do not start a second
 batch by hand for a day it covers. `sync-main` copies its work to `main`.

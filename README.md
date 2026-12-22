@@ -12,12 +12,13 @@ Model Shorts: `s903` (Ashwatthama) and `s905` (Abhimanyu).
 | `ga/tools/p25*.py`, `well25.py` | The drawing engine: characters, sets, light, camera |
 | `ga/tools/build_s903.py` ... | One file per Short; new ones reuse the older ones' characters and sets |
 | `ga/episodes/s9NN/` | Script, word timing and sound cues of each Short |
+| `s3d/` | The new 3D engine and its first Short, `moon`. How to use it: `handoff/FABLE_5_2.md` |
 | `queue/` | What is waiting (`queue.json`) and what is on YouTube (`posted.json`) |
 | `poster/yt_own.py` | Runs on the Mac and schedules finished Shorts on YouTube |
 | `handoff/PLAYBOOK.md` | Rules and known problems |
 
 **Slots (IST):** 07:30, 13:00, 17:30, 20:00.
 
-**GitHub jobs:** `produce` builds one Short by hand (`test` is free, `full` uses voice credits). `sync-main` copies the daily batch from `story-kit` to `main`.
+**GitHub jobs:** `produce` builds one Short by hand (`test` is free, `full` uses voice credits). `sync-main` copies the daily batch from `story-kit` to `main`. `render3d` renders a 3D Short in slices (started by `s3d/render.sh`).
 
 **Branches:** `main` (current), `story-kit` (daily batch works here), `media` (finished videos), `archive/old-style` (the retired first style).

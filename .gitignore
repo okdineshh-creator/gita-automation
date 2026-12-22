@@ -15,3 +15,7 @@ poster/.yt_*.json
 # rendered output
 ga/episodes/*/out/
 ga/jobs/logs/
+
+# 3D engine build files
+s3d/.v/
+s3d/engine/*.so
