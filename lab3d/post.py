@@ -1,5 +1,6 @@
 """HDR finish: fog-free EXR -> bloom, light rays, painted outline, grain, tone curve"""
-import numpy as np, cv2, OpenEXR
+import numpy as np, cv2, OpenEXR, os
+DEEP=bool(os.environ.get('DEEP'))
 def load(p):
     rgb=idv=None
     for q in OpenEXR.File(p).parts:
@@ -33,4 +34,6 @@ def vig(x,st=.34):
 def finish(rgb,idv,fr=0,exp=1.,bl=.55,th=.9,ray=None,line=.8,lcol=(1.,.80,.48),sat=1.08,gr=.011,vg=.34):
     a=outline(rgb,idv,lcol,line) if line else rgb
     if ray: a=rays(a,**ray)
-    a=bloom(a,th,bl,a.shape[0]/1920*1.); return (grain(vig(tone(a,exp,sat),vg),fr,gr)*255+.5).astype(np.uint8)
+    a=bloom(a,th,bl,a.shape[0]/1920*1.); x=vig(tone(a,exp,sat),vg)
+    if DEEP: return (np.clip(x,0,1)*65535+.5).astype(np.uint16)      # clean 16-bit master; grain goes on in final.py
+    return (grain(x,fr,gr)*255+.5).astype(np.uint8)
