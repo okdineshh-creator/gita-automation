@@ -1,0 +1,349 @@
+[
+ {
+  "t": 0.0,
+  "sound": "bed",
+  "gain": 0.26,
+  "dur": 54.58,
+  "fade_in": 0.4,
+  "fade_out": 0.6
+ },
+ {
+  "t": 0,
+  "sound": "amb_battlefield",
+  "gain": 0.36,
+  "dur": 4.34,
+  "fade": 0.25
+ },
+ {
+  "t": 0.05,
+  "sound": "heartbeat",
+  "gain": 0.5
+ },
+ {
+  "t": 1.22,
+  "sound": "drum_low",
+  "gain": 0.41
+ },
+ {
+  "t": 1.22,
+  "sound": "drum_low",
+  "gain": 0.55
+ },
+ {
+  "t": 1.22,
+  "sound": "boom_sub",
+  "gain": 0.45
+ },
+ {
+  "t": 3.06,
+  "sound": "bell_soft",
+  "gain": 0.4
+ },
+ {
+  "t": 4.34,
+  "sound": "amb_palace",
+  "gain": 0.36,
+  "dur": 9.16,
+  "fade": 0.25
+ },
+ {
+  "t": 5.74,
+  "sound": "cloth_rustle",
+  "gain": 0.45
+ },
+ {
+  "t": 6.5,
+  "sound": "chime_cloud",
+  "gain": 0.35
+ },
+ {
+  "t": 7.98,
+  "sound": "swish_soft",
+  "gain": 0.42,
+  "pan": -0.3
+ },
+ {
+  "t": 9.06,
+  "sound": "bell_soft",
+  "gain": 0.3
+ },
+ {
+  "t": 10.18,
+  "sound": "drum_low",
+  "gain": 0.45
+ },
+ {
+  "t": 11.94,
+  "sound": "shimmer",
+  "gain": 0.45
+ },
+ {
+  "t": 11.94,
+  "sound": "bloom_pad",
+  "gain": 0.3
+ },
+ {
+  "t": 13.5,
+  "sound": "amb_night",
+  "gain": 0.36,
+  "dur": 3.76,
+  "fade": 0.25
+ },
+ {
+  "t": 13.78,
+  "sound": "drum_low",
+  "gain": 0.35
+ },
+ {
+  "t": 15.38,
+  "sound": "wind_gust",
+  "gain": 0.4
+ },
+ {
+  "t": 16.5,
+  "sound": "drum_low",
+  "gain": 0.36
+ },
+ {
+  "t": 16.5,
+  "sound": "boom_sub",
+  "gain": 0.5
+ },
+ {
+  "t": 17.26,
+  "sound": "amb_battlefield",
+  "gain": 0.36,
+  "dur": 9.16,
+  "fade": 0.25
+ },
+ {
+  "t": 17.5,
+  "sound": "footstep_dirt",
+  "gain": 0.3
+ },
+ {
+  "t": 18.3,
+  "sound": "footstep_dirt",
+  "gain": 0.3
+ },
+ {
+  "t": 19.1,
+  "sound": "wind_gust",
+  "gain": 0.35
+ },
+ {
+  "t": 21.02,
+  "sound": "bell_soft",
+  "gain": 0.35
+ },
+ {
+  "t": 24.26,
+  "sound": "drum_low",
+  "gain": 0.36
+ },
+ {
+  "t": 24.26,
+  "sound": "drum_low",
+  "gain": 0.5
+ },
+ {
+  "t": 25.46,
+  "sound": "boom_sub",
+  "gain": 0.36
+ },
+ {
+  "t": 25.46,
+  "sound": "drum_low",
+  "gain": 0.4
+ },
+ {
+  "t": 25.46,
+  "sound": "glint",
+  "gain": 0.42
+ },
+ {
+  "t": 25.46,
+  "sound": "shimmer",
+  "gain": 0.3
+ },
+ {
+  "t": 25.46,
+  "sound": "boom_sub",
+  "gain": 0.6
+ },
+ {
+  "t": 25.46,
+  "sound": "drum_low",
+  "gain": 0.55
+ },
+ {
+  "t": 26.42,
+  "sound": "amb_cosmic",
+  "gain": 0.36,
+  "dur": 4.2,
+  "fade": 0.25
+ },
+ {
+  "t": 26.66,
+  "sound": "riser",
+  "gain": 0.35,
+  "dur": 0.6
+ },
+ {
+  "t": 29.54,
+  "sound": "drum_low",
+  "gain": 0.36
+ },
+ {
+  "t": 29.54,
+  "sound": "drum_low",
+  "gain": 0.5
+ },
+ {
+  "t": 30.62,
+  "sound": "amb_night",
+  "gain": 0.36,
+  "dur": 2.72,
+  "fade": 0.25
+ },
+ {
+  "t": 31.3,
+  "sound": "bell_soft",
+  "gain": 0.35
+ },
+ {
+  "t": 32.62,
+  "sound": "wind_gust",
+  "gain": 0.35
+ },
+ {
+  "t": 33.34,
+  "sound": "amb_palace",
+  "gain": 0.36,
+  "dur": 3.48,
+  "fade": 0.25
+ },
+ {
+  "t": 34.26,
+  "sound": "breath_sigh",
+  "gain": 0.35
+ },
+ {
+  "t": 35.14,
+  "sound": "chime_cloud",
+  "gain": 0.45
+ },
+ {
+  "t": 36.82,
+  "sound": "amb_battlefield",
+  "gain": 0.36,
+  "dur": 4.44,
+  "fade": 0.25
+ },
+ {
+  "t": 39.14,
+  "sound": "drum_low",
+  "gain": 0.31
+ },
+ {
+  "t": 39.14,
+  "sound": "swish_long",
+  "gain": 0.3
+ },
+ {
+  "t": 39.64,
+  "sound": "swish_long",
+  "gain": 0.3
+ },
+ {
+  "t": 40.14,
+  "sound": "swish_long",
+  "gain": 0.3
+ },
+ {
+  "t": 40.26,
+  "sound": "drum_low",
+  "gain": 0.4
+ },
+ {
+  "t": 40.26,
+  "sound": "boom_sub",
+  "gain": 0.5
+ },
+ {
+  "t": 40.64,
+  "sound": "swish_long",
+  "gain": 0.3
+ },
+ {
+  "t": 41.26,
+  "sound": "amb_forest",
+  "gain": 0.36,
+  "dur": 4.52,
+  "fade": 0.25
+ },
+ {
+  "t": 43.03,
+  "sound": "bow_release",
+  "gain": 0.45
+ },
+ {
+  "t": 43.08,
+  "sound": "arrow_fly",
+  "gain": 0.45
+ },
+ {
+  "t": 43.38,
+  "sound": "drum_low",
+  "gain": 0.4
+ },
+ {
+  "t": 43.38,
+  "sound": "glint",
+  "gain": 0.42
+ },
+ {
+  "t": 43.38,
+  "sound": "shimmer",
+  "gain": 0.3
+ },
+ {
+  "t": 43.38,
+  "sound": "arrow_thunk",
+  "gain": 0.55
+ },
+ {
+  "t": 44.02,
+  "sound": "bell_soft",
+  "gain": 0.35
+ },
+ {
+  "t": 45.78,
+  "sound": "amb_palace",
+  "gain": 0.36,
+  "dur": 5.84,
+  "fade": 0.25
+ },
+ {
+  "t": 45.78,
+  "sound": "bell_soft",
+  "gain": 0.35
+ },
+ {
+  "t": 49.46,
+  "sound": "chime_cloud",
+  "gain": 0.4
+ },
+ {
+  "t": 51.62,
+  "sound": "amb_battlefield",
+  "gain": 0.36,
+  "dur": 2.96,
+  "fade": 0.25
+ },
+ {
+  "t": 51.62,
+  "sound": "heartbeat",
+  "gain": 0.45
+ }
+]

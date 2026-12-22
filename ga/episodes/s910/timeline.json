@@ -1,0 +1,802 @@
+{
+ "duration": 53.8,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Three arrows could end the war in one minute. So Krishna asked for his head.",
+   "start": 0.0,
+   "end": 5.885,
+   "words": [
+    {
+     "text": "Three",
+     "start": 0.0,
+     "end": 0.308
+    },
+    {
+     "text": "arrows",
+     "start": 0.385,
+     "end": 0.846
+    },
+    {
+     "text": "could",
+     "start": 0.923,
+     "end": 1.077
+    },
+    {
+     "text": "end",
+     "start": 1.154,
+     "end": 1.308
+    },
+    {
+     "text": "the",
+     "start": 1.385,
+     "end": 1.462
+    },
+    {
+     "text": "war",
+     "start": 1.538,
+     "end": 1.846
+    },
+    {
+     "text": "in",
+     "start": 1.923,
+     "end": 2.077
+    },
+    {
+     "text": "one",
+     "start": 2.231,
+     "end": 2.385
+    },
+    {
+     "text": "minute",
+     "start": 2.462,
+     "end": 3.0
+    },
+    {
+     "text": "So",
+     "start": 3.462,
+     "end": 3.692
+    },
+    {
+     "text": "Krishna",
+     "start": 4.077,
+     "end": 4.462
+    },
+    {
+     "text": "asked",
+     "start": 4.538,
+     "end": 4.846
+    },
+    {
+     "text": "for",
+     "start": 4.923,
+     "end": 5.0
+    },
+    {
+     "text": "his",
+     "start": 5.115,
+     "end": 5.231
+    },
+    {
+     "text": "head",
+     "start": 5.308,
+     "end": 5.885
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Believers say his name was Barbarika, the grandson of Bhima.",
+   "start": 6.154,
+   "end": 10.0,
+   "words": [
+    {
+     "text": "Believers",
+     "start": 6.154,
+     "end": 6.615
+    },
+    {
+     "text": "say",
+     "start": 6.769,
+     "end": 6.923
+    },
+    {
+     "text": "his",
+     "start": 7.0,
+     "end": 7.154
+    },
+    {
+     "text": "name",
+     "start": 7.231,
+     "end": 7.462
+    },
+    {
+     "text": "was",
+     "start": 7.538,
+     "end": 7.615
+    },
+    {
+     "text": "Barbarika",
+     "start": 7.769,
+     "end": 8.615
+    },
+    {
+     "text": "the",
+     "start": 8.692,
+     "end": 8.769
+    },
+    {
+     "text": "grandson",
+     "start": 8.923,
+     "end": 9.308
+    },
+    {
+     "text": "of",
+     "start": 9.385,
+     "end": 9.462
+    },
+    {
+     "text": "Bhima",
+     "start": 9.538,
+     "end": 10.0
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "He came to Kurukshetra with one vow: fight for the losing side.",
+   "start": 10.385,
+   "end": 14.692,
+   "words": [
+    {
+     "text": "He",
+     "start": 10.385,
+     "end": 10.538
+    },
+    {
+     "text": "came",
+     "start": 10.654,
+     "end": 10.769
+    },
+    {
+     "text": "to",
+     "start": 10.808,
+     "end": 10.846
+    },
+    {
+     "text": "Kurukshetra",
+     "start": 10.923,
+     "end": 11.615
+    },
+    {
+     "text": "with",
+     "start": 11.731,
+     "end": 11.846
+    },
+    {
+     "text": "one",
+     "start": 12.0,
+     "end": 12.154
+    },
+    {
+     "text": "vow",
+     "start": 12.231,
+     "end": 13.0
+    },
+    {
+     "text": "fight",
+     "start": 13.154,
+     "end": 13.462
+    },
+    {
+     "text": "for",
+     "start": 13.538,
+     "end": 13.692
+    },
+    {
+     "text": "the",
+     "start": 13.731,
+     "end": 13.769
+    },
+    {
+     "text": "losing",
+     "start": 13.923,
+     "end": 14.231
+    },
+    {
+     "text": "side",
+     "start": 14.308,
+     "end": 14.692
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "His first arrow marked every target. The next one destroyed them all.",
+   "start": 15.077,
+   "end": 20.038,
+   "words": [
+    {
+     "text": "His",
+     "start": 15.077,
+     "end": 15.231
+    },
+    {
+     "text": "first",
+     "start": 15.385,
+     "end": 15.615
+    },
+    {
+     "text": "arrow",
+     "start": 15.692,
+     "end": 16.0
+    },
+    {
+     "text": "marked",
+     "start": 16.154,
+     "end": 16.462
+    },
+    {
+     "text": "every",
+     "start": 16.615,
+     "end": 16.923
+    },
+    {
+     "text": "target",
+     "start": 17.0,
+     "end": 17.654
+    },
+    {
+     "text": "The",
+     "start": 17.846,
+     "end": 17.923
+    },
+    {
+     "text": "next",
+     "start": 18.0,
+     "end": 18.231
+    },
+    {
+     "text": "one",
+     "start": 18.308,
+     "end": 18.462
+    },
+    {
+     "text": "destroyed",
+     "start": 18.692,
+     "end": 19.154
+    },
+    {
+     "text": "them",
+     "start": 19.231,
+     "end": 19.462
+    },
+    {
+     "text": "all",
+     "start": 19.654,
+     "end": 20.038
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "But the vow was a trap.",
+   "start": 20.231,
+   "end": 21.769,
+   "words": [
+    {
+     "text": "But",
+     "start": 20.231,
+     "end": 20.385
+    },
+    {
+     "text": "the",
+     "start": 20.423,
+     "end": 20.462
+    },
+    {
+     "text": "vow",
+     "start": 20.538,
+     "end": 20.923
+    },
+    {
+     "text": "was",
+     "start": 21.0,
+     "end": 21.154
+    },
+    {
+     "text": "a",
+     "start": 21.192,
+     "end": 21.231
+    },
+    {
+     "text": "trap",
+     "start": 21.308,
+     "end": 21.769
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Whichever side he joined would start losing. So he would switch. And switch again.",
+   "start": 22.077,
+   "end": 27.308,
+   "words": [
+    {
+     "text": "Whichever",
+     "start": 22.077,
+     "end": 22.462
+    },
+    {
+     "text": "side",
+     "start": 22.538,
+     "end": 22.769
+    },
+    {
+     "text": "he",
+     "start": 22.846,
+     "end": 22.923
+    },
+    {
+     "text": "joined",
+     "start": 23.0,
+     "end": 23.385
+    },
+    {
+     "text": "would",
+     "start": 23.462,
+     "end": 23.538
+    },
+    {
+     "text": "start",
+     "start": 23.615,
+     "end": 23.846
+    },
+    {
+     "text": "losing",
+     "start": 23.923,
+     "end": 24.385
+    },
+    {
+     "text": "So",
+     "start": 24.692,
+     "end": 24.923
+    },
+    {
+     "text": "he",
+     "start": 25.154,
+     "end": 25.231
+    },
+    {
+     "text": "would",
+     "start": 25.308,
+     "end": 25.385
+    },
+    {
+     "text": "switch",
+     "start": 25.462,
+     "end": 26.0
+    },
+    {
+     "text": "And",
+     "start": 26.154,
+     "end": 26.385
+    },
+    {
+     "text": "switch",
+     "start": 26.538,
+     "end": 26.769
+    },
+    {
+     "text": "again",
+     "start": 26.962,
+     "end": 27.308
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Until nobody was left but him.",
+   "start": 27.462,
+   "end": 29.692,
+   "words": [
+    {
+     "text": "Until",
+     "start": 27.462,
+     "end": 27.846
+    },
+    {
+     "text": "nobody",
+     "start": 28.0,
+     "end": 28.308
+    },
+    {
+     "text": "was",
+     "start": 28.385,
+     "end": 28.538
+    },
+    {
+     "text": "left",
+     "start": 28.615,
+     "end": 28.846
+    },
+    {
+     "text": "but",
+     "start": 29.0,
+     "end": 29.154
+    },
+    {
+     "text": "him",
+     "start": 29.231,
+     "end": 29.692
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "So a brahmin stopped him on the road and asked for a gift.",
+   "start": 29.923,
+   "end": 33.154,
+   "words": [
+    {
+     "text": "So",
+     "start": 29.923,
+     "end": 30.154
+    },
+    {
+     "text": "a",
+     "start": 30.308,
+     "end": 30.346
+    },
+    {
+     "text": "brahmin",
+     "start": 30.385,
+     "end": 30.846
+    },
+    {
+     "text": "stopped",
+     "start": 30.923,
+     "end": 31.231
+    },
+    {
+     "text": "him",
+     "start": 31.308,
+     "end": 31.385
+    },
+    {
+     "text": "on",
+     "start": 31.423,
+     "end": 31.462
+    },
+    {
+     "text": "the",
+     "start": 31.538,
+     "end": 31.615
+    },
+    {
+     "text": "road",
+     "start": 31.692,
+     "end": 32.0
+    },
+    {
+     "text": "and",
+     "start": 32.077,
+     "end": 32.154
+    },
+    {
+     "text": "asked",
+     "start": 32.269,
+     "end": 32.462
+    },
+    {
+     "text": "for",
+     "start": 32.5,
+     "end": 32.538
+    },
+    {
+     "text": "a",
+     "start": 32.615,
+     "end": 32.692
+    },
+    {
+     "text": "gift",
+     "start": 32.769,
+     "end": 33.154
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "His head.",
+   "start": 33.538,
+   "end": 34.269,
+   "words": [
+    {
+     "text": "His",
+     "start": 33.538,
+     "end": 33.692
+    },
+    {
+     "text": "head",
+     "start": 33.769,
+     "end": 34.269
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He gave it. His one wish was to watch the war.",
+   "start": 34.462,
+   "end": 37.808,
+   "words": [
+    {
+     "text": "He",
+     "start": 34.462,
+     "end": 34.615
+    },
+    {
+     "text": "gave",
+     "start": 34.654,
+     "end": 34.846
+    },
+    {
+     "text": "it",
+     "start": 34.923,
+     "end": 35.231
+    },
+    {
+     "text": "His",
+     "start": 35.385,
+     "end": 35.615
+    },
+    {
+     "text": "one",
+     "start": 35.769,
+     "end": 35.923
+    },
+    {
+     "text": "wish",
+     "start": 36.0,
+     "end": 36.308
+    },
+    {
+     "text": "was",
+     "start": 36.385,
+     "end": 36.538
+    },
+    {
+     "text": "to",
+     "start": 36.615,
+     "end": 36.692
+    },
+    {
+     "text": "watch",
+     "start": 36.769,
+     "end": 37.077
+    },
+    {
+     "text": "the",
+     "start": 37.154,
+     "end": 37.231
+    },
+    {
+     "text": "war",
+     "start": 37.308,
+     "end": 37.808
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "From a hilltop, the head saw eighteen days. It saw only one thing killing everyone: Krishna's discus.",
+   "start": 38.0,
+   "end": 45.385,
+   "words": [
+    {
+     "text": "From",
+     "start": 38.0,
+     "end": 38.154
+    },
+    {
+     "text": "a",
+     "start": 38.231,
+     "end": 38.269
+    },
+    {
+     "text": "hilltop",
+     "start": 38.308,
+     "end": 39.0
+    },
+    {
+     "text": "the",
+     "start": 39.038,
+     "end": 39.077
+    },
+    {
+     "text": "head",
+     "start": 39.154,
+     "end": 39.385
+    },
+    {
+     "text": "saw",
+     "start": 39.462,
+     "end": 39.769
+    },
+    {
+     "text": "eighteen",
+     "start": 39.846,
+     "end": 40.385
+    },
+    {
+     "text": "days",
+     "start": 40.462,
+     "end": 41.077
+    },
+    {
+     "text": "It",
+     "start": 41.231,
+     "end": 41.385
+    },
+    {
+     "text": "saw",
+     "start": 41.462,
+     "end": 41.692
+    },
+    {
+     "text": "only",
+     "start": 41.846,
+     "end": 42.0
+    },
+    {
+     "text": "one",
+     "start": 42.154,
+     "end": 42.385
+    },
+    {
+     "text": "thing",
+     "start": 42.462,
+     "end": 42.769
+    },
+    {
+     "text": "killing",
+     "start": 42.846,
+     "end": 43.154
+    },
+    {
+     "text": "everyone",
+     "start": 43.231,
+     "end": 44.154
+    },
+    {
+     "text": "Krishna's",
+     "start": 44.231,
+     "end": 44.692
+    },
+    {
+     "text": "discus",
+     "start": 44.769,
+     "end": 45.385
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: I am Time, the destroyer of worlds.",
+   "start": 45.769,
+   "end": 49.923,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 45.769,
+     "end": 46.077
+    },
+    {
+     "text": "says",
+     "start": 46.154,
+     "end": 46.538
+    },
+    {
+     "text": "I",
+     "start": 46.923,
+     "end": 47.154
+    },
+    {
+     "text": "am",
+     "start": 47.231,
+     "end": 47.462
+    },
+    {
+     "text": "Time",
+     "start": 47.538,
+     "end": 48.231
+    },
+    {
+     "text": "the",
+     "start": 48.269,
+     "end": 48.308
+    },
+    {
+     "text": "destroyer",
+     "start": 48.385,
+     "end": 49.077
+    },
+    {
+     "text": "of",
+     "start": 49.154,
+     "end": 49.231
+    },
+    {
+     "text": "worlds",
+     "start": 49.385,
+     "end": 49.923
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Three arrows could end the war in one minute.",
+   "start": 50.385,
+   "end": 53.385,
+   "words": [
+    {
+     "text": "Three",
+     "start": 50.385,
+     "end": 50.615
+    },
+    {
+     "text": "arrows",
+     "start": 50.769,
+     "end": 51.154
+    },
+    {
+     "text": "could",
+     "start": 51.231,
+     "end": 51.462
+    },
+    {
+     "text": "end",
+     "start": 51.538,
+     "end": 51.615
+    },
+    {
+     "text": "the",
+     "start": 51.692,
+     "end": 51.769
+    },
+    {
+     "text": "war",
+     "start": 51.846,
+     "end": 52.154
+    },
+    {
+     "text": "in",
+     "start": 52.231,
+     "end": 52.462
+    },
+    {
+     "text": "one",
+     "start": 52.538,
+     "end": 52.692
+    },
+    {
+     "text": "minute",
+     "start": 52.769,
+     "end": 53.385
+    }
+   ]
+  }
+ ]
+}

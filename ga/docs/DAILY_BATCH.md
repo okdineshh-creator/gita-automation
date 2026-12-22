@@ -60,3 +60,10 @@ About 40-60k tokens per Short. Do not read build_s903.py whole; grep for the fun
 - If the Mac is offline at upload time: put the mp4 on branch `media` and add an approved + checked item (with sha256) to `queue/queue.json`
   on main. `poster/yt_own.py` on the Mac then schedules it by itself. Do not ALSO upload it with yt_up.py.
 - The old cut-out style lives only on branch `archive/old-style`. Never build from it.
+
+## Notes from the 22 Dec 2026 run (s910-s913)
+- A take longer than 55 s: keep it (never regenerate). Rename to voice_raw.mp3 / el_words_raw.json, speed it with ffmpeg atempo (1.04-1.08),
+  divide the word times by the same factor into el_words.json, then el_timeline.py. Used on s910 (1.04) and s911 (1.08).
+- New kit: build_s910.py (three_arrows, army rows with target marks, head_on_pole; imports discus from s904), build_s911.py (lake set, crane,
+  branch), build_s912.py (basket on the river, throne, lamps row), build_s913.py (Gandhari's blindfold, krishna() helper, flames100).
+- The Mac went offline mid-batch (after two uploads): the rest went to branch media + queue/queue.json for poster/yt_own.py.

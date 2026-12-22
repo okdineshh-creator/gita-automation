@@ -1,0 +1,372 @@
+{
+ "id": "s912",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "His Mother Told Him The Truth. Only To Save His Enemies.",
+ "story": "Kunti meets Karna (Udyoga Parva): at the river where he prays to the sun she reveals he is her firstborn, set afloat before her marriage; she asks him to join the Pandavas; he refuses out of loyalty to Duryodhana but promises to spare four of her sons, so she will always have five. He keeps it and dies. Verse: Gita 2.47.",
+ "verse": {
+  "ref": "2.47",
+  "card": "Thy business is with the action only, never with its fruits.",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "mother",
+  "truth",
+  "enemies",
+  "karna",
+  "river",
+  "shadow",
+  "kunti",
+  "queen",
+  "hidden",
+  "first",
+  "son",
+  "basket",
+  "brothers",
+  "king",
+  "throne",
+  "no",
+  "duryodhana",
+  "gift",
+  "four",
+  "arjuna",
+  "five",
+  "promise",
+  "lost",
+  "action",
+  "fruits"
+ ],
+ "description": "Before the war, a queen came to Karna with the truth he had waited his whole life for. She came for someone else. #mahabharata #karna #kunti #bhagavadgita #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "His mother told him the truth before the war. Only to save his enemies.",
+   "source": "hook: Kunti and Karna (Udyoga Parva)",
+   "cap": [
+    [
+     "His mother told",
+     0
+    ],
+    [
+     "him the truth",
+     3
+    ],
+    [
+     "before the war.",
+     6
+    ],
+    [
+     "Only to save",
+     9
+    ],
+    [
+     "his enemies.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Karna was praying by the river when a woman's shadow fell on the water.",
+   "source": "Karna at his prayers",
+   "cap": [
+    [
+     "Karna was praying",
+     0
+    ],
+    [
+     "by the river",
+     3
+    ],
+    [
+     "when a woman's",
+     6
+    ],
+    [
+     "shadow fell on",
+     9
+    ],
+    [
+     "the water.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Kunti. The mother of the Pandavas.",
+   "source": "who she was",
+   "cap": [
+    [
+     "Kunti.",
+     0
+    ],
+    [
+     "The mother of",
+     1
+    ],
+    [
+     "the Pandavas.",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "She told him what she had hidden all his life.",
+   "source": "the secret",
+   "cap": [
+    [
+     "She told him",
+     0
+    ],
+    [
+     "what she had",
+     3
+    ],
+    [
+     "hidden all",
+     6
+    ],
+    [
+     "his life.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "He was her first son. Born before her marriage. Set afloat in a basket.",
+   "source": "his birth",
+   "cap": [
+    [
+     "He was her",
+     0
+    ],
+    [
+     "first son.",
+     3
+    ],
+    [
+     "Born before her",
+     5
+    ],
+    [
+     "marriage.",
+     8
+    ],
+    [
+     "Set afloat in",
+     9
+    ],
+    [
+     "a basket.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "The Pandavas were his brothers. Come home, she said, and be king.",
+   "source": "her offer",
+   "cap": [
+    [
+     "The Pandavas were",
+     0
+    ],
+    [
+     "his brothers.",
+     3
+    ],
+    [
+     "Come home,",
+     5
+    ],
+    [
+     "she said,",
+     7
+    ],
+    [
+     "and be king.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "He could have had the throne. He said no.",
+   "source": "the refusal",
+   "cap": [
+    [
+     "He could have",
+     0
+    ],
+    [
+     "had the throne.",
+     3
+    ],
+    [
+     "He said no.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Duryodhana had stood by him when nobody else did.",
+   "source": "his loyalty",
+   "cap": [
+    [
+     "Duryodhana had stood",
+     0
+    ],
+    [
+     "by him when",
+     3
+    ],
+    [
+     "nobody else did.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "But he gave her one gift.",
+   "source": "the twist",
+   "cap": [
+    [
+     "But he gave",
+     0
+    ],
+    [
+     "her one gift.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He would not kill four of her sons. Only Arjuna. Either way, she would still have five.",
+   "source": "the promise",
+   "cap": [
+    [
+     "He would not",
+     0
+    ],
+    [
+     "kill four of",
+     3
+    ],
+    [
+     "her sons.",
+     6
+    ],
+    [
+     "Only Arjuna.",
+     8
+    ],
+    [
+     "Either way,",
+     10
+    ],
+    [
+     "she would still",
+     12
+    ],
+    [
+     "have five.",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "He kept that promise. And he lost everything.",
+   "source": "he dies keeping it",
+   "cap": [
+    [
+     "He kept that",
+     0
+    ],
+    [
+     "promise.",
+     3
+    ],
+    [
+     "And he",
+     4
+    ],
+    [
+     "lost everything.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: your right is to the action, never to its fruits.",
+   "source": "Gita 2.47",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "your right is",
+     2
+    ],
+    [
+     "to the action,",
+     5
+    ],
+    [
+     "never to",
+     8
+    ],
+    [
+     "its fruits.",
+     10
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.47",
+    "en": "Thy business is with the action only, never with its fruits.",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "His mother told him the truth before the war.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "His mother told",
+     0
+    ],
+    [
+     "him the truth",
+     3
+    ],
+    [
+     "before the war.",
+     6
+    ]
+   ]
+  }
+ ]
+}

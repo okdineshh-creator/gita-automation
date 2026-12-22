@@ -1,0 +1,822 @@
+{
+ "duration": 51.7,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "His mother told him the truth before the war. Only to save his enemies.",
+   "start": 0,
+   "end": 4.88,
+   "words": [
+    {
+     "text": "His",
+     "start": 0,
+     "end": 0.2
+    },
+    {
+     "text": "mother",
+     "start": 0.24,
+     "end": 0.52
+    },
+    {
+     "text": "told",
+     "start": 0.56,
+     "end": 0.827
+    },
+    {
+     "text": "him",
+     "start": 0.88,
+     "end": 1.013
+    },
+    {
+     "text": "the",
+     "start": 1.04,
+     "end": 1.173
+    },
+    {
+     "text": "truth",
+     "start": 1.2,
+     "end": 1.6
+    },
+    {
+     "text": "before",
+     "start": 1.68,
+     "end": 2.027
+    },
+    {
+     "text": "the",
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "text": "war",
+     "start": 2.24,
+     "end": 2.8
+    },
+    {
+     "text": "Only",
+     "start": 3.04,
+     "end": 3.36
+    },
+    {
+     "text": "to",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "text": "save",
+     "start": 3.68,
+     "end": 3.92
+    },
+    {
+     "text": "his",
+     "start": 4,
+     "end": 4.08
+    },
+    {
+     "text": "enemies",
+     "start": 4.24,
+     "end": 4.88
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Karna was praying by the river when a woman's shadow fell on the water.",
+   "start": 5.36,
+   "end": 9.72,
+   "words": [
+    {
+     "text": "Karna",
+     "start": 5.36,
+     "end": 5.76
+    },
+    {
+     "text": "was",
+     "start": 5.88,
+     "end": 6
+    },
+    {
+     "text": "praying",
+     "start": 6.08,
+     "end": 6.4
+    },
+    {
+     "text": "by",
+     "start": 6.48,
+     "end": 6.56
+    },
+    {
+     "text": "the",
+     "start": 6.6,
+     "end": 6.64
+    },
+    {
+     "text": "river",
+     "start": 6.72,
+     "end": 7.12
+    },
+    {
+     "text": "when",
+     "start": 7.28,
+     "end": 7.44
+    },
+    {
+     "text": "a",
+     "start": 7.48,
+     "end": 7.52
+    },
+    {
+     "text": "woman's",
+     "start": 7.6,
+     "end": 8
+    },
+    {
+     "text": "shadow",
+     "start": 8.2,
+     "end": 8.4
+    },
+    {
+     "text": "fell",
+     "start": 8.56,
+     "end": 8.72
+    },
+    {
+     "text": "on",
+     "start": 8.8,
+     "end": 8.88
+    },
+    {
+     "text": "the",
+     "start": 8.92,
+     "end": 8.96
+    },
+    {
+     "text": "water",
+     "start": 9.04,
+     "end": 9.72
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Kunti. The mother of the Pandavas.",
+   "start": 10,
+   "end": 12.68,
+   "words": [
+    {
+     "text": "Kunti",
+     "start": 10,
+     "end": 10.56
+    },
+    {
+     "text": "The",
+     "start": 10.96,
+     "end": 11.04
+    },
+    {
+     "text": "mother",
+     "start": 11.12,
+     "end": 11.44
+    },
+    {
+     "text": "of",
+     "start": 11.52,
+     "end": 11.6
+    },
+    {
+     "text": "the",
+     "start": 11.68,
+     "end": 11.76
+    },
+    {
+     "text": "Pandavas",
+     "start": 11.84,
+     "end": 12.68
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "She told him what she had hidden all his life.",
+   "start": 12.88,
+   "end": 15.8,
+   "words": [
+    {
+     "text": "She",
+     "start": 12.88,
+     "end": 13.04
+    },
+    {
+     "text": "told",
+     "start": 13.12,
+     "end": 13.36
+    },
+    {
+     "text": "him",
+     "start": 13.48,
+     "end": 13.6
+    },
+    {
+     "text": "what",
+     "start": 13.68,
+     "end": 13.84
+    },
+    {
+     "text": "she",
+     "start": 13.92,
+     "end": 14
+    },
+    {
+     "text": "had",
+     "start": 14.08,
+     "end": 14.16
+    },
+    {
+     "text": "hidden",
+     "start": 14.24,
+     "end": 14.56
+    },
+    {
+     "text": "all",
+     "start": 14.72,
+     "end": 14.88
+    },
+    {
+     "text": "his",
+     "start": 14.96,
+     "end": 15.12
+    },
+    {
+     "text": "life",
+     "start": 15.2,
+     "end": 15.8
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "He was her first son. Born before her marriage. Set afloat in a basket.",
+   "start": 16,
+   "end": 21.04,
+   "words": [
+    {
+     "text": "He",
+     "start": 16,
+     "end": 16.08
+    },
+    {
+     "text": "was",
+     "start": 16.16,
+     "end": 16.32
+    },
+    {
+     "text": "her",
+     "start": 16.44,
+     "end": 16.56
+    },
+    {
+     "text": "first",
+     "start": 16.64,
+     "end": 16.96
+    },
+    {
+     "text": "son",
+     "start": 17.04,
+     "end": 17.52
+    },
+    {
+     "text": "Born",
+     "start": 17.68,
+     "end": 17.92
+    },
+    {
+     "text": "before",
+     "start": 18,
+     "end": 18.4
+    },
+    {
+     "text": "her",
+     "start": 18.48,
+     "end": 18.56
+    },
+    {
+     "text": "marriage",
+     "start": 18.64,
+     "end": 19.28
+    },
+    {
+     "text": "Set",
+     "start": 19.44,
+     "end": 19.6
+    },
+    {
+     "text": "afloat",
+     "start": 19.68,
+     "end": 20.16
+    },
+    {
+     "text": "in",
+     "start": 20.24,
+     "end": 20.32
+    },
+    {
+     "text": "a",
+     "start": 20.36,
+     "end": 20.4
+    },
+    {
+     "text": "basket",
+     "start": 20.48,
+     "end": 21.04
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "The Pandavas were his brothers. Come home, she said, and be king.",
+   "start": 21.36,
+   "end": 26.08,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.36,
+     "end": 21.44
+    },
+    {
+     "text": "Pandavas",
+     "start": 21.52,
+     "end": 22.16
+    },
+    {
+     "text": "were",
+     "start": 22.24,
+     "end": 22.32
+    },
+    {
+     "text": "his",
+     "start": 22.4,
+     "end": 22.48
+    },
+    {
+     "text": "brothers",
+     "start": 22.56,
+     "end": 23.32
+    },
+    {
+     "text": "Come",
+     "start": 23.52,
+     "end": 23.68
+    },
+    {
+     "text": "home",
+     "start": 23.76,
+     "end": 24.24
+    },
+    {
+     "text": "she",
+     "start": 24.36,
+     "end": 24.48
+    },
+    {
+     "text": "said",
+     "start": 24.6,
+     "end": 24.96
+    },
+    {
+     "text": "and",
+     "start": 25.04,
+     "end": 25.12
+    },
+    {
+     "text": "be",
+     "start": 25.2,
+     "end": 25.36
+    },
+    {
+     "text": "king",
+     "start": 25.52,
+     "end": 26.08
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "He could have had the throne. He said no.",
+   "start": 26.16,
+   "end": 28.56,
+   "words": [
+    {
+     "text": "He",
+     "start": 26.16,
+     "end": 26.24
+    },
+    {
+     "text": "could",
+     "start": 26.32,
+     "end": 26.4
+    },
+    {
+     "text": "have",
+     "start": 26.48,
+     "end": 26.56
+    },
+    {
+     "text": "had",
+     "start": 26.64,
+     "end": 26.8
+    },
+    {
+     "text": "the",
+     "start": 26.84,
+     "end": 26.88
+    },
+    {
+     "text": "throne",
+     "start": 26.96,
+     "end": 27.44
+    },
+    {
+     "text": "He",
+     "start": 27.76,
+     "end": 27.84
+    },
+    {
+     "text": "said",
+     "start": 27.92,
+     "end": 28.16
+    },
+    {
+     "text": "no",
+     "start": 28.24,
+     "end": 28.56
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Duryodhana had stood by him when nobody else did.",
+   "start": 28.88,
+   "end": 32.08,
+   "words": [
+    {
+     "text": "Duryodhana",
+     "start": 28.88,
+     "end": 29.52
+    },
+    {
+     "text": "had",
+     "start": 29.6,
+     "end": 29.76
+    },
+    {
+     "text": "stood",
+     "start": 29.84,
+     "end": 30.08
+    },
+    {
+     "text": "by",
+     "start": 30.16,
+     "end": 30.32
+    },
+    {
+     "text": "him",
+     "start": 30.4,
+     "end": 30.56
+    },
+    {
+     "text": "when",
+     "start": 30.64,
+     "end": 30.8
+    },
+    {
+     "text": "nobody",
+     "start": 30.96,
+     "end": 31.28
+    },
+    {
+     "text": "else",
+     "start": 31.36,
+     "end": 31.6
+    },
+    {
+     "text": "did",
+     "start": 31.68,
+     "end": 32.08
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "But he gave her one gift.",
+   "start": 32.24,
+   "end": 33.88,
+   "words": [
+    {
+     "text": "But",
+     "start": 32.24,
+     "end": 32.32
+    },
+    {
+     "text": "he",
+     "start": 32.4,
+     "end": 32.48
+    },
+    {
+     "text": "gave",
+     "start": 32.56,
+     "end": 32.72
+    },
+    {
+     "text": "her",
+     "start": 32.8,
+     "end": 32.96
+    },
+    {
+     "text": "one",
+     "start": 33.12,
+     "end": 33.28
+    },
+    {
+     "text": "gift",
+     "start": 33.36,
+     "end": 33.88
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "He would not kill four of her sons. Only Arjuna. Either way, she would still have five.",
+   "start": 34,
+   "end": 39.92,
+   "words": [
+    {
+     "text": "He",
+     "start": 34,
+     "end": 34.08
+    },
+    {
+     "text": "would",
+     "start": 34.16,
+     "end": 34.24
+    },
+    {
+     "text": "not",
+     "start": 34.32,
+     "end": 34.48
+    },
+    {
+     "text": "kill",
+     "start": 34.64,
+     "end": 34.88
+    },
+    {
+     "text": "four",
+     "start": 35.04,
+     "end": 35.28
+    },
+    {
+     "text": "of",
+     "start": 35.36,
+     "end": 35.44
+    },
+    {
+     "text": "her",
+     "start": 35.52,
+     "end": 35.6
+    },
+    {
+     "text": "sons",
+     "start": 35.68,
+     "end": 36.28
+    },
+    {
+     "text": "Only",
+     "start": 36.4,
+     "end": 36.72
+    },
+    {
+     "text": "Arjuna",
+     "start": 36.8,
+     "end": 37.52
+    },
+    {
+     "text": "Either",
+     "start": 37.64,
+     "end": 37.76
+    },
+    {
+     "text": "way",
+     "start": 37.84,
+     "end": 38.24
+    },
+    {
+     "text": "she",
+     "start": 38.32,
+     "end": 38.4
+    },
+    {
+     "text": "would",
+     "start": 38.48,
+     "end": 38.64
+    },
+    {
+     "text": "still",
+     "start": 38.76,
+     "end": 38.88
+    },
+    {
+     "text": "have",
+     "start": 38.96,
+     "end": 39.12
+    },
+    {
+     "text": "five",
+     "start": 39.2,
+     "end": 39.92
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "He kept that promise. And he lost everything.",
+   "start": 40,
+   "end": 43.12,
+   "words": [
+    {
+     "text": "He",
+     "start": 40,
+     "end": 40.08
+    },
+    {
+     "text": "kept",
+     "start": 40.2,
+     "end": 40.32
+    },
+    {
+     "text": "that",
+     "start": 40.44,
+     "end": 40.56
+    },
+    {
+     "text": "promise",
+     "start": 40.84,
+     "end": 41.28
+    },
+    {
+     "text": "And",
+     "start": 41.44,
+     "end": 41.52
+    },
+    {
+     "text": "he",
+     "start": 41.6,
+     "end": 41.76
+    },
+    {
+     "text": "lost",
+     "start": 41.92,
+     "end": 42.08
+    },
+    {
+     "text": "everything",
+     "start": 42.32,
+     "end": 43.12
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: your right is to the action, never to its fruits.",
+   "start": 43.36,
+   "end": 48.16,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 43.36,
+     "end": 43.76
+    },
+    {
+     "text": "says",
+     "start": 43.96,
+     "end": 44.36
+    },
+    {
+     "text": "your",
+     "start": 44.56,
+     "end": 44.8
+    },
+    {
+     "text": "right",
+     "start": 44.88,
+     "end": 45.2
+    },
+    {
+     "text": "is",
+     "start": 45.28,
+     "end": 45.44
+    },
+    {
+     "text": "to",
+     "start": 45.48,
+     "end": 45.52
+    },
+    {
+     "text": "the",
+     "start": 45.6,
+     "end": 45.68
+    },
+    {
+     "text": "action",
+     "start": 45.76,
+     "end": 46.56
+    },
+    {
+     "text": "never",
+     "start": 46.64,
+     "end": 46.96
+    },
+    {
+     "text": "to",
+     "start": 47.04,
+     "end": 47.12
+    },
+    {
+     "text": "its",
+     "start": 47.2,
+     "end": 47.36
+    },
+    {
+     "text": "fruits",
+     "start": 47.44,
+     "end": 48.16
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "His mother told him the truth before the war.",
+   "start": 48.4,
+   "end": 51.28,
+   "words": [
+    {
+     "text": "His",
+     "start": 48.4,
+     "end": 48.56
+    },
+    {
+     "text": "mother",
+     "start": 48.64,
+     "end": 48.96
+    },
+    {
+     "text": "told",
+     "start": 49.04,
+     "end": 49.28
+    },
+    {
+     "text": "him",
+     "start": 49.36,
+     "end": 49.44
+    },
+    {
+     "text": "the",
+     "start": 49.52,
+     "end": 49.6
+    },
+    {
+     "text": "truth",
+     "start": 49.68,
+     "end": 50.08
+    },
+    {
+     "text": "before",
+     "start": 50.16,
+     "end": 50.48
+    },
+    {
+     "text": "the",
+     "start": 50.52,
+     "end": 50.56
+    },
+    {
+     "text": "war",
+     "start": 50.64,
+     "end": 51.28
+    }
+   ]
+  }
+ ]
+}
