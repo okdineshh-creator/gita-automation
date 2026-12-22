@@ -1008,5 +1008,39 @@
     "approved": false,
     "checked": true,
     "hold": "old animation style - Dinesh wants only the s903/s905 style (22 Dec)"
+  },
+  {
+    "id": "s912",
+    "slot_ist": "2026-12-23T17:30",
+    "media_path": "shorts/s912.mp4",
+    "yt_title": "His Mother Told Him The Truth. Only To Save His Enemies.",
+    "yt_description": "Before the war, a queen came to Karna with the truth he had waited his whole life for. She came for someone else. #mahabharata #karna #kunti #bhagavadgita #shorts",
+    "yt_tags": [
+      "BhagavadGita",
+      "Gita",
+      "Krishna",
+      "Shorts"
+    ],
+    "ig_caption": "",
+    "sha256": "540a080720127e129a1b62e56fb0c9d1b49c987529a14197c2e037c2c39dcb15",
+    "approved": true,
+    "checked": true
+  },
+  {
+    "id": "s913",
+    "slot_ist": "2026-12-23T20:00",
+    "media_path": "shorts/s913.mp4",
+    "yt_title": "A Mother Cursed Krishna. And He Accepted It.",
+    "yt_description": "She lost a hundred sons in eighteen days. Then she turned to the one man who could have stopped it. #mahabharata #gandhari #krishna #bhagavadgita #shorts",
+    "yt_tags": [
+      "BhagavadGita",
+      "Gita",
+      "Krishna",
+      "Shorts"
+    ],
+    "ig_caption": "",
+    "sha256": "2cdf4fbc79d01b4c25fa651e5bf62621855f42c2c2d1de3c34af44ce8dcd820a",
+    "approved": true,
+    "checked": true
   }
 ]
