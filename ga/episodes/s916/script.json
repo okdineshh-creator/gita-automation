@@ -1,0 +1,375 @@
+{
+ "id": "s916",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "He Fought A Hunter And Lost Everything. The Hunter Was God.",
+ "story": "Kiratarjuniya (Vana Parva): Arjuna does penance in the Himalayas for divine weapons; a demon boar charges; Arjuna and a hunter (Kirata) shoot it at the same moment; they quarrel and fight; Arjuna's arrows are used up, his bow is taken, he wrestles and is crushed senseless; he makes a clay altar and offers a garland, which appears on the hunter's head; the hunter is Shiva, who gives him the Pashupata weapon. Verse: Gita 4.11.",
+ "verse": {
+  "ref": "4.11",
+  "card": "However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Partha.",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "arjuna",
+  "hunter",
+  "lost",
+  "everything",
+  "god",
+  "war",
+  "mountains",
+  "pray",
+  "weapons",
+  "boar",
+  "charged",
+  "arrow",
+  "same",
+  "kill",
+  "fought",
+  "ran",
+  "bow",
+  "fists",
+  "crushed",
+  "ground",
+  "clay",
+  "flowers",
+  "head",
+  "shiva",
+  "test",
+  "terrible",
+  "welcome",
+  "path"
+ ],
+ "description": "He was the greatest archer alive. A stranger in the mountains took his arrows, his bow, and his pride. #mahabharata #arjuna #shiva #bhagavadgita #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Arjuna fought a hunter and lost everything. The hunter was God.",
+   "source": "hook: Kiratarjuniya (Vana Parva)",
+   "cap": [
+    [
+     "Arjuna fought a",
+     0
+    ],
+    [
+     "hunter and lost",
+     3
+    ],
+    [
+     "everything.",
+     6
+    ],
+    [
+     "The hunter",
+     7
+    ],
+    [
+     "was God.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Before the war, Arjuna went alone to the mountains to pray for divine weapons.",
+   "source": "the penance",
+   "cap": [
+    [
+     "Before the war,",
+     0
+    ],
+    [
+     "Arjuna went alone",
+     3
+    ],
+    [
+     "to the mountains",
+     6
+    ],
+    [
+     "to pray for",
+     9
+    ],
+    [
+     "divine weapons.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "A wild boar charged at him.",
+   "source": "the demon boar",
+   "cap": [
+    [
+     "A wild boar",
+     0
+    ],
+    [
+     "charged at him.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "He shot it. At the same moment, a hunter's arrow hit it too.",
+   "source": "two arrows",
+   "cap": [
+    [
+     "He shot it.",
+     0
+    ],
+    [
+     "At the same",
+     3
+    ],
+    [
+     "moment,",
+     6
+    ],
+    [
+     "a hunter's arrow",
+     7
+    ],
+    [
+     "hit it too.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Both claimed the kill. So they fought.",
+   "source": "the quarrel",
+   "cap": [
+    [
+     "Both claimed the",
+     0
+    ],
+    [
+     "kill.",
+     3
+    ],
+    [
+     "So they fought.",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Arjuna's arrows ran out. His great bow was snatched away.",
+   "source": "the arrows end",
+   "cap": [
+    [
+     "Arjuna's arrows ran",
+     0
+    ],
+    [
+     "out.",
+     3
+    ],
+    [
+     "His great bow",
+     4
+    ],
+    [
+     "was snatched away.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "He fought with his fists. The hunter crushed him to the ground.",
+   "source": "the wrestling",
+   "cap": [
+    [
+     "He fought with",
+     0
+    ],
+    [
+     "his fists.",
+     3
+    ],
+    [
+     "The hunter crushed",
+     5
+    ],
+    [
+     "him to",
+     8
+    ],
+    [
+     "the ground.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "Beaten, Arjuna made a small altar of clay, and offered it flowers.",
+   "source": "the clay altar",
+   "cap": [
+    [
+     "Beaten,",
+     0
+    ],
+    [
+     "Arjuna made a",
+     1
+    ],
+    [
+     "small altar of",
+     4
+    ],
+    [
+     "clay,",
+     7
+    ],
+    [
+     "and offered",
+     8
+    ],
+    [
+     "it flowers.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "The flowers appeared on the hunter's head.",
+   "source": "the garland",
+   "cap": [
+    [
+     "The flowers appeared",
+     0
+    ],
+    [
+     "on the",
+     3
+    ],
+    [
+     "hunter's head.",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "The hunter was Shiva. He had come to test him.",
+   "source": "Shiva as Kirata",
+   "cap": [
+    [
+     "The hunter was",
+     0
+    ],
+    [
+     "Shiva.",
+     3
+    ],
+    [
+     "He had come",
+     4
+    ],
+    [
+     "to test him.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Pleased, Shiva gave Arjuna his most terrible weapon.",
+   "source": "the Pashupata",
+   "cap": [
+    [
+     "Pleased,",
+     0
+    ],
+    [
+     "Shiva gave Arjuna",
+     1
+    ],
+    [
+     "his most",
+     4
+    ],
+    [
+     "terrible weapon.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: however people come to me, I welcome them. Every path is mine.",
+   "source": "Gita 4.11",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "however people come",
+     2
+    ],
+    [
+     "to me,",
+     5
+    ],
+    [
+     "I welcome them.",
+     7
+    ],
+    [
+     "Every path",
+     10
+    ],
+    [
+     "is mine.",
+     12
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 4.11",
+    "en": "However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Partha.",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Arjuna fought a hunter and lost everything.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "Arjuna fought a",
+     0
+    ],
+    [
+     "hunter and",
+     3
+    ],
+    [
+     "lost everything.",
+     5
+    ]
+   ]
+  }
+ ]
+}

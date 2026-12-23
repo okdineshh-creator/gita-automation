@@ -67,3 +67,14 @@ About 40-60k tokens per Short. Do not read build_s903.py whole; grep for the fun
 - New kit: build_s910.py (three_arrows, army rows with target marks, head_on_pole; imports discus from s904), build_s911.py (lake set, crane,
   branch), build_s912.py (basket on the river, throne, lamps row), build_s913.py (Gandhari's blindfold, krishna() helper, flames100).
 - The Mac went offline mid-batch (after two uploads): the rest went to branch media + queue/queue.json for poster/yt_own.py.
+
+## Notes from the 23 Dec 2026 run (s914-s917)
+- ElevenLabs sometimes returns a finished take WITHOUT `media[0].words` (s915, s917). Then use `tools/voice_fit.py ep voice_raw.mp3 --tempo 1.1 --gap 0.3 --maxgap 0.4`
+  (faster-whisper word times; it also speeds and tightens the gaps). Takes ran 54-68 s for 720-880 characters: keep scripts near 750 characters.
+- s917's take was 68 s; voice_fit at --tempo 1.12 brought it to 58.8 s (kept, never regenerated).
+- New kit: build_s914.py (peaks set, old monkey with a tail that can end in a hand, mace, lotus, giant Hanuman, monkey flag, hands()),
+  build_s915.py (varana town set, lac_house with burn/ruin/window shadow, under() earth cutaway with tunnel, glyphs, five(), duryo()),
+  build_s916.py (boar, jata hair with moon/third eye/garland, hunter(), arjuna() with quiver, clay altar, trident),
+  build_s917.py (hut, the Sun's copper pot with one grain, sages() rows that walk/wade/feel full, durvasa(), hermitage set).
+- The mp4 that reaches the Mac through SendUserFile + device_commit_files gets a small extra metadata box, so its sha256 differs; duration and streams are the same.
+- tools/render_short.sh sNNN does it all: cues -> sfx -> picture (fps 30, jobs 2) -> finish25 -> volumedetect. One Short at a time on 2 cores (~8 min each).

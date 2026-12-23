@@ -1,0 +1,922 @@
+{
+ "duration": 58.81,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Ten thousand hungry sages were coming to eat. She had one grain of rice.",
+   "start": 0.12,
+   "end": 4.74,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 0.12,
+     "end": 0.38
+    },
+    {
+     "text": "thousand",
+     "start": 0.38,
+     "end": 1.06
+    },
+    {
+     "text": "hungry",
+     "start": 1.06,
+     "end": 1.4
+    },
+    {
+     "text": "sages",
+     "start": 1.4,
+     "end": 1.8
+    },
+    {
+     "text": "were",
+     "start": 1.8,
+     "end": 2.1
+    },
+    {
+     "text": "coming",
+     "start": 2.1,
+     "end": 2.3
+    },
+    {
+     "text": "to",
+     "start": 2.3,
+     "end": 2.5
+    },
+    {
+     "text": "eat",
+     "start": 2.5,
+     "end": 2.78
+    },
+    {
+     "text": "She",
+     "start": 3.34,
+     "end": 3.5
+    },
+    {
+     "text": "had",
+     "start": 3.5,
+     "end": 3.68
+    },
+    {
+     "text": "one",
+     "start": 3.68,
+     "end": 4.04
+    },
+    {
+     "text": "grain",
+     "start": 4.04,
+     "end": 4.28
+    },
+    {
+     "text": "of",
+     "start": 4.28,
+     "end": 4.5
+    },
+    {
+     "text": "rice",
+     "start": 4.5,
+     "end": 4.74
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "In exile, Draupadi had a pot from the Sun god. It fed everyone, until she herself had eaten.",
+   "start": 5.04,
+   "end": 11.06,
+   "words": [
+    {
+     "text": "In",
+     "start": 5.04,
+     "end": 5.18
+    },
+    {
+     "text": "exile",
+     "start": 5.18,
+     "end": 5.62
+    },
+    {
+     "text": "Draupadi",
+     "start": 6.1,
+     "end": 6.34
+    },
+    {
+     "text": "had",
+     "start": 6.34,
+     "end": 6.58
+    },
+    {
+     "text": "a",
+     "start": 6.58,
+     "end": 6.74
+    },
+    {
+     "text": "pot",
+     "start": 6.74,
+     "end": 6.92
+    },
+    {
+     "text": "from",
+     "start": 6.92,
+     "end": 7.18
+    },
+    {
+     "text": "the",
+     "start": 7.18,
+     "end": 7.34
+    },
+    {
+     "text": "Sun",
+     "start": 7.34,
+     "end": 7.52
+    },
+    {
+     "text": "god",
+     "start": 7.52,
+     "end": 7.76
+    },
+    {
+     "text": "It",
+     "start": 8.24,
+     "end": 8.36
+    },
+    {
+     "text": "fed",
+     "start": 8.36,
+     "end": 8.6
+    },
+    {
+     "text": "everyone",
+     "start": 8.6,
+     "end": 9.26
+    },
+    {
+     "text": "until",
+     "start": 9.26,
+     "end": 9.88
+    },
+    {
+     "text": "she",
+     "start": 9.88,
+     "end": 10.14
+    },
+    {
+     "text": "herself",
+     "start": 10.14,
+     "end": 10.52
+    },
+    {
+     "text": "had",
+     "start": 10.52,
+     "end": 10.78
+    },
+    {
+     "text": "eaten",
+     "start": 10.78,
+     "end": 11.06
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Duryodhana knew this. So he sent the angry sage Durvasa, with ten thousand disciples.",
+   "start": 11.36,
+   "end": 16.54,
+   "words": [
+    {
+     "text": "Duryodhana",
+     "start": 11.36,
+     "end": 11.74
+    },
+    {
+     "text": "knew",
+     "start": 11.74,
+     "end": 12.08
+    },
+    {
+     "text": "this",
+     "start": 12.08,
+     "end": 12.46
+    },
+    {
+     "text": "So",
+     "start": 12.76,
+     "end": 13.0
+    },
+    {
+     "text": "he",
+     "start": 13.0,
+     "end": 13.14
+    },
+    {
+     "text": "sent",
+     "start": 13.14,
+     "end": 13.36
+    },
+    {
+     "text": "the",
+     "start": 13.36,
+     "end": 13.58
+    },
+    {
+     "text": "angry",
+     "start": 13.58,
+     "end": 13.92
+    },
+    {
+     "text": "sage",
+     "start": 13.92,
+     "end": 14.28
+    },
+    {
+     "text": "Durvasa",
+     "start": 14.28,
+     "end": 14.82
+    },
+    {
+     "text": "with",
+     "start": 14.82,
+     "end": 15.16
+    },
+    {
+     "text": "ten",
+     "start": 15.16,
+     "end": 15.52
+    },
+    {
+     "text": "thousand",
+     "start": 15.52,
+     "end": 16.08
+    },
+    {
+     "text": "disciples",
+     "start": 16.08,
+     "end": 16.54
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "They arrived late, after Draupadi had eaten. The pot was empty.",
+   "start": 16.84,
+   "end": 20.9,
+   "words": [
+    {
+     "text": "They",
+     "start": 16.84,
+     "end": 16.96
+    },
+    {
+     "text": "arrived",
+     "start": 16.96,
+     "end": 17.26
+    },
+    {
+     "text": "late",
+     "start": 17.26,
+     "end": 17.62
+    },
+    {
+     "text": "after",
+     "start": 17.62,
+     "end": 18.32
+    },
+    {
+     "text": "Draupadi",
+     "start": 18.32,
+     "end": 18.74
+    },
+    {
+     "text": "had",
+     "start": 18.74,
+     "end": 18.94
+    },
+    {
+     "text": "eaten",
+     "start": 18.94,
+     "end": 19.18
+    },
+    {
+     "text": "The",
+     "start": 19.66,
+     "end": 19.92
+    },
+    {
+     "text": "pot",
+     "start": 19.92,
+     "end": 20.16
+    },
+    {
+     "text": "was",
+     "start": 20.16,
+     "end": 20.5
+    },
+    {
+     "text": "empty",
+     "start": 20.5,
+     "end": 20.9
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "The sages went to the river to bathe. They would come back hungry.",
+   "start": 21.2,
+   "end": 24.4,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.2,
+     "end": 21.34
+    },
+    {
+     "text": "sages",
+     "start": 21.34,
+     "end": 21.62
+    },
+    {
+     "text": "went",
+     "start": 21.62,
+     "end": 21.9
+    },
+    {
+     "text": "to",
+     "start": 21.9,
+     "end": 22.08
+    },
+    {
+     "text": "the",
+     "start": 22.08,
+     "end": 22.2
+    },
+    {
+     "text": "river",
+     "start": 22.2,
+     "end": 22.36
+    },
+    {
+     "text": "to",
+     "start": 22.36,
+     "end": 22.62
+    },
+    {
+     "text": "bathe",
+     "start": 22.62,
+     "end": 23.02
+    },
+    {
+     "text": "They",
+     "start": 23.34,
+     "end": 23.48
+    },
+    {
+     "text": "would",
+     "start": 23.48,
+     "end": 23.62
+    },
+    {
+     "text": "come",
+     "start": 23.62,
+     "end": 23.82
+    },
+    {
+     "text": "back",
+     "start": 23.82,
+     "end": 24.02
+    },
+    {
+     "text": "hungry",
+     "start": 24.02,
+     "end": 24.4
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Durvasa's curses could burn a kingdom. Draupadi had nothing to cook.",
+   "start": 24.7,
+   "end": 29.04,
+   "words": [
+    {
+     "text": "Durvasa's",
+     "start": 24.7,
+     "end": 25.22
+    },
+    {
+     "text": "curses",
+     "start": 25.22,
+     "end": 25.54
+    },
+    {
+     "text": "could",
+     "start": 25.54,
+     "end": 25.9
+    },
+    {
+     "text": "burn",
+     "start": 25.9,
+     "end": 26.28
+    },
+    {
+     "text": "a",
+     "start": 26.28,
+     "end": 26.9
+    },
+    {
+     "text": "kingdom",
+     "start": 26.9,
+     "end": 26.9
+    },
+    {
+     "text": "Draupadi",
+     "start": 27.46,
+     "end": 27.9
+    },
+    {
+     "text": "had",
+     "start": 27.9,
+     "end": 28.12
+    },
+    {
+     "text": "nothing",
+     "start": 28.12,
+     "end": 28.44
+    },
+    {
+     "text": "to",
+     "start": 28.44,
+     "end": 28.68
+    },
+    {
+     "text": "cook",
+     "start": 28.68,
+     "end": 29.04
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Believers say she called out to Krishna. And he came.",
+   "start": 29.34,
+   "end": 32.26,
+   "words": [
+    {
+     "text": "Believers",
+     "start": 29.34,
+     "end": 29.5
+    },
+    {
+     "text": "say",
+     "start": 29.5,
+     "end": 29.84
+    },
+    {
+     "text": "she",
+     "start": 29.84,
+     "end": 30.24
+    },
+    {
+     "text": "called",
+     "start": 30.24,
+     "end": 30.48
+    },
+    {
+     "text": "out",
+     "start": 30.48,
+     "end": 30.7
+    },
+    {
+     "text": "to",
+     "start": 30.7,
+     "end": 30.9
+    },
+    {
+     "text": "Krishna",
+     "start": 30.9,
+     "end": 31.16
+    },
+    {
+     "text": "And",
+     "start": 31.16,
+     "end": 31.86
+    },
+    {
+     "text": "he",
+     "start": 31.86,
+     "end": 32.02
+    },
+    {
+     "text": "came",
+     "start": 32.02,
+     "end": 32.26
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He looked inside the empty pot. One grain of rice was stuck to its edge.",
+   "start": 32.56,
+   "end": 36.62,
+   "words": [
+    {
+     "text": "He",
+     "start": 32.56,
+     "end": 32.56
+    },
+    {
+     "text": "looked",
+     "start": 32.63,
+     "end": 32.76
+    },
+    {
+     "text": "inside",
+     "start": 32.76,
+     "end": 33.14
+    },
+    {
+     "text": "the",
+     "start": 33.14,
+     "end": 33.34
+    },
+    {
+     "text": "empty",
+     "start": 33.34,
+     "end": 33.62
+    },
+    {
+     "text": "pot",
+     "start": 33.62,
+     "end": 33.9
+    },
+    {
+     "text": "One",
+     "start": 34.5,
+     "end": 34.76
+    },
+    {
+     "text": "grain",
+     "start": 34.76,
+     "end": 35.0
+    },
+    {
+     "text": "of",
+     "start": 35.0,
+     "end": 35.2
+    },
+    {
+     "text": "rice",
+     "start": 35.2,
+     "end": 35.42
+    },
+    {
+     "text": "was",
+     "start": 35.42,
+     "end": 35.66
+    },
+    {
+     "text": "stuck",
+     "start": 35.66,
+     "end": 35.92
+    },
+    {
+     "text": "to",
+     "start": 35.92,
+     "end": 36.12
+    },
+    {
+     "text": "its",
+     "start": 36.12,
+     "end": 36.26
+    },
+    {
+     "text": "edge",
+     "start": 36.26,
+     "end": 36.62
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Krishna ate that single grain.",
+   "start": 36.92,
+   "end": 38.48,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 36.92,
+     "end": 37.14
+    },
+    {
+     "text": "ate",
+     "start": 37.14,
+     "end": 37.48
+    },
+    {
+     "text": "that",
+     "start": 37.48,
+     "end": 37.74
+    },
+    {
+     "text": "single",
+     "start": 37.74,
+     "end": 38.14
+    },
+    {
+     "text": "grain",
+     "start": 38.14,
+     "end": 38.48
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "At the river, ten thousand sages suddenly felt full. Too full to eat another bite.",
+   "start": 38.78,
+   "end": 44.0,
+   "words": [
+    {
+     "text": "At",
+     "start": 38.78,
+     "end": 38.98
+    },
+    {
+     "text": "the",
+     "start": 38.98,
+     "end": 39.12
+    },
+    {
+     "text": "river",
+     "start": 39.12,
+     "end": 39.38
+    },
+    {
+     "text": "ten",
+     "start": 39.82,
+     "end": 39.98
+    },
+    {
+     "text": "thousand",
+     "start": 39.98,
+     "end": 40.58
+    },
+    {
+     "text": "sages",
+     "start": 40.58,
+     "end": 40.94
+    },
+    {
+     "text": "suddenly",
+     "start": 40.94,
+     "end": 41.42
+    },
+    {
+     "text": "felt",
+     "start": 41.42,
+     "end": 41.72
+    },
+    {
+     "text": "full",
+     "start": 41.72,
+     "end": 42.14
+    },
+    {
+     "text": "Too",
+     "start": 42.58,
+     "end": 42.78
+    },
+    {
+     "text": "full",
+     "start": 42.78,
+     "end": 43.1
+    },
+    {
+     "text": "to",
+     "start": 43.1,
+     "end": 43.26
+    },
+    {
+     "text": "eat",
+     "start": 43.26,
+     "end": 43.42
+    },
+    {
+     "text": "another",
+     "start": 43.42,
+     "end": 43.68
+    },
+    {
+     "text": "bite",
+     "start": 43.68,
+     "end": 44.0
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Ashamed to face her without hunger, they slipped away.",
+   "start": 44.3,
+   "end": 47.1,
+   "words": [
+    {
+     "text": "Ashamed",
+     "start": 44.3,
+     "end": 44.7
+    },
+    {
+     "text": "to",
+     "start": 44.7,
+     "end": 44.9
+    },
+    {
+     "text": "face",
+     "start": 44.9,
+     "end": 45.14
+    },
+    {
+     "text": "her",
+     "start": 45.14,
+     "end": 45.36
+    },
+    {
+     "text": "without",
+     "start": 45.36,
+     "end": 45.64
+    },
+    {
+     "text": "hunger",
+     "start": 45.64,
+     "end": 46.02
+    },
+    {
+     "text": "they",
+     "start": 46.38,
+     "end": 46.52
+    },
+    {
+     "text": "slipped",
+     "start": 46.52,
+     "end": 46.76
+    },
+    {
+     "text": "away",
+     "start": 46.76,
+     "end": 47.1
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: offer me even a leaf, a flower, a fruit, with love, and I accept it.",
+   "start": 47.4,
+   "end": 53.68,
+   "words": [
+    {
+     "text": "Krishna",
+     "start": 47.4,
+     "end": 47.6
+    },
+    {
+     "text": "says",
+     "start": 47.6,
+     "end": 47.98
+    },
+    {
+     "text": "offer",
+     "start": 48.54,
+     "end": 48.68
+    },
+    {
+     "text": "me",
+     "start": 48.68,
+     "end": 48.96
+    },
+    {
+     "text": "even",
+     "start": 48.96,
+     "end": 49.26
+    },
+    {
+     "text": "a",
+     "start": 49.26,
+     "end": 49.42
+    },
+    {
+     "text": "leaf",
+     "start": 49.42,
+     "end": 49.66
+    },
+    {
+     "text": "a",
+     "start": 50.12,
+     "end": 50.24
+    },
+    {
+     "text": "flower",
+     "start": 50.24,
+     "end": 50.56
+    },
+    {
+     "text": "a",
+     "start": 50.94,
+     "end": 51.06
+    },
+    {
+     "text": "fruit",
+     "start": 51.06,
+     "end": 51.48
+    },
+    {
+     "text": "with",
+     "start": 51.48,
+     "end": 51.92
+    },
+    {
+     "text": "love",
+     "start": 51.92,
+     "end": 52.24
+    },
+    {
+     "text": "and",
+     "start": 52.24,
+     "end": 52.76
+    },
+    {
+     "text": "I",
+     "start": 52.76,
+     "end": 52.9
+    },
+    {
+     "text": "accept",
+     "start": 52.9,
+     "end": 53.22
+    },
+    {
+     "text": "it",
+     "start": 53.22,
+     "end": 53.68
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Ten thousand hungry sages were coming to eat.",
+   "start": 53.93,
+   "end": 56.91,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 53.93,
+     "end": 54.51
+    },
+    {
+     "text": "thousand",
+     "start": 54.51,
+     "end": 55.21
+    },
+    {
+     "text": "hungry",
+     "start": 55.21,
+     "end": 55.53
+    },
+    {
+     "text": "sages",
+     "start": 55.53,
+     "end": 55.95
+    },
+    {
+     "text": "were",
+     "start": 55.95,
+     "end": 56.23
+    },
+    {
+     "text": "coming",
+     "start": 56.23,
+     "end": 56.45
+    },
+    {
+     "text": "to",
+     "start": 56.45,
+     "end": 56.67
+    },
+    {
+     "text": "eat",
+     "start": 56.67,
+     "end": 56.91
+    }
+   ]
+  }
+ ]
+}

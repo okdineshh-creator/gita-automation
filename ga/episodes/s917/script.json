@@ -1,0 +1,401 @@
+{
+ "id": "s917",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "Ten Thousand Hungry Sages Were Coming. She Had One Grain Of Rice.",
+ "story": "Draupadi's pot and Durvasa (Vana Parva, a popular episode kept in the vulgate): in exile Draupadi has a vessel from the Sun that gives food until she has eaten; Duryodhana sends the short-tempered sage Durvasa with ten thousand disciples to arrive after she has eaten; they go to bathe; she prays to Krishna; he comes, finds one grain of rice stuck in the pot and eats it; the sages at the river feel full and leave. Krishna's part framed 'Believers say'. Verse: Gita 9.26.",
+ "verse": {
+  "ref": "9.26",
+  "card": "He who offereth to Me with devotion a leaf, a flower, a fruit, water, that I accept from the striving self, offered as it is with devotion.",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "thousand",
+  "hungry",
+  "sages",
+  "grain",
+  "rice",
+  "exile",
+  "draupadi",
+  "pot",
+  "sun",
+  "fed",
+  "duryodhana",
+  "durvasa",
+  "disciples",
+  "empty",
+  "river",
+  "curses",
+  "kingdom",
+  "krishna",
+  "came",
+  "single",
+  "full",
+  "slipped",
+  "leaf",
+  "flower",
+  "fruit",
+  "love"
+ ],
+ "description": "An empty pot. An angry sage with ten thousand men. And one grain of rice. #mahabharata #draupadi #krishna #bhagavadgita #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "Ten thousand hungry sages were coming to eat. She had one grain of rice.",
+   "source": "hook: Durvasa's visit (Vana Parva)",
+   "cap": [
+    [
+     "Ten thousand hungry",
+     0
+    ],
+    [
+     "sages were coming",
+     3
+    ],
+    [
+     "to eat.",
+     6
+    ],
+    [
+     "She had one",
+     8
+    ],
+    [
+     "grain of rice.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "In exile, Draupadi had a pot from the Sun god. It fed everyone, until she herself had eaten.",
+   "source": "the Akshaya Patra",
+   "cap": [
+    [
+     "In exile,",
+     0
+    ],
+    [
+     "Draupadi had a",
+     2
+    ],
+    [
+     "pot from the",
+     5
+    ],
+    [
+     "Sun god.",
+     8
+    ],
+    [
+     "It fed everyone,",
+     10
+    ],
+    [
+     "until she herself",
+     13
+    ],
+    [
+     "had eaten.",
+     16
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "Duryodhana knew this. So he sent the angry sage Durvasa, with ten thousand disciples.",
+   "source": "the plot",
+   "cap": [
+    [
+     "Duryodhana knew this.",
+     0
+    ],
+    [
+     "So he sent",
+     3
+    ],
+    [
+     "the angry sage",
+     6
+    ],
+    [
+     "Durvasa,",
+     9
+    ],
+    [
+     "with ten",
+     10
+    ],
+    [
+     "thousand disciples.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "They arrived late, after Draupadi had eaten. The pot was empty.",
+   "source": "the empty pot",
+   "cap": [
+    [
+     "They arrived late,",
+     0
+    ],
+    [
+     "after Draupadi had",
+     3
+    ],
+    [
+     "eaten.",
+     6
+    ],
+    [
+     "The pot",
+     7
+    ],
+    [
+     "was empty.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "The sages went to the river to bathe. They would come back hungry.",
+   "source": "the river",
+   "cap": [
+    [
+     "The sages went",
+     0
+    ],
+    [
+     "to the river",
+     3
+    ],
+    [
+     "to bathe.",
+     6
+    ],
+    [
+     "They would come",
+     8
+    ],
+    [
+     "back hungry.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Durvasa's curses could burn a kingdom. Draupadi had nothing to cook.",
+   "source": "the danger",
+   "cap": [
+    [
+     "Durvasa's curses could",
+     0
+    ],
+    [
+     "burn a kingdom.",
+     3
+    ],
+    [
+     "Draupadi had nothing",
+     6
+    ],
+    [
+     "to cook.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Believers say she called out to Krishna. And he came.",
+   "source": "her prayer",
+   "cap": [
+    [
+     "Believers say she",
+     0
+    ],
+    [
+     "called out to",
+     3
+    ],
+    [
+     "Krishna.",
+     6
+    ],
+    [
+     "And he came.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He looked inside the empty pot. One grain of rice was stuck to its edge.",
+   "source": "the grain",
+   "cap": [
+    [
+     "He looked inside",
+     0
+    ],
+    [
+     "the empty pot.",
+     3
+    ],
+    [
+     "One grain of",
+     6
+    ],
+    [
+     "rice was stuck",
+     9
+    ],
+    [
+     "to its edge.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Krishna ate that single grain.",
+   "source": "the grain eaten",
+   "cap": [
+    [
+     "Krishna ate that",
+     0
+    ],
+    [
+     "single grain.",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "At the river, ten thousand sages suddenly felt full. Too full to eat another bite.",
+   "source": "the sages are full",
+   "cap": [
+    [
+     "At the river,",
+     0
+    ],
+    [
+     "ten thousand sages",
+     3
+    ],
+    [
+     "suddenly felt full.",
+     6
+    ],
+    [
+     "Too full to",
+     9
+    ],
+    [
+     "eat another bite.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "Ashamed to face her without hunger, they slipped away.",
+   "source": "they leave",
+   "cap": [
+    [
+     "Ashamed to face",
+     0
+    ],
+    [
+     "her without hunger,",
+     3
+    ],
+    [
+     "they slipped away.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: offer me even a leaf, a flower, a fruit, with love, and I accept it.",
+   "source": "Gita 9.26",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "offer me even",
+     2
+    ],
+    [
+     "a leaf,",
+     5
+    ],
+    [
+     "a flower,",
+     7
+    ],
+    [
+     "a fruit,",
+     9
+    ],
+    [
+     "with love,",
+     11
+    ],
+    [
+     "and I",
+     13
+    ],
+    [
+     "accept it.",
+     15
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 9.26",
+    "en": "He who offereth to Me with devotion a leaf, a flower, a fruit, water, that I accept from the striving self, offered as it is with devotion.",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "Ten thousand hungry sages were coming to eat.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "Ten thousand hungry",
+     0
+    ],
+    [
+     "sages were coming",
+     3
+    ],
+    [
+     "to eat.",
+     6
+    ]
+   ]
+  }
+ ]
+}
