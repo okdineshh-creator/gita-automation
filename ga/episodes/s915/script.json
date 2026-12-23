@@ -1,0 +1,392 @@
+{
+ "id": "s915",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "They Built A Palace To Burn Five Brothers Alive. The Brothers Lit The Fire.",
+ "story": "The house of lac (Adi Parva, Jatugriha): Duryodhana has Purochana build a house of lac, resin and oil in Varanavata for the Pandavas and Kunti; Vidura warns Yudhishthira in a hidden language; a miner digs a tunnel; after a year Bhima sets the house on fire with Purochana inside; they escape through the tunnel into the forest; the town finds bodies in the ashes and thinks the Pandavas are dead. Verse: Gita 2.23.",
+ "verse": {
+  "ref": "2.23",
+  "card": "Weapons cleave him not, nor fire burneth him, nor waters wet him, nor wind drieth him away.",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "palace",
+  "burn",
+  "brothers",
+  "alive",
+  "fire",
+  "duryodhana",
+  "house",
+  "lac",
+  "wax",
+  "oil",
+  "spark",
+  "vidura",
+  "warning",
+  "riddle",
+  "tunnel",
+  "year",
+  "bhima",
+  "inside",
+  "forest",
+  "ashes",
+  "dead",
+  "wrong",
+  "war",
+  "weapons",
+  "self"
+ ],
+ "description": "A house made to burn. A tunnel dug at night. And the man who built it never walked out. #mahabharata #pandavas #bhima #bhagavadgita #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "They built a palace to burn five brothers alive. The brothers lit the fire themselves.",
+   "source": "hook: the house of lac (Adi Parva)",
+   "cap": [
+    [
+     "They built a",
+     0
+    ],
+    [
+     "palace to burn",
+     3
+    ],
+    [
+     "five brothers alive.",
+     6
+    ],
+    [
+     "The brothers lit",
+     9
+    ],
+    [
+     "the fire themselves.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Duryodhana gave his cousins, the Pandavas, a beautiful new house.",
+   "source": "the gift",
+   "cap": [
+    [
+     "Duryodhana gave his",
+     0
+    ],
+    [
+     "cousins,",
+     3
+    ],
+    [
+     "the Pandavas,",
+     4
+    ],
+    [
+     "a beautiful",
+     6
+    ],
+    [
+     "new house.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "It was made of lac, wax and oil. One spark, and it would become a furnace.",
+   "source": "the trap",
+   "cap": [
+    [
+     "It was made",
+     0
+    ],
+    [
+     "of lac,",
+     3
+    ],
+    [
+     "wax and oil.",
+     5
+    ],
+    [
+     "One spark,",
+     8
+    ],
+    [
+     "and it would",
+     10
+    ],
+    [
+     "become a furnace.",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "But their uncle Vidura sent a warning, in a riddle only Yudhishthira understood.",
+   "source": "Vidura's warning",
+   "cap": [
+    [
+     "But their uncle",
+     0
+    ],
+    [
+     "Vidura sent a",
+     3
+    ],
+    [
+     "warning,",
+     6
+    ],
+    [
+     "in a riddle",
+     7
+    ],
+    [
+     "only Yudhishthira understood.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "A digger came in secret. Night after night, he dug a tunnel under the floor.",
+   "source": "the miner",
+   "cap": [
+    [
+     "A digger came",
+     0
+    ],
+    [
+     "in secret.",
+     3
+    ],
+    [
+     "Night after night,",
+     5
+    ],
+    [
+     "he dug a",
+     8
+    ],
+    [
+     "tunnel under",
+     11
+    ],
+    [
+     "the floor.",
+     13
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "For a whole year, the brothers smiled and waited.",
+   "source": "the waiting",
+   "cap": [
+    [
+     "For a whole",
+     0
+    ],
+    [
+     "year,",
+     3
+    ],
+    [
+     "the brothers smiled",
+     4
+    ],
+    [
+     "and waited.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "Then one night, Bhima set the house on fire. With the man sent to burn them still inside.",
+   "source": "Purochana burns",
+   "cap": [
+    [
+     "Then one night,",
+     0
+    ],
+    [
+     "Bhima set the",
+     3
+    ],
+    [
+     "house on fire.",
+     6
+    ],
+    [
+     "With the man",
+     9
+    ],
+    [
+     "sent to burn",
+     12
+    ],
+    [
+     "them still inside.",
+     15
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "The brothers and their mother ran through the tunnel, into the dark forest.",
+   "source": "the escape",
+   "cap": [
+    [
+     "The brothers and",
+     0
+    ],
+    [
+     "their mother ran",
+     3
+    ],
+    [
+     "through the tunnel,",
+     6
+    ],
+    [
+     "into the",
+     9
+    ],
+    [
+     "dark forest.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "In the morning, the town found bodies in the ashes.",
+   "source": "the ashes",
+   "cap": [
+    [
+     "In the morning,",
+     0
+    ],
+    [
+     "the town found",
+     3
+    ],
+    [
+     "bodies in",
+     6
+    ],
+    [
+     "the ashes.",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "Duryodhana believed his cousins were dead. He was wrong.",
+   "source": "the lie",
+   "cap": [
+    [
+     "Duryodhana believed his",
+     0
+    ],
+    [
+     "cousins were dead.",
+     3
+    ],
+    [
+     "He was wrong.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "They came back. And the war came with them.",
+   "source": "the return",
+   "cap": [
+    [
+     "They came back.",
+     0
+    ],
+    [
+     "And the war",
+     3
+    ],
+    [
+     "came with them.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: weapons cannot cut the self. Fire cannot burn it.",
+   "source": "Gita 2.23",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "weapons cannot cut",
+     2
+    ],
+    [
+     "the self.",
+     5
+    ],
+    [
+     "Fire cannot",
+     7
+    ],
+    [
+     "burn it.",
+     9
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 2.23",
+    "en": "Weapons cleave him not, nor fire burneth him, nor waters wet him, nor wind drieth him away.",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "They built a palace to burn five brothers alive.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "They built a",
+     0
+    ],
+    [
+     "palace to burn",
+     3
+    ],
+    [
+     "five brothers alive.",
+     6
+    ]
+   ]
+  }
+ ]
+}

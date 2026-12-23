@@ -1,0 +1,401 @@
+{
+ "id": "s914",
+ "fps": 60,
+ "lang": "en",
+ "word_aligned_captions": true,
+ "title": "The Strongest Man Alive Couldn't Lift An Old Monkey's Tail.",
+ "story": "Bhima meets Hanuman (Vana Parva, the Saugandhika flower): searching the mountains for a flower for Draupadi, Bhima finds an old monkey lying across the path; told to move its tail himself, Bhima cannot lift it with one hand or with both; the monkey is Hanuman, son of Vayu, Bhima's elder brother; he shows his great form and promises to be on Arjuna's banner in the war. Verse: Gita 3.27.",
+ "verse": {
+  "ref": "3.27",
+  "card": "All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: 'I am the doer.'",
+  "translation": "Annie Besant (Besant 4th ed., checked 21 Dec 2026)"
+ },
+ "caption_keywords": [
+  "strongest",
+  "lift",
+  "monkey",
+  "tail",
+  "bhima",
+  "elephants",
+  "mountains",
+  "flower",
+  "draupadi",
+  "path",
+  "blocked",
+  "laughed",
+  "hand",
+  "move",
+  "both",
+  "shook",
+  "nothing",
+  "grew",
+  "sky",
+  "hanuman",
+  "wind",
+  "brother",
+  "flag",
+  "war",
+  "doer",
+  "pride"
+ ],
+ "description": "He had the strength of ten thousand elephants. An old monkey's tail did not move. #mahabharata #bhima #hanuman #bhagavadgita #shorts",
+ "lines": [
+  {
+   "id": "l01",
+   "who": "N",
+   "text": "The strongest man alive could not lift an old monkey's tail.",
+   "source": "hook: Bhima and Hanuman (Vana Parva)",
+   "cap": [
+    [
+     "The strongest man",
+     0
+    ],
+    [
+     "alive could not",
+     3
+    ],
+    [
+     "lift an old",
+     6
+    ],
+    [
+     "monkey's tail.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "N",
+   "text": "Bhima had the strength of ten thousand elephants.",
+   "source": "Bhima's strength",
+   "cap": [
+    [
+     "Bhima had the",
+     0
+    ],
+    [
+     "strength of ten",
+     3
+    ],
+    [
+     "thousand elephants.",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "N",
+   "text": "High in the mountains, he went looking for a flower for Draupadi.",
+   "source": "the Saugandhika flower",
+   "cap": [
+    [
+     "High in the",
+     0
+    ],
+    [
+     "mountains,",
+     3
+    ],
+    [
+     "he went looking",
+     4
+    ],
+    [
+     "for a flower",
+     7
+    ],
+    [
+     "for Draupadi.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "N",
+   "text": "An old monkey lay across the path. Its tail blocked the way.",
+   "source": "the old monkey",
+   "cap": [
+    [
+     "An old monkey",
+     0
+    ],
+    [
+     "lay across the",
+     3
+    ],
+    [
+     "path.",
+     6
+    ],
+    [
+     "Its tail blocked",
+     7
+    ],
+    [
+     "the way.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "N",
+   "text": "Bhima told it to move. The monkey said it was too old. Move the tail yourself.",
+   "source": "the challenge",
+   "cap": [
+    [
+     "Bhima told it",
+     0
+    ],
+    [
+     "to move.",
+     3
+    ],
+    [
+     "The monkey said",
+     5
+    ],
+    [
+     "it was too",
+     8
+    ],
+    [
+     "old.",
+     11
+    ],
+    [
+     "Move the",
+     12
+    ],
+    [
+     "tail yourself.",
+     14
+    ]
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "N",
+   "text": "Bhima laughed. He grabbed the tail with one hand.",
+   "source": "one hand",
+   "cap": [
+    [
+     "Bhima laughed.",
+     0
+    ],
+    [
+     "He grabbed the",
+     2
+    ],
+    [
+     "tail with",
+     5
+    ],
+    [
+     "one hand.",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "N",
+   "text": "It did not move.",
+   "source": "the tail",
+   "cap": [
+    [
+     "It did",
+     0
+    ],
+    [
+     "not move.",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "N",
+   "text": "He used both hands. He pulled until his whole body shook. Nothing.",
+   "source": "both hands",
+   "cap": [
+    [
+     "He used both",
+     0
+    ],
+    [
+     "hands.",
+     3
+    ],
+    [
+     "He pulled until",
+     4
+    ],
+    [
+     "his whole body",
+     7
+    ],
+    [
+     "shook.",
+     10
+    ],
+    [
+     "Nothing.",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "N",
+   "text": "Then the monkey stood up. And grew, until it filled the sky.",
+   "source": "the great form",
+   "cap": [
+    [
+     "Then the monkey",
+     0
+    ],
+    [
+     "stood up.",
+     3
+    ],
+    [
+     "And grew,",
+     5
+    ],
+    [
+     "until it filled",
+     7
+    ],
+    [
+     "the sky.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "N",
+   "text": "It was Hanuman. Son of the wind god. Bhima's own elder brother.",
+   "source": "both sons of Vayu",
+   "cap": [
+    [
+     "It was Hanuman.",
+     0
+    ],
+    [
+     "Son of the",
+     3
+    ],
+    [
+     "wind god.",
+     6
+    ],
+    [
+     "Bhima's own",
+     8
+    ],
+    [
+     "elder brother.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "l11",
+   "who": "N",
+   "text": "He promised to ride on Arjuna's flag in the great war.",
+   "source": "the banner promise",
+   "cap": [
+    [
+     "He promised to",
+     0
+    ],
+    [
+     "ride on Arjuna's",
+     3
+    ],
+    [
+     "flag in the",
+     6
+    ],
+    [
+     "great war.",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "l12",
+   "who": "N",
+   "text": "Krishna says: all work is done by nature. Only a mind lost in pride thinks, I am the doer.",
+   "source": "Gita 3.27",
+   "cap": [
+    [
+     "Krishna says:",
+     0
+    ],
+    [
+     "all work is",
+     2
+    ],
+    [
+     "done by nature.",
+     5
+    ],
+    [
+     "Only a mind",
+     8
+    ],
+    [
+     "lost in pride",
+     11
+    ],
+    [
+     "thinks,",
+     14
+    ],
+    [
+     "I am",
+     15
+    ],
+    [
+     "the doer.",
+     17
+    ]
+   ],
+   "verse_card": {
+    "ref_en": "Bhagavad Gita 3.27",
+    "en": "All actions are wrought by the qualities of nature only. The self, deluded by egoism, thinketh: 'I am the doer.'",
+    "end_before": "l13"
+   }
+  },
+  {
+   "id": "l13",
+   "who": "N",
+   "text": "The strongest man alive could not lift an old monkey's tail.",
+   "source": "loop to the hook",
+   "cap": [
+    [
+     "The strongest man",
+     0
+    ],
+    [
+     "alive could not",
+     3
+    ],
+    [
+     "lift an old",
+     6
+    ],
+    [
+     "monkey's tail.",
+     9
+    ]
+   ]
+  }
+ ]
+}

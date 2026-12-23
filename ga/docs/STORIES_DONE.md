@@ -10,3 +10,7 @@
 - The Yaksha's lake: Yudhishthira chooses Nakula (s911, 23 Dec 2026 13:00)
 - Kunti tells Karna the truth before the war (s912, 23 Dec 2026 17:30)
 - Gandhari curses Krishna (s913, 23 Dec 2026 20:00)
+- Bhima cannot lift Hanuman's tail (s914, 24 Dec 2026 07:30)
+- The house of lac: the Pandavas escape the fire (s915, 24 Dec 2026 13:00)
+- Arjuna fights the hunter who is Shiva (Kiratarjuniya) (s916, 24 Dec 2026 17:30)
+- Draupadi's pot and Durvasa: one grain of rice (s917, 24 Dec 2026 20:00, Krishna's part framed 'Believers say')
