@@ -22,6 +22,17 @@ Newest rules win. This replaces the slots, style and batch size written in PLAYB
 - Look: leather shadow puppets (`tholu/`), strong colours, the original characters. Smooth transitions between shots.
 - New Shorts: simple English words. Voice soft, calm and clean (`tholu/say_soft.py`).
 
+## How a Short must feel (Dinesh, 25 Dec 2026, evening)
+- Slow, with real pauses. The first two English Shorts felt like "speedrunning the whole video".
+- The story itself is the hook. Someone comes and speaks to you; what do you reply? Real dialogue, a voice for each character.
+- Characters react: shocked, eyes blown wide, startled, then calm. More feeling and expression.
+- A glow in the background, better camera moves and transitions, 60 fps.
+- The modern man has no earphones.
+- No glitches: weapons properly held; check fingers, hands, arms and heads.
+- Run `python tholu/draw/autocheck.py EPISODE [final.mp4]` before looking at any picture. It finds these mistakes from the puppets' joints and costs no tokens.
+- New sound effects are previewed and approved by Dinesh first. The first set of 14 (`sfx_new.py`) was rejected.
+- One Sonnet 5.6 for research, one Opus 5.6 to make the video. Never a swarm.
+
 ## Do not
 - No more than 2 Shorts a day. On days with 14 uploads the last ones got 17 to 51 views.
 - Do not redesign the characters. Dinesh tried a cuter version on 25 Dec and said no.

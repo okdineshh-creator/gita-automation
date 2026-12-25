@@ -96,7 +96,7 @@ def leafrow(c,cm,t,names,y0=-900,t0s=None,gap=170,z=-60):
         if k>.02: plane(c,cm,z,0,y0+i*gap,longleaf(n,True) if n else longleaf(' ',True),.62*k,1.2*math.sin(t*1.4+i))
 
 # ================================================================== SMOOTH CUTS + WORD NAMES (Dinesh, 25 Dec). His original puppets and colours stay exactly as they are.
-import re as _re, kit as _k, cast as _c, film as _f
+import json, re as _re, kit as _k, cast as _c, film as _f
 # gentle hits: a small pop instead of a flash and a hard shake
 _sh=_k.shake; _k.shake=lambda cam,t,t0,a=34.,d=.42,f=17: _sh(cam,t,t0,a*.28,d*.8,9); _k.hit_=lambda t,h:.10*math.exp(-(t-h)/.10) if t>=h else 0.
 # short names for his original worlds
@@ -140,3 +140,110 @@ def smooth(E,TR=.40,kinds=('melt','left','flower','melt','up','melt','right','fl
             return _mixp(p0,p1,q)
         out.append((a,b,w))
     E.SHOTS=out
+
+# ================================================================== SCENES (Dinesh, 25 Dec night): slow, felt, glowing. scene() replaces N() when people talk to each other
+HEADS['old']=dict(cap=1,skin='#a06a3e',crown=lambda c:turban(c,'#8c2a24','#f0c25a'),curl=False,hl=.9,beard='#ddd6c8',hc='#bdb4a6',tilak='bar')
+ACTORS['OLD']=Actor('old','#a06a3e','#7a2c24','#d9a53a','#c98f2c',build='hero',cuff=('#6a3a1c','#c98f2c'),neck=('#6a3a1c','#c98f2c'),torso='armor',tcloth='#5a3a24',sash=('#7a2c24','#d9a53a'),tash=(.95,.3,1.3,'#ddd6c8',-1.4),browc='#cfc7b8')
+PO.update(scared=dict(ua1=34,fa1=104,hand1='open',ua2=20,fa2=96,hand2='open',lean=-5,head=-3,eye=1.12,brow=-1.4,mood=-1.1,look=(.5,.1)),lost=dict(ua1=26,fa1=40,hand1='open',ua2=-22,fa2=30,lean=-2,head=-4,eye=1.05,brow=-1.1,mood=-.6),wonder=dict(ua1=16,fa1=30,lean=4,head=-7,eye=1.1,brow=-.9,mood=.3,mouth=.18,look=(.8,-.2)),kind=dict(ua1=22,fa1=92,hand1='palm',lean=5,head=5,eye=.82,brow=-.4,mood=1.5),offer=dict(ua1=78,fa1=18,hand1='fist',lean=8,head=4,eye=.86,mood=1.2),stern=dict(ua1=20,fa1=30,ua2=-14,fa2=24,lean=5,head=3,eye=.9,brow=.7,mood=-.3,look=(.7,0)),call=dict(ua1=138,fa1=30,hand1='open',lean=9,head=-3,eye=1.05,brow=.6,mood=-.2),down=dict(ua1=10,fa1=16,ua2=0,fa2=10,lean=8,head=19,eye=.45,brow=-1.1,mood=-1.1,look=(.2,.9)),chuckle=dict(ua1=22,fa1=96,hand1='open',lean=-7,head=-9,eye=.35,mood=1.7),brave=dict(ua1=58,fa1=36,hand1='fist',ua2=-16,fa2=26,lean=2,head=-5,eye=1.,brow=.35,mood=.7,look=(.8,-.1)),holdup=dict(ua1=58,fa1=36,hand1='fist',ua2=30,fa2=70,hand2='open',lean=-1,head=9,eye=.8,brow=-1.1,mood=-.7,look=(.6,.5)),serene=dict(ua1=24,fa1=104,hand1='palm',ha1=6,ua2=-10,fa2=16,mood=1.5,eye=.8,head=4))
+_face0=Actor.face
+def _face_feel(s,c,p):
+    _face0(s,c,p); t=p.get('t',0.)
+    for k in range(2):
+        a=p.get('sweat',0.)
+        if a>.02: u=(t*.38+k*.5)%1; x,y=(6+k*22,-196+74*u); q=sp([(x,y-13,1),(x+7,y+3),(x,y+9),(x-7,y+3)]); c.drawPath(q,P('#cfeeff',a*(1-u*.6))); c.drawPath(q,P('#2a5a86',a*.8,2))
+    a=p.get('tear',0.)
+    if a>.02: u=(t*.42)%1; x,y=62+6*u,-118+62*u; q=sp([(x,y-14,1),(x+8,y+4),(x,y+11),(x-8,y+4)]); c.drawPath(sp([(56,-122),(62,-100),(66,-118+62*u)],False),P('#d8f2ff',.55*a,5)); c.drawPath(q,P('#e6f7ff',a)); c.drawPath(q,P('#2a5a86',a*.8,2))
+Actor.face=_face_feel
+def cast_of(E): 
+    if not hasattr(E,'_cast'):
+        C=json.load(open(E.dir+'/cast.json')); E._cast={k:v['who'] for k,v in C.items()}; E._sp=[(min(w['t0'] for w in g),max(w['t1'] for w in g),E._cast[k]) for k in C for g in [[w for w in E.T.w if w['c']==k]]]
+    return E._cast
+def voice_of(E,who,t):
+    cast_of(E); return E.T.talk(t) if any(a-.05<=t<=b+.1 and w==who for a,b,w in E._sp) else 0.
+def slow(t,ks,d0=.30,d1=.50):
+    """poses that glide: about 0.8 s from feeling to feeling"""
+    K=[(ks[0][0],ks[0][1])]
+    for tt,po in ks[1:]: K+=[(max(tt-d0,K[-1][0]+.01),K[-1][1]),(tt+d1,po,'io')]
+    return pose(t,K)
+def scene(E,a,b,where,who=(),cam=((0,-230,1.),(0,-230,1.08)),gl=(0,-380,'#ffb45a',1.),fx='dust',mood='calm',draw=None,back=None,grade=None):
+    """gl = the glow behind the people (x, y, colour, strength). cam = (x,y,zoom) at the start, end, or a list of ('c1:word',(x,y,zoom))"""
+    ta,tb=E.t(a)-.10,(E.t(b) if isinstance(b,str) else b)-.10; fn,rim,mul,g=WORLD[where]; ck=[(E.t(w),v) for w,v in cam] if isinstance(cam[0][0],str) else [(ta,cam[0]),(tb,cam[1])]; sd=len(E.SHOTS); KS=[]
+    for q in who:
+        ks=[]; pv={}
+        for it in q['do'].split(): nm,_,w=it.partition('@'); po={**Actor.BASE,**PO[nm],'_d':DROP.get(nm,0)}; ks.append((ta-2 if not w else E.t(w),po))
+        KS.append(ks)
+    def d(c,cm,t,lt,u):
+        if len(ck)==2 and not isinstance(cam[0][0],str): k=clamp((t-ta)/(tb-ta)); k=.5*k+.5*ss(0,1,k); x,y,z=(lerp(m,n,k) for m,n in zip(*cam))
+        else: x,y,z=kf(t,[(m,v,'io') for m,v in ck])
+        cm.x,cm.y,cm.zoom=x,y,z; hand_cam(cm,t*.55,.7,sd); G=dict(bloom=.80,exp=1.,con=.24,warm=.02,vig=(.5,.45,.92,.66,'#10060a')); G.update(g); G['bloom']=.80; G.update(grade or {})
+        fn(c,cm,t,0)
+        if back: back(c,cm,t)
+        gx,gy,gc,ga=gl; px,py=cm.to(gx,gy,240); br=1+.06*math.sin(t*1.5)+.03*math.sin(t*3.7); rays(c,px,py,t*.5,16,60,1700,gc,.10*ga,.05); glow(c,px,py,1050*z*br,gc,.36*ga); glow(c,px,py,520*z*br,'#fff0c0',.26*ga)
+        for i in range(26):
+            r_=rng('mote',sd*31+i); q1,q2,q3=r_.random(3); X,Y=cm.to((q1-.5)*1500+40*math.sin(t*.5+i),G0+60-((t*(18+30*q3)+q2*1500)%1500),200-420*q3); c.drawCircle(X,Y,(2+5*q3)*z,P('#ffe9b0',.55*(.5+.5*math.sin(t*2+i*1.7)),blur=1+4*q3))
+        for i,(q,ks) in enumerate(zip(who,KS)):
+            Z=ACTORS[q['who']]; kw=dict(q['kw']); says=kw.pop('says',None); tr=kw.pop('tremble',0); sw=kw.pop('sweat',0); te=kw.pop('tear',0); turn=kw.pop('turn',None); wow=kw.pop('wow',None); drop=kw.pop('drop',None); p=slow(t,ks); dy=p.pop('_d',0) or 0; p=alive(p,t,sd+i*3,1.); fv=lambda v:v(t) if callable(v) else v
+            tr=fv(tr); v=voice_of(E,says,t) if says else 0.; SC=fv(q['sc']); X=fv(q['x']); fc=1 if q['face']=='right' else -1; br=math.sin(t*(2.0+1.6*min(1,tr/4))+i*2)
+            p['ua1']+=2.6*br; p['ua2']-=2.2*br; p['lean']+=1.0*br; p['head']+=-1.2*br-4.5*v+1.5*math.sin(t*.9+i); p['mouth']=max(p['mouth'],clamp(v*1.05)); p['brow']-=.35*v*(p['mood']<0)
+            if q['prop'] in('spear','sword') and 'offer' not in q['do']: p['ua1']=66+1.5*br; p['fa1']=22; p['lean']*=.5; p['head']=min(p['head'],13)
+            if tr: X+=jit(t+i,tr*.55); p['ua1']+=jit(t+2,tr*.8,13); p['fa1']+=jit(t+5,tr*1.1,15); p['fa2']+=jit(t+8,tr*.9,14)
+            Y=G0-280*SC+q['y']+dy*SC-3*br
+            p['wow']=0.
+            for wm in ([wow] if isinstance(wow,str) else wow or []):
+                dt_=t-E.t(wm)-.10
+                if dt_>0: e_=min(1,dt_/.09)*math.exp(-max(0,dt_-.55)/.38); j_=math.sin(min(1,dt_/.34)*math.pi)*(dt_<.34); p['wow']=max(p['wow'],e_); p['lean']-=9*e_; p['head']-=9*e_; p['eye']=lerp(p['eye'],1.14,e_); p['brow']=lerp(p['brow'],-1.5,e_); p['browy']+=1.6*e_; p['mouth']=max(p['mouth'],.62*e_); Y-=58*j_*SC; ex=clamp((dt_-1.0)/.5)*math.exp(-max(0,dt_-1.5)/.6); p['lean']+=4*ex; p['eye']-=.22*ex; p['ua2']+=(-46)*e_; p['fa2']+=30*e_
+                if dt_>0 and q['prop'] is None: p['ua1']+=30*e_; p['fa1']+=26*e_
+            if q['walk']: a1,a2,w0=q['walk']; m=clamp((t-a1)/(a2-a1)); X=lerp(w0,X,ss(0,1,m)); st=math.sin(tau*.95*t)*(1-ss(.85,1,m)); p.update(th1=20*st+3,th2=-20*st+3,sh1=-8-18*max(0,-st),sh2=-8-18*max(0,st)); Y-=6*abs(st)
+            p.update(kw); p['t']=t; p['sweat']=fv(sw); p['tear']=fv(te)
+            if q['prop'] and not (drop and t>=E.t(drop)):
+                spr,ps,up=PROP[q['prop']]()
+                if up=='grip': grip(p,spr,ps)
+                elif up is None: p['prop1']=lambda c,spr=spr,ps=ps:at_draw(c,spr,0,14,180,ps)
+                else: hold(p,1,spr,ps)
+                p['hand1']='fist'
+            if turn: m=ss(E.t(turn)-.35,E.t(turn)+.45,t); fv_=math.cos(math.pi*m); fc=-fc*(fv_ if abs(fv_)>.06 else (.06 if fv_>=0 else -.06))
+            p['flip']=fc; hx,hy=cm.to(X,Y-330*Z.scale*SC,q['z']+30); glow(c,hx,hy,430*z*SC,gc,.30*ga)
+            shot_actor(c,cm,q['z'],Z,X,Y,SC,rim=(q['rim'] or rim,1.,.3,-1),mul=mul,sh=.45,p=p,pad=(700,1240,820,640))
+        fn(c,cm,t,1)
+        if draw: draw(c,cm,t,lt,u)
+        if 'dust' in fx: motes(c,W,H,t*.6,34,sd)
+        if 'leaves' in fx: leaves(c,cm,t*.6,14)
+        if 'embers' in fx: embers(c,W,H,t*.7,34,sd)
+        G['flash']=0; G['mb']=(0,0); return G
+    E._add(E.t(a),E.t(b) if isinstance(b,str) else b,d,mood=mood,hit=None,n=0)
+def soft_cuts(E,TR=.85):
+    """slow dissolves through warm light"""
+    S0=[(a-(.34 if i else 0),b,f) for i,(a,b,f) in enumerate(E.SHOTS)]; S0=[(a,(S0[i+1][0] if i+1<len(S0) else E.D+1),f) for i,(a,b,f) in enumerate(S0)]; out=[S0[0]]
+    for i in range(1,len(S0)):
+        a,b,f=S0[i]; pa,pb,pf=S0[i-1]; tr=min(TR,(b-a)*.5)
+        def w(c,cam,t,lt,u,a=a,b=b,f=f,pa=pa,pb=pb,pf=pf,tr=tr):
+            if lt>=tr: return f(c,cam,t,lt,u)
+            q=ss(0,1,lt/tr); A_,p0=_layer(pf,t,pa,pb); B_,p1=_layer(f,t,a,b); c.drawImage(A_,0,0,SAMP,S.Paint()); c.drawImage(B_,0,0,SAMP,S.Paint(Alphaf=q)); k=math.sin(math.pi*q); glow(c,W*.5,H*.42,1500,'#ffb860',.55*k); glow(c,W*.5,H*.42,700,'#fff2cc',.38*k); return _mixp(p0,p1,q)
+        out.append((a,b,w))
+    E.SHOTS=out
+
+# ---- an ordinary man of today: no earphones, a simple side-parted fringe
+def _fringe(c): leather(c,sp([(98,-196),(104,-222),(70,-254),(6,-262),(-40,-246),(-4,-232),(40,-214),(70,-196)]),'#1d0f0a',3.4,tex=0,deco=lambda c:[c.drawPath(sp([(-30+i*18,-252),(20+i*14,-232),(70+i*5,-200)],False),P('#5b3a28',.8,2.2)) for i in range(4)])
+HEADS['modern']['crown']=_fringe
+# ---- a sword is held by its grip, blade up and slightly forward
+PROP['sword']=lambda:(sp_sword(),1.05,'grip')
+_hold0=_k.hold
+def hold(p,k,spr,sc=1.,tilt=0.,dy=14):
+    return _hold0(p,k,spr,sc,tilt,dy)
+def grip(p,spr,ps): _hold0(p,1,spr,ps,196,20)
+# ---- eyes that can be blown wide open, and little shock lines
+_EY=[1.]; _eye0=_c.eye
+_c.eye=lambda c,x,y,s,*a,**k:_eye0(c,x,y,s*_EY[0],*a,**k)
+_ff=Actor.face
+def _face_react(s,c,p):
+    k=p.get('wow',0.); _EY[0]=1+.42*k
+    try: _ff(s,c,p)
+    finally: _EY[0]=1.
+    if k>.05:
+        for i,a in enumerate((-150,-118,-88,-58,-28)): r0,r1=205+10*(1-k),205+75*k; x0,y0=10+r0*math.cos(math.radians(a)),-150+r0*math.sin(math.radians(a)); x1,y1=10+r1*math.cos(math.radians(a)),-150+r1*math.sin(math.radians(a)); c.drawLine(x0,y0,x1,y1,P(INK,k,15)); c.drawLine(x0,y0,x1,y1,P('#ffe58a',k,8))
+Actor.face=_face_react
+
+# ---- arms that bend like real arms (found by autocheck.py, 25 Dec): the back elbow used to fold the wrong way
+PO['shock'].update(ua2=-64,fa2=52); PO['aim'].update(ua2=-74,fa2=146); PO['arms'].update(ua2=-128,fa2=-16)
+def _khold(p,k,spr,sc=1.,tilt=0.,dy=14): return _hold0(p,k,spr,sc,196 if spr is sp_sword() else tilt,20 if spr is sp_sword() else dy)
+_k.hold=_khold

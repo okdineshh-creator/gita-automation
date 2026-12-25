@@ -1,0 +1,107 @@
+{
+"c1": {
+"who": "N",
+"pause": 1.1,
+"style": "soft, slow, curious storyteller, wondering"
+},
+"c2": {
+"who": "N",
+"pause": 0.9,
+"style": "soft, slow, low storyteller, uneasy"
+},
+"c3": {
+"who": "O",
+"pause": 0.7,
+"style": "loud, calling out from a distance, rough"
+},
+"c4": {
+"who": "N",
+"pause": 1.6,
+"style": "quiet, close, almost whispering storyteller"
+},
+"c5": {
+"who": "Y",
+"pause": 0.8,
+"style": "nervous, scared, stammering, quiet"
+},
+"c6": {
+"who": "O",
+"pause": 0.8,
+"style": "chuckling warmly, kind and tired"
+},
+"c7": {
+"who": "N",
+"pause": 1.0,
+"style": "soft, slow storyteller, tender"
+},
+"c8": {
+"who": "Y",
+"pause": 0.7,
+"style": "frightened, voice trembling, pleading"
+},
+"c9": {
+"who": "O",
+"pause": 0.8,
+"style": "gentle, low, kind old man"
+},
+"c10": {
+"who": "N",
+"pause": 0.8,
+"style": "soft, slow storyteller, full of awe"
+},
+"c11": {
+"who": "Y",
+"pause": 0.6,
+"style": "whispering, amazed"
+},
+"c12": {
+"who": "O",
+"pause": 1.5,
+"style": "very quiet, slow, serious"
+},
+"c13": {
+"who": "N",
+"pause": 1.5,
+"style": "hushed, slow storyteller, sad and surprised"
+},
+"c14": {
+"who": "A",
+"pause": 1.1,
+"style": "breaking down, trembling, close to tears"
+},
+"c15": {
+"who": "N",
+"pause": 1.0,
+"style": "soft, slow storyteller, hopeful"
+},
+"c16": {
+"who": "K",
+"pause": 3.6,
+"style": "very calm, slow, warm, peaceful and loving"
+},
+"c17": {
+"who": "N",
+"pause": 1.4,
+"style": "soft, slow storyteller, heartfelt"
+},
+"c18": {
+"who": "O",
+"pause": 0.9,
+"style": "kind, quiet, serious"
+},
+"c19": {
+"who": "N",
+"pause": 1.3,
+"style": "soft, slow, tense storyteller"
+},
+"c20": {
+"who": "Y",
+"pause": 1.3,
+"style": "scared but brave, quiet, breathing out"
+},
+"c21": {
+"who": "N",
+"pause": 0.6,
+"style": "soft, warm, close storyteller, asking gently"
+}
+}
