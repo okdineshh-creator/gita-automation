@@ -2,7 +2,9 @@
 
 The engine behind the YouTube channel BhagavadGita Chronicles: animated Mahabharata and Gita story Shorts.
 
-**Style:** big outlined characters with glowing eyes, painted skies, a story hook in line 1, one Gita verse at the end.
+**Start here:** `handoff/GROWTH_PLAN.md` (goal, posting times, do and do not). **Current engine:** `tholu/` (leather shadow puppets).
+
+**Earlier style:** big outlined characters with glowing eyes, painted skies, a story hook in line 1, one Gita verse at the end.
 Model Shorts: `s903` (Ashwatthama) and `s905` (Abhimanyu).
 
 | Where | What |
@@ -17,7 +19,7 @@ Model Shorts: `s903` (Ashwatthama) and `s905` (Abhimanyu).
 | `poster/yt_own.py` | Runs on the Mac and schedules finished Shorts on YouTube |
 | `handoff/PLAYBOOK.md` | Rules and known problems |
 
-**Slots (IST):** 07:30, 13:00, 17:30, 20:00.
+**Slots (IST):** 8:30 AM and 8:00 PM, two Shorts a day (since 25 Dec 2026).
 
 **GitHub jobs:** `produce` builds one Short by hand (`test` is free, `full` uses voice credits). `sync-main` copies the daily batch from `story-kit` to `main`. `render3d` renders a 3D Short in slices (started by `s3d/render.sh`).
 

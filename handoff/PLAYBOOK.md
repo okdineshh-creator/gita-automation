@@ -1,5 +1,7 @@
 # PLAYBOOK - BhagavadGita Chronicles Shorts (read first)
 
+> **Newer rules:** `handoff/GROWTH_PLAN.md` (25 Dec 2026) replaces the style, slots and batch size below.
+
 ## Style rule (Dinesh, 22 Dec 2026)
 Only the story style of s903 / s905 (Ashwatthama, Abhimanyu). Never the old cut-out style: it is archived on branch `archive/old-style`,
 and s047-s051 are on hold.
