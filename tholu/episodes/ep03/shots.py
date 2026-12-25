@@ -40,7 +40,7 @@ def toot(c,cm,t,lt,u):
 N('c5:soon','c6:0','lilac',[A('ASURA2',-270,'raise_',prop='sword',sc=.80),A(M,130,'up shock@c5:breaking',sc=.8)],'push','full',draw=toot,fx='dust',hit='c5:breaking',mood='war')
 # 6
 N('c6:so','c6:your','cave',[A(M,J(0,3),'sad')],'push','mid',mood='sad')
-N('c6:your','c6:then','herd',[A(M,J(0,8),'weapon shock@c6:shaking',prop='spear',sc=1.15,y=-60)],'still','full',fx='dust',hit='c6:shaking',mood='dark')
+N('c6:your','c6:then','herd',[A(M,J(0,8),'weapon',prop='spear',sc=1.15,y=-60)],'still','full',fx='dust',hit='c6:shaking',mood='dark')
 N('c6:then','c6:arjuna','mint',[A(M,-60,'think point@c6:him',sc=.95)],'right','mid',fx='leaves',mood='calm')
 N('c6:arjuna','c6:and','rath',[A('ARJUNA',20,'weapon',prop='bow',y=-150,sc=.95)],'rise','full',fx='rays dust',hit='c6:arjuna',mood='gold'); G('ARJUNA','c6:arjuna','c6:and',y=330,size=120,col='#2f5f9a')
 N('c6:and','c7:0','dusk',[A('ARJUNA',J(0,7),'sad shock@c6:shaking#2',prop='bow')],'push','mid',fx='dust',hit='c6:too',mood='sad')
@@ -58,7 +58,7 @@ N('c9:so','c9:it#2','lilac',[A(M,0,'think up@c9:never')],'push','mid',hit='c9:ne
 N('c9:it#2','c9:and','camp',[A(M,J(-20,5),'sad')],'push','full',fx='dust',hit='c9:be#2',mood='sad'); G('BE SCARED…','c9:be#2','c9:and',y=330,size=110)
 N('c9:and','c10:0','rath',[A('ARJUNA',20,'sad aim@c9:still',prop='bow',y=-150,sc=.95)],'rise','full',fx='rays leaves',hit='c9:still',mood='gold'); G('…DO IT ANYWAY','c9:still','c10:0',y=330,size=110,col='#2f7a4d')
 # 10
-tt=[T('c10:a')+.30*i for i in range(4)]
+tt=[T('c10:days')+.05+.32*i for i in range(4)]
 N('c10:eighteen','c10:yours','sun',[],'push','full',draw=lambda c,cm,t,lt,u:leafrow(c,cm,t,['ARJUNA','BHIMA','KRISHNA','ASHWATTHAMA'],-860,tt,230),fx='gold',hit='c10:big',mood='gold')
 N('c10:yours','c10:but','sky',[A(M,0,'up sad@c10:not',sc=.86,y=20)],'push','full',draw=leaf1(''),hit='c10:not',mood='sad')
 N('c10:but','c10:there','pink',[A(M,0,'sad stand@c10:like')],'push','mid',hit='c10:without',mood='holy')
